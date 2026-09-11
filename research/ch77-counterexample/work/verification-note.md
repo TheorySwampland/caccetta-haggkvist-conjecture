@@ -25,3 +25,20 @@ The matching `.verification.json` files bind these results to each actual graph.
 ## Reproduction
 
 From the unit directory, configure the cache variables as in [README.md](../README.md), then run the commands in its Verification section. The verifier is an independent acceptance program; it does not trust SAT auxiliary variables, optimization scores, solver status or search-program invariants.
+
+## Weighted construction
+
+The [weighted acceptance program](verify_weighted.py) accepts a base adjacency list, positive integer `weights`, an outgoing demand `r`, and a final order bound `target_n`. Optional `n` must equal the base order; optional `girth` declares a minimum required base girth. Zero weights are rejected because deleting their vertices and outgoing constraints defines a different base. Base outdegrees may vary and may be smaller than `r`; every weighted outgoing neighborhood must have mass at least `r`.
+
+Each base vertex is expanded into an independent cluster of its stated size, with all arcs between clusters prescribed by the base. Positive expansion preserves girth: a base cycle lifts to a cycle, and any expanded cycle projects to a closed base walk containing a cycle no longer than itself. The program checks this equality with both cycle algorithms, then retains the `r` smallest targets in each expanded row and checks the resulting graph again. Arc deletion cannot shorten girth. Capping weights at `r` also preserves the weighted inequalities; the report records that separate calculation without changing the submitted construction.
+
+Optional padding appends vertices whose arcs enter only the existing graph, so it introduces no new cycle. Padding is performed only when the verified girth strictly exceeds the final integer ceiling `(target_n + r - 1) // r`. The 77/78 boundary therefore remains explicit. A valid control can satisfy its declared girth without being a counterexample, and a requested padding operation can be declined by this ceiling check. Acceptance fields distinguish these outcomes.
+
+The report embeds the complete graph of exact outdegree `r`. `--graph-output` writes deterministic JSON bytes, verifies those actual bytes afresh, and checks their SHA-256 binding. Input/output aliases and post-verification graph changes are rejected. Example invocation, after creating an input file with the stated schema:
+
+~~~sh
+uv run work/verify_weighted.py weighted-input.json --pad --graph-output graph.json --output verification.json
+uv run python -m unittest discover -s work -p test_verify_weighted.py -v
+~~~
+
+All 16 weighted tests passed under CPython 3.13.2. They include 216 exhaustive small positive expansions checked against a separate product definition, nonuniform weights and variable base degrees, malformed and ambiguous data, exact integer ceiling jumps, independent-algorithm disagreement, graph export and tamper checks. The 12-cycle with all weights seven expands to 84 vertices of girth 12 and is correctly rejected as a counterexample. No positive counterexample is used as a test fixture because none is known in this exploration.
