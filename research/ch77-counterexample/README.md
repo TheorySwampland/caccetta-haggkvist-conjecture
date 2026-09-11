@@ -40,7 +40,7 @@ The verifier reads exact JSON data with `n`, `r` and `adjacency` keys. It indepe
 
 The 16-test suite passed under the pinned Python version, including exhaustive comparison against simple-cycle enumeration on all 4,165 loopless digraphs with one through four vertices. This validates the small-graph behavior and relevant input boundaries; acceptance of any future large candidate still requires running both algorithms on that exact object.
 
-The [anchored SAT implementation](work/sat_anchor.md) uses the reviewed cycle decomposition and has its own eight-test suite. Its completed 90-second CH77 run remains UNKNOWN. The next research priority is the weighted construction described in the assessment, beginning with bases of order 15 after the [small-base exclusion](work/weighted_small_base.md).
+The [anchored SAT implementation](work/sat_anchor.md) uses the reviewed cycle decomposition and has its own eight-test suite. Its completed 90-second CH77 run remains UNKNOWN. The weighted construction is the next active search route. The [small-base lemma](work/weighted_small_base.md) and independently checked [three-outsider enumeration](work/weighted_three.md) require at least 16 vertices in every viable sink component. The [weighted verifier](work/verify_weighted.py) checks expansion, thinning, padding and exported graph bytes; its schema and reproduction command are in the verification note.
 
 ## Coordination
 

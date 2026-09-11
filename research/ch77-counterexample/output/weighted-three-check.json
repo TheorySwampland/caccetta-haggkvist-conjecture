@@ -1,0 +1,15 @@
+{
+  "entry_family_count": 25552,
+  "generator_replay_equal_except_runtime": true,
+  "independent_review": "Complete all-path reconstruction and proof review passed without corrections",
+  "packing_certificate_count": 2614,
+  "separate_verifier": "weighted_three_verify.py",
+  "separate_verifier_passed": true,
+  "source_sha256": {
+    "weighted_three.md": "eab0149927563413bcd61bb9f972d51d16c417544cd2b20be417d063e8a6f27e",
+    "weighted_three.py": "17e72541bb90a8faadf6d5f81b41c6dea6368f52c265a3354d0c4f07742542c9",
+    "weighted_three_result.json": "080209138e6ae7fa879349dc124991d12f2628e9638fbfbf9dc89293a740b302",
+    "weighted_three_verify.py": "20a686100365c754f54a73d20153121cffa36bc4f60f5e2b44408f9781352564"
+  },
+  "status": "pass"
+}
