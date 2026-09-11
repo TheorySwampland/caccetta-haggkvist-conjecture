@@ -1,0 +1,64 @@
+{
+  "status": "unknown",
+  "n": 17,
+  "r": 7,
+  "target_n": 77,
+  "girth": 12,
+  "encoding": {
+    "base_order": 17,
+    "demand": 7,
+    "total_weight_bound": 77,
+    "weight_range": [
+      1,
+      7
+    ],
+    "cycle_length": 12,
+    "outside_vertex_count": 5,
+    "outside_topological_order": true,
+    "variables": 20972,
+    "edge_variables": 272,
+    "structural_auxiliary_variables": 600,
+    "weight_variables": 119,
+    "conjunction_variables": 1632,
+    "row_counter_variables": 12971,
+    "budget_counter_variables": 3423,
+    "unweighted_degree_constraints": true,
+    "fixed_rows": [],
+    "fixed_weights": null,
+    "strong_connectivity_reason": "all_smaller_positive_integer_weighted_CH77_sink_bases_excluded",
+    "positive_indegree_constraint": true,
+    "maximum_base_outdegree": 6,
+    "degree_refinement_counter_variables": 1955,
+    "unweighted_exact_degree_constraints": false,
+    "cycle_weight_rotation": true,
+    "maximum_cycle_weight_bypass_consequences": true,
+    "normalized_fixed_control": false
+  },
+  "scope": "all_anchored_bases_of_fixed_order_up_to_proved_normalizations",
+  "counterexample_target": true,
+  "coverage_dependency": [
+    "Shen_after_expansion_and_thinning",
+    "positive_weighted_sink_base_order_at_least17"
+  ],
+  "source_sha256": {
+    "sat_weighted_refined.py": "4d36d990ae52b1fa0f8236540300b1fd54bf6c1d6e2e25a5d5a21b9795dfc792",
+    "sat_weighted.py": "55843ba2f58269aca79a768979197c4a0cd5dfae7e3dea8e44a6b16949fa46ca",
+    "sat_anchor.py": "c674943d64766ee470f172c155d6acd33692a5034fe341ea0ee264eaeeb55ebb",
+    "sat_search.py": "1f4fb1f3df63581a1dbe287eab7f0ce2b457d3a59162bf83ec615dbedc659d42"
+  },
+  "solver": "/opt/homebrew/bin/cadical",
+  "solver_version": "3.0.1",
+  "limit": {
+    "solver_wall_seconds": 60.0,
+    "conflicts": null,
+    "proof_seconds": 120.0
+  },
+  "unsat_independently_checked": false,
+  "clauses": 80758,
+  "cnf_sha256": "01ef7f6198612ff9cabc2d0cccc61ff418956c70fd0882d43a2fb454e977e563",
+  "encoding_seconds": 0.069794,
+  "solver_seconds": 60.008322,
+  "solver_returncode": 0,
+  "stop_reason": "solver_limit",
+  "elapsed_seconds": 60.079348
+}

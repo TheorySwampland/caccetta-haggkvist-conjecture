@@ -1,0 +1,32 @@
+{
+  "independent_review": "Proof, source, tests, and note passed; 198 feasible small strongly connected weighted cases independently reconstructed.",
+  "record": [
+    {
+      "clauses": 29484,
+      "cnf_regenerated_and_matched": true,
+      "cnf_sha256": "115ab3eda1eedc2fe05d8c8e818927322e0170e9819bcb7084fb4cb0701d0662",
+      "expanded_n": 84,
+      "girth": 12,
+      "report": "sat_weighted_refined_cycle84.json",
+      "report_sha256": "715c7230311dabf27e843aa023f656e66e88f5ab97d8e285484113f52db17222",
+      "status": "sat_constructed_and_verified",
+      "variables": 8004,
+      "weighted_control_reverified": true
+    },
+    {
+      "clauses": 80758,
+      "cnf_regenerated_and_matched": true,
+      "cnf_sha256": "01ef7f6198612ff9cabc2d0cccc61ff418956c70fd0882d43a2fb454e977e563",
+      "report": "sat_weighted_refined_order17.json",
+      "report_sha256": "eec2a54ae3891b70d45fb0e71adefb208b6919e8d7e19f66e45d4c7cfac40293",
+      "status": "unknown",
+      "variables": 20972
+    }
+  ],
+  "source_sha256": {
+    "sat_weighted_refined.md": "75ca0efb5d2fa94d9231237a7b60658b95ed0230ec5cd2e4f2a789878900fc86",
+    "sat_weighted_refined.py": "4d36d990ae52b1fa0f8236540300b1fd54bf6c1d6e2e25a5d5a21b9795dfc792",
+    "test_sat_weighted_refined.py": "9fa0cbab0780d6394bdd79731e8199ced91a42d974d216e0b34d11755f567b7d"
+  },
+  "status": "pass"
+}
