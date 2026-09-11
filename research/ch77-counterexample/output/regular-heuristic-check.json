@@ -1,0 +1,26 @@
+{
+  "compiled_predicate_fixture_replayed": true,
+  "fixture_count": 30,
+  "girth": 12,
+  "independent_review": "Proposal invariants, cycle checks, strict-degree isomorphism recognition, acceptance and report scope passed.",
+  "optimum": "78/7",
+  "retained_graph_and_exact_LP_audit_replayed": true,
+  "retained_states": 1,
+  "retained_transitions": 0,
+  "scope": "All retained graph/LP certificates and 30 semantic fixtures checked; 18,981 discarded valid proposals are generator counts and were not independently reconstructed. All 300,000 proposals started from the fixed labeled seed.",
+  "source_and_report_sha256": {
+    "regular_heuristic.cpp": "b1b6f7ec650d8e597cb4dc9c34316b2f98d7c65144273ee932ac2013992a2493",
+    "regular_heuristic.md": "d933331b8c3639edcfb6a47b85cb726a77ea3451fd59ceda1dc799efde96fdc1",
+    "regular_heuristic.py": "33f616347df3c98fe3007d87a9bb7b9ea9bee587f705edd89761e547c5b0e59c",
+    "regular_heuristic_check.cpp": "03862fe1ed509d0591aceca1985d0b19367b543eeb3f8807d506315b2ce9593b",
+    "regular_heuristic_check.json": "8bf4422947134016049a743ace9b8ba3b1e740332a0a073da63c7048cee12d5a",
+    "regular_heuristic_check.py": "e815f76c512b1ef0b8055b54bbb437dc7cadc66adad2b01237818c32439a4c9a",
+    "regular_heuristic_result.json": "0f3ae85a65c0e83b90229b136309c4d5937614f2a70ae72e192964d07df5d62d",
+    "regular_heuristic_run.jsonl": "f7e403de23ba27e519e489ca572501eb27bc3bb858e6c35bff2f9f82532a73fa",
+    "regular_heuristic_search.json": "c6fc7b5f672d918beb410ede3a3435c291c761d231fb66429304ee106f3f9850",
+    "regular_heuristic_verification.json": "03d0edffe24d43822e63dd4bb8dde99a1013a72b55b892b595dd865b7673f2e0",
+    "regular_heuristic_verify.py": "25ccc0d4f6934fb7be1cd3e359ea46f72ec85adb009981e95adc3a5b7c1d23d5"
+  },
+  "status": "pass",
+  "verified_controls": 2
+}

@@ -1,0 +1,25 @@
+{
+  "record": [
+    {
+      "girth": 12,
+      "name": "state_0",
+      "qualifies": false,
+      "tau": "78/7",
+      "unequal_indegree": false
+    },
+    {
+      "girth": 12,
+      "name": "permutation_control",
+      "qualifies": false,
+      "tau": "78/7",
+      "unequal_indegree": false
+    }
+  ],
+  "result_sha256": "0f3ae85a65c0e83b90229b136309c4d5937614f2a70ae72e192964d07df5d62d",
+  "retained_state_count": 1,
+  "retained_transition_count": 0,
+  "scope": "All retained states, transitions and LP certificates; aggregate rejected-proposal counts remain search instrumentation.",
+  "search_reported_valid_proposals": 18981,
+  "verified": true,
+  "verifier_source_sha256": "25ccc0d4f6934fb7be1cd3e359ea46f72ec85adb009981e95adc3a5b7c1d23d5"
+}

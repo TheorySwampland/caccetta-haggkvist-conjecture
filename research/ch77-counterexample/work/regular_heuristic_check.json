@@ -1,0 +1,1062 @@
+{
+  "driver_source_sha256": "03862fe1ed509d0591aceca1985d0b19367b543eeb3f8807d506315b2ce9593b",
+  "fixture": [
+    {
+      "adjacency_sha256": "d74d094c583ac04bb579303b5ee0aadc5bfff84be987e193078395e9a6f8d8f5",
+      "compiled_result": {
+        "cycle_arc": [],
+        "fixture": 0,
+        "recognized_circulant": true,
+        "short_cycle": false,
+        "strict": true
+      },
+      "independent_girth": 12,
+      "name": "seed"
+    },
+    {
+      "adjacency_sha256": "22ee9a5e7986ae9a76e52856484c2417e8539d3de6f32125fbc95f1ad13b95c0",
+      "compiled_result": {
+        "cycle_arc": [],
+        "fixture": 1,
+        "recognized_circulant": true,
+        "short_cycle": false,
+        "strict": true
+      },
+      "independent_girth": 12,
+      "name": "transposition"
+    },
+    {
+      "adjacency_sha256": "ce756150ad0e623ad6234a4bba9a7797f599fd3fcf8efe27f4b6bbf1dbf02aee",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            70,
+            0
+          ],
+          [
+            63,
+            70
+          ],
+          [
+            56,
+            63
+          ],
+          [
+            49,
+            56
+          ],
+          [
+            42,
+            49
+          ],
+          [
+            35,
+            42
+          ],
+          [
+            28,
+            35
+          ],
+          [
+            21,
+            28
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            0,
+            7
+          ]
+        ],
+        "fixture": 2,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 11,
+      "name": "padded77"
+    },
+    {
+      "adjacency_sha256": "eb0bbf3bf026a57737901ffcfe274da9a78fc634b9b85f55f4c5518275baae7d",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            71,
+            0
+          ],
+          [
+            64,
+            71
+          ],
+          [
+            57,
+            64
+          ],
+          [
+            50,
+            57
+          ],
+          [
+            43,
+            50
+          ],
+          [
+            36,
+            43
+          ],
+          [
+            29,
+            36
+          ],
+          [
+            22,
+            29
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            0,
+            8
+          ]
+        ],
+        "fixture": 3,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 11,
+      "name": "boundary_11_cycle"
+    },
+    {
+      "adjacency_sha256": "3b7ca69d802f11fc3caec17d74cdff5940bd07404323ad27bc5a33247a48521b",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "fixture": 4,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 2,
+      "name": "digon"
+    },
+    {
+      "adjacency_sha256": "0ba91a023ccefd11a0ff9c74f5c09a2ebd45a7a3a068eb26bc7890a81de79ef8",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            0,
+            0
+          ]
+        ],
+        "fixture": 5,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": false
+      },
+      "independent_girth": null,
+      "name": "loop"
+    },
+    {
+      "adjacency_sha256": "7dbcc9c3fd8c0cc8ba8cf3d20b029661b9090da5a6877264566d681b55aae333",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            71,
+            0
+          ],
+          [
+            4,
+            71
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "fixture": 6,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 3,
+      "name": "random_2_0"
+    },
+    {
+      "adjacency_sha256": "1b8459dd350c161375d5e6dc51f2de73d467ff0b6620d34853d35c768e44041a",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            71,
+            0
+          ],
+          [
+            21,
+            71
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            0,
+            7
+          ]
+        ],
+        "fixture": 7,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 5,
+      "name": "random_2_1"
+    },
+    {
+      "adjacency_sha256": "bbb1d17306b058cba9685f53010b76cd03614e69bf28181537ce4acfd0ee1158",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            65,
+            0
+          ],
+          [
+            58,
+            65
+          ],
+          [
+            51,
+            58
+          ],
+          [
+            44,
+            51
+          ],
+          [
+            37,
+            44
+          ],
+          [
+            30,
+            37
+          ],
+          [
+            23,
+            30
+          ],
+          [
+            16,
+            23
+          ],
+          [
+            9,
+            16
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "fixture": 8,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 4,
+      "name": "random_2_2"
+    },
+    {
+      "adjacency_sha256": "6b387f5c8aca45b115a39fdf452ad36dee65ff4ea4bc67cb432f94dfcf2b1cba",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            74,
+            0
+          ],
+          [
+            36,
+            74
+          ],
+          [
+            29,
+            36
+          ],
+          [
+            22,
+            29
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "fixture": 9,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 7,
+      "name": "random_2_3"
+    },
+    {
+      "adjacency_sha256": "7844dc624ac526830443adaada1e6e41f8551dfb5a80bb6a635370c21407fce5",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            71,
+            0
+          ],
+          [
+            69,
+            71
+          ],
+          [
+            10,
+            69
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "fixture": 10,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 4,
+      "name": "random_3_0"
+    },
+    {
+      "adjacency_sha256": "5dc22d468b9fc1fd83b20bebcd3b4c8169fe2f636253a41da5bb5a9d657a17b0",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            71,
+            0
+          ],
+          [
+            64,
+            71
+          ],
+          [
+            57,
+            64
+          ],
+          [
+            55,
+            57
+          ],
+          [
+            21,
+            55
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            0,
+            7
+          ]
+        ],
+        "fixture": 11,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 3,
+      "name": "random_3_1"
+    },
+    {
+      "adjacency_sha256": "b540eed5972bc9b144e9c964771ac60c4288effb69aa0ac6be3fde8434a4ada1",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            71,
+            0
+          ],
+          [
+            64,
+            71
+          ],
+          [
+            57,
+            64
+          ],
+          [
+            50,
+            57
+          ],
+          [
+            43,
+            50
+          ],
+          [
+            36,
+            43
+          ],
+          [
+            29,
+            36
+          ],
+          [
+            28,
+            29
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "fixture": 12,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 7,
+      "name": "random_3_2"
+    },
+    {
+      "adjacency_sha256": "4c8a9fe8661fa26f24c0d87386d802cbf349263d20dd9a28ba48dbd3110d6c85",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            71,
+            0
+          ],
+          [
+            65,
+            71
+          ],
+          [
+            58,
+            65
+          ],
+          [
+            51,
+            58
+          ],
+          [
+            46,
+            51
+          ],
+          [
+            1,
+            46
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "fixture": 13,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 4,
+      "name": "random_3_3"
+    },
+    {
+      "adjacency_sha256": "b579bf31f74fccea7946a060f62d672cf44f74760b32047fbb84c9b6fa13bc7d",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            71,
+            0
+          ],
+          [
+            64,
+            71
+          ],
+          [
+            59,
+            64
+          ],
+          [
+            7,
+            59
+          ],
+          [
+            0,
+            7
+          ]
+        ],
+        "fixture": 14,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 3,
+      "name": "random_7_0"
+    },
+    {
+      "adjacency_sha256": "c3368805ce470e9db09cfa607a8b1f6179f5fefe447165a0dc72e0da45606911",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            74,
+            0
+          ],
+          [
+            17,
+            74
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "fixture": 15,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 2,
+      "name": "random_7_1"
+    },
+    {
+      "adjacency_sha256": "09815d4d43da2d2eecca020c3c2920aa501c1c050d2281b215c88fea3e24999d",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            32,
+            1
+          ],
+          [
+            25,
+            32
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "fixture": 16,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 3,
+      "name": "random_7_2"
+    },
+    {
+      "adjacency_sha256": "3cd8437f7f4d7f4f72dd8998241a2bb22e7b3040c9a4ea496c8b8515d0a610b4",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            71,
+            0
+          ],
+          [
+            64,
+            71
+          ],
+          [
+            57,
+            64
+          ],
+          [
+            50,
+            57
+          ],
+          [
+            43,
+            50
+          ],
+          [
+            38,
+            43
+          ],
+          [
+            7,
+            38
+          ],
+          [
+            0,
+            7
+          ]
+        ],
+        "fixture": 17,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 4,
+      "name": "random_7_3"
+    },
+    {
+      "adjacency_sha256": "0d873a01411d5c495d24caf62f4ea460d6833a02dfd6a0eef64e9e3edd139160",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            77,
+            0
+          ],
+          [
+            28,
+            77
+          ],
+          [
+            21,
+            28
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            0,
+            7
+          ]
+        ],
+        "fixture": 18,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 3,
+      "name": "random_14_0"
+    },
+    {
+      "adjacency_sha256": "7909ccdb030d27d69a142e671ee1c2ec36210b2eb2063225beb3c59133463241",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            71,
+            0
+          ],
+          [
+            64,
+            71
+          ],
+          [
+            58,
+            64
+          ],
+          [
+            56,
+            58
+          ],
+          [
+            11,
+            56
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "fixture": 19,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 2,
+      "name": "random_14_1"
+    },
+    {
+      "adjacency_sha256": "a96e88e755e2af485d12e8e1424f2d3c14c8b38030d496438e5ee78ef0d62754",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            71,
+            0
+          ],
+          [
+            64,
+            71
+          ],
+          [
+            57,
+            64
+          ],
+          [
+            51,
+            57
+          ],
+          [
+            3,
+            51
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "fixture": 20,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 2,
+      "name": "random_14_2"
+    },
+    {
+      "adjacency_sha256": "e1bda79de0009730fa3cca4536b84f81534f851d8135bbb270f1c15d7fa1678c",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            72,
+            0
+          ],
+          [
+            65,
+            72
+          ],
+          [
+            17,
+            65
+          ],
+          [
+            9,
+            17
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "fixture": 21,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 2,
+      "name": "random_14_3"
+    },
+    {
+      "adjacency_sha256": "4dabeb2ca4123b13904be6736045dfea593664ee83f25297e904ee52aa25883f",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            71,
+            0
+          ],
+          [
+            68,
+            71
+          ],
+          [
+            14,
+            68
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            0,
+            7
+          ]
+        ],
+        "fixture": 22,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 2,
+      "name": "random_21_0"
+    },
+    {
+      "adjacency_sha256": "41359cb1abc77c68ca5b1b3e885976ccd42489efb38e4a36dbcbc105999fa013",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            72,
+            0
+          ],
+          [
+            62,
+            72
+          ],
+          [
+            1,
+            62
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "fixture": 23,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 2,
+      "name": "random_21_1"
+    },
+    {
+      "adjacency_sha256": "770c1d3c004b59cdb456c545ab0626519cf6211232401043ef5c29e018b18c9d",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            76,
+            0
+          ],
+          [
+            32,
+            76
+          ],
+          [
+            29,
+            32
+          ],
+          [
+            0,
+            29
+          ]
+        ],
+        "fixture": 24,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 2,
+      "name": "random_21_2"
+    },
+    {
+      "adjacency_sha256": "3fb3fd9e61df457f15d77f79ef383e531a14513b4933c541b646ec76d56a68ce",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            71,
+            0
+          ],
+          [
+            64,
+            71
+          ],
+          [
+            8,
+            64
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "fixture": 25,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 2,
+      "name": "random_21_3"
+    },
+    {
+      "adjacency_sha256": "d6a9a53200fac68a6867b433576fb76c1dee620b0ca402e6e5be82085d1ca465",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            71,
+            0
+          ],
+          [
+            68,
+            71
+          ],
+          [
+            7,
+            68
+          ],
+          [
+            0,
+            7
+          ]
+        ],
+        "fixture": 26,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 2,
+      "name": "random_28_0"
+    },
+    {
+      "adjacency_sha256": "6aa38df774dc248f71d7ccd3678bc9aa41203c6653e7788ae6988ff348076b11",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            75,
+            0
+          ],
+          [
+            58,
+            75
+          ],
+          [
+            54,
+            58
+          ],
+          [
+            1,
+            54
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "fixture": 27,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 2,
+      "name": "random_28_1"
+    },
+    {
+      "adjacency_sha256": "9ed106b039a4e2a73453980d86731338171fde1d4220c0c68632aecd0d7228cc",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            71,
+            0
+          ],
+          [
+            65,
+            71
+          ],
+          [
+            7,
+            65
+          ],
+          [
+            0,
+            7
+          ]
+        ],
+        "fixture": 28,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 2,
+      "name": "random_28_2"
+    },
+    {
+      "adjacency_sha256": "f1accbdcdf088bf66cd91ffa4e6d9cf9ddba3e5d12a6795517213d0537810951",
+      "compiled_result": {
+        "cycle_arc": [
+          [
+            73,
+            0
+          ],
+          [
+            13,
+            73
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        "fixture": 29,
+        "recognized_circulant": false,
+        "short_cycle": true,
+        "strict": true
+      },
+      "independent_girth": 2,
+      "name": "random_28_3"
+    }
+  ],
+  "fixture_count": 30,
+  "scope": "Semantic fixtures for the actual C++ acceptance predicates, not an exhaustive graph search.",
+  "script_sha256": "e815f76c512b1ef0b8055b54bbb437dc7cadc66adad2b01237818c32439a4c9a",
+  "search_source_sha256": "b1b6f7ec650d8e597cb4dc9c34316b2f98d7c65144273ee932ac2013992a2493",
+  "verified": true
+}
