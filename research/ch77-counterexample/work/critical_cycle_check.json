@@ -1,0 +1,30 @@
+{
+  "status": "pass",
+  "scope": "All injections on the fixed 29-owner support into all 48 rows have girth at most eight.",
+  "choices": 25920,
+  "triple_rejections": 25663,
+  "degree_rejections": 251,
+  "survivors": 6,
+  "directed_orders_tested": 241920,
+  "cycle_cases": 36,
+  "partial_graphs_checked_with_BFS_and_Boolean": 72,
+  "return_path_certificates": 2736,
+  "forced_original_owner": 0,
+  "empty_original_owner": 7,
+  "forced_row_distribution": {
+    "28": 18,
+    "16": 18
+  },
+  "target_solver_calls": 0,
+  "outside_assignment_searches": 0,
+  "source_sha256": {
+    "critical_cycle_check.py": "db2f277e98a7266bc1befbb2a967b89d74b6f804385af63d41aff060a9a3b94e",
+    "critical_cycle_obstruction.py": "43b028b55f96bb95bee11a4eb2408c5b08a72a4bb0d06ab69098d7a1863abec8",
+    "critical_cycle_obstruction.md": "22777077445528ad8e8328a2ad162350bf3d82dc6705346f1949cfe5aefad172",
+    "critical_cycle_obstruction_result.json": "f638e7969424199a0ef080fb11f43482b278242c01559d2840e8afc9015dbda0",
+    "direction_constructive_result.json": "1fa4b0e058fe9b50976a727d46faaf0adfbc4d6a30194af078685e85be790303",
+    "support_ownership_structure_result.json": "89b64a8b61f0c7d2d7a5e95185156e5dc298c0401505084c8466b5f32d8817db",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  },
+  "elapsed_seconds": 0.7566837500198744
+}

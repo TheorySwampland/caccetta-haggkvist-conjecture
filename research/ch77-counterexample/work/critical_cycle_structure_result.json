@@ -1,0 +1,920 @@
+{
+  "scope": "General attachment proof controls and frozen48/29 arithmetic; no row-choice or ownership search",
+  "python": "3.13.2",
+  "source_sha256": "79b5223ad7c571d091628bdafaa1f53eedcba012bb14216f51cfe12038ecce7d",
+  "input_file": "direction_constructive_result.json",
+  "input_sha256": "1fa4b0e058fe9b50976a727d46faaf0adfbc4d6a30194af078685e85be790303",
+  "positive_original_columns": [
+    0,
+    2,
+    3,
+    7,
+    8,
+    10,
+    11,
+    12,
+    13,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    24,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    35,
+    38,
+    42,
+    44,
+    45,
+    46,
+    47
+  ],
+  "transversal_original_columns": [
+    10,
+    12,
+    17,
+    20,
+    21,
+    38,
+    44,
+    45,
+    47
+  ],
+  "integer_weight_by_original_column": {
+    "0": 61,
+    "2": 23,
+    "3": 86,
+    "7": 35,
+    "8": 118,
+    "10": 59,
+    "11": 75,
+    "12": 144,
+    "13": 121,
+    "16": 98,
+    "17": 323,
+    "18": 21,
+    "19": 102,
+    "20": 220,
+    "21": 176,
+    "24": 100,
+    "28": 102,
+    "29": 144,
+    "30": 92,
+    "31": 16,
+    "32": 68,
+    "33": 2,
+    "35": 127,
+    "38": 155,
+    "42": 107,
+    "44": 211,
+    "45": 181,
+    "46": 186,
+    "47": 162
+  },
+  "all_48_row_records": [
+    {
+      "original_row": 0,
+      "projected_row": [
+        2,
+        10,
+        16,
+        21,
+        46
+      ],
+      "heads": [
+        10,
+        21
+      ],
+      "integer_weight": 542,
+      "slack_above_441": 101
+    },
+    {
+      "original_row": 1,
+      "projected_row": [
+        2,
+        3,
+        12,
+        30,
+        38,
+        44
+      ],
+      "heads": [
+        12,
+        38,
+        44
+      ],
+      "integer_weight": 711,
+      "slack_above_441": 270
+    },
+    {
+      "original_row": 2,
+      "projected_row": [
+        0,
+        10,
+        16,
+        24,
+        47
+      ],
+      "heads": [
+        10,
+        47
+      ],
+      "integer_weight": 480,
+      "slack_above_441": 39
+    },
+    {
+      "original_row": 3,
+      "projected_row": [
+        17,
+        21,
+        30
+      ],
+      "heads": [
+        17,
+        21
+      ],
+      "integer_weight": 591,
+      "slack_above_441": 150
+    },
+    {
+      "original_row": 4,
+      "projected_row": [
+        3,
+        10,
+        19,
+        28,
+        30
+      ],
+      "heads": [
+        10
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 5,
+      "projected_row": [
+        20,
+        30,
+        33,
+        35
+      ],
+      "heads": [
+        20
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 6,
+      "projected_row": [
+        8,
+        17
+      ],
+      "heads": [
+        17
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 7,
+      "projected_row": [
+        2,
+        10,
+        20,
+        42,
+        46
+      ],
+      "heads": [
+        10,
+        20
+      ],
+      "integer_weight": 595,
+      "slack_above_441": 154
+    },
+    {
+      "original_row": 8,
+      "projected_row": [
+        0,
+        30,
+        42,
+        45
+      ],
+      "heads": [
+        45
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 9,
+      "projected_row": [
+        2,
+        11,
+        45,
+        47
+      ],
+      "heads": [
+        45,
+        47
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 10,
+      "projected_row": [
+        2,
+        12,
+        16,
+        21
+      ],
+      "heads": [
+        12,
+        21
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 11,
+      "projected_row": [
+        7,
+        20,
+        46
+      ],
+      "heads": [
+        20
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 12,
+      "projected_row": [
+        17,
+        28,
+        31
+      ],
+      "heads": [
+        17
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 13,
+      "projected_row": [
+        8,
+        11,
+        30,
+        44
+      ],
+      "heads": [
+        44
+      ],
+      "integer_weight": 496,
+      "slack_above_441": 55
+    },
+    {
+      "original_row": 14,
+      "projected_row": [
+        0,
+        20,
+        44
+      ],
+      "heads": [
+        20,
+        44
+      ],
+      "integer_weight": 492,
+      "slack_above_441": 51
+    },
+    {
+      "original_row": 15,
+      "projected_row": [
+        13,
+        20,
+        24
+      ],
+      "heads": [
+        20
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 16,
+      "projected_row": [
+        7,
+        16,
+        29,
+        33,
+        47
+      ],
+      "heads": [
+        47
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 17,
+      "projected_row": [
+        11,
+        38,
+        44
+      ],
+      "heads": [
+        38,
+        44
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 18,
+      "projected_row": [
+        10,
+        11,
+        16,
+        28,
+        42
+      ],
+      "heads": [
+        10
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 19,
+      "projected_row": [
+        12,
+        19,
+        32,
+        35
+      ],
+      "heads": [
+        12
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 20,
+      "projected_row": [
+        13,
+        18,
+        29,
+        38
+      ],
+      "heads": [
+        38
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 21,
+      "projected_row": [
+        3,
+        21,
+        24,
+        30
+      ],
+      "heads": [
+        21
+      ],
+      "integer_weight": 454,
+      "slack_above_441": 13
+    },
+    {
+      "original_row": 22,
+      "projected_row": [
+        2,
+        7,
+        18,
+        21,
+        46
+      ],
+      "heads": [
+        21
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 23,
+      "projected_row": [
+        24,
+        38,
+        46
+      ],
+      "heads": [
+        38
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 24,
+      "projected_row": [
+        17,
+        20,
+        47
+      ],
+      "heads": [
+        17,
+        20,
+        47
+      ],
+      "integer_weight": 705,
+      "slack_above_441": 264
+    },
+    {
+      "original_row": 25,
+      "projected_row": [
+        16,
+        17,
+        18,
+        31,
+        44
+      ],
+      "heads": [
+        17,
+        44
+      ],
+      "integer_weight": 669,
+      "slack_above_441": 228
+    },
+    {
+      "original_row": 26,
+      "projected_row": [
+        32,
+        44,
+        47
+      ],
+      "heads": [
+        44,
+        47
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 27,
+      "projected_row": [
+        0,
+        3,
+        28,
+        32,
+        45
+      ],
+      "heads": [
+        45
+      ],
+      "integer_weight": 498,
+      "slack_above_441": 57
+    },
+    {
+      "original_row": 28,
+      "projected_row": [
+        2,
+        7,
+        19,
+        24,
+        45
+      ],
+      "heads": [
+        45
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 29,
+      "projected_row": [
+        3,
+        12,
+        44
+      ],
+      "heads": [
+        12,
+        44
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 30,
+      "projected_row": [
+        3,
+        29,
+        44
+      ],
+      "heads": [
+        44
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 31,
+      "projected_row": [
+        2,
+        3,
+        12,
+        33,
+        46
+      ],
+      "heads": [
+        12
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 32,
+      "projected_row": [
+        3,
+        16,
+        19,
+        38
+      ],
+      "heads": [
+        38
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 33,
+      "projected_row": [
+        12,
+        28,
+        30,
+        44
+      ],
+      "heads": [
+        12,
+        44
+      ],
+      "integer_weight": 549,
+      "slack_above_441": 108
+    },
+    {
+      "original_row": 34,
+      "projected_row": [
+        21,
+        31,
+        32,
+        45
+      ],
+      "heads": [
+        21,
+        45
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 35,
+      "projected_row": [
+        8,
+        10,
+        18,
+        24,
+        31,
+        35
+      ],
+      "heads": [
+        10
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 36,
+      "projected_row": [
+        0,
+        18,
+        19,
+        28,
+        38
+      ],
+      "heads": [
+        38
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 37,
+      "projected_row": [
+        0,
+        8,
+        24,
+        47
+      ],
+      "heads": [
+        47
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 38,
+      "projected_row": [
+        17,
+        28,
+        35
+      ],
+      "heads": [
+        17
+      ],
+      "integer_weight": 552,
+      "slack_above_441": 111
+    },
+    {
+      "original_row": 39,
+      "projected_row": [
+        13,
+        21,
+        29
+      ],
+      "heads": [
+        21
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 40,
+      "projected_row": [
+        10,
+        20,
+        47
+      ],
+      "heads": [
+        10,
+        20,
+        47
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 41,
+      "projected_row": [
+        0,
+        2,
+        13,
+        20,
+        44
+      ],
+      "heads": [
+        20,
+        44
+      ],
+      "integer_weight": 636,
+      "slack_above_441": 195
+    },
+    {
+      "original_row": 42,
+      "projected_row": [
+        7,
+        8,
+        17,
+        29
+      ],
+      "heads": [
+        17
+      ],
+      "integer_weight": 620,
+      "slack_above_441": 179
+    },
+    {
+      "original_row": 43,
+      "projected_row": [
+        0,
+        17,
+        19,
+        24
+      ],
+      "heads": [
+        17
+      ],
+      "integer_weight": 586,
+      "slack_above_441": 145
+    },
+    {
+      "original_row": 44,
+      "projected_row": [
+        3,
+        8,
+        11,
+        12,
+        28
+      ],
+      "heads": [
+        12
+      ],
+      "integer_weight": 525,
+      "slack_above_441": 84
+    },
+    {
+      "original_row": 45,
+      "projected_row": [
+        0,
+        3,
+        10,
+        11,
+        12,
+        31
+      ],
+      "heads": [
+        10,
+        12
+      ],
+      "integer_weight": 441,
+      "slack_above_441": 0
+    },
+    {
+      "original_row": 46,
+      "projected_row": [
+        8,
+        10,
+        11,
+        19,
+        24,
+        31
+      ],
+      "heads": [
+        10
+      ],
+      "integer_weight": 470,
+      "slack_above_441": 29
+    },
+    {
+      "original_row": 47,
+      "projected_row": [
+        7,
+        10,
+        13,
+        18,
+        20,
+        45
+      ],
+      "heads": [
+        10,
+        20,
+        45
+      ],
+      "integer_weight": 637,
+      "slack_above_441": 196
+    }
+  ],
+  "singleton_rows_by_head": {
+    "10": [
+      4,
+      18,
+      35,
+      46
+    ],
+    "12": [
+      19,
+      31,
+      44
+    ],
+    "17": [
+      6,
+      12,
+      38,
+      42,
+      43
+    ],
+    "20": [
+      5,
+      11,
+      15
+    ],
+    "21": [
+      21,
+      22,
+      39
+    ],
+    "38": [
+      20,
+      23,
+      32,
+      36
+    ],
+    "44": [
+      13,
+      30
+    ],
+    "45": [
+      8,
+      27,
+      28
+    ],
+    "47": [
+      16,
+      37
+    ]
+  },
+  "singleton_row_choice_count": 25920,
+  "aggregate": {
+    "demand": 441,
+    "cycle_weight": 1631,
+    "outside_weight": 1684,
+    "selected_row_plus_penalty_bound": 4999,
+    "selected_row_slack_plus_penalty_bound": 1030
+  },
+  "window_controls": {
+    "short_excursion_cases": 2256,
+    "nonempty_head_sets": 1009
+  },
+  "individual_row_controls": {
+    "all_partial_graph_cases": 10640
+  },
+  "path_block_controls": [
+    {
+      "vertices": 3,
+      "undirected_graphs": 8,
+      "directed_cycle_orders": 2
+    },
+    {
+      "vertices": 4,
+      "undirected_graphs": 64,
+      "directed_cycle_orders": 6
+    },
+    {
+      "vertices": 5,
+      "undirected_graphs": 1024,
+      "directed_cycle_orders": 24
+    }
+  ],
+  "outside_cycle_controls": {
+    "return_condition_does_not_exclude_outside_cycle": [
+      [
+        1,
+        4
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        0
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "negative_girth": 3,
+    "positive_fixture": [
+      [
+        1,
+        4
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        0
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1
+      ]
+    ],
+    "positive_girth": 4
+  },
+  "elapsed_seconds": 0.08994591701775789
+}

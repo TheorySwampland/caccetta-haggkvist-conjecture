@@ -1,0 +1,168 @@
+{
+  "verified": true,
+  "solver_calls": 0,
+  "target_assignments_enumerated": 0,
+  "input_sha256": "1fa4b0e058fe9b50976a727d46faaf0adfbc4d6a30194af078685e85be790303",
+  "source_sha256": "2cea6d170b49396996aaef6aff10ebf85f2cee7e253b0dd92b8e0e7153157638",
+  "incidence": {
+    "T_original_labels": [
+      10,
+      12,
+      17,
+      20,
+      21,
+      38,
+      44,
+      45,
+      47
+    ],
+    "singleton_head_rows": {
+      "10": [
+        4,
+        18,
+        35,
+        46
+      ],
+      "12": [
+        19,
+        31,
+        44
+      ],
+      "17": [
+        6,
+        12,
+        38,
+        42,
+        43
+      ],
+      "20": [
+        5,
+        11,
+        15
+      ],
+      "21": [
+        21,
+        22,
+        39
+      ],
+      "38": [
+        20,
+        23,
+        32,
+        36
+      ],
+      "44": [
+        13,
+        30
+      ],
+      "45": [
+        8,
+        27,
+        28
+      ],
+      "47": [
+        16,
+        37
+      ]
+    },
+    "singleton_row_choices": 29,
+    "head_choice_product": 25920,
+    "directed_orders_fixing_only_first": 40320,
+    "outside_owner_choices_before_row_conflicts": 831
+  },
+  "strict_control": {
+    "positive_graph": [
+      [
+        1,
+        5
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        0
+      ],
+      [
+        2
+      ],
+      [
+        4
+      ]
+    ],
+    "negative_graph": [
+      [
+        1,
+        5
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        0
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4
+      ]
+    ],
+    "cycle": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "all_rows_hit_cycle": true,
+    "exterior_acyclic": true,
+    "single_outside_returns_pass": true,
+    "negative_girth": 4,
+    "positive_girth": 5,
+    "forbidden_cycle": [
+      0,
+      5,
+      6,
+      4,
+      0
+    ],
+    "full_excursion_condition_rejects_negative": true
+  },
+  "exhaustive_C4_plus_two": {
+    "graphs": 12675,
+    "valid_girth4": 2403,
+    "local_only_false_positives": 480,
+    "full_decomposition_discrepancies": 0
+  },
+  "small_injection_equivalence": {
+    "all_injections": 120,
+    "reduced_loopless_assignments": 8,
+    "valid_girth3_injections": 6,
+    "both_directed_orders_present": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ]
+    ]
+  },
+  "elapsed_seconds": 0.481323
+}
