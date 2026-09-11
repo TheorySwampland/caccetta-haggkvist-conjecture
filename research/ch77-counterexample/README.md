@@ -23,6 +23,19 @@ uv run work/baseline.py --output-dir work/baseline
 
 The baseline generator writes three comparison objects, none a counterexample: the degree-7 circulants on 77 and 78 vertices, and the graph obtained by deleting vertex 0 from the latter. The deleted graph has minimum outdegree 6; its `target_r` metadata does not change its actual degree.
 
+## Verification
+
+```sh
+uv run python -m unittest discover -s work -p test_verify.py -v
+uv run work/verify.py work/baseline/circulant77.json --ch77 --output work/baseline/circulant77.verification.json
+uv run work/verify.py work/baseline/circulant78.json --output work/baseline/circulant78.verification.json
+uv run work/verify.py work/baseline/deleted78.json --output work/baseline/deleted78.verification.json
+```
+
+The verifier reads exact JSON data with `n`, `r` and `adjacency` keys. It independently computes directed girth by BFS and Boolean matrix powers, reports a shortest directed cycle, and binds the report to the raw file and canonical adjacency SHA-256. `--ch77` additionally requires the exact CH77 parameters. Exit status 0 means verification executed consistently; the `is_counterexample` field determines acceptance. A valid graph with a short cycle correctly receives `false`.
+
+The 16-test suite passed under the pinned Python version, including exhaustive comparison against simple-cycle enumeration on all 4,165 loopless digraphs with one through four vertices. This validates the small-graph behavior and relevant input boundaries; acceptance of any future large candidate still requires running both algorithms on that exact object.
+
 ## Coordination
 
 Research material and commits are confined to this unit. Parallel contributors own separate files; the research lead reviews shared interfaces and stages explicit paths after inspecting both working-tree and staged diffs. No repository-wide staging or unrelated changes are included.

@@ -1,0 +1,42 @@
+{
+  "algorithms_agree": true,
+  "arc_count": 539,
+  "bfs_girth": 11,
+  "bfs_shortest_cycle": [
+    0,
+    7,
+    14,
+    21,
+    28,
+    35,
+    42,
+    49,
+    56,
+    63,
+    70,
+    0
+  ],
+  "boolean_matrix_girth": 11,
+  "canonical_adjacency_sha256": "e44a1fddd027481f2fe339f459125105cbe5da927ef4ed00148e7b5da886a727",
+  "ch77_parameters_match": true,
+  "ch_threshold": 11,
+  "digon_count": 0,
+  "digons": [],
+  "input_file": "work/baseline/circulant77.json",
+  "is_ch77_counterexample": false,
+  "is_counterexample": false,
+  "mode": "ch77",
+  "n": 77,
+  "no_cycle_at_or_below_ch_threshold": false,
+  "outdegree": {
+    "exactly_r": true,
+    "maximum": 7,
+    "minimum": 7
+  },
+  "positive_degree_cycle_exists": true,
+  "r": 7,
+  "raw_file_sha256": "4e8cfbd14b120e3f764e37e8ef4d061d7bf9590413f9559ba2d6c4a3e622e16e",
+  "schema_version": 1,
+  "valid_graph": true,
+  "verdict": "not_counterexample"
+}

@@ -1,0 +1,43 @@
+{
+  "algorithms_agree": true,
+  "arc_count": 532,
+  "bfs_girth": 12,
+  "bfs_shortest_cycle": [
+    0,
+    1,
+    8,
+    15,
+    22,
+    29,
+    36,
+    43,
+    50,
+    57,
+    64,
+    71,
+    0
+  ],
+  "boolean_matrix_girth": 12,
+  "canonical_adjacency_sha256": "5cb51beda1798645a47890f086a9e511ddb8785cfde0b992793b0aea9f39defc",
+  "ch77_parameters_match": false,
+  "ch_threshold": 13,
+  "digon_count": 0,
+  "digons": [],
+  "input_file": "work/baseline/deleted78.json",
+  "is_ch77_counterexample": false,
+  "is_counterexample": false,
+  "mode": "general_ch",
+  "n": 77,
+  "no_cycle_at_or_below_ch_threshold": false,
+  "outdegree": {
+    "exactly_r": false,
+    "maximum": 7,
+    "minimum": 6
+  },
+  "positive_degree_cycle_exists": true,
+  "r": 6,
+  "raw_file_sha256": "8bdac8d1bfedc2cc7a11a9661be5bfd97bea16030c4e3c38327445de958d1dff",
+  "schema_version": 1,
+  "valid_graph": true,
+  "verdict": "not_counterexample"
+}
