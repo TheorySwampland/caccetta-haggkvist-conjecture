@@ -1,0 +1,1305 @@
+{
+  "histogram": [
+    {
+      "count": 56,
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "support_n": 12
+    },
+    {
+      "count": 15,
+      "expanded_n": 23,
+      "least_denominator": 2,
+      "positive_value_count": 1,
+      "support_n": 23
+    },
+    {
+      "count": 43,
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "support_n": 34
+    },
+    {
+      "count": 42,
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "support_n": 45
+    },
+    {
+      "count": 17,
+      "expanded_n": 56,
+      "least_denominator": 5,
+      "positive_value_count": 1,
+      "support_n": 56
+    },
+    {
+      "count": 4,
+      "expanded_n": 67,
+      "least_denominator": 6,
+      "positive_value_count": 1,
+      "support_n": 67
+    },
+    {
+      "count": 1,
+      "expanded_n": 72,
+      "least_denominator": 6,
+      "positive_value_count": 4,
+      "support_n": 21
+    }
+  ],
+  "rational_arithmetic": "fractions.Fraction and math.lcm",
+  "record": [
+    {
+      "expanded_n": 67,
+      "least_denominator": 6,
+      "positive_value_count": 1,
+      "record": 0,
+      "support_n": 67
+    },
+    {
+      "expanded_n": 67,
+      "least_denominator": 6,
+      "positive_value_count": 1,
+      "record": 1,
+      "support_n": 67
+    },
+    {
+      "expanded_n": 67,
+      "least_denominator": 6,
+      "positive_value_count": 1,
+      "record": 2,
+      "support_n": 67
+    },
+    {
+      "expanded_n": 72,
+      "least_denominator": 6,
+      "positive_value_count": 4,
+      "record": 3,
+      "support_n": 21
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 4,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 5,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 6,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 7,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 8,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 9,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 10,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 11,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 56,
+      "least_denominator": 5,
+      "positive_value_count": 1,
+      "record": 12,
+      "support_n": 56
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 13,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 14,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 15,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 16,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 17,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 18,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 19,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 20,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 21,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 22,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 23,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 24,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 25,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 56,
+      "least_denominator": 5,
+      "positive_value_count": 1,
+      "record": 26,
+      "support_n": 56
+    },
+    {
+      "expanded_n": 23,
+      "least_denominator": 2,
+      "positive_value_count": 1,
+      "record": 27,
+      "support_n": 23
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 28,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 29,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 30,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 31,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 32,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 33,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 34,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 35,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 36,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 37,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 38,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 39,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 40,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 41,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 42,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 67,
+      "least_denominator": 6,
+      "positive_value_count": 1,
+      "record": 43,
+      "support_n": 67
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 44,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 56,
+      "least_denominator": 5,
+      "positive_value_count": 1,
+      "record": 45,
+      "support_n": 56
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 46,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 47,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 48,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 56,
+      "least_denominator": 5,
+      "positive_value_count": 1,
+      "record": 49,
+      "support_n": 56
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 50,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 51,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 52,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 23,
+      "least_denominator": 2,
+      "positive_value_count": 1,
+      "record": 53,
+      "support_n": 23
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 54,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 56,
+      "least_denominator": 5,
+      "positive_value_count": 1,
+      "record": 55,
+      "support_n": 56
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 56,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 57,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 56,
+      "least_denominator": 5,
+      "positive_value_count": 1,
+      "record": 58,
+      "support_n": 56
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 59,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 60,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 56,
+      "least_denominator": 5,
+      "positive_value_count": 1,
+      "record": 61,
+      "support_n": 56
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 62,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 63,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 64,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 65,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 66,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 67,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 68,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 69,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 70,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 71,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 56,
+      "least_denominator": 5,
+      "positive_value_count": 1,
+      "record": 72,
+      "support_n": 56
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 73,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 74,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 56,
+      "least_denominator": 5,
+      "positive_value_count": 1,
+      "record": 75,
+      "support_n": 56
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 76,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 77,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 56,
+      "least_denominator": 5,
+      "positive_value_count": 1,
+      "record": 78,
+      "support_n": 56
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 79,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 80,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 81,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 23,
+      "least_denominator": 2,
+      "positive_value_count": 1,
+      "record": 82,
+      "support_n": 23
+    },
+    {
+      "expanded_n": 56,
+      "least_denominator": 5,
+      "positive_value_count": 1,
+      "record": 83,
+      "support_n": 56
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 84,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 85,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 86,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 87,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 88,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 89,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 90,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 91,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 92,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 93,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 94,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 56,
+      "least_denominator": 5,
+      "positive_value_count": 1,
+      "record": 95,
+      "support_n": 56
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 96,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 97,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 98,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 23,
+      "least_denominator": 2,
+      "positive_value_count": 1,
+      "record": 99,
+      "support_n": 23
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 100,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 101,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 102,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 103,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 104,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 105,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 106,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 107,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 108,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 23,
+      "least_denominator": 2,
+      "positive_value_count": 1,
+      "record": 109,
+      "support_n": 23
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 110,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 111,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 112,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 113,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 23,
+      "least_denominator": 2,
+      "positive_value_count": 1,
+      "record": 114,
+      "support_n": 23
+    },
+    {
+      "expanded_n": 56,
+      "least_denominator": 5,
+      "positive_value_count": 1,
+      "record": 115,
+      "support_n": 56
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 116,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 117,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 118,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 119,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 120,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 121,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 122,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 123,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 124,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 125,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 56,
+      "least_denominator": 5,
+      "positive_value_count": 1,
+      "record": 126,
+      "support_n": 56
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 127,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 128,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 129,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 56,
+      "least_denominator": 5,
+      "positive_value_count": 1,
+      "record": 130,
+      "support_n": 56
+    },
+    {
+      "expanded_n": 23,
+      "least_denominator": 2,
+      "positive_value_count": 1,
+      "record": 131,
+      "support_n": 23
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 132,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 133,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 56,
+      "least_denominator": 5,
+      "positive_value_count": 1,
+      "record": 134,
+      "support_n": 56
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 135,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 136,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 137,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 138,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 139,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 140,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 141,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 142,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 143,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 56,
+      "least_denominator": 5,
+      "positive_value_count": 1,
+      "record": 144,
+      "support_n": 56
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 145,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 146,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 147,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 45,
+      "least_denominator": 4,
+      "positive_value_count": 1,
+      "record": 148,
+      "support_n": 45
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 149,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 150,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 151,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 152,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 23,
+      "least_denominator": 2,
+      "positive_value_count": 1,
+      "record": 153,
+      "support_n": 23
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 154,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 23,
+      "least_denominator": 2,
+      "positive_value_count": 1,
+      "record": 155,
+      "support_n": 23
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 156,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 23,
+      "least_denominator": 2,
+      "positive_value_count": 1,
+      "record": 157,
+      "support_n": 23
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 158,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 159,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 160,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 161,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 162,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 163,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 164,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 165,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 23,
+      "least_denominator": 2,
+      "positive_value_count": 1,
+      "record": 166,
+      "support_n": 23
+    },
+    {
+      "expanded_n": 23,
+      "least_denominator": 2,
+      "positive_value_count": 1,
+      "record": 167,
+      "support_n": 23
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 168,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 169,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 23,
+      "least_denominator": 2,
+      "positive_value_count": 1,
+      "record": 170,
+      "support_n": 23
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 171,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 23,
+      "least_denominator": 2,
+      "positive_value_count": 1,
+      "record": 172,
+      "support_n": 23
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 173,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 12,
+      "least_denominator": 1,
+      "positive_value_count": 1,
+      "record": 174,
+      "support_n": 12
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 175,
+      "support_n": 34
+    },
+    {
+      "expanded_n": 23,
+      "least_denominator": 2,
+      "positive_value_count": 1,
+      "record": 176,
+      "support_n": 23
+    },
+    {
+      "expanded_n": 34,
+      "least_denominator": 3,
+      "positive_value_count": 1,
+      "record": 177,
+      "support_n": 34
+    }
+  ],
+  "scope": "Only the stored returned primal vectors; no claim about every optimal vector.",
+  "source_file": "work/fractional_search_result.json",
+  "source_sha256": "3958b48d9e776fd03432e5f52431080722c610ed5ddb0dae3597898b0b6daada"
+}
