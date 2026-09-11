@@ -1,0 +1,58 @@
+{
+  "status": "unsat_proof_checked",
+  "scope": "fixed_steps_1_through_5_plus_two_distinct_bounded_extras_per_row",
+  "encoding": {
+    "n": 77,
+    "degree": 7,
+    "fixed_step_interval": [
+      1,
+      5
+    ],
+    "extra_step_interval": [
+      6,
+      8
+    ],
+    "extra_steps_per_row": 2,
+    "forbidden_cycle_bound": 11,
+    "target_deficit": 11,
+    "variables": 9163,
+    "choice_variables": 231,
+    "reach_variables": 8932,
+    "all_roots": true,
+    "nonbaseline": false,
+    "fixed_pairs": null
+  },
+  "unsat_independently_checked": true,
+  "full_family_coverage_dependency": "analytic maximum-extra bound in two_extension_structure.md",
+  "source_sha256": {
+    "two_extension.py": "88cbfa2abfaf76b2f6573774fdd918deb4613ad060168119f57525c258adb5f5",
+    "two_extension_structure.md": "a91e26e7ae1b5969d97ba8bd7e31661b5c8b39106170c11ddfe9b485f05c8152",
+    "sat_search.py": "1f4fb1f3df63581a1dbe287eab7f0ce2b457d3a59162bf83ec615dbedc659d42",
+    "sat_anchor.py": "c674943d64766ee470f172c155d6acd33692a5034fe341ea0ee264eaeeb55ebb",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  },
+  "solver": "/opt/homebrew/bin/cadical",
+  "solver_version": "3.0.1",
+  "limit": {
+    "solver_wall_seconds": 30.0,
+    "proof_wall_seconds": 120
+  },
+  "clauses": 47894,
+  "cnf_sha256": "b2e69311802192b17741188bcfb4135e4b0fb3baa35967d7adb5ce51325a3552",
+  "encoding_seconds": 0.056883,
+  "solver_seconds": 0.02019,
+  "solver_returncode": 20,
+  "proof_check": {
+    "checker": "/Users/Reiko/.local/bin/drat-trim",
+    "returncode": 0,
+    "stdout_tail": "\nc turning on binary mode checking\n\nc parsing input formula with 9163 variables and 47894 clauses\n\nc finished parsing, read 54704 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 270 of 47894 clauses in core                            \n\nc 63 of 4362 lemmas in core using 771 resolution steps\n\nc 0 RAT lemmas in core; 5 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.052 seconds\n",
+    "stderr_tail": ""
+  },
+  "checker_seconds": 0.056665,
+  "cnf_file": "two_extension_77.cnf.gz",
+  "cnf_archive_sha256": "f1ac55435555daa03d51285cc9bed444fe177f0c4445e810e7cf1b12d2403254",
+  "proof_file": "two_extension_77.drat.gz",
+  "proof_sha256": "c9c8b3db0a45aa438f2afc989c16a3f1f70bf91aa868d500bbe33a0eedbab0ed",
+  "proof_archive_sha256": "77cf3c796c1a98581667ad9fe47b63387e48db355a939045fd0d5ac44d4c85e7",
+  "elapsed_seconds": 0.338324
+}

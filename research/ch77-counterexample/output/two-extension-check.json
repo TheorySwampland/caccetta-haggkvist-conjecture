@@ -1,0 +1,63 @@
+{
+  "arithmetic_cases_replayed": 36,
+  "independent_review": "Full extra-step reduction and exact-two deficit encoder passed. No optional row anchor was emitted; all roots remain represented.",
+  "minimum_degree_consequence": "Arbitrary selection of two additional arcs per row extends exclusion/uniqueness to minimum degree at least seven; the fifth-power containment premise remains required.",
+  "record": [
+    {
+      "clauses": 108420,
+      "cnf_regenerated_and_matched": true,
+      "cnf_sha256": "ed03808cfe9f81515eaef04353541912f2b8cbd9e665e41d7fd40b558a8b8b62",
+      "control_graph_reverified": true,
+      "girth": 12,
+      "report": "two_extension_control.json",
+      "report_sha256": "041ae8725443ae73346d5e472af10ec0505cd8f5ad924eed8c59eb33fea32ea4",
+      "status": "sat_independently_verified",
+      "variables": 16068
+    },
+    {
+      "archives_verified": true,
+      "clauses": 47894,
+      "cnf_regenerated_and_matched": true,
+      "cnf_sha256": "b2e69311802192b17741188bcfb4135e4b0fb3baa35967d7adb5ce51325a3552",
+      "proof_check": {
+        "elapsed_seconds": 0.069889,
+        "returncode": 0,
+        "stdout_tail": "\nc turning on binary mode checking\n\nc parsing input formula with 9163 variables and 47894 clauses\n\nc finished parsing, read 54704 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 270 of 47894 clauses in core                            \n\nc 63 of 4362 lemmas in core using 771 resolution steps\n\nc 0 RAT lemmas in core; 5 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.063 seconds\n",
+        "verified": true
+      },
+      "report": "two_extension_77.json",
+      "report_sha256": "0d0d1c52f5234a2edda0b58c8b27dffb2d116d2637784751585678209395de28",
+      "status": "unsat_proof_checked",
+      "variables": 9163
+    },
+    {
+      "archives_verified": true,
+      "clauses": 108265,
+      "cnf_regenerated_and_matched": true,
+      "cnf_sha256": "5fb21b8ac407d3c9d996b5014a4b7818cc6f88f65b04ad304a4975da1932a7c4",
+      "proof_check": {
+        "elapsed_seconds": 0.140684,
+        "returncode": 0,
+        "stdout_tail": "\nc turning on binary mode checking\n\nc parsing input formula with 16068 variables and 108265 clauses\n\nc finished parsing, read 417838 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 1724 of 108265 clauses in core                            \n\nc 385 of 14384 lemmas in core using 16071 resolution steps\n\nc 0 RAT lemmas in core; 41 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.134 seconds\n",
+        "verified": true
+      },
+      "report": "two_extension_78.json",
+      "report_sha256": "985b3f55852e98d907a28a0e2843a397aef0aaef6a9a4efc08567f68c6a6331f",
+      "status": "unsat_proof_checked",
+      "variables": 16068
+    }
+  ],
+  "root_test_replay": {
+    "discovery_pattern": "two_extension_test.py",
+    "elapsed_seconds": 0.886,
+    "passed": 5
+  },
+  "scope": "CNFs exclude the reduced families. The reviewed maximum-step bound extends this to all graphs with the five fixed steps and exact degree seven.",
+  "source_sha256": {
+    "two_extension.md": "5db0cc9f129049395f79817b8e7ab51bfd4969c8c29a29e00d913a52e420cb0a",
+    "two_extension.py": "88cbfa2abfaf76b2f6573774fdd918deb4613ad060168119f57525c258adb5f5",
+    "two_extension_structure.md": "a91e26e7ae1b5969d97ba8bd7e31661b5c8b39106170c11ddfe9b485f05c8152",
+    "two_extension_test.py": "b227ac5626e428e934a9491dc301e2c2cdaa2f6593fd68ed413c6d3a18ac0524"
+  },
+  "status": "pass"
+}

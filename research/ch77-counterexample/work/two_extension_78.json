@@ -1,0 +1,58 @@
+{
+  "status": "unsat_proof_checked",
+  "scope": "fixed_steps_1_through_5_plus_two_distinct_bounded_extras_per_row",
+  "encoding": {
+    "n": 78,
+    "degree": 7,
+    "fixed_step_interval": [
+      1,
+      5
+    ],
+    "extra_step_interval": [
+      6,
+      9
+    ],
+    "extra_steps_per_row": 2,
+    "forbidden_cycle_bound": 11,
+    "target_deficit": 21,
+    "variables": 16068,
+    "choice_variables": 312,
+    "reach_variables": 15756,
+    "all_roots": true,
+    "nonbaseline": true,
+    "fixed_pairs": null
+  },
+  "unsat_independently_checked": true,
+  "full_family_coverage_dependency": "analytic maximum-extra bound in two_extension_structure.md",
+  "source_sha256": {
+    "two_extension.py": "88cbfa2abfaf76b2f6573774fdd918deb4613ad060168119f57525c258adb5f5",
+    "two_extension_structure.md": "a91e26e7ae1b5969d97ba8bd7e31661b5c8b39106170c11ddfe9b485f05c8152",
+    "sat_search.py": "1f4fb1f3df63581a1dbe287eab7f0ce2b457d3a59162bf83ec615dbedc659d42",
+    "sat_anchor.py": "c674943d64766ee470f172c155d6acd33692a5034fe341ea0ee264eaeeb55ebb",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  },
+  "solver": "/opt/homebrew/bin/cadical",
+  "solver_version": "3.0.1",
+  "limit": {
+    "solver_wall_seconds": 30.0,
+    "proof_wall_seconds": 120
+  },
+  "clauses": 108265,
+  "cnf_sha256": "5fb21b8ac407d3c9d996b5014a4b7818cc6f88f65b04ad304a4975da1932a7c4",
+  "encoding_seconds": 0.127912,
+  "solver_seconds": 0.076742,
+  "solver_returncode": 20,
+  "proof_check": {
+    "checker": "/Users/Reiko/.local/bin/drat-trim",
+    "returncode": 0,
+    "stdout_tail": "\nc turning on binary mode checking\n\nc parsing input formula with 16068 variables and 108265 clauses\n\nc finished parsing, read 417838 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 1724 of 108265 clauses in core                            \n\nc 385 of 14384 lemmas in core using 16071 resolution steps\n\nc 0 RAT lemmas in core; 41 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.097 seconds\n",
+    "stderr_tail": ""
+  },
+  "checker_seconds": 0.103203,
+  "cnf_file": "two_extension_78.cnf.gz",
+  "cnf_archive_sha256": "79bb22a94bc4b7fdf45b81da45ca2ca675417ba3c982fe4f8aa8fa2a2bfb7b40",
+  "proof_file": "two_extension_78.drat.gz",
+  "proof_sha256": "4f7a251e3ef8e908740a695812c4bb663c24f0998c20b17bcccf62b6cd3a429c",
+  "proof_archive_sha256": "81fce22a1e0c14856d09fc9cf08d022e238bc365c2357a49bd14b85e649a6830",
+  "elapsed_seconds": 0.90849
+}
