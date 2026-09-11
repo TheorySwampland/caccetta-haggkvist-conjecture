@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "proof_review": "Each p-window of positive image increments sums at most d; total winding is one when pd<n and d<2p, forcing a translation.",
+  "fixed_four_novelty_scope": {
+    "n": [
+      77,
+      78
+    ],
+    "degree": 7,
+    "fixed_steps": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "three_fixed_step_controls_replayed": 2,
+  "persisted_control_result_matched": true,
+  "source_sha256": {
+    "cyclic_label_rigidity.md": "3a8d343a5872b4d2efd8bc6d87497239e9af3cb2550ab1742a0ca65bf75373e1",
+    "cyclic_label_rigidity.py": "fe72d6f11d882752edbc8134f9fd95d68cf0cf5ff1da6ac3ba5ac58b172c1739",
+    "cyclic_label_rigidity.json": "76961ca65200a273be0c641d6880b51bcc892b396ca0f4636044020c068cd727"
+  }
+}
