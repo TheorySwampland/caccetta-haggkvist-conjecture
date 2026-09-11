@@ -1,0 +1,55 @@
+{
+  "status": "solver_reported_unsat",
+  "n": 16,
+  "r": 7,
+  "target_n": 77,
+  "girth": 12,
+  "encoding": {
+    "base_order": 16,
+    "demand": 7,
+    "total_weight_bound": 77,
+    "weight_range": [
+      1,
+      7
+    ],
+    "cycle_length": 12,
+    "outside_vertex_count": 4,
+    "outside_topological_order": true,
+    "variables": 16449,
+    "edge_variables": 240,
+    "structural_auxiliary_variables": 468,
+    "weight_variables": 112,
+    "conjunction_variables": 1440,
+    "row_counter_variables": 11424,
+    "budget_counter_variables": 2765,
+    "unweighted_degree_constraints": false,
+    "fixed_rows": [],
+    "fixed_weights": null
+  },
+  "scope": "all_anchored_bases_of_fixed_order",
+  "counterexample_target": true,
+  "anchor_coverage_dependency": "Shen applied after expansion and thinning to exact outdegree7",
+  "source_sha256": {
+    "sat_weighted.py": "91b12c56d832b48426981516c15d7963456182aefbcc73d47379e1a538414fce",
+    "sat_anchor.py": "c674943d64766ee470f172c155d6acd33692a5034fe341ea0ee264eaeeb55ebb",
+    "sat_search.py": "1f4fb1f3df63581a1dbe287eab7f0ce2b457d3a59162bf83ec615dbedc659d42"
+  },
+  "solver": "/opt/homebrew/bin/cadical",
+  "solver_version": "3.0.1",
+  "limit": {
+    "solver_wall_seconds": 60.0,
+    "conflicts": null,
+    "proof_seconds": 30.0
+  },
+  "unsat_independently_checked": false,
+  "clauses": 62360,
+  "cnf_sha256": "9deb43a191a235a21a8fda9376650ee2e752548d3f8737905f023a2421bea33e",
+  "encoding_seconds": 0.055471,
+  "solver_returncode": 20,
+  "proof_check": "checker_time_limit",
+  "cnf_file": "sat_weighted_order16.cnf.gz",
+  "proof_file": "sat_weighted_order16.drat.gz",
+  "proof_sha256": "715d2d6471e5404510f1bc56576e0c7a71c22c1c6061b976c80dcfaecc26a24c",
+  "solver_and_verification_seconds": 70.570474,
+  "elapsed_seconds": 70.626926
+}

@@ -1,0 +1,13 @@
+{
+  "classes_sampled": 31,
+  "compatible_graphs_sampled": 6498,
+  "entry_families_sampled": 506646,
+  "full_enumeration_performed": false,
+  "replay_equal_except_runtime": true,
+  "source_sha256": {
+    "work/weighted_four_probe.py": "ac2c1f0ef8e154979c157c0659cbd3e5d7518e49406df05db6549329c6cb38da",
+    "work/weighted_four_probe_result.json": "94417b64856d57c34fe32580c27c269b7896e07ff1bb21c8fe2590d098a1751b",
+    "work/weighted_three.py": "17e72541bb90a8faadf6d5f81b41c6dea6368f52c265a3354d0c4f07742542c9"
+  },
+  "status": "pass"
+}

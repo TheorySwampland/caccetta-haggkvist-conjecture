@@ -1,0 +1,15 @@
+{
+  "source_report": "work/sat_weighted_order16.json",
+  "source_report_sha256": "8662980d018d437ef9f1ea24bcf1ba8e31e8186fecfc29bf59baa56ab0f578fa",
+  "checker": "/Users/Reiko/.local/bin/drat-trim",
+  "wall_limit_seconds": 120,
+  "independently_checked": true,
+  "cnf_sha256": "9deb43a191a235a21a8fda9376650ee2e752548d3f8737905f023a2421bea33e",
+  "cnf_uncompressed_bytes": 1060937,
+  "proof_sha256": "715d2d6471e5404510f1bc56576e0c7a71c22c1c6061b976c80dcfaecc26a24c",
+  "proof_uncompressed_bytes": 47147815,
+  "returncode": 0,
+  "stdout_tail": "\nc turning on binary mode checking\n\nc parsing input formula with 16449 variables and 62360 clauses\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -16 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -32 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -48 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -80 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -96 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -112 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -128 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -144 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -160 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -176 0\n\nc finished parsing, read 47147815 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 32744 of 62360 clauses in core                            \n\nc 308334 of 633340 lemmas in core using 29260413 resolution steps\n\nc 0 RAT lemmas in core; 237116 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 41.271 seconds\n",
+  "stderr_tail": "",
+  "elapsed_seconds": 41.278974
+}

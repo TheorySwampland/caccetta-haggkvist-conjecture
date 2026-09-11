@@ -1,0 +1,101 @@
+{
+  "current_source_sha256": {
+    "sat_anchor.py": "c674943d64766ee470f172c155d6acd33692a5034fe341ea0ee264eaeeb55ebb",
+    "sat_search.py": "1f4fb1f3df63581a1dbe287eab7f0ce2b457d3a59162bf83ec615dbedc659d42",
+    "sat_weighted.py": "55843ba2f58269aca79a768979197c4a0cd5dfae7e3dea8e44a6b16949fa46ca",
+    "sat_weighted_source_v1.py": "91b12c56d832b48426981516c15d7963456182aefbcc73d47379e1a538414fce",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+    "verify_weighted.py": "38f530ae4194b466f9d1d84492dfefdac666d485142407cf6077bec3280fad92"
+  },
+  "independent_encoding_review": "Passed, including 24057 additional cap-three assignments and review of anchor coverage; fixed-control decoder issue corrected.",
+  "record": [
+    {
+      "clauses": 26526,
+      "cnf_regenerated_and_matched": true,
+      "cnf_sha256": "d318ed9be848041046921b0ddcccd067509018a7d87756bce82fe1bbbba2005b",
+      "counterexample": false,
+      "expanded_n": 84,
+      "fixed_base_reconstructed": true,
+      "girth": 12,
+      "report": "sat_weighted_cycle84.json",
+      "report_sha256": "ba2a6f2c79d0c36c86f8fff1d15c0d6e558c10cc602f6e90bf5208f697b33868",
+      "variables": 7224,
+      "weighted_construction_reverified": true
+    },
+    {
+      "clauses": 155080,
+      "cnf_regenerated_and_matched": true,
+      "cnf_sha256": "8fba27e201c3e3802b35d19fd06bc5f54ac16e03b558f275405f8282572d99a8",
+      "counterexample": false,
+      "expanded_n": 81,
+      "fixed_base_reconstructed": true,
+      "girth": 12,
+      "report": "sat_weighted_circulant81.json",
+      "report_sha256": "ad36d3f13aeae874916461075995d0daefa2516afa3d1c48235c47ec2f7dffe9",
+      "variables": 37412,
+      "weighted_construction_reverified": true
+    },
+    {
+      "archived_cnf_matches_regenerated": true,
+      "clauses": 52650,
+      "cnf_regenerated_and_matched": true,
+      "cnf_sha256": "8b86366b4f1b33d635bffd975b819604e1fd898dd415d1d0eb6e16e98ba9c287",
+      "compressed_archive_sha256": {
+        "sat_weighted_order15.cnf.gz": "88147383118caaeaac3722f8852422dd6616b4acc042299a870892ad6c2804a7",
+        "sat_weighted_order15.drat.gz": "d5e91c8e2c9a75677489930ada82d3d1a8817f6b0183c8c053fa1ae2b5615a15"
+      },
+      "proof_check_seconds": 2.3003409579978324,
+      "proof_checker_returncode": 0,
+      "proof_checker_stdout": "\nc turning on binary mode checking\n\nc parsing input formula with 14034 variables and 52650 clauses\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -15 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -30 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -45 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -60 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -75 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -90 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -105 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -120 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -135 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -150 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -165 0\n\nc finished parsing, read 4527583 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 25115 of 52650 clauses in core                            \n\nc 42311 of 92010 lemmas in core using 4329132 resolution steps\n\nc 0 RAT lemmas in core; 18548 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 2.293 seconds\n",
+      "proof_rechecked_by_lead": true,
+      "proof_sha256": "bae6acfc8fc88d424bb4757fa5a4ae6c51aa21b4b15ac80e793531cd4028387e",
+      "report": "sat_weighted_order15.json",
+      "report_sha256": "47f3aa09aa50409c5b0eb43511431322e9a514348344178d08c17edef4fc9a1e",
+      "variables": 14034
+    },
+    {
+      "archived_cnf_matches_regenerated": true,
+      "clauses": 62360,
+      "cnf_regenerated_and_matched": true,
+      "cnf_sha256": "9deb43a191a235a21a8fda9376650ee2e752548d3f8737905f023a2421bea33e",
+      "compressed_archive_sha256": {
+        "sat_weighted_order16.cnf.gz": "db73028530a9b7cb87ee6518c5b3bc4e7f7dbc8622e763b07a435b59e6016f92",
+        "sat_weighted_order16.drat.gz": "13685fb9ef77f72fc10d3131803a46d9c919b184b18cefc1d8dd4470a162eb07"
+      },
+      "lead_scope": "Regenerated CNF, matched archived CNF/proof bytes, and inspected separate successful DRAT recheck; did not repeat the long checker.",
+      "proof_recheck": {
+        "checker": "/Users/Reiko/.local/bin/drat-trim",
+        "cnf_sha256": "9deb43a191a235a21a8fda9376650ee2e752548d3f8737905f023a2421bea33e",
+        "cnf_uncompressed_bytes": 1060937,
+        "elapsed_seconds": 41.278974,
+        "independently_checked": true,
+        "proof_sha256": "715d2d6471e5404510f1bc56576e0c7a71c22c1c6061b976c80dcfaecc26a24c",
+        "proof_uncompressed_bytes": 47147815,
+        "returncode": 0,
+        "source_report": "work/sat_weighted_order16.json",
+        "source_report_sha256": "8662980d018d437ef9f1ea24bcf1ba8e31e8186fecfc29bf59baa56ab0f578fa",
+        "stderr_tail": "",
+        "stdout_tail": "\nc turning on binary mode checking\n\nc parsing input formula with 16449 variables and 62360 clauses\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -16 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -32 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -48 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -80 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -96 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -112 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -128 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -144 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -160 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -176 0\n\nc finished parsing, read 47147815 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 32744 of 62360 clauses in core                            \n\nc 308334 of 633340 lemmas in core using 29260413 resolution steps\n\nc 0 RAT lemmas in core; 237116 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 41.271 seconds\n",
+        "wall_limit_seconds": 120
+      },
+      "proof_recheck_report": "sat_weighted_order16_recheck.json",
+      "proof_recheck_report_sha256": "5cfda469e93364076c599534c58626391ee5dd6c628bcbe1a12720854d0a5aff",
+      "proof_sha256": "715d2d6471e5404510f1bc56576e0c7a71c22c1c6061b976c80dcfaecc26a24c",
+      "report": "sat_weighted_order16.json",
+      "report_sha256": "8662980d018d437ef9f1ea24bcf1ba8e31e8186fecfc29bf59baa56ab0f578fa",
+      "variables": 16449
+    },
+    {
+      "clauses": 72920,
+      "cnf_regenerated_and_matched": true,
+      "cnf_sha256": "7ef40fe67da57f1d5da39745828e884df6ff0c245f26f7079139785b0c3c085b",
+      "report": "sat_weighted_order17.json",
+      "report_sha256": "7be2b08f4a60362698fe78b942c5471615223fdd45b4cad4ecb9b48dedcbd717",
+      "scope": "CNF reproduction only; no UNSAT certificate or accepted model.",
+      "status": "unknown",
+      "variables": 19017
+    }
+  ],
+  "source_change": "Current weighted decoder adds fixed-row and fixed-weight checks only; all archived CNFs regenerated identically.",
+  "status": "pass"
+}
