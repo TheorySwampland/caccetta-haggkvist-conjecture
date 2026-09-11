@@ -1,0 +1,17 @@
+{
+  "best_tau": "78/7",
+  "counterexample_found": false,
+  "graphs": 48,
+  "independent_review": "All LPs, full and support girths, recorded edits and48 explicit support maps passed.",
+  "mutation_proposals": 128,
+  "source_sha256": {
+    "circulant_fractional.md": "ebc9685b15ba9e0f67d089d0ae37ba1fd7f4135eda7ed6fc9cb14fd18662960c",
+    "circulant_fractional.py": "8d5bcd5e745ebe0373861cfccc61316c91c5c38cab4c3d713ac64e5e797d1978",
+    "circulant_fractional_result.json": "d98045ac8a4342dd6dac3d4106a66c06742cf03d7faef059c1c274d91dc77931",
+    "circulant_fractional_verification.json": "1971aea80b5878cc797732be7ef96819c977cdbf57eb6649712d92cd60dbe219",
+    "circulant_fractional_verify.py": "ef5a5d3aab305b8d89f49fab16c8c5d0ad0a0ed35814145e4653e93c7d711037"
+  },
+  "status": "pass",
+  "trace_entries": 136,
+  "verification_replay_equal": true
+}

@@ -1,0 +1,16 @@
+{"record": 0, "label": "two_disjoint_12_cycles_initial", "n": 24, "arcs": 24, "tau": "24", "least_denominator": 1, "positive_value_count": 1}
+{"record": 1, "label": "two_disjoint_12_cycles_saturate_0", "n": 24, "arcs": 114, "tau": "12", "least_denominator": 1, "positive_value_count": 1}
+{"record": 2, "label": "two_disjoint_12_cycles_saturate_1", "n": 24, "arcs": 72, "tau": "13", "least_denominator": 1, "positive_value_count": 1}
+{"record": 3, "label": "three_disjoint_12_cycles_initial", "n": 36, "arcs": 36, "tau": "36", "least_denominator": 1, "positive_value_count": 1}
+{"record": 4, "label": "three_disjoint_12_cycles_saturate_0", "n": 36, "arcs": 185, "tau": "16", "least_denominator": 1, "positive_value_count": 1}
+{"record": 5, "label": "three_disjoint_12_cycles_saturate_1", "n": 36, "arcs": 366, "tau": "13", "least_denominator": 1, "positive_value_count": 1}
+{"record": 6, "label": "disjoint_12_and_13_cycles_initial", "n": 25, "arcs": 25, "tau": "25", "least_denominator": 1, "positive_value_count": 1}
+{"record": 7, "label": "disjoint_12_and_13_cycles_saturate_0", "n": 25, "arcs": 100, "tau": "12", "least_denominator": 1, "positive_value_count": 1}
+{"record": 8, "label": "disjoint_12_and_13_cycles_saturate_1", "n": 25, "arcs": 70, "tau": "14", "least_denominator": 1, "positive_value_count": 1}
+{"record": 9, "label": "cycle_12_with_12_acyclic_outsiders_initial", "n": 24, "arcs": 36, "tau": "15", "least_denominator": 1, "positive_value_count": 1}
+{"record": 10, "label": "cycle_12_with_12_acyclic_outsiders_saturate_0", "n": 24, "arcs": 222, "tau": "12", "least_denominator": 1, "positive_value_count": 1}
+{"record": 11, "label": "cycle_12_with_12_acyclic_outsiders_saturate_1", "n": 24, "arcs": 203, "tau": "12", "least_denominator": 1, "positive_value_count": 1}
+{"initial_packing_gate": false, "next_mechanism": "coordinated_two_arc_ejection_allowing_temporary_empty_rows"}
+{"record": 12, "label": "disjoint_12_and_13_cycles_coordinated_6", "n": 25, "arcs": 219, "tau": "12", "least_denominator": 1, "positive_value_count": 1}
+{"record": 13, "label": "cycle_12_with_12_acyclic_outsiders_coordinated_19", "n": 24, "arcs": 222, "tau": "12", "least_denominator": 1, "positive_value_count": 1}
+{"output": "work/new_fractional_result.json", "unique_graphs": 14, "proposals": 76, "best_tau": "12", "packing_stop": false, "counterexample_found": false}

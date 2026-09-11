@@ -1,0 +1,15 @@
+{
+  "best_tau": "12",
+  "graphs": 14,
+  "independent_review": "All exact LPs, initial seeds, score chains, and completed/discarded edit sequences passed.",
+  "proposals": 76,
+  "source_sha256": {
+    "new_fractional.md": "0c4710dd74c3351e7845292d583bddf731a1246bb391e20dafba3adbea636311",
+    "new_fractional.py": "b3a6e9ad7a7650f796dc17af18e23aebb7a5288386800199b7fd325a9bdd6b1f",
+    "new_fractional_result.json": "b931ab03a4246640ae95a88f959c3a44994141058d0aa005c6bb916fa3895e31",
+    "new_fractional_verification.json": "708ce02e7b395aabb4784fc54d15b387463a77b85d35326547b4474171c94d11",
+    "new_fractional_verify.py": "708cfbd2f9599555cb681b4684a1f60d7ecd886070b1ff262304f5bbbffe2e37"
+  },
+  "status": "pass",
+  "verification_replay_equal": true
+}

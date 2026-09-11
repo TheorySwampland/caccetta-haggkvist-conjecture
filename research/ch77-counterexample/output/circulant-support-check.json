@@ -1,0 +1,14 @@
+{
+  "checked_support_arcs": 19676,
+  "independent_review": "Incoming-neighborhood reconstruction independently recovered all maps; direct checks compared every induced arc.",
+  "matched_records": 177,
+  "source_sha256": {
+    "circulant_support.md": "304c94d5f2fdcba629007f6ef3ce1a1194397b87b5752782cffc721ce26944ed",
+    "circulant_support.py": "c5e61f9367a18349e9d40164e9f2703e4a929a06b68955d846e6c2721b413269",
+    "circulant_support_result.json": "e94717ae674bdcf6d3fe57ca86e4a40fd1c21c30126378feb73bc9ba8e74c1fd"
+  },
+  "status": "pass",
+  "unclassified_record": [
+    3
+  ]
+}
