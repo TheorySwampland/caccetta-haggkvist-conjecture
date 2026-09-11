@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "scope": "Surjective-homomorphism cover inequality and exact67/6 certificates for all63 proper single-vertex split seeds of C78steps1..7 and their specified single-arc augmentations; no optimum claim for further additions.",
+  "proper_partitions_checked": 63,
+  "graphs_reverified_by_both_algorithms": 126,
+  "exact_seed_optimum": "67/6",
+  "full_primal_dual_and_support_maps_checked": true,
+  "collapsed_incoming_balance_checked": true,
+  "persisted_replay_matched": true,
+  "source_sha256": {
+    "homomorphism_cover.md": "2fb53721ddbd2d243bda077458ca0540cacb150329d85d2444d8b6a0e8c8c92e",
+    "homomorphism_cover.py": "b59a6ecae71ceb5b8dadf06835c99f7d42854e65dac780b8180d0aacfba62a51",
+    "homomorphism_cover.json": "93f72cd4b8ae9a075ff3e2d718937976b03aa8db0ffe626bbe9ed61f69657220"
+  },
+  "exact_single_arc_augmented_optimum": "67/6",
+  "full_primal_dual_certificates_checked": 126,
+  "dual_slack_preservation_rule_reviewed": true
+}

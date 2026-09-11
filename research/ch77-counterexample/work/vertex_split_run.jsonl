@@ -1,0 +1,16 @@
+{"record": 0, "label": "base_c78", "tau": "78/7", "arcs": 546, "q": 7, "support_degree": 7}
+{"record": 1, "label": "split_seed_0", "tau": "67/6", "arcs": 553, "q": 6, "support_degree": 6}
+{"record": 2, "label": "saturated_0_0", "tau": "78/7", "arcs": 561, "q": 7, "support_degree": 7}
+{"record": 3, "label": "saturated_0_1", "tau": "67/6", "arcs": 561, "q": 6, "support_degree": 6}
+{"record": 4, "label": "split_seed_21", "tau": "67/6", "arcs": 553, "q": 6, "support_degree": 6}
+{"record": 5, "label": "saturated_21_0", "tau": "67/6", "arcs": 561, "q": 6, "support_degree": 6}
+{"record": 6, "label": "split_seed_42", "tau": "67/6", "arcs": 553, "q": 6, "support_degree": 6}
+{"record": 7, "label": "saturated_42_0", "tau": "78/7", "arcs": 561, "q": 7, "support_degree": 7}
+{"record": 8, "label": "split_seed_62", "tau": "67/6", "arcs": 553, "q": 6, "support_degree": 6}
+{"record": 9, "label": "saturated_62_0", "tau": "78/7", "arcs": 561, "q": 7, "support_degree": 7}
+{"record": 10, "label": "split_seed_1", "tau": "67/6", "arcs": 553, "q": 6, "support_degree": 6}
+{"record": 11, "label": "saturated_1_0", "tau": "67/6", "arcs": 561, "q": 6, "support_degree": 6}
+{"record": 12, "label": "saturated_1_1", "tau": "67/6", "arcs": 561, "q": 6, "support_degree": 6}
+{"record": 13, "label": "split_seed_2", "tau": "67/6", "arcs": 553, "q": 6, "support_degree": 6}
+{"record": 14, "label": "saturated_2_0", "tau": "67/6", "arcs": 561, "q": 6, "support_degree": 6}
+{"records": 15, "traces": 18, "saturated_records": 8, "elapsed": 4.11548, "stop_reason": "known_support_plateau", "best_tau": "78/7"}

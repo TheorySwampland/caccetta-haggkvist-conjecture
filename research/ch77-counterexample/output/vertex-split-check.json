@@ -1,0 +1,186 @@
+{
+  "verified": true,
+  "result_sha256": "b46987b189108222196430ecceab82e436b43ceb22bf0e4a5cdf8909d4c01f33",
+  "verifier_source_sha256": "737bee8d261e7bde6677220e4dbfbd1d265570462dfbbc88c1f4574c7d935997",
+  "record": [
+    {
+      "record": 0,
+      "label": "base_c78",
+      "tau": "78/7",
+      "arc_count": 546,
+      "q": 7,
+      "support_degree": 7,
+      "collapse_breaking_arc_count": 0
+    },
+    {
+      "record": 1,
+      "label": "split_seed_0",
+      "tau": "67/6",
+      "arc_count": 553,
+      "q": 6,
+      "support_degree": 6,
+      "collapse_breaking_arc_count": 0
+    },
+    {
+      "record": 2,
+      "label": "saturated_0_0",
+      "tau": "78/7",
+      "arc_count": 561,
+      "q": 7,
+      "support_degree": 7,
+      "collapse_breaking_arc_count": 2
+    },
+    {
+      "record": 3,
+      "label": "saturated_0_1",
+      "tau": "67/6",
+      "arc_count": 561,
+      "q": 6,
+      "support_degree": 6,
+      "collapse_breaking_arc_count": 4
+    },
+    {
+      "record": 4,
+      "label": "split_seed_21",
+      "tau": "67/6",
+      "arc_count": 553,
+      "q": 6,
+      "support_degree": 6,
+      "collapse_breaking_arc_count": 0
+    },
+    {
+      "record": 5,
+      "label": "saturated_21_0",
+      "tau": "67/6",
+      "arc_count": 561,
+      "q": 6,
+      "support_degree": 6,
+      "collapse_breaking_arc_count": 4
+    },
+    {
+      "record": 6,
+      "label": "split_seed_42",
+      "tau": "67/6",
+      "arc_count": 553,
+      "q": 6,
+      "support_degree": 6,
+      "collapse_breaking_arc_count": 0
+    },
+    {
+      "record": 7,
+      "label": "saturated_42_0",
+      "tau": "78/7",
+      "arc_count": 561,
+      "q": 7,
+      "support_degree": 7,
+      "collapse_breaking_arc_count": 3
+    },
+    {
+      "record": 8,
+      "label": "split_seed_62",
+      "tau": "67/6",
+      "arc_count": 553,
+      "q": 6,
+      "support_degree": 6,
+      "collapse_breaking_arc_count": 0
+    },
+    {
+      "record": 9,
+      "label": "saturated_62_0",
+      "tau": "78/7",
+      "arc_count": 561,
+      "q": 7,
+      "support_degree": 7,
+      "collapse_breaking_arc_count": 7
+    },
+    {
+      "record": 10,
+      "label": "split_seed_1",
+      "tau": "67/6",
+      "arc_count": 553,
+      "q": 6,
+      "support_degree": 6,
+      "collapse_breaking_arc_count": 0
+    },
+    {
+      "record": 11,
+      "label": "saturated_1_0",
+      "tau": "67/6",
+      "arc_count": 561,
+      "q": 6,
+      "support_degree": 6,
+      "collapse_breaking_arc_count": 8
+    },
+    {
+      "record": 12,
+      "label": "saturated_1_1",
+      "tau": "67/6",
+      "arc_count": 561,
+      "q": 6,
+      "support_degree": 6,
+      "collapse_breaking_arc_count": 5
+    },
+    {
+      "record": 13,
+      "label": "split_seed_2",
+      "tau": "67/6",
+      "arc_count": 553,
+      "q": 6,
+      "support_degree": 6,
+      "collapse_breaking_arc_count": 0
+    },
+    {
+      "record": 14,
+      "label": "saturated_2_0",
+      "tau": "67/6",
+      "arc_count": 561,
+      "q": 6,
+      "support_degree": 6,
+      "collapse_breaking_arc_count": 6
+    }
+  ],
+  "seed_masks": [
+    0,
+    21,
+    42,
+    62,
+    1,
+    2
+  ],
+  "trace_entries": 18,
+  "saturation_trace_count": 11,
+  "distinct_saturated_graph_count": 8,
+  "duplicate_trace_count": 3,
+  "replayed_arc_additions": 88,
+  "forced_return_distance": [
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11
+  ],
+  "saturated_tau_distribution": {
+    "78/7": 3,
+    "67/6": 5
+  },
+  "all_saturations_maximal": true,
+  "best_tau": "78/7",
+  "complete_seed_and_saturation_replay": true,
+  "counterexample": false,
+  "scope": "All 15 persisted graph/LP certificates, full support maps and 18 trace entries; no claim about untested partitions or saturation orders.",
+  "lead_replay_matched_persisted_verification": true,
+  "source_sha256": {
+    "vertex_split.md": "477061a3969ac3da9d03e8cfa7a14c01d4db071cb2196062912839036c7a20bf",
+    "vertex_split.py": "b922fc32d1d5d043b49ffdbc0ff0946190ee8adcf87383309d017984c20c7156",
+    "vertex_split_verify.py": "737bee8d261e7bde6677220e4dbfbd1d265570462dfbbc88c1f4574c7d935997",
+    "vertex_split_result.json": "b46987b189108222196430ecceab82e436b43ceb22bf0e4a5cdf8909d4c01f33",
+    "vertex_split_verification.json": "ff00aacdba1958349a8189db435e5b1431729a887779568b2fc77201312a6661",
+    "vertex_split_run.jsonl": "a22d466acec0450f8655228a3189f8e17a7cf1cbf125282fe2f580ca6124ea4f"
+  }
+}
