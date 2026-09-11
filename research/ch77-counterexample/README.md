@@ -4,6 +4,8 @@ The target is a complete counterexample to the Caccetta–Häggkvist conjecture,
 
 The exploration is active. No counterexample has been established. Restricted exclusions and unsuccessful searches will be recorded with their actual scope.
 
+The current [research assessment](output/report.md) collects reviewed progress and the remaining gap. The main records are the [deleted-circulant obstruction](work/structure.md), [outgoing-row obstruction](work/row_obstruction.md), [exact SAT route](work/sat-note.md), [bounded ejection search](work/heuristic.md), [weighted route](work/weighted.md), [cycle decomposition](work/cycle_anchor.md), and [verification basis](work/verification-note.md). The [research log](work/log.md) preserves coordination and course corrections.
+
 ## Workspace
 
 * `input/` contains fixed source snapshots; ongoing research leaves them unchanged.
@@ -22,6 +24,8 @@ uv run work/baseline.py --output-dir work/baseline
 ```
 
 The baseline generator writes three comparison objects, none a counterexample: the degree-7 circulants on 77 and 78 vertices, and the graph obtained by deleting vertex 0 from the latter. The deleted graph has minimum outdegree 6; its `target_r` metadata does not change its actual degree.
+
+The exact weighted LP generator uses the separately installed SageMath 10.9 with its PPL backend. Its stored rational certificates can be verified with plain Python and require no Sage installation. The ejection search uses the C++ standard library; compilation and replay commands are in its method note. The exact search uses installed CaDiCaL and DRAT-trim, with bounded run and direct certificate-check commands in its note.
 
 ## Verification
 

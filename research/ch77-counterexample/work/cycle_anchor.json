@@ -1,0 +1,533 @@
+{
+  "external_maximum_outdegree": 7,
+  "local_attachment_bfs_check_count": 7445,
+  "local_attachment_count": 7445,
+  "local_attachment_type_count": {
+    "mixed": 48,
+    "neither": 1,
+    "receive_only": 4095,
+    "send_only": 3301
+  },
+  "local_cycle_length": 12,
+  "mixed_attachment_count": 48,
+  "mixed_attachment_pattern": [
+    {
+      "anchor": 0,
+      "incoming_cycle_position": [
+        0
+      ],
+      "outgoing_cycle_position": [
+        1
+      ],
+      "type": "one_to_next"
+    },
+    {
+      "anchor": 0,
+      "incoming_cycle_position": [
+        0
+      ],
+      "outgoing_cycle_position": [
+        2
+      ],
+      "type": "one_to_second"
+    },
+    {
+      "anchor": 0,
+      "incoming_cycle_position": [
+        0
+      ],
+      "outgoing_cycle_position": [
+        1,
+        2
+      ],
+      "type": "one_to_two"
+    },
+    {
+      "anchor": 0,
+      "incoming_cycle_position": [
+        0,
+        1
+      ],
+      "outgoing_cycle_position": [
+        2
+      ],
+      "type": "two_to_one"
+    },
+    {
+      "anchor": 1,
+      "incoming_cycle_position": [
+        1
+      ],
+      "outgoing_cycle_position": [
+        2
+      ],
+      "type": "one_to_next"
+    },
+    {
+      "anchor": 1,
+      "incoming_cycle_position": [
+        1
+      ],
+      "outgoing_cycle_position": [
+        3
+      ],
+      "type": "one_to_second"
+    },
+    {
+      "anchor": 1,
+      "incoming_cycle_position": [
+        1
+      ],
+      "outgoing_cycle_position": [
+        2,
+        3
+      ],
+      "type": "one_to_two"
+    },
+    {
+      "anchor": 1,
+      "incoming_cycle_position": [
+        1,
+        2
+      ],
+      "outgoing_cycle_position": [
+        3
+      ],
+      "type": "two_to_one"
+    },
+    {
+      "anchor": 2,
+      "incoming_cycle_position": [
+        2
+      ],
+      "outgoing_cycle_position": [
+        3
+      ],
+      "type": "one_to_next"
+    },
+    {
+      "anchor": 2,
+      "incoming_cycle_position": [
+        2
+      ],
+      "outgoing_cycle_position": [
+        4
+      ],
+      "type": "one_to_second"
+    },
+    {
+      "anchor": 2,
+      "incoming_cycle_position": [
+        2
+      ],
+      "outgoing_cycle_position": [
+        3,
+        4
+      ],
+      "type": "one_to_two"
+    },
+    {
+      "anchor": 2,
+      "incoming_cycle_position": [
+        2,
+        3
+      ],
+      "outgoing_cycle_position": [
+        4
+      ],
+      "type": "two_to_one"
+    },
+    {
+      "anchor": 3,
+      "incoming_cycle_position": [
+        3
+      ],
+      "outgoing_cycle_position": [
+        4
+      ],
+      "type": "one_to_next"
+    },
+    {
+      "anchor": 3,
+      "incoming_cycle_position": [
+        3
+      ],
+      "outgoing_cycle_position": [
+        5
+      ],
+      "type": "one_to_second"
+    },
+    {
+      "anchor": 3,
+      "incoming_cycle_position": [
+        3
+      ],
+      "outgoing_cycle_position": [
+        4,
+        5
+      ],
+      "type": "one_to_two"
+    },
+    {
+      "anchor": 3,
+      "incoming_cycle_position": [
+        3,
+        4
+      ],
+      "outgoing_cycle_position": [
+        5
+      ],
+      "type": "two_to_one"
+    },
+    {
+      "anchor": 4,
+      "incoming_cycle_position": [
+        4
+      ],
+      "outgoing_cycle_position": [
+        5
+      ],
+      "type": "one_to_next"
+    },
+    {
+      "anchor": 4,
+      "incoming_cycle_position": [
+        4
+      ],
+      "outgoing_cycle_position": [
+        6
+      ],
+      "type": "one_to_second"
+    },
+    {
+      "anchor": 4,
+      "incoming_cycle_position": [
+        4
+      ],
+      "outgoing_cycle_position": [
+        5,
+        6
+      ],
+      "type": "one_to_two"
+    },
+    {
+      "anchor": 4,
+      "incoming_cycle_position": [
+        4,
+        5
+      ],
+      "outgoing_cycle_position": [
+        6
+      ],
+      "type": "two_to_one"
+    },
+    {
+      "anchor": 5,
+      "incoming_cycle_position": [
+        5
+      ],
+      "outgoing_cycle_position": [
+        6
+      ],
+      "type": "one_to_next"
+    },
+    {
+      "anchor": 5,
+      "incoming_cycle_position": [
+        5
+      ],
+      "outgoing_cycle_position": [
+        7
+      ],
+      "type": "one_to_second"
+    },
+    {
+      "anchor": 5,
+      "incoming_cycle_position": [
+        5
+      ],
+      "outgoing_cycle_position": [
+        6,
+        7
+      ],
+      "type": "one_to_two"
+    },
+    {
+      "anchor": 5,
+      "incoming_cycle_position": [
+        5,
+        6
+      ],
+      "outgoing_cycle_position": [
+        7
+      ],
+      "type": "two_to_one"
+    },
+    {
+      "anchor": 6,
+      "incoming_cycle_position": [
+        6
+      ],
+      "outgoing_cycle_position": [
+        7
+      ],
+      "type": "one_to_next"
+    },
+    {
+      "anchor": 6,
+      "incoming_cycle_position": [
+        6
+      ],
+      "outgoing_cycle_position": [
+        8
+      ],
+      "type": "one_to_second"
+    },
+    {
+      "anchor": 6,
+      "incoming_cycle_position": [
+        6
+      ],
+      "outgoing_cycle_position": [
+        7,
+        8
+      ],
+      "type": "one_to_two"
+    },
+    {
+      "anchor": 6,
+      "incoming_cycle_position": [
+        6,
+        7
+      ],
+      "outgoing_cycle_position": [
+        8
+      ],
+      "type": "two_to_one"
+    },
+    {
+      "anchor": 7,
+      "incoming_cycle_position": [
+        7
+      ],
+      "outgoing_cycle_position": [
+        8
+      ],
+      "type": "one_to_next"
+    },
+    {
+      "anchor": 7,
+      "incoming_cycle_position": [
+        7
+      ],
+      "outgoing_cycle_position": [
+        9
+      ],
+      "type": "one_to_second"
+    },
+    {
+      "anchor": 7,
+      "incoming_cycle_position": [
+        7
+      ],
+      "outgoing_cycle_position": [
+        8,
+        9
+      ],
+      "type": "one_to_two"
+    },
+    {
+      "anchor": 7,
+      "incoming_cycle_position": [
+        7,
+        8
+      ],
+      "outgoing_cycle_position": [
+        9
+      ],
+      "type": "two_to_one"
+    },
+    {
+      "anchor": 8,
+      "incoming_cycle_position": [
+        8
+      ],
+      "outgoing_cycle_position": [
+        9
+      ],
+      "type": "one_to_next"
+    },
+    {
+      "anchor": 8,
+      "incoming_cycle_position": [
+        8
+      ],
+      "outgoing_cycle_position": [
+        10
+      ],
+      "type": "one_to_second"
+    },
+    {
+      "anchor": 8,
+      "incoming_cycle_position": [
+        8
+      ],
+      "outgoing_cycle_position": [
+        9,
+        10
+      ],
+      "type": "one_to_two"
+    },
+    {
+      "anchor": 8,
+      "incoming_cycle_position": [
+        8,
+        9
+      ],
+      "outgoing_cycle_position": [
+        10
+      ],
+      "type": "two_to_one"
+    },
+    {
+      "anchor": 9,
+      "incoming_cycle_position": [
+        9
+      ],
+      "outgoing_cycle_position": [
+        10
+      ],
+      "type": "one_to_next"
+    },
+    {
+      "anchor": 9,
+      "incoming_cycle_position": [
+        9
+      ],
+      "outgoing_cycle_position": [
+        11
+      ],
+      "type": "one_to_second"
+    },
+    {
+      "anchor": 9,
+      "incoming_cycle_position": [
+        9
+      ],
+      "outgoing_cycle_position": [
+        10,
+        11
+      ],
+      "type": "one_to_two"
+    },
+    {
+      "anchor": 9,
+      "incoming_cycle_position": [
+        9,
+        10
+      ],
+      "outgoing_cycle_position": [
+        11
+      ],
+      "type": "two_to_one"
+    },
+    {
+      "anchor": 10,
+      "incoming_cycle_position": [
+        10
+      ],
+      "outgoing_cycle_position": [
+        11
+      ],
+      "type": "one_to_next"
+    },
+    {
+      "anchor": 10,
+      "incoming_cycle_position": [
+        10
+      ],
+      "outgoing_cycle_position": [
+        0
+      ],
+      "type": "one_to_second"
+    },
+    {
+      "anchor": 10,
+      "incoming_cycle_position": [
+        10
+      ],
+      "outgoing_cycle_position": [
+        0,
+        11
+      ],
+      "type": "one_to_two"
+    },
+    {
+      "anchor": 10,
+      "incoming_cycle_position": [
+        10,
+        11
+      ],
+      "outgoing_cycle_position": [
+        0
+      ],
+      "type": "two_to_one"
+    },
+    {
+      "anchor": 11,
+      "incoming_cycle_position": [
+        11
+      ],
+      "outgoing_cycle_position": [
+        0
+      ],
+      "type": "one_to_next"
+    },
+    {
+      "anchor": 11,
+      "incoming_cycle_position": [
+        11
+      ],
+      "outgoing_cycle_position": [
+        1
+      ],
+      "type": "one_to_second"
+    },
+    {
+      "anchor": 11,
+      "incoming_cycle_position": [
+        11
+      ],
+      "outgoing_cycle_position": [
+        0,
+        1
+      ],
+      "type": "one_to_two"
+    },
+    {
+      "anchor": 11,
+      "incoming_cycle_position": [
+        0,
+        11
+      ],
+      "outgoing_cycle_position": [
+        1
+      ],
+      "type": "two_to_one"
+    }
+  ],
+  "python_version": "3.13.2",
+  "schema_version": 1,
+  "scope": "Local classification and smaller finite audit; not a CH77 enumeration or exclusion.",
+  "script_sha256": "a4de8a3b55d632f43e22a095c7e7384bdafa34efcc134f68a6080f57327f67e4",
+  "smaller_exhaustive_model": {
+    "cycle_length": 5,
+    "equivalence_disagreement_count": 0,
+    "external_vertex_count": 2,
+    "girth_condition_pass_count": 16465,
+    "graph_count": 27556,
+    "internal_graph_count": 4,
+    "local_attachment_count_per_external_vertex": 83,
+    "scope": "All fixed chordless 5-cycle plus 2 external-vertex graphs satisfying the one-vertex attachment condition; no degree constraints."
+  }
+}
