@@ -1,0 +1,90 @@
+{
+  "status": "pass",
+  "scope": "Exact block-based port-routing proposal, local geometry and covering certificates, necessary structural gates, and a small graph control. No target wiring or counterexample is established.",
+  "root_source_and_proof_review": "Read the full generator and note. Checked local incidence and Gram arguments, positive unique LP implication, full ownership scope, exact union profile, conditional ball recurrence, type margins, diagonal and whole-block obstructions, doubly stochastic normalization, normality classification, and whole-block component argument with girth bound 3s-1.",
+  "root_replay": {
+    "all_fields_matched_except_runtime": true,
+    "diagnostic_seconds": 0.009055,
+    "target_rows": 144,
+    "local_geometries": [
+      {
+        "q": 3,
+        "order": 13,
+        "degree": 9
+      },
+      {
+        "q": 4,
+        "order": 21,
+        "degree": 16
+      }
+    ],
+    "global_union_profile_entries": 145,
+    "fractional_optimum": "523/48",
+    "integer_expansion_parameters": [
+      1569,
+      144
+    ],
+    "target_girth": 12,
+    "transversal_number": 24,
+    "maximum_ball_lower_bound_sum_through_radius_eleven": 73,
+    "nonroot_vertices": 143
+  },
+  "independent_review": "Structure agent independently reconstructed both finite geometries, all local subset union minima through q+2, every global DP entry, Gram/LP constraints, type gates and the control expansion; read and accepted all normalized matrix, normality and component proofs. No target search was used.",
+  "normalized_gate": {
+    "matrix": "T = A diag(x) = P B diag(x)",
+    "doubly_stochastic_for_every_wiring": true,
+    "singular_values": [
+      {
+        "value": "1",
+        "multiplicity": 8
+      },
+      {
+        "value": "sqrt(3)/9",
+        "multiplicity": 36
+      },
+      {
+        "value": "1/8",
+        "multiplicity": 100
+      }
+    ],
+    "frobenius_norm_squared": "523/48",
+    "required_zero_trace_powers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "normal_iff_whole_equal_type_block_wiring": true,
+    "target_requires_nonnormal_matrix": true,
+    "status": "Necessary conditions only; no contradiction for the full family derived"
+  },
+  "small_control": {
+    "base_order": 5,
+    "girth": 3,
+    "fractional_optimum": "7/2",
+    "gap_to_girth_minus_one": "3/2",
+    "strongly_connected": true,
+    "BFS_Boolean_and_weighted_checks": true,
+    "benchmark_improvement": false
+  },
+  "target_wiring_selected": false,
+  "target_solver_calls": 0,
+  "target_wiring_searches": 0,
+  "next_gate": "Analyze normalized moments or point-line compatibility in genuinely mixed wiring; a failed screen or type-count control alone does not justify a large solver run.",
+  "documentation_adjustment": "Clarified that no automatic extension to a target search is selected; autonomous mathematical exploration remains active. No mathematical, code or data change.",
+  "source_sha256": {
+    "direction_alternative.md": "15217d30e38d958ca3d3d1e1e4a792e288bf762001ff941bb1ccf81fffed56df",
+    "direction_alternative.py": "bd9c9dda56016273291be9bb0669cdd53cb366110da7ecdce2142014b0d668f6",
+    "direction_alternative.json": "d5d3753065dcf5970249fd09d84bbe4e97153e7215ac339f66e930b276428023",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+    "verify_weighted.py": "38f530ae4194b466f9d1d84492dfefdac666d485142407cf6077bec3280fad92",
+    "weighted_verify.py": "cba6b5fe2a9a733a97a71b89ac7d341699037b5cfc5d83f0695f6505747eebb7"
+  }
+}
