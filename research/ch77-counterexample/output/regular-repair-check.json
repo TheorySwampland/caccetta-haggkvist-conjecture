@@ -1,0 +1,52 @@
+{
+  "independent_review": "Encoder and scope passed; 18 additional exact-degree-seven controls checked fixed incoming counts zero through eight. The LP equality proof, oriented six-vertex control and indegree-zero deletion consequence passed.",
+  "record": [
+    {
+      "baseline_graph_reverified": true,
+      "clauses": 1783521,
+      "cnf_regenerated_and_matched": true,
+      "cnf_sha256": "575e2571966f026f5c00b10f21550da1fbfdb637575ca1bb2951530f19d9390e",
+      "girth": 12,
+      "report": "regular_repair_control.json",
+      "report_sha256": "7cd40f63c64c5ffc98efaddd1165fea5633dfee2ce22daef5cd4885edc1d01c8",
+      "status": "sat_independently_verified",
+      "variables": 71868
+    },
+    {
+      "archives_verified": true,
+      "clauses": 1789366,
+      "cnf_regenerated_and_matched": true,
+      "cnf_sha256": "822c4845218a1148282502bb677690ef0e816a9eaa540359d2a39846d3ede37e",
+      "proof_check": {
+        "elapsed_seconds": 3.045379,
+        "returncode": 0,
+        "stdout_tail": "unit clause [0] -702 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 703 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -704 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -780 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -858 0\n\nc finished parsing, read 26857369 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 22360 of 1789366 clauses in core                            \n\nc 19518 of 321514 lemmas in core using 2090617 resolution steps\n\nc 0 RAT lemmas in core; 17150 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 3.026 seconds\n",
+        "verified": true
+      },
+      "report": "regular_repair_14.json",
+      "report_sha256": "e2e9ebe0352f43c571c41eaeab90411b4b83b9683e2d84caea089244258d65c0",
+      "status": "unsat_proof_checked",
+      "variables": 73912
+    },
+    {
+      "clauses": 1796275,
+      "cnf_regenerated_and_matched": true,
+      "cnf_sha256": "853aa379e09d964a24f6a5c625f64435d1c6704300fcbf3a37beb2b464f3f768",
+      "report": "regular_repair_21.json",
+      "report_sha256": "4e6aac1c1e8781c4d3260853a0b506ddfda43e5f0e8f11e1b28395cf3d3f5602",
+      "status": "unknown",
+      "variables": 75921
+    }
+  ],
+  "source_sha256": {
+    "regular_duality.md": "c55dd8999f6d37c9f9bdd1292920f799e95a51bbdccc3e151fedd1312db0be75",
+    "regular_repair.md": "77ba9f56ea703c470c8ef5712a71dd255f8f3418d832f4b48f156ff1d76eb576",
+    "regular_repair.py": "561c78bcf437754330b89cdeea8c7b8f57f016ed21f4fd6be137c10c08a68981",
+    "test_regular_repair.py": "d46cc1ea21473c92df36929e69a2864fb3f567496d09e6a0c33d712fd3d1484e"
+  },
+  "status": "pass",
+  "test_suite": {
+    "command": "uv run python -m unittest discover -s work -p test_*.py -q",
+    "passed": 65
+  }
+}
