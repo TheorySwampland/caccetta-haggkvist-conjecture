@@ -1,0 +1,77 @@
+{
+  "previous_search_sha256": "8e47b9d96308de8106b66ae5a86b1eebeb3a2558d766f483f5237eeb6804efd7",
+  "source_sha256": {
+    "regular_small_split.py": "3508ff9a3fa98f1af9619d9b856db5d2e20507444885eef79a5608ebef1d12de",
+    "regular_repair.py": "561c78bcf437754330b89cdeea8c7b8f57f016ed21f4fd6be137c10c08a68981",
+    "sat_anchor.py": "c674943d64766ee470f172c155d6acd33692a5034fe341ea0ee264eaeeb55ebb",
+    "sat_search.py": "1f4fb1f3df63581a1dbe287eab7f0ce2b457d3a59162bf83ec615dbedc659d42",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  },
+  "previous_solver_seconds": 3.06426,
+  "scope": "All rows free on 10 vertices, exact outdegree 3, prescribed 4-cycle; require indegree at least 4 at vertex 0 or vertex 4 in separate calls.",
+  "case": [
+    {
+      "n": 10,
+      "degree": 3,
+      "girth": 4,
+      "high_indegree_vertex": 0,
+      "extra_unit_clause": [
+        474
+      ],
+      "status": "unsat_proof_checked",
+      "clauses": 2639,
+      "cnf_file": "regular_small_10_3_4_witness0.cnf",
+      "cnf_sha256": "ab0afe41e851471f4e06b2737906f46f27129dd45d78749b4c4e2e0ee665bab6",
+      "unsat_independently_checked": true,
+      "solver_command": [
+        "/opt/homebrew/bin/cadical",
+        "-q",
+        "-t",
+        "3",
+        "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/regular_small_10_3_4_witness0.cnf",
+        "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/regular_small_10_3_4_witness0.drat"
+      ],
+      "solver_returncode": 20,
+      "solver_seconds": 0.01231,
+      "solver_log_file": "regular_small_10_3_4_witness0.log",
+      "solver_log_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "proof_file": "regular_small_10_3_4_witness0.drat",
+      "proof_sha256": "9a6154e7624f8585a7fe2dd75a5181dc000e4b44ac56c79bb37b49d3c40bd05d",
+      "proof_check_log_file": "regular_small_10_3_4_witness0.proof.log",
+      "proof_check_log_sha256": "97c3b9f695f6619b15541086d7335e91e0a72ebc650859778e6fbcba6844a8c2",
+      "proof_check_returncode": 0
+    },
+    {
+      "n": 10,
+      "degree": 3,
+      "girth": 4,
+      "high_indegree_vertex": 4,
+      "extra_unit_clause": [
+        594
+      ],
+      "status": "unsat_proof_checked",
+      "clauses": 2639,
+      "cnf_file": "regular_small_10_3_4_witness4.cnf",
+      "cnf_sha256": "0d45f3b7ea7049a4ed6fd0254480e07dc45e984640b1193b492a778ef9ea1c47",
+      "unsat_independently_checked": true,
+      "solver_command": [
+        "/opt/homebrew/bin/cadical",
+        "-q",
+        "-t",
+        "3",
+        "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/regular_small_10_3_4_witness4.cnf",
+        "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/regular_small_10_3_4_witness4.drat"
+      ],
+      "solver_returncode": 20,
+      "solver_seconds": 0.043182,
+      "solver_log_file": "regular_small_10_3_4_witness4.log",
+      "solver_log_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "proof_file": "regular_small_10_3_4_witness4.drat",
+      "proof_sha256": "5b1587129d8b31f2f96b00a594c4425c6267950e0cef2fbdded265b2d769c333",
+      "proof_check_log_file": "regular_small_10_3_4_witness4.proof.log",
+      "proof_check_log_sha256": "97d5daf007d204d3c102ec0aa1c56f354c157643429acf06f99057b238b1d0e8",
+      "proof_check_returncode": 0
+    }
+  ],
+  "total_solver_seconds_including_previous": 3.119752
+}

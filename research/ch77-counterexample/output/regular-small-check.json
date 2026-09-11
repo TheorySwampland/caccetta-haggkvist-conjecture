@@ -1,0 +1,19 @@
+{
+  "drat_proofs_rechecked": 4,
+  "formula_count": 5,
+  "frozen_verification_replayed": true,
+  "independent_review": "All-row freedom, exact-girth anchor coverage and the n10 cycle/outside high-indegree witness split passed.",
+  "regular_controls_reverified": 3,
+  "scope": "No unequal-indegree graph of exact girth g for (n,d,g)=(7,2,4),(9,2,5),(10,3,4); no statement about girth greater than g or other parameters.",
+  "source_and_report_sha256": {
+    "regular_small.md": "0f9792cac0002556417ecce9d5e001f04cd682187e887b537ff3bfc694ecdf78",
+    "regular_small.py": "883aa2b0da189d01a0afe916d724225e7f2dc32f44405d399ca652526dc382de",
+    "regular_small_search.json": "8e47b9d96308de8106b66ae5a86b1eebeb3a2558d766f483f5237eeb6804efd7",
+    "regular_small_split.py": "3508ff9a3fa98f1af9619d9b856db5d2e20507444885eef79a5608ebef1d12de",
+    "regular_small_split_search.json": "dbece5a77e4932cb4f677ed15e20d98108b4376d1b0f072b8b53e6f98aa70a64",
+    "regular_small_verification.json": "dc492dc7da630772a3a90d7cf7fff6f814dce590b3be8a7a8a6143950850a479",
+    "regular_small_verify.py": "6e9d62ae81ab7cc3fd6ddc237cc625cea7eda4873310e24435461b4427930a28"
+  },
+  "status": "pass",
+  "verification_sha256": "dc492dc7da630772a3a90d7cf7fff6f814dce590b3be8a7a8a6143950850a479"
+}
