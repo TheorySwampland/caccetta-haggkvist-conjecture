@@ -1,0 +1,18 @@
+{
+  "result_sha256": "db79b14491c463e64635d4eb63fff868581f6b47a80aca6c083c1b757ba30975",
+  "verifier_sha256": "661c78de5edce05e2ff08a9d11b1fa02e6f02972da73a662eb0467e4b180f9f8",
+  "status": "timeout",
+  "semantics_verified": true,
+  "variables": 78,
+  "clauses": 43478,
+  "cycle_lengths": {
+    "11": 43296,
+    "10": 180
+  },
+  "control_girths": {
+    "0": 12,
+    "1": 10
+  },
+  "scope": "Valid necessary clauses only; no satisfiability conclusion.",
+  "elapsed_seconds": 0.31267125002341345
+}

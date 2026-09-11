@@ -1,0 +1,20 @@
+{
+  "result_sha256": "e0aa16a442825e991d26adbefb7e84ec2f5d48bd7b7db57c36040c8cb09eb8d1",
+  "verifier_sha256": "7314eac875cb7f9db7ebc18680c36461732e539215c9a6b070421ecf4db781ff",
+  "status": "timeout",
+  "semantics_verified": true,
+  "variables": 78,
+  "clauses": 60909,
+  "origins": {
+    "single_8_seed": 78,
+    "all_negative_seed": 29016,
+    "ten_cycle_seed": 351,
+    "lazy_bfs": 31462
+  },
+  "cycle_lengths": {
+    "11": 60478,
+    "10": 429
+  },
+  "scope": "Necessary clauses verified; no satisfiability conclusion.",
+  "elapsed_seconds": 0.4200450000062119
+}

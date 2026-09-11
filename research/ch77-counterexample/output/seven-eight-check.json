@@ -1,0 +1,38 @@
+{
+  "proof_review": {
+    "basis": "Analytic proof; independent reviewers checked the interval induction and three-window contradiction. Exploratory sample computations are not needed for this conclusion.",
+    "conclusion": "Every nonempty 7-to-8 switch pattern with fixed steps 1 through 6 on 78 vertices has a simple directed 11-cycle.",
+    "file": "seven_eight_rigidity.md",
+    "independent_reviewers": 3,
+    "sha256": "1ef9ee6468f1b98fd0a93a9d23c6faf5cd3239db322d6a86426bfb9908cf47b3"
+  },
+  "record": [
+    {
+      "clauses": 43478,
+      "cycles": 43476,
+      "fresh_semantic_audit_matched": true,
+      "result": "seven_eight_result.json",
+      "result_sha256": "db79b14491c463e64635d4eb63fff868581f6b47a80aca6c083c1b757ba30975",
+      "status": "unknown",
+      "verification_sha256": "6e3898d80dd02f88d951d6c77a95d8dcff6958c35ab87aea5f234f7636b236d4"
+    },
+    {
+      "clauses": 60909,
+      "cycles": 60907,
+      "fresh_semantic_audit_matched": true,
+      "result": "seven_eight_seeded_result.json",
+      "result_sha256": "e0aa16a442825e991d26adbefb7e84ec2f5d48bd7b7db57c36040c8cb09eb8d1",
+      "status": "unknown",
+      "verification_sha256": "d5e3a82378d765a3cdd0ded1c81d17e36de25e64b352ce9fd97523efc4c7ff78"
+    }
+  ],
+  "scope": "Every saved cycle clause and its exact CNF binding independently rechecked. Both recorded solver runs remain UNKNOWN; no DRAT proof or valid graph was produced.",
+  "source_sha256": {
+    "seven_eight.md": "0221d113142419567e538f83944a5b3b69c662825c15d135d435bc72d52992ae",
+    "seven_eight.py": "1e840ffc97a72ad8b29cb37a799d39fb8308c362eb532b0fd14ed7b22f6b52b3",
+    "seven_eight_seeded.py": "ff8b128d1973a1f392b7eef4a0c82aa2ae5808415812d75895ac26758a91b91f",
+    "seven_eight_seeded_verify.py": "7314eac875cb7f9db7ebc18680c36461732e539215c9a6b070421ecf4db781ff",
+    "seven_eight_verify.py": "661c78de5edce05e2ff08a9d11b1fa02e6f02972da73a662eb0467e4b180f9f8"
+  },
+  "status": "pass"
+}
