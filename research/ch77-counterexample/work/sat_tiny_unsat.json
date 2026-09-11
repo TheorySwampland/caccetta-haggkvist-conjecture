@@ -1,0 +1,48 @@
+{
+  "encoding": {
+    "n": 3,
+    "degree": 1,
+    "forbidden_cycle_bound": 3,
+    "method": "layered",
+    "variables": 21,
+    "edge_variables": 6,
+    "counter_variables": 9,
+    "reach_variables": 6,
+    "fixed_rows": [],
+    "anchor_first_row": false
+  },
+  "scope": "unrestricted",
+  "free_rows": null,
+  "solver": "/opt/homebrew/bin/cadical",
+  "solver_version": "3.0.1",
+  "limit": {
+    "seconds": 5.0,
+    "rounds": 20,
+    "conflicts_per_round": 10000,
+    "proof_seconds": 30
+  },
+  "status": "unsat_proof_checked",
+  "round": [
+    {
+      "index": 0,
+      "clauses": 51,
+      "cuts_before": 0,
+      "solver_seconds": 0.003128,
+      "returncode": 20
+    }
+  ],
+  "unsat_independently_checked": true,
+  "cnf_sha256": "a340e169b20a8bf0a9e087ad0c95f0fe9d1f09d17f2f0d5e31b4a22f84354a48",
+  "proof_check": {
+    "checker": "/Users/Reiko/.local/bin/drat-trim",
+    "returncode": 0,
+    "stdout_tail": "\nc parsing input formula with 21 variables and 51 clauses\n\nc finished parsing\n\nc detected empty clause; start verification via backward checking\n\nc 16 of 51 clauses in core                            \n\nc 2 of 16 lemmas in core using 24 resolution steps\n\nc 0 RAT lemmas in core; 0 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.026 seconds\n",
+    "stderr_tail": ""
+  },
+  "proof_file": "sat_tiny_unsat.drat",
+  "proof_sha256": "6f9baf26e50f1dda9cf21be8c1e8d365be75738d2096d1c9c4b1eb030319da5d",
+  "cnf_file": "sat_tiny_unsat.cnf.gz",
+  "cycle_cuts": [],
+  "elapsed_seconds": 0.037609,
+  "cycle_cut_count": 0
+}

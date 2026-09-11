@@ -1,0 +1,767 @@
+{
+  "base_arc_count": 532,
+  "base_closed_walk_length_up_to_12": [
+    12
+  ],
+  "base_girth": 12,
+  "base_outdegree_histogram": {
+    "6": 7,
+    "7": 70
+  },
+  "base_vertex_count": 77,
+  "checked_potential_arc": 541,
+  "counterexample_found": false,
+  "deficient_vertex": [
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77
+  ],
+  "distance_formula_checked_ordered_pair": 5929,
+  "full_circulant_girth": 12,
+  "maximal_supergraph_arc_count": 541,
+  "maximal_supergraph_closed_walk_length_up_to_12": [
+    12
+  ],
+  "maximal_supergraph_girth": 12,
+  "python_version": "3.13.2",
+  "safe_missing_arc": [
+    [
+      7,
+      15
+    ],
+    [
+      14,
+      22
+    ],
+    [
+      21,
+      29
+    ],
+    [
+      28,
+      36
+    ],
+    [
+      35,
+      43
+    ],
+    [
+      42,
+      50
+    ],
+    [
+      49,
+      57
+    ],
+    [
+      56,
+      64
+    ],
+    [
+      63,
+      71
+    ]
+  ],
+  "scope": "C78(1,...,7) minus vertex 0; additions and one-row single-edge swaps only",
+  "script_sha256": "eb135fdd9c97e806d5923bc4f97bce089fdaa1d091c38ff04a800b96245e9bf4",
+  "single_row_swap": [
+    {
+      "added": [
+        7,
+        15
+      ],
+      "enabled": [],
+      "removed": [
+        7,
+        8
+      ]
+    },
+    {
+      "added": [
+        7,
+        15
+      ],
+      "enabled": [],
+      "removed": [
+        7,
+        9
+      ]
+    },
+    {
+      "added": [
+        7,
+        15
+      ],
+      "enabled": [],
+      "removed": [
+        7,
+        10
+      ]
+    },
+    {
+      "added": [
+        7,
+        15
+      ],
+      "enabled": [],
+      "removed": [
+        7,
+        11
+      ]
+    },
+    {
+      "added": [
+        7,
+        15
+      ],
+      "enabled": [],
+      "removed": [
+        7,
+        12
+      ]
+    },
+    {
+      "added": [
+        7,
+        15
+      ],
+      "enabled": [],
+      "removed": [
+        7,
+        13
+      ]
+    },
+    {
+      "added": [
+        7,
+        15
+      ],
+      "enabled": [],
+      "removed": [
+        7,
+        14
+      ]
+    },
+    {
+      "added": [
+        14,
+        22
+      ],
+      "enabled": [],
+      "removed": [
+        14,
+        15
+      ]
+    },
+    {
+      "added": [
+        14,
+        22
+      ],
+      "enabled": [],
+      "removed": [
+        14,
+        16
+      ]
+    },
+    {
+      "added": [
+        14,
+        22
+      ],
+      "enabled": [],
+      "removed": [
+        14,
+        17
+      ]
+    },
+    {
+      "added": [
+        14,
+        22
+      ],
+      "enabled": [],
+      "removed": [
+        14,
+        18
+      ]
+    },
+    {
+      "added": [
+        14,
+        22
+      ],
+      "enabled": [],
+      "removed": [
+        14,
+        19
+      ]
+    },
+    {
+      "added": [
+        14,
+        22
+      ],
+      "enabled": [],
+      "removed": [
+        14,
+        20
+      ]
+    },
+    {
+      "added": [
+        14,
+        22
+      ],
+      "enabled": [],
+      "removed": [
+        14,
+        21
+      ]
+    },
+    {
+      "added": [
+        21,
+        29
+      ],
+      "enabled": [],
+      "removed": [
+        21,
+        22
+      ]
+    },
+    {
+      "added": [
+        21,
+        29
+      ],
+      "enabled": [],
+      "removed": [
+        21,
+        23
+      ]
+    },
+    {
+      "added": [
+        21,
+        29
+      ],
+      "enabled": [],
+      "removed": [
+        21,
+        24
+      ]
+    },
+    {
+      "added": [
+        21,
+        29
+      ],
+      "enabled": [],
+      "removed": [
+        21,
+        25
+      ]
+    },
+    {
+      "added": [
+        21,
+        29
+      ],
+      "enabled": [],
+      "removed": [
+        21,
+        26
+      ]
+    },
+    {
+      "added": [
+        21,
+        29
+      ],
+      "enabled": [],
+      "removed": [
+        21,
+        27
+      ]
+    },
+    {
+      "added": [
+        21,
+        29
+      ],
+      "enabled": [],
+      "removed": [
+        21,
+        28
+      ]
+    },
+    {
+      "added": [
+        28,
+        36
+      ],
+      "enabled": [],
+      "removed": [
+        28,
+        29
+      ]
+    },
+    {
+      "added": [
+        28,
+        36
+      ],
+      "enabled": [],
+      "removed": [
+        28,
+        30
+      ]
+    },
+    {
+      "added": [
+        28,
+        36
+      ],
+      "enabled": [],
+      "removed": [
+        28,
+        31
+      ]
+    },
+    {
+      "added": [
+        28,
+        36
+      ],
+      "enabled": [],
+      "removed": [
+        28,
+        32
+      ]
+    },
+    {
+      "added": [
+        28,
+        36
+      ],
+      "enabled": [],
+      "removed": [
+        28,
+        33
+      ]
+    },
+    {
+      "added": [
+        28,
+        36
+      ],
+      "enabled": [],
+      "removed": [
+        28,
+        34
+      ]
+    },
+    {
+      "added": [
+        28,
+        36
+      ],
+      "enabled": [],
+      "removed": [
+        28,
+        35
+      ]
+    },
+    {
+      "added": [
+        35,
+        43
+      ],
+      "enabled": [],
+      "removed": [
+        35,
+        36
+      ]
+    },
+    {
+      "added": [
+        35,
+        43
+      ],
+      "enabled": [],
+      "removed": [
+        35,
+        37
+      ]
+    },
+    {
+      "added": [
+        35,
+        43
+      ],
+      "enabled": [],
+      "removed": [
+        35,
+        38
+      ]
+    },
+    {
+      "added": [
+        35,
+        43
+      ],
+      "enabled": [],
+      "removed": [
+        35,
+        39
+      ]
+    },
+    {
+      "added": [
+        35,
+        43
+      ],
+      "enabled": [],
+      "removed": [
+        35,
+        40
+      ]
+    },
+    {
+      "added": [
+        35,
+        43
+      ],
+      "enabled": [],
+      "removed": [
+        35,
+        41
+      ]
+    },
+    {
+      "added": [
+        35,
+        43
+      ],
+      "enabled": [],
+      "removed": [
+        35,
+        42
+      ]
+    },
+    {
+      "added": [
+        42,
+        50
+      ],
+      "enabled": [],
+      "removed": [
+        42,
+        43
+      ]
+    },
+    {
+      "added": [
+        42,
+        50
+      ],
+      "enabled": [],
+      "removed": [
+        42,
+        44
+      ]
+    },
+    {
+      "added": [
+        42,
+        50
+      ],
+      "enabled": [],
+      "removed": [
+        42,
+        45
+      ]
+    },
+    {
+      "added": [
+        42,
+        50
+      ],
+      "enabled": [],
+      "removed": [
+        42,
+        46
+      ]
+    },
+    {
+      "added": [
+        42,
+        50
+      ],
+      "enabled": [],
+      "removed": [
+        42,
+        47
+      ]
+    },
+    {
+      "added": [
+        42,
+        50
+      ],
+      "enabled": [],
+      "removed": [
+        42,
+        48
+      ]
+    },
+    {
+      "added": [
+        42,
+        50
+      ],
+      "enabled": [],
+      "removed": [
+        42,
+        49
+      ]
+    },
+    {
+      "added": [
+        49,
+        57
+      ],
+      "enabled": [],
+      "removed": [
+        49,
+        50
+      ]
+    },
+    {
+      "added": [
+        49,
+        57
+      ],
+      "enabled": [],
+      "removed": [
+        49,
+        51
+      ]
+    },
+    {
+      "added": [
+        49,
+        57
+      ],
+      "enabled": [],
+      "removed": [
+        49,
+        52
+      ]
+    },
+    {
+      "added": [
+        49,
+        57
+      ],
+      "enabled": [],
+      "removed": [
+        49,
+        53
+      ]
+    },
+    {
+      "added": [
+        49,
+        57
+      ],
+      "enabled": [],
+      "removed": [
+        49,
+        54
+      ]
+    },
+    {
+      "added": [
+        49,
+        57
+      ],
+      "enabled": [],
+      "removed": [
+        49,
+        55
+      ]
+    },
+    {
+      "added": [
+        49,
+        57
+      ],
+      "enabled": [],
+      "removed": [
+        49,
+        56
+      ]
+    },
+    {
+      "added": [
+        56,
+        64
+      ],
+      "enabled": [],
+      "removed": [
+        56,
+        57
+      ]
+    },
+    {
+      "added": [
+        56,
+        64
+      ],
+      "enabled": [],
+      "removed": [
+        56,
+        58
+      ]
+    },
+    {
+      "added": [
+        56,
+        64
+      ],
+      "enabled": [],
+      "removed": [
+        56,
+        59
+      ]
+    },
+    {
+      "added": [
+        56,
+        64
+      ],
+      "enabled": [],
+      "removed": [
+        56,
+        60
+      ]
+    },
+    {
+      "added": [
+        56,
+        64
+      ],
+      "enabled": [],
+      "removed": [
+        56,
+        61
+      ]
+    },
+    {
+      "added": [
+        56,
+        64
+      ],
+      "enabled": [],
+      "removed": [
+        56,
+        62
+      ]
+    },
+    {
+      "added": [
+        56,
+        64
+      ],
+      "enabled": [],
+      "removed": [
+        56,
+        63
+      ]
+    },
+    {
+      "added": [
+        63,
+        71
+      ],
+      "enabled": [],
+      "removed": [
+        63,
+        64
+      ]
+    },
+    {
+      "added": [
+        63,
+        71
+      ],
+      "enabled": [],
+      "removed": [
+        63,
+        65
+      ]
+    },
+    {
+      "added": [
+        63,
+        71
+      ],
+      "enabled": [],
+      "removed": [
+        63,
+        66
+      ]
+    },
+    {
+      "added": [
+        63,
+        71
+      ],
+      "enabled": [],
+      "removed": [
+        63,
+        67
+      ]
+    },
+    {
+      "added": [
+        63,
+        71
+      ],
+      "enabled": [],
+      "removed": [
+        63,
+        68
+      ]
+    },
+    {
+      "added": [
+        63,
+        71
+      ],
+      "enabled": [],
+      "removed": [
+        63,
+        69
+      ]
+    },
+    {
+      "added": [
+        63,
+        71
+      ],
+      "enabled": [],
+      "removed": [
+        63,
+        70
+      ]
+    }
+  ],
+  "single_row_swap_count": 63
+}

@@ -1,0 +1,89 @@
+{
+  "encoding": {
+    "n": 3,
+    "degree": 1,
+    "forbidden_cycle_bound": 3,
+    "method": "cuts",
+    "variables": 15,
+    "edge_variables": 6,
+    "counter_variables": 9,
+    "reach_variables": 0,
+    "fixed_rows": [],
+    "anchor_first_row": false
+  },
+  "scope": "unrestricted",
+  "free_rows": null,
+  "solver": "/opt/homebrew/bin/cadical",
+  "solver_version": "3.0.1",
+  "limit": {
+    "seconds": 5.0,
+    "rounds": 20,
+    "conflicts_per_round": 10000,
+    "proof_seconds": 30
+  },
+  "status": "unsat_proof_checked",
+  "round": [
+    {
+      "index": 0,
+      "clauses": 33,
+      "cuts_before": 0,
+      "solver_seconds": 0.003007,
+      "returncode": 10,
+      "cycles_found": 1,
+      "shortest_cycle": 3
+    },
+    {
+      "index": 1,
+      "clauses": 34,
+      "cuts_before": 1,
+      "solver_seconds": 0.002823,
+      "returncode": 10,
+      "cycles_found": 1,
+      "shortest_cycle": 3
+    },
+    {
+      "index": 2,
+      "clauses": 35,
+      "cuts_before": 2,
+      "solver_seconds": 0.002985,
+      "returncode": 20
+    }
+  ],
+  "unsat_independently_checked": true,
+  "last_relaxation_adjacency": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      0
+    ]
+  ],
+  "last_relaxation_shortest_cycle": 3,
+  "cnf_sha256": "575582337c6e9e8138c359ae0f2c5dd4ca2a080a1db779aa2afafa7454374ebd",
+  "cycle_cuts": [
+    [
+      -2,
+      -6,
+      -3
+    ],
+    [
+      -1,
+      -4,
+      -5
+    ]
+  ],
+  "proof_check": {
+    "checker": "/Users/Reiko/.local/bin/drat-trim",
+    "returncode": 0,
+    "stdout_tail": "\nc parsing input formula with 15 variables and 35 clauses\n\nc finished parsing\n\nc detected empty clause; start verification via backward checking\n\nc 14 of 35 clauses in core                            \n\nc 2 of 11 lemmas in core using 22 resolution steps\n\nc 0 RAT lemmas in core; 0 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.028 seconds\n",
+    "stderr_tail": ""
+  },
+  "proof_file": "sat_tiny_cuts.drat",
+  "proof_sha256": "8470cd8f36371d3d3fc4f0be016385310f774fdc91955b12072b2b45ce811ab4",
+  "cnf_file": "sat_tiny_cuts.cnf.gz",
+  "elapsed_seconds": 0.047693,
+  "cycle_cut_count": 2
+}

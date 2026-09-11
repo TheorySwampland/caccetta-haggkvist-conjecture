@@ -1,0 +1,37 @@
+{
+  "encoding": {
+    "n": 77,
+    "degree": 7,
+    "forbidden_cycle_bound": 11,
+    "method": "power11",
+    "variables": 68068,
+    "edge_variables": 5852,
+    "counter_variables": 44660,
+    "reach_variables": 17556,
+    "fixed_rows": [],
+    "anchor_first_row": true
+  },
+  "scope": "unrestricted",
+  "free_rows": null,
+  "solver": "/opt/homebrew/bin/cadical",
+  "solver_version": "3.0.1",
+  "limit": {
+    "seconds": 30.0,
+    "rounds": 20,
+    "conflicts_per_round": 100000
+  },
+  "status": "unknown",
+  "round": [
+    {
+      "index": 0,
+      "clauses": 1948484,
+      "cuts_before": 0,
+      "solver_seconds": 29.325663,
+      "returncode": 0
+    }
+  ],
+  "unsat_independently_checked": false,
+  "stop_reason": "solver_limit",
+  "elapsed_seconds": 30.317446,
+  "cycle_cut_count": 0
+}

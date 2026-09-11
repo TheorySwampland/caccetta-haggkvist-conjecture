@@ -1,0 +1,272 @@
+{
+  "arbitrary_transversal_path_witness_count": 5390,
+  "counterexample_found": false,
+  "deleted78_suffix_equivalence": {
+    "checked_free_suffix_size_max": 77,
+    "checked_free_suffix_size_min": 7,
+    "excluded_final_free_row_count_max": 13,
+    "fixed_deficient_count_by_suffix_size_0_through_6": [
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "identical_fixed_row_check_count": 2485,
+    "old_to_new_label": "old_label - 1"
+  },
+  "formula_scope_guard": {
+    "fixed_sources_without_return": 69,
+    "free_interval_size": 8,
+    "later_free_target": 7
+  },
+  "interval": [
+    {
+      "first_seven_outside_capacity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "first_seven_sink_total_capacity_bound": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "free_interval_size": 7
+    },
+    {
+      "first_seven_outside_capacity": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "first_seven_sink_total_capacity_bound": [
+        1,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "free_interval_size": 8
+    },
+    {
+      "first_seven_outside_capacity": [
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "first_seven_sink_total_capacity_bound": [
+        2,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "free_interval_size": 9
+    },
+    {
+      "first_seven_outside_capacity": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3
+      ],
+      "first_seven_sink_total_capacity_bound": [
+        3,
+        3,
+        3,
+        3,
+        4,
+        5,
+        6
+      ],
+      "free_interval_size": 10
+    },
+    {
+      "first_seven_outside_capacity": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2
+      ],
+      "first_seven_sink_total_capacity_bound": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        6
+      ],
+      "free_interval_size": 11
+    },
+    {
+      "first_seven_outside_capacity": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "first_seven_sink_total_capacity_bound": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6
+      ],
+      "free_interval_size": 12
+    },
+    {
+      "first_seven_outside_capacity": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_seven_sink_total_capacity_bound": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "free_interval_size": 13
+    }
+  ],
+  "interval_fixed_distance_check_count": 3283,
+  "plus_seven_cycle_partition": [
+    [
+      0,
+      7,
+      14,
+      21,
+      28,
+      35,
+      42,
+      49,
+      56,
+      63,
+      70
+    ],
+    [
+      1,
+      8,
+      15,
+      22,
+      29,
+      36,
+      43,
+      50,
+      57,
+      64,
+      71
+    ],
+    [
+      2,
+      9,
+      16,
+      23,
+      30,
+      37,
+      44,
+      51,
+      58,
+      65,
+      72
+    ],
+    [
+      3,
+      10,
+      17,
+      24,
+      31,
+      38,
+      45,
+      52,
+      59,
+      66,
+      73
+    ],
+    [
+      4,
+      11,
+      18,
+      25,
+      32,
+      39,
+      46,
+      53,
+      60,
+      67,
+      74
+    ],
+    [
+      5,
+      12,
+      19,
+      26,
+      33,
+      40,
+      47,
+      54,
+      61,
+      68,
+      75
+    ],
+    [
+      6,
+      13,
+      20,
+      27,
+      34,
+      41,
+      48,
+      55,
+      62,
+      69,
+      76
+    ]
+  ],
+  "python_version": "3.13.2",
+  "scope": "outgoing-row replacement of C77(1,...,7): arbitrary at most seven rows or a consecutive interval of at most thirteen rows; deleted-C78 repair of at most thirteen final rows via suffix equivalence",
+  "script_sha256": "1d3295d103b9ab894fbbc9b3a734bf3c108b541f8b55de7be30425c70f728650",
+  "unrestricted_ch77_excluded": false
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "valid_graph": true,
+  "mode": "general_ch",
+  "n": 78,
+  "r": 7,
+  "ch_threshold": 12,
+  "arc_count": 546,
+  "outdegree": {
+    "minimum": 7,
+    "maximum": 7,
+    "exactly_r": true
+  },
+  "digon_count": 0,
+  "digons": [],
+  "raw_file_sha256": null,
+  "canonical_adjacency_sha256": "d74d094c583ac04bb579303b5ee0aadc5bfff84be987e193078395e9a6f8d8f5",
+  "bfs_girth": 12,
+  "bfs_shortest_cycle": [
+    0,
+    1,
+    8,
+    15,
+    22,
+    29,
+    36,
+    43,
+    50,
+    57,
+    64,
+    71,
+    0
+  ],
+  "boolean_matrix_girth": 12,
+  "algorithms_agree": true,
+  "positive_degree_cycle_exists": true,
+  "no_cycle_at_or_below_ch_threshold": false,
+  "ch77_parameters_match": false,
+  "is_ch77_counterexample": false,
+  "is_counterexample": false,
+  "verdict": "not_counterexample"
+}
