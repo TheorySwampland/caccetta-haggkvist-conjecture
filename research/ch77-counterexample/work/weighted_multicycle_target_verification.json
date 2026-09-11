@@ -1,0 +1,50 @@
+{
+  "verified": true,
+  "record_sha256": "2a6ceca1dcf74cc5fa87c99bfbdbb2a22f9a4f6825404b3d12c3c5d238030a7c",
+  "verifier_source_sha256": "617a8cd7e348ac469cae4139671ca8f01a95e672c8ff4d5fa48b0cf30581c061",
+  "status": "unknown",
+  "solver_calls_repeated": 0,
+  "formula_rebuilt_clause_by_clause": true,
+  "variables": 41277,
+  "clauses": 172602,
+  "all_source_and_artifact_hashes_match": true,
+  "forced_cycles": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ]
+  ],
+  "solver_statistics": {
+    "conflicts": 220533,
+    "decisions": 799525,
+    "propagations": 363918417
+  },
+  "counterexample_independently_verified": false,
+  "incomplete_solver_trace_retained": true,
+  "unsat_certificate_available": false,
+  "scope": "Exact two-cycle formula and recorded bounded outcome; UNKNOWN excludes no graph family."
+}

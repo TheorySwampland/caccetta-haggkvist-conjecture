@@ -4,7 +4,7 @@ The target is a complete counterexample to the Caccetta–Häggkvist conjecture,
 
 The exploration is active. No counterexample has been established. Restricted exclusions and unsuccessful searches will be recorded with their actual scope.
 
-The [direction review](work/direction.md) records the 2026-09-12 reassessment requested by Owner. Automatic local circulant variants are paused. Current alternatives include unrestricted short-cycle search, global assignment of fixed neighborhood systems, and separately reviewed graph composition. The first two redirected diagnostics are complete; neither produced a counterexample.
+The [direction review](work/direction.md) records the 2026-09-12 reassessment requested by Owner. Automatic local circulant variants are paused. Redirected work has tested unrestricted short-cycle search, global neighborhood ownership, permutation lifts and weighted bases with two disjoint long cycles. The particular lift proposal is now excluded; the other bounded targets remain unresolved. Incidence proofs also identify filters that cannot resolve the frozen system, so they will not be extended automatically. No counterexample or new high-girth benchmark has been obtained.
 
 The current [research assessment](output/report.md) collects reviewed progress and the remaining gap. The main records are the [deleted-circulant obstruction](work/structure.md), [outgoing-row obstruction](work/row_obstruction.md), [exact SAT route](work/sat-note.md), [bounded ejection search](work/heuristic.md), [weighted route](work/weighted.md), [cycle decomposition](work/cycle_anchor.md), and [verification basis](work/verification-note.md). The [research log](work/log.md) preserves coordination and course corrections.
 

@@ -1,0 +1,55 @@
+{
+  "status": "pass",
+  "scope": "Every five- or six-sheet permutation lift of Q has girth at most 13. Together with the prior denominator and small-sheet gates, this closes every uniform permutation lift of the fixed seven-vertex B for its full-row-demand fractional counterexample route.",
+  "independent_review": "Two separately developed proof and SAT branches; full peer review of gauge, repeated-base walks, local return proof and tests passed. Root replayed exact finite fields and certificates.",
+  "record": [
+    {
+      "report": "lift_core_search_control.json",
+      "report_sha256": "e8912cd358ce0c5d9e3c8c3db2d8488fce27369a41d617181c1c14e073218711",
+      "status": "sat_independently_verified",
+      "variables": 2335,
+      "clauses": 5105,
+      "cnf_sha256": "aa52b86e8cfffbc4baacc49cd4a9677c41da807e061b302fcff748619ffd3e81",
+      "cnf_regenerated_and_matched": true,
+      "full_graph_reverified": true,
+      "full_arc_maps_reverified": true,
+      "girth": 15
+    },
+    {
+      "report": "lift_core_search_q5.json",
+      "report_sha256": "67cfb1459fee3a152e75b6a3b1b993f600bb4c8155a50b9e1ebec484eeb3bae5",
+      "status": "unsat_proof_checked",
+      "variables": 6750,
+      "clauses": 42620,
+      "cnf_sha256": "52b04676ba1a40e04e3fbafc0a9bcb8e95396b9b1b4e44bcc75e8e102b6e4a20",
+      "cnf_regenerated_and_matched": true,
+      "archives_and_raw_bytes_matched": true,
+      "proof_recheck": {
+        "returncode": 0,
+        "verified": true,
+        "elapsed_seconds": 0.050705,
+        "stdout_tail": "\nc turning on binary mode checking\n\nc parsing input formula with 6750 variables and 42620 clauses\n\nc finished parsing, read 31917 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 835 of 42620 clauses in core                            \n\nc 52 of 1862 lemmas in core using 4464 resolution steps\n\nc 0 RAT lemmas in core; 27 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.046 seconds\n"
+      }
+    }
+  ],
+  "local_permutation_pairs_replayed": 89280,
+  "general_proof_reviewed": true,
+  "root_test_replay": {
+    "passed": 6,
+    "elapsed_seconds": 0.26737
+  },
+  "peer_test_replay_seconds": 0.208,
+  "no_six_sheet_or_full_B_solver_run": true,
+  "source_sha256": {
+    "lift_core_search.py": "9abd7dcf5e446e4fe75394af76d1ab32676dd0df4c67a5f1118f73c47682b916",
+    "lift_core_search.md": "0bb678ac75358e4aacffad0b689f8ea46a92cc05847d0aae3755d4e5e022c983",
+    "lift_core_search_test.py": "162fc45810858fcf34947cb2e761a6a13513660b47568a11987b2112c97a884a",
+    "lift_core_search_test_result.json": "1e2f2757da7f42e8eaba8f25a2194f8a5490cbc022bfb58951467bcddfd1a436",
+    "lift_core_structure.py": "b810f29dbe3bcf52f14f5c495fa4b3b15a7d88db9cd10ed5646b40593ac5e61d",
+    "lift_core_structure.md": "75d68ae527ae991ea50ba7203c3dcc2f65caf6fa3093ece50a3f86845dafd632",
+    "lift_core_structure_result.json": "91297bce801261939a4c67f61de85b3eea7107920f5a14f0bf01348ea7940765",
+    "direction_composition.md": "5794fc36867c1bc45027a369375dbff20fcc14a30cfcf3ae6a47e0b90658fa5c",
+    "direction_composition.py": "b727537325b38d815f1a60f3fc699d26c8dd090e59d5557123104bdb0b9fe5c1",
+    "direction_composition_result.json": "55eed165417e608cad2c2d8787244a13ebee12b5cf6df947063d380ad7e5ee09"
+  }
+}

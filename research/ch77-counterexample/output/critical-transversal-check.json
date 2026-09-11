@@ -1,0 +1,41 @@
+{
+  "status": "pass",
+  "scope": "General critical-transversal ownership lemma and strict four-row control. The frozen 50 system has no transversal of size at most 12; thus this critical-size filter supplies no owner-domain pruning at girth 12. No ownership exclusion.",
+  "independent_review": "Full critical-cycle proof, exact domains, Hall certificate, all 2,401 graphs and 3,614 critical instances passed independent replay.",
+  "record": [
+    {
+      "report": "critical_transversal_seed.json",
+      "report_sha256": "e51eba270e48b5a876094410351b7be9314f003ff0b3094e92d433e7ff3a9256",
+      "status": "unsat_proof_checked",
+      "variables": 622,
+      "clauses": 2276,
+      "cnf_sha256": "cecb700410df5215a74a4265502217bfaf8b17058d7e1c0e7c44848b2741400b",
+      "cnf_regenerated_and_matched": true,
+      "archives_and_raw_bytes_matched": true,
+      "proof_recheck": {
+        "returncode": 0,
+        "verified": true,
+        "elapsed_seconds": 0.903323,
+        "stdout_tail": "\nc turning on binary mode checking\n\nc parsing input formula with 622 variables and 2276 clauses\n\nc finished parsing, read 2535947 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 1435 of 2276 clauses in core                            \n\nc 56981 of 83463 lemmas in core using 1841663 resolution steps\n\nc 0 RAT lemmas in core; 16708 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.899 seconds\n"
+      }
+    }
+  ],
+  "root_finite_replay": {
+    "graphs": 2401,
+    "critical_transversal_instances": 3614,
+    "toy_assignments": 24,
+    "all_fields_matched": true
+  },
+  "integer_transversal_bounds": [
+    13,
+    14
+  ],
+  "critical_collection_and_Hall_phase_run": false,
+  "source_sha256": {
+    "critical_transversal.py": "a90f3619a25d459723208975e02f24a6e46981f6fc10c0763e6cab778f7615a1",
+    "critical_transversal.md": "355b09b1ec2b8727e67d1aea928320c50128909d3df8fadc2c41c2f4d64bfb4b",
+    "critical_transversal_result.json": "798b70844765b5a82dd4028083d78a5182d59c8b9b057160baabd95e5a280504",
+    "transversal_filter.py": "331a7ca95324cb225cfafe3c5be17bab63a8ca46c39217b70f04b76d511956a9",
+    "direction_duality_result.json": "3e435fc4bca7801b53d7a46327428efa359d25bf2c2e4c26543c250a1cb48256"
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "status": "sat_independently_verified",
+  "scope": "fixed_positive_control",
+  "role": "positive_control",
+  "control": "cycle15",
+  "encoding": {
+    "base_adjacency": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        0
+      ]
+    ],
+    "sheets": 5,
+    "n": 15,
+    "tree_identity_arcs": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "free_base_arcs": [
+      [
+        2,
+        0
+      ]
+    ],
+    "permutation_domain": "all_bijections_of_sheet_labels",
+    "method": "exact_lifted_walk_layers_all_roots",
+    "forbidden_cycle_bound": 13,
+    "variables": 2335,
+    "permutation_variables": 25,
+    "reach_variables": 2310,
+    "all_roots": true,
+    "all_forbidden_lengths": true,
+    "additional_mathematical_reductions": [],
+    "fixed_permutations": [
+      {
+        "arc": [
+          2,
+          0
+        ],
+        "images": [
+          1,
+          2,
+          3,
+          4,
+          0
+        ]
+      }
+    ]
+  },
+  "unsat_independently_checked": false,
+  "source_sha256": {
+    "lift_core_search.py": "9abd7dcf5e446e4fe75394af76d1ab32676dd0df4c67a5f1118f73c47682b916",
+    "sat_search.py": "1f4fb1f3df63581a1dbe287eab7f0ce2b457d3a59162bf83ec615dbedc659d42",
+    "sat_anchor.py": "c674943d64766ee470f172c155d6acd33692a5034fe341ea0ee264eaeeb55ebb",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+    "direction_composition.md": "5794fc36867c1bc45027a369375dbff20fcc14a30cfcf3ae6a47e0b90658fa5c"
+  },
+  "solver": "/opt/homebrew/bin/cadical",
+  "solver_version": "3.0.1",
+  "limit": {
+    "solver_wall_seconds": 10.0,
+    "proof_wall_seconds": 120
+  },
+  "clauses": 5105,
+  "cnf_sha256": "aa52b86e8cfffbc4baacc49cd4a9677c41da807e061b302fcff748619ffd3e81",
+  "encoding_seconds": 0.013001,
+  "solver_seconds": 0.005535,
+  "solver_returncode": 10,
+  "adjacency": [
+    [
+      5
+    ],
+    [
+      6
+    ],
+    [
+      7
+    ],
+    [
+      8
+    ],
+    [
+      9
+    ],
+    [
+      10
+    ],
+    [
+      11
+    ],
+    [
+      12
+    ],
+    [
+      13
+    ],
+    [
+      14
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      0
+    ]
+  ],
+  "independent_verification": {
+    "schema_version": 1,
+    "valid_graph": true,
+    "mode": "general_ch",
+    "n": 15,
+    "r": 1,
+    "ch_threshold": 15,
+    "arc_count": 15,
+    "outdegree": {
+      "minimum": 1,
+      "maximum": 1,
+      "exactly_r": true
+    },
+    "digon_count": 0,
+    "digons": [],
+    "raw_file_sha256": null,
+    "canonical_adjacency_sha256": "6d7018c7bc38f7a50a27fede22df401eb73dcb3bd2b3660b856163f67e7ff599",
+    "bfs_girth": 15,
+    "bfs_shortest_cycle": [
+      0,
+      5,
+      10,
+      1,
+      6,
+      11,
+      2,
+      7,
+      12,
+      3,
+      8,
+      13,
+      4,
+      9,
+      14,
+      0
+    ],
+    "boolean_matrix_girth": 15,
+    "algorithms_agree": true,
+    "positive_degree_cycle_exists": true,
+    "no_cycle_at_or_below_ch_threshold": false,
+    "ch77_parameters_match": false,
+    "is_ch77_counterexample": false,
+    "is_counterexample": false,
+    "verdict": "not_counterexample"
+  },
+  "arc_permutations": [
+    {
+      "arc": [
+        0,
+        1
+      ],
+      "images": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "arc": [
+        1,
+        2
+      ],
+      "images": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "arc": [
+        2,
+        0
+      ],
+      "images": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ]
+    }
+  ],
+  "elapsed_seconds": 0.0193
+}

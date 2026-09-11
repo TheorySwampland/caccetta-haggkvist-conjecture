@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "test_count": 6,
+  "unittest_seconds": 0.233,
+  "source_sha256": {
+    "lift_core_search.py": "9abd7dcf5e446e4fe75394af76d1ab32676dd0df4c67a5f1118f73c47682b916",
+    "lift_core_search_test.py": "162fc45810858fcf34947cb2e761a6a13513660b47568a11987b2112c97a884a",
+    "sat_search.py": "1f4fb1f3df63581a1dbe287eab7f0ce2b457d3a59162bf83ec615dbedc659d42",
+    "sat_anchor.py": "c674943d64766ee470f172c155d6acd33692a5034fe341ea0ee264eaeeb55ebb",
+    "test_sat_search.py": "770e09e2218a6d96e130e9c409db274d5addc1bb5c3ea1d060ee441e74c1ade8",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+    "direction_composition.md": "5794fc36867c1bc45027a369375dbff20fcc14a30cfcf3ae6a47e0b90658fa5c"
+  },
+  "matrix_patterns": 528,
+  "single_arc_full_S5_permutations": 720,
+  "normalized_two_sheet_lifts": 64,
+  "two_sheet_fixed_graph_cases": 256,
+  "arbitrary_two_sheet_gauge_cases": 1024,
+  "full_target_assignments": 20,
+  "repeated_base_walk_control_girth": 7,
+  "long_cycle_endpoint_controls": [
+    6,
+    9,
+    15
+  ]
+}

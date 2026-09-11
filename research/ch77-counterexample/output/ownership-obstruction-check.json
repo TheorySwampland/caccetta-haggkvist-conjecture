@@ -1,0 +1,35 @@
+{
+  "status": "pass",
+  "scope": "Every collection of disjoint nonempty vertex sets of size below twelve satisfies the avoided-row Hall condition for the frozen 50-row system. This excludes that diagnostic as an ownership obstruction; no ownership feasibility or graph exclusion is established.",
+  "root_replay": {
+    "all_stored_fields_matched": true,
+    "wall_seconds": 1.576774,
+    "toy_assignments": 120,
+    "block_subsets": 2626,
+    "disjoint_row_pairs": 862,
+    "residual_size_rejections": 844,
+    "forced_size_rejections": 4,
+    "candidate_unions_checked": 2561,
+    "unresolved_row_pairs": [],
+    "bounded_heuristic_starts_replayed": 3000
+  },
+  "independent_review": "Full sink, block, critical-transversal premise, residual-size and forced-union arguments passed. A separate bitset reconstruction enumerated deleted complements and checked all 1,225 row pairs and every one of the 2,561 candidate-union rejection witnesses; every source, premise and archive binding matched. No ownership feasibility conclusion.",
+  "transversal_premise_audit": "critical-transversal-check.json",
+  "transversal_premise_audit_sha256": "561d06ae97fa5d00819292f664b1d160f185f8b7a72dbed8929850e724b5e122",
+  "source_sha256": {
+    "ownership_obstruction.md": "ee4666c89b22112221d8a9afeb710c10f611f5f3d112e6dea3644964ef92db38",
+    "ownership_obstruction.py": "a4b71f40e82b849aa33653c78a4ed772faabec90ede1ca7035614251e2afed73",
+    "ownership_obstruction_result.json": "9554a61607e11ad6c23e8b0a0096009381031a8c9d04b1c591a88083280b371d",
+    "critical_transversal_seed.json": "e51eba270e48b5a876094410351b7be9314f003ff0b3094e92d433e7ff3a9256",
+    "direction_duality_result.json": "3e435fc4bca7801b53d7a46327428efa359d25bf2c2e4c26543c250a1cb48256"
+  },
+  "peer_finite_replay": {
+    "unordered_row_pairs": 1225,
+    "intersecting_row_pairs": 363,
+    "residual_size_rejections": 844,
+    "forced_size_rejections": 4,
+    "exhausted_union_pairs": 14,
+    "candidate_union_witnesses": 2561,
+    "independent_deleted_complement_enumeration": true
+  }
+}

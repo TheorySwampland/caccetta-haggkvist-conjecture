@@ -1,0 +1,61 @@
+{
+  "status": "pass",
+  "scope": "One all-free order-24 weighted base target with two disjoint directed 12-cycles, demand 7 and total positive integer weight at most 77. UNKNOWN; no counterexample or family exclusion.",
+  "independent_review": "Full inherited formula plus exactly 12 second-cycle units, branch coverage, complete controls and fail-closed acceptance reviewed before the run. A separate final runner review matched every source and terminal status.",
+  "target": {
+    "report": "weighted_multicycle_target.json",
+    "status": "unknown",
+    "variables": 41277,
+    "clauses": 172602,
+    "cnf_sha256": "aa398033a6bd72cd29f8eeb759e8bb3629707ed9abf5c98cf640f25e670ecf85",
+    "full_CNF_regenerated_and_matched": true,
+    "complete_formula_equals_inherited_plus_12_units": true,
+    "archives_raw_bytes_and_solver_logs_matched": true,
+    "solver_wall_seconds": 30.018714,
+    "partial_trace_bytes": 50212474,
+    "partial_trace_is_not_an_unsat_certificate": true,
+    "DRAT_check_run": false,
+    "solver_rerun": false,
+    "independent_target_verifier_replayed_and_matched": true
+  },
+  "control_replay": {
+    "all_stored_fields_matched": true,
+    "direct_cycle_control_orders": [
+      24,
+      36
+    ],
+    "direct_cycle_control_optima": [
+      "23",
+      "34"
+    ],
+    "saturation_optimum": "13",
+    "saturation_is_one_trajectory_only": true,
+    "calibration_optimum": "23/2",
+    "calibration_positive_integer_demand7_minimum": 81,
+    "calibration_full_formula_budgets": [
+      77,
+      80,
+      81,
+      83
+    ],
+    "calibration_used_as_target_seed": false,
+    "second_cycle_decoder_regression_rejected": true,
+    "false_counterexample_calibration_rejected": true
+  },
+  "root_replay_wall_seconds": 4.119796,
+  "source_sha256": {
+    "weighted_multicycle.md": "569d1534efa103daf75394ce459092fa75d8889e20b72f28c5958ca58e0ae0fb",
+    "weighted_multicycle.py": "3220ac63e9a42462b2959070ed2957e5f50b7231101e1669fb2cbacca0e0043f",
+    "weighted_multicycle_accept.py": "6d3096a927e7425cf5acf602f87137f6c3b42d1560273ddd4b7786c3351ceab4",
+    "weighted_multicycle_calibration.json": "64ea5a314ada6c2733e131df881385bdf9455ea4381964687e3bfb7538aa7d8a",
+    "weighted_multicycle_calibration.py": "8584fa04f142b897dc9c38f0e40f3cbc7ef488e087da3522f1b378f8120a8325",
+    "weighted_multicycle_result.json": "225913f1814fb0ebe75565ae307d016dc0682fef895599c49bb9f11792804401",
+    "weighted_multicycle_run.jsonl": "7c7b5c035c3f40698c368da5d35c84725ce5140f541f229c5ac66608f3a67342",
+    "weighted_multicycle_target.json": "2a6ceca1dcf74cc5fa87c99bfbdbb2a22f9a4f6825404b3d12c3c5d238030a7c",
+    "weighted_multicycle_target.py": "c48b3c93bb59f149bd8a41f06ccb3d7c3d684455d406ab9a282cfb4c2f5210de",
+    "weighted_multicycle_target_verification.json": "fe6025abded3919cbf9724c9316a7556d683f3e7c8d162b55dcb669241d6af43",
+    "weighted_multicycle_target_verify.py": "617a8cd7e348ac469cae4139671ca8f01a95e672c8ff4d5fa48b0cf30581c061",
+    "weighted_multicycle_verification.json": "f59e1aae4013cdf9e3019f486adef17ac37299230cd25eda8345ca1c942fc292",
+    "weighted_multicycle_verify.py": "252de47614375f94557c964d172bf862d92c61c3204138c0f674ba48daed00b7"
+  }
+}

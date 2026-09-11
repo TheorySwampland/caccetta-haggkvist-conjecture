@@ -1,0 +1,34 @@
+{
+  "seconds": 1.433503,
+  "solver_calls": 0,
+  "control_orders": [
+    24,
+    36
+  ],
+  "saturated_tau": "13",
+  "recognized_support": null,
+  "novelty_gate": false,
+  "target": {
+    "base_order": 24,
+    "demand": 7,
+    "total_weight_bound": 77,
+    "weight_range": [
+      1,
+      7
+    ],
+    "cycle_length": 12,
+    "outside_vertex_count": 12,
+    "outside_topological_order": false,
+    "variables": 41277,
+    "edge_variables": 552,
+    "structural_auxiliary_variables": 1692,
+    "weight_variables": 168,
+    "conjunction_variables": 3312,
+    "row_counter_variables": 26544,
+    "budget_counter_variables": 9009,
+    "unweighted_degree_constraints": false,
+    "fixed_rows": [],
+    "fixed_weights": null
+  },
+  "target_clauses": 172602
+}
