@@ -1,0 +1,49 @@
+{
+  "status": "unsat_proof_checked",
+  "scope": "all_nonempty_binary_7_or_8_step_assignments_up_to_rotation",
+  "encoding": {
+    "n": 78,
+    "degree": 7,
+    "forbidden_cycle_bound": 11,
+    "maximum_step": 8,
+    "target_deficit": 10,
+    "variables": 8424,
+    "choice_variables": 78,
+    "reach_variables": 8346,
+    "all_roots": true,
+    "nonempty": true,
+    "rotation_F0": true,
+    "fixed_bits": null
+  },
+  "unsat_independently_checked": true,
+  "source_sha256": {
+    "step_deficit.py": "771f8271241870e1dbfdcf7dd7f5a8dc30dc0d844f605b7b1d887a9a473e57be",
+    "sat_search.py": "1f4fb1f3df63581a1dbe287eab7f0ce2b457d3a59162bf83ec615dbedc659d42",
+    "sat_anchor.py": "c674943d64766ee470f172c155d6acd33692a5034fe341ea0ee264eaeeb55ebb",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  },
+  "solver": "/opt/homebrew/bin/cadical",
+  "solver_version": "3.0.1",
+  "limit": {
+    "solver_wall_seconds": 30.0,
+    "proof_wall_seconds": 120
+  },
+  "clauses": 42901,
+  "cnf_sha256": "c69ffb7727f852828c5e67cd6d486d7fef0f762e2758345764a9539fe403a7fb",
+  "encoding_seconds": 0.055787,
+  "solver_seconds": 0.01988,
+  "solver_returncode": 20,
+  "proof_check": {
+    "checker": "/Users/Reiko/.local/bin/drat-trim",
+    "returncode": 0,
+    "stdout_tail": "\nc turning on binary mode checking\n\nc parsing input formula with 8424 variables and 42901 clauses\n\nc finished parsing, read 67018 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 171 of 42901 clauses in core                            \n\nc 46 of 4464 lemmas in core using 519 resolution steps\n\nc 0 RAT lemmas in core; 1 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.054 seconds\n",
+    "stderr_tail": ""
+  },
+  "checker_seconds": 0.059864,
+  "cnf_file": "step_deficit_result.cnf.gz",
+  "cnf_archive_sha256": "df9ea6245235732a8be6ce5adabebc2142b614a2ed07531a642ac2fc8edd0925",
+  "proof_file": "step_deficit_result.drat.gz",
+  "proof_sha256": "d604efcc159bd69c70281591881c5a6d9cc0748a75ddb53a6cfa9b56920416de",
+  "proof_archive_sha256": "707247be97d6ddf0bacf81dd8e49b12c28b440208882f8027876347c408fea5c",
+  "elapsed_seconds": 0.332164
+}
