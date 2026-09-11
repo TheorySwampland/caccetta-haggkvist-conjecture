@@ -1,0 +1,16 @@
+{
+  "best_tau": "67/6",
+  "counterexample_found": false,
+  "independent_review": "Exact feasibility and duality, graph and support girth, trace reconstruction, and LP-parameter binding all passed.",
+  "proposal_count": 620,
+  "source_sha256": {
+    "fractional_search.md": "9eb0b854b3a7ca13e0cf13519b3010ff9ff314b87339deeb66d5fd4315d08a68",
+    "fractional_search.py": "911945e8975858936a5175aa077250384fb68e664d5f5f1e0757c56587ce3c38",
+    "fractional_search_result.json": "3958b48d9e776fd03432e5f52431080722c610ed5ddb0dae3597898b0b6daada",
+    "fractional_search_verification.json": "a9ef3ab080b6a8d3f33a3f8b1906d5f6b4a9df42550306b2a537da4816b02eb7",
+    "fractional_search_verify.py": "2d9582aca810b797f4a9d2d516d29ce27535a6f69f09942ecc6887bd53e8cf36"
+  },
+  "status": "pass",
+  "unique_graph_count": 178,
+  "verification_replay_equal": true
+}
