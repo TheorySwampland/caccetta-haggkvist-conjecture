@@ -12,3 +12,8 @@
 * `Human alignment`: 人类审核或对齐状态。
 
 ## Research Unit
+
+### ch77-counterexample
+
+* `Program`: Caccetta–Häggkvist 猜想完整反例研究，以 CH77 分支为起点。
+* `Status`: 已初始化，尚未启动。见[研究入口](research/ch77-counterexample/ENTRY.md)。
