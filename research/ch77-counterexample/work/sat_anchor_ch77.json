@@ -1,0 +1,53 @@
+{
+  "status": "unknown",
+  "encoding": {
+    "n": 77,
+    "degree": 7,
+    "forbidden_cycle_bound": 11,
+    "method": "cycle_anchor",
+    "variables": 70012,
+    "edge_variables": 5852,
+    "counter_variables": 44660,
+    "reach_variables": 19500,
+    "fixed_rows": [],
+    "anchor_first_row": false,
+    "cycle_length": 12,
+    "cycle_vertex": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "outside_vertex_count": 65,
+    "outside_method": "power11",
+    "outside_reach_variables": 12480,
+    "prefix_variables": 7020
+  },
+  "scope": "all_graphs_with_specified_shortest_cycle",
+  "ch77_full_coverage_dependency": "Shen girth upper bound <=12",
+  "script_sha256": "c674943d64766ee470f172c155d6acd33692a5034fe341ea0ee264eaeeb55ebb",
+  "base_encoder_sha256": "1f4fb1f3df63581a1dbe287eab7f0ce2b457d3a59162bf83ec615dbedc659d42",
+  "solver": "/opt/homebrew/bin/cadical",
+  "solver_version": "3.0.1",
+  "limit": {
+    "solver_wall_seconds": 90.0,
+    "conflicts": null,
+    "proof_seconds": 30.0
+  },
+  "unsat_independently_checked": false,
+  "clauses": 1708084,
+  "cnf_sha256": "e04cb76fce9bac4cbce408013dd47b3249db6da4abc35c3586643d96c7dcaa2b",
+  "encoding_seconds": 0.866777,
+  "solver_returncode": 0,
+  "stop_reason": "solver_limit",
+  "solver_and_check_seconds": 90.047118,
+  "elapsed_seconds": 90.918156
+}

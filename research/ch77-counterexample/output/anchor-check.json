@@ -1,0 +1,24 @@
+{
+  "scope": "anchored encoding artifact audit; CH77 result remains unknown",
+  "checks": [
+    {
+      "report": "work/sat_anchor_ch77.json",
+      "report_sha256": "1994d97695cf9b6210e7985983e744bd66493cdace54a2b0332e8df4c217b302",
+      "status": "unknown",
+      "regenerated_cnf_sha256": "e04cb76fce9bac4cbce408013dd47b3249db6da4abc35c3586643d96c7dcaa2b"
+    },
+    {
+      "report": "work/sat_anchor_circulant78.json",
+      "report_sha256": "7c73fba75ac06a4be56d24c9c6bfcc7b97cace2e1b8a006ce8ca41fdbd3ab934",
+      "status": "sat_independently_verified",
+      "regenerated_cnf_sha256": "575e2571966f026f5c00b10f21550da1fbfdb637575ca1bb2951530f19d9390e"
+    },
+    {
+      "report": "work/sat_anchor_tiny_unsat.json",
+      "report_sha256": "ca0c4df4edec2c377884804149afc25f396a2691487e9873dc18719b80856b53",
+      "status": "unsat_proof_checked",
+      "regenerated_cnf_sha256": "e88b3703ff0754b1a04aa8322ecd2acb70e2e5cec7a960251f902c98d6eab5b6",
+      "independent_proof_check_stdout": "\nc turning on binary mode checking\n\nc parsing input formula with 112 variables and 331 clauses\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -6 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -12 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -18 0\n\nc finished parsing, read 264 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 72 of 331 clauses in core                            \n\nc 6 of 75 lemmas in core using 162 resolution steps\n\nc 0 RAT lemmas in core; 0 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.026 seconds\n"
+    }
+  ]
+}

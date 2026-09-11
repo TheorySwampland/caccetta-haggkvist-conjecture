@@ -1,0 +1,53 @@
+{
+  "status": "unsat_proof_checked",
+  "encoding": {
+    "n": 6,
+    "degree": 2,
+    "forbidden_cycle_bound": 3,
+    "method": "cycle_anchor",
+    "variables": 112,
+    "edge_variables": 30,
+    "counter_variables": 72,
+    "reach_variables": 10,
+    "fixed_rows": [],
+    "anchor_first_row": false,
+    "cycle_length": 4,
+    "cycle_vertex": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "outside_vertex_count": 2,
+    "outside_method": "layered",
+    "outside_reach_variables": 2,
+    "prefix_variables": 8
+  },
+  "scope": "all_graphs_with_specified_shortest_cycle",
+  "ch77_full_coverage_dependency": null,
+  "script_sha256": "c674943d64766ee470f172c155d6acd33692a5034fe341ea0ee264eaeeb55ebb",
+  "base_encoder_sha256": "1f4fb1f3df63581a1dbe287eab7f0ce2b457d3a59162bf83ec615dbedc659d42",
+  "solver": "/opt/homebrew/bin/cadical",
+  "solver_version": "3.0.1",
+  "limit": {
+    "solver_wall_seconds": 5.0,
+    "conflicts": null,
+    "proof_seconds": 10.0
+  },
+  "unsat_independently_checked": true,
+  "clauses": 331,
+  "cnf_sha256": "e88b3703ff0754b1a04aa8322ecd2acb70e2e5cec7a960251f902c98d6eab5b6",
+  "encoding_seconds": 0.005029,
+  "solver_returncode": 20,
+  "proof_check": {
+    "checker": "/Users/Reiko/.local/bin/drat-trim",
+    "returncode": 0,
+    "stdout_tail": "\nc turning on binary mode checking\n\nc parsing input formula with 112 variables and 331 clauses\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -6 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -12 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -18 0\n\nc finished parsing, read 264 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 72 of 331 clauses in core                            \n\nc 6 of 75 lemmas in core using 162 resolution steps\n\nc 0 RAT lemmas in core; 0 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.027 seconds\n",
+    "stderr_tail": ""
+  },
+  "cnf_file": "sat_anchor_tiny_unsat.cnf.gz",
+  "proof_file": "sat_anchor_tiny_unsat.drat.gz",
+  "proof_sha256": "210a8e72bc3894f63970a8186dd250bbff8efc1c7344fb0eae9be7e98a4b49f3",
+  "solver_and_check_seconds": 0.035122,
+  "elapsed_seconds": 0.040445
+}

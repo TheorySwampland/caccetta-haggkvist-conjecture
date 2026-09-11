@@ -40,6 +40,8 @@ The verifier reads exact JSON data with `n`, `r` and `adjacency` keys. It indepe
 
 The 16-test suite passed under the pinned Python version, including exhaustive comparison against simple-cycle enumeration on all 4,165 loopless digraphs with one through four vertices. This validates the small-graph behavior and relevant input boundaries; acceptance of any future large candidate still requires running both algorithms on that exact object.
 
+The [anchored SAT implementation](work/sat_anchor.md) uses the reviewed cycle decomposition and has its own eight-test suite. Its completed 90-second CH77 run remains UNKNOWN. The next research priority is the weighted construction described in the assessment, beginning with bases of order 15 after the [small-base exclusion](work/weighted_small_base.md).
+
 ## Coordination
 
 Research material and commits are confined to this unit. Parallel contributors own separate files; the research lead reviews shared interfaces and stages explicit paths after inspecting both working-tree and staged diffs. No repository-wide staging or unrelated changes are included.
