@@ -1,0 +1,327 @@
+{
+  "status": "sat_independently_verified",
+  "scope": "all_labeled_loopless_exact_outdegree_seven_graphs_without_digons_or_triangles",
+  "role": "unpinned_positive_boundary",
+  "encoding": {
+    "n": 22,
+    "degree": 7,
+    "forbidden_cycle_bound": 3,
+    "method": "direct_triangle_clauses",
+    "variables": 3542,
+    "edge_variables": 462,
+    "counter_variables": 3080,
+    "reach_variables": 0,
+    "fixed_rows": [],
+    "anchor_first_row": false,
+    "all_rows_free": true,
+    "no_indegree_condition": true
+  },
+  "unsat_independently_checked": false,
+  "source_sha256": {
+    "direction_exact_search.py": "95aaa359441b4ba342c4ce97079223d3b47ffb6b3624eac04bdadc6d5466ace4",
+    "direction_exact_probe.py": "1398a79e0503983692257355a990581e06cf4931493d85b5e72283810e96033b",
+    "sat_search.py": "1f4fb1f3df63581a1dbe287eab7f0ce2b457d3a59162bf83ec615dbedc659d42",
+    "test_sat_search.py": "770e09e2218a6d96e130e9c409db274d5addc1bb5c3ea1d060ee441e74c1ade8",
+    "sat_anchor.py": "c674943d64766ee470f172c155d6acd33692a5034fe341ea0ee264eaeeb55ebb",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  },
+  "solver": "/opt/homebrew/bin/cadical",
+  "solver_version": "3.0.1",
+  "limit": {
+    "solver_wall_seconds": 20.0,
+    "proof_wall_seconds": 120
+  },
+  "clauses": 15037,
+  "cnf_sha256": "dec08a917a16a64c19b701ad698b81522496be2897d84463edd687ee1e19f333",
+  "encoding_seconds": 0.018951,
+  "solver_seconds": 0.00848,
+  "solver_returncode": 10,
+  "adjacency": [
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    [
+      0,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    [
+      0,
+      1,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    [
+      0,
+      1,
+      2,
+      18,
+      19,
+      20,
+      21
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      19,
+      20,
+      21
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      20,
+      21
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      21
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  ],
+  "independent_verification": {
+    "schema_version": 1,
+    "valid_graph": true,
+    "mode": "general_ch",
+    "n": 22,
+    "r": 7,
+    "ch_threshold": 4,
+    "arc_count": 154,
+    "outdegree": {
+      "minimum": 7,
+      "maximum": 7,
+      "exactly_r": true
+    },
+    "digon_count": 0,
+    "digons": [],
+    "raw_file_sha256": null,
+    "canonical_adjacency_sha256": "eddd51d936d044e8ff12ab6e38865659abd762e1bc3a7313f0ed910126b90af9",
+    "bfs_girth": 4,
+    "bfs_shortest_cycle": [
+      0,
+      1,
+      8,
+      15,
+      0
+    ],
+    "boolean_matrix_girth": 4,
+    "algorithms_agree": true,
+    "positive_degree_cycle_exists": true,
+    "no_cycle_at_or_below_ch_threshold": false,
+    "ch77_parameters_match": false,
+    "is_ch77_counterexample": false,
+    "is_counterexample": false,
+    "verdict": "not_counterexample"
+  },
+  "indegree": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+  ],
+  "unequal_indegree": false,
+  "standard_circulant_match": {
+    "cycle_position_to_vertex": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "degree": 7,
+    "full_adjacency_bijection_checked": true
+  },
+  "elapsed_seconds": 0.028868
+}

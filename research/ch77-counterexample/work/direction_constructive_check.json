@@ -1,0 +1,79 @@
+{
+  "verified": true,
+  "diagnostic_sha256": "1fa4b0e058fe9b50976a727d46faaf0adfbc4d6a30194af078685e85be790303",
+  "checker_source_sha256": "03bf85d11127381be36230503afb87d0690f0e15cf6a316cf460a4f31eeeb5fc",
+  "main_check": [
+    {
+      "seed": 4801101,
+      "supplied_cover_total": "96/11",
+      "supplied_cover_full_positive": true,
+      "supplied_cover_is_optimal": false,
+      "optimum": "1105/147",
+      "optimal_support_size": 29,
+      "stored_optimum_full_positive": false,
+      "stored_dual_full_positive": false,
+      "incidence_rank": 48,
+      "complementarity_constraint_rank": 48,
+      "unique_optimum_certified_by_rank": true,
+      "loopless_control_girth": 2
+    }
+  ],
+  "small_check": [
+    {
+      "seed": 80401,
+      "permutations_verified": 40320,
+      "assignment_girth_distribution": {
+        "has_loop": 39242,
+        "2": 1078
+      },
+      "maximum_girth": 2
+    },
+    {
+      "seed": 80402,
+      "permutations_verified": 40320,
+      "assignment_girth_distribution": {
+        "has_loop": 39082,
+        "2": 1236,
+        "3": 2
+      },
+      "maximum_girth": 3
+    },
+    {
+      "seed": 80403,
+      "permutations_verified": 40320,
+      "assignment_girth_distribution": {
+        "has_loop": 38156,
+        "2": 2151,
+        "3": 13
+      },
+      "maximum_girth": 3
+    }
+  ],
+  "hitting_test": {
+    "bound": 9,
+    "variables": 483,
+    "clauses": 1731,
+    "cnf_file": "direction_constructive_hitting.cnf",
+    "cnf_sha256": "64ddd870b8e6ace89a12ab05b64fda832cd369c14781038ade8057210bcb874a",
+    "status": "transversal_independently_verified",
+    "solver_wall_limit_seconds": 2,
+    "solver_returncode": 10,
+    "solver_seconds": 0.075926,
+    "transversal": [
+      10,
+      12,
+      17,
+      20,
+      21,
+      38,
+      44,
+      45,
+      47
+    ],
+    "size": 9,
+    "all_row_assignments_have_cycle_at_most": 9,
+    "solver_log_file": "direction_constructive_hitting.log",
+    "solver_log_sha256": "556e206e2b712fd452fecdf1a956fe4e925191f978764e465c8ca7f0164f7bfb"
+  },
+  "checker_seconds": 0.18214
+}

@@ -1,0 +1,43 @@
+{
+  "scope": "Fixed non-circulant incidence system, all loopless bijective row assignments, no fixed graph arcs or indegree restriction.",
+  "input_binding": {
+    "file": "direction_duality_result.json",
+    "sha256": "3e435fc4bca7801b53d7a46327428efa359d25bf2c2e4c26543c250a1cb48256",
+    "field": "set_system"
+  },
+  "gate_binding": {
+    "file": "ownership_transversal50.json",
+    "sha256": "a6c81aa923f8581b92d9297b0439a5681a1e22b7828349572d28b4ade2de24d8"
+  },
+  "stages": [
+    {
+      "bound": 3,
+      "seconds": 10
+    },
+    {
+      "bound": 5,
+      "seconds": 15
+    },
+    {
+      "bound": 11,
+      "seconds": 20
+    }
+  ],
+  "transition": "Proceed only after independently verified SAT. Stop on UNKNOWN or UNSAT.",
+  "run": [
+    {
+      "file": "ownership_50_bound3.json",
+      "sha256": "84b9b1b6e1f70e08222930631b654de4b2fa42bc2f809de99944decb9a48253f",
+      "status": "sat_independently_verified"
+    },
+    {
+      "file": "ownership_50_bound5.json",
+      "sha256": "71cd17a950a0c62ee7db7b3f114c19eb5cdd45cfc0f1c2de0ec5285124fb9dc3",
+      "status": "unknown"
+    }
+  ],
+  "target_girth": 12,
+  "conditional_expansion_order": 75,
+  "conditional_expansion_outdegree": 7,
+  "stop_reason": "unknown"
+}

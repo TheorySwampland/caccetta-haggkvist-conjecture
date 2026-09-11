@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "test_count": 3,
+  "unittest_seconds": 0.01,
+  "source_sha256": {
+    "direction_exact_test.py": "318c3c5d27b064d8a5aa5d34e5ef38ade4dff72aa1dd8f9c5d4d0848afce30db",
+    "direction_exact_search.py": "95aaa359441b4ba342c4ce97079223d3b47ffb6b3624eac04bdadc6d5466ace4",
+    "direction_exact_probe.py": "1398a79e0503983692257355a990581e06cf4931493d85b5e72283810e96033b",
+    "sat_search.py": "1f4fb1f3df63581a1dbe287eab7f0ce2b457d3a59162bf83ec615dbedc659d42",
+    "test_sat_search.py": "770e09e2218a6d96e130e9c409db274d5addc1bb5c3ea1d060ee441e74c1ade8",
+    "sat_anchor.py": "c674943d64766ee470f172c155d6acd33692a5034fe341ea0ee264eaeeb55ebb",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  },
+  "coverage": [
+    "Positive independent decoder at order22, degree7, girth4",
+    "Complete circulant isomorphisms under identity and nonidentity labels",
+    "Short-cycle and incomplete-model rejection",
+    "Independent verifier failure closes acceptance",
+    "Nonregular41-vertex positive control"
+  ]
+}

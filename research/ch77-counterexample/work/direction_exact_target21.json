@@ -1,0 +1,41 @@
+{
+  "status": "unknown",
+  "scope": "all_labeled_loopless_exact_outdegree_seven_graphs_without_digons_or_triangles",
+  "role": "mother_counterexample_target",
+  "encoding": {
+    "n": 21,
+    "degree": 7,
+    "forbidden_cycle_bound": 3,
+    "method": "direct_triangle_clauses",
+    "variables": 3192,
+    "edge_variables": 420,
+    "counter_variables": 2772,
+    "reach_variables": 0,
+    "fixed_rows": [],
+    "anchor_first_row": false,
+    "all_rows_free": true,
+    "no_indegree_condition": true
+  },
+  "unsat_independently_checked": false,
+  "source_sha256": {
+    "direction_exact_search.py": "95aaa359441b4ba342c4ce97079223d3b47ffb6b3624eac04bdadc6d5466ace4",
+    "direction_exact_probe.py": "1398a79e0503983692257355a990581e06cf4931493d85b5e72283810e96033b",
+    "sat_search.py": "1f4fb1f3df63581a1dbe287eab7f0ce2b457d3a59162bf83ec615dbedc659d42",
+    "test_sat_search.py": "770e09e2218a6d96e130e9c409db274d5addc1bb5c3ea1d060ee441e74c1ade8",
+    "sat_anchor.py": "c674943d64766ee470f172c155d6acd33692a5034fe341ea0ee264eaeeb55ebb",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  },
+  "solver": "/opt/homebrew/bin/cadical",
+  "solver_version": "3.0.1",
+  "limit": {
+    "solver_wall_seconds": 30.0,
+    "proof_wall_seconds": 120
+  },
+  "clauses": 13412,
+  "cnf_sha256": "77cb76fcdfb394298191d4f15df8e6bffef5308096d228ddc1f00d8f7e60d32f",
+  "encoding_seconds": 0.015883,
+  "solver_seconds": 30.009582,
+  "solver_returncode": 0,
+  "stop_reason": "solver_limit",
+  "elapsed_seconds": 30.027005
+}

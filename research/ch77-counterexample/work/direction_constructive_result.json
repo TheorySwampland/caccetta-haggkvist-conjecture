@@ -1,0 +1,1869 @@
+{
+  "elapsed_seconds_after_sage_setup": 0.482798,
+  "computation_limit_seconds": 20,
+  "main_diagnostic": [
+    {
+      "seed": 4801101,
+      "column_weight": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "demand": 11,
+      "target_girth": 10,
+      "expansion_order": 96,
+      "set_system": [
+        [
+          2,
+          10,
+          16,
+          21,
+          26,
+          46
+        ],
+        [
+          2,
+          3,
+          12,
+          30,
+          38,
+          44
+        ],
+        [
+          0,
+          1,
+          9,
+          10,
+          16,
+          24,
+          47
+        ],
+        [
+          6,
+          14,
+          17,
+          21,
+          30,
+          37
+        ],
+        [
+          3,
+          4,
+          10,
+          19,
+          25,
+          28,
+          30
+        ],
+        [
+          4,
+          20,
+          30,
+          33,
+          35
+        ],
+        [
+          8,
+          17,
+          25,
+          36,
+          40
+        ],
+        [
+          1,
+          2,
+          10,
+          20,
+          42,
+          46
+        ],
+        [
+          0,
+          22,
+          30,
+          42,
+          45
+        ],
+        [
+          2,
+          11,
+          41,
+          45,
+          47
+        ],
+        [
+          2,
+          12,
+          16,
+          21,
+          27,
+          41
+        ],
+        [
+          7,
+          20,
+          26,
+          37,
+          46
+        ],
+        [
+          17,
+          26,
+          28,
+          31,
+          39
+        ],
+        [
+          8,
+          9,
+          11,
+          30,
+          40,
+          44
+        ],
+        [
+          0,
+          14,
+          15,
+          20,
+          41,
+          44
+        ],
+        [
+          13,
+          20,
+          24,
+          41,
+          43
+        ],
+        [
+          7,
+          16,
+          29,
+          33,
+          47
+        ],
+        [
+          11,
+          15,
+          38,
+          43,
+          44
+        ],
+        [
+          10,
+          11,
+          16,
+          23,
+          28,
+          42
+        ],
+        [
+          12,
+          19,
+          27,
+          32,
+          35
+        ],
+        [
+          1,
+          5,
+          6,
+          13,
+          18,
+          29,
+          38
+        ],
+        [
+          3,
+          9,
+          21,
+          24,
+          30,
+          34
+        ],
+        [
+          2,
+          4,
+          7,
+          14,
+          18,
+          21,
+          46
+        ],
+        [
+          4,
+          9,
+          15,
+          24,
+          38,
+          46
+        ],
+        [
+          4,
+          17,
+          20,
+          36,
+          47
+        ],
+        [
+          16,
+          17,
+          18,
+          31,
+          44
+        ],
+        [
+          23,
+          32,
+          44,
+          47
+        ],
+        [
+          0,
+          3,
+          9,
+          28,
+          32,
+          45
+        ],
+        [
+          2,
+          7,
+          19,
+          22,
+          24,
+          45
+        ],
+        [
+          3,
+          12,
+          22,
+          26,
+          27,
+          44
+        ],
+        [
+          1,
+          3,
+          15,
+          29,
+          34,
+          44
+        ],
+        [
+          2,
+          3,
+          12,
+          27,
+          33,
+          46
+        ],
+        [
+          3,
+          16,
+          19,
+          34,
+          38
+        ],
+        [
+          12,
+          28,
+          30,
+          43,
+          44
+        ],
+        [
+          4,
+          21,
+          31,
+          32,
+          45
+        ],
+        [
+          8,
+          10,
+          18,
+          24,
+          31,
+          35
+        ],
+        [
+          0,
+          9,
+          18,
+          19,
+          28,
+          38
+        ],
+        [
+          0,
+          1,
+          8,
+          9,
+          23,
+          24,
+          47
+        ],
+        [
+          5,
+          17,
+          28,
+          35,
+          37
+        ],
+        [
+          13,
+          21,
+          29,
+          37,
+          39
+        ],
+        [
+          10,
+          20,
+          26,
+          43,
+          47
+        ],
+        [
+          0,
+          2,
+          13,
+          20,
+          41,
+          44
+        ],
+        [
+          7,
+          8,
+          17,
+          27,
+          29,
+          34
+        ],
+        [
+          0,
+          5,
+          15,
+          17,
+          19,
+          23,
+          24
+        ],
+        [
+          1,
+          3,
+          4,
+          8,
+          11,
+          12,
+          28,
+          41
+        ],
+        [
+          0,
+          3,
+          10,
+          11,
+          12,
+          15,
+          31,
+          41
+        ],
+        [
+          8,
+          10,
+          11,
+          19,
+          23,
+          24,
+          31
+        ],
+        [
+          5,
+          7,
+          10,
+          13,
+          18,
+          20,
+          45
+        ]
+      ],
+      "incidence_sha256": "cc6527a8602c039cccd62dedbb4c98ebc3af4ea939a1c5155f10b072ddb4f059",
+      "fractional_domination": {
+        "demand": 1,
+        "lower_weight": 0,
+        "optimum": "1105/147",
+        "primal": [
+          "61/441",
+          "0",
+          "23/441",
+          "86/441",
+          "0",
+          "0",
+          "0",
+          "5/63",
+          "118/441",
+          "0",
+          "59/441",
+          "25/147",
+          "16/49",
+          "121/441",
+          "0",
+          "0",
+          "2/9",
+          "323/441",
+          "1/21",
+          "34/147",
+          "220/441",
+          "176/441",
+          "0",
+          "0",
+          "100/441",
+          "0",
+          "0",
+          "0",
+          "34/147",
+          "16/49",
+          "92/441",
+          "16/441",
+          "68/441",
+          "2/441",
+          "0",
+          "127/441",
+          "0",
+          "0",
+          "155/441",
+          "0",
+          "0",
+          "0",
+          "107/441",
+          "0",
+          "211/441",
+          "181/441",
+          "62/147",
+          "18/49"
+        ],
+        "dual": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "4/49",
+          "2/7",
+          "94/147",
+          "0",
+          "31/49",
+          "5/49",
+          "8/147",
+          "4/21",
+          "53/147",
+          "0",
+          "0",
+          "67/147",
+          "50/147",
+          "8/21",
+          "18/49",
+          "8/21",
+          "17/147",
+          "0",
+          "53/147",
+          "11/147",
+          "0",
+          "0",
+          "68/147",
+          "0",
+          "16/147",
+          "2/49",
+          "17/147",
+          "55/147",
+          "5/21",
+          "0",
+          "23/147",
+          "1/3",
+          "4/21",
+          "4/147",
+          "0",
+          "3/7",
+          "10/147",
+          "0",
+          "0",
+          "0",
+          "0",
+          "22/147",
+          "0",
+          "0"
+        ],
+        "certificate_checked_with": "fractions.Fraction"
+      },
+      "least_primal_denominator": 441,
+      "positive_primal_values": [
+        "1/21",
+        "100/441",
+        "107/441",
+        "118/441",
+        "121/441",
+        "127/441",
+        "155/441",
+        "16/441",
+        "16/49",
+        "176/441",
+        "18/49",
+        "181/441",
+        "2/441",
+        "2/9",
+        "211/441",
+        "220/441",
+        "23/441",
+        "25/147",
+        "323/441",
+        "34/147",
+        "5/63",
+        "59/441",
+        "61/441",
+        "62/147",
+        "68/441",
+        "86/441",
+        "92/441"
+      ],
+      "row_size_distribution": {
+        "4": 1,
+        "5": 18,
+        "6": 19,
+        "7": 8,
+        "8": 2
+      },
+      "column_count_distribution": {
+        "2": 5,
+        "3": 4,
+        "4": 6,
+        "5": 5,
+        "6": 8,
+        "7": 9,
+        "8": 4,
+        "9": 4,
+        "10": 3
+      },
+      "passes_predeclared_novelty_gate": true,
+      "loopless_row_assignment": [
+        46,
+        45,
+        44,
+        43,
+        47,
+        42,
+        35,
+        37,
+        26,
+        33,
+        36,
+        40,
+        41,
+        32,
+        29,
+        38,
+        34,
+        31,
+        28,
+        25,
+        39,
+        27,
+        20,
+        19,
+        30,
+        16,
+        18,
+        24,
+        22,
+        21,
+        23,
+        17,
+        14,
+        15,
+        7,
+        12,
+        10,
+        13,
+        11,
+        9,
+        8,
+        6,
+        1,
+        5,
+        4,
+        3,
+        2,
+        0
+      ],
+      "loopless_graph": [
+        [
+          8,
+          10,
+          11,
+          19,
+          23,
+          24,
+          31
+        ],
+        [
+          0,
+          3,
+          10,
+          11,
+          12,
+          15,
+          31,
+          41
+        ],
+        [
+          1,
+          3,
+          4,
+          8,
+          11,
+          12,
+          28,
+          41
+        ],
+        [
+          0,
+          5,
+          15,
+          17,
+          19,
+          23,
+          24
+        ],
+        [
+          5,
+          7,
+          10,
+          13,
+          18,
+          20,
+          45
+        ],
+        [
+          7,
+          8,
+          17,
+          27,
+          29,
+          34
+        ],
+        [
+          8,
+          10,
+          18,
+          24,
+          31,
+          35
+        ],
+        [
+          0,
+          1,
+          8,
+          9,
+          23,
+          24,
+          47
+        ],
+        [
+          23,
+          32,
+          44,
+          47
+        ],
+        [
+          12,
+          28,
+          30,
+          43,
+          44
+        ],
+        [
+          0,
+          9,
+          18,
+          19,
+          28,
+          38
+        ],
+        [
+          10,
+          20,
+          26,
+          43,
+          47
+        ],
+        [
+          0,
+          2,
+          13,
+          20,
+          41,
+          44
+        ],
+        [
+          3,
+          16,
+          19,
+          34,
+          38
+        ],
+        [
+          3,
+          12,
+          22,
+          26,
+          27,
+          44
+        ],
+        [
+          5,
+          17,
+          28,
+          35,
+          37
+        ],
+        [
+          4,
+          21,
+          31,
+          32,
+          45
+        ],
+        [
+          2,
+          3,
+          12,
+          27,
+          33,
+          46
+        ],
+        [
+          2,
+          7,
+          19,
+          22,
+          24,
+          45
+        ],
+        [
+          16,
+          17,
+          18,
+          31,
+          44
+        ],
+        [
+          13,
+          21,
+          29,
+          37,
+          39
+        ],
+        [
+          0,
+          3,
+          9,
+          28,
+          32,
+          45
+        ],
+        [
+          1,
+          5,
+          6,
+          13,
+          18,
+          29,
+          38
+        ],
+        [
+          12,
+          19,
+          27,
+          32,
+          35
+        ],
+        [
+          1,
+          3,
+          15,
+          29,
+          34,
+          44
+        ],
+        [
+          7,
+          16,
+          29,
+          33,
+          47
+        ],
+        [
+          10,
+          11,
+          16,
+          23,
+          28,
+          42
+        ],
+        [
+          4,
+          17,
+          20,
+          36,
+          47
+        ],
+        [
+          2,
+          4,
+          7,
+          14,
+          18,
+          21,
+          46
+        ],
+        [
+          3,
+          9,
+          21,
+          24,
+          30,
+          34
+        ],
+        [
+          4,
+          9,
+          15,
+          24,
+          38,
+          46
+        ],
+        [
+          11,
+          15,
+          38,
+          43,
+          44
+        ],
+        [
+          0,
+          14,
+          15,
+          20,
+          41,
+          44
+        ],
+        [
+          13,
+          20,
+          24,
+          41,
+          43
+        ],
+        [
+          1,
+          2,
+          10,
+          20,
+          42,
+          46
+        ],
+        [
+          17,
+          26,
+          28,
+          31,
+          39
+        ],
+        [
+          2,
+          12,
+          16,
+          21,
+          27,
+          41
+        ],
+        [
+          8,
+          9,
+          11,
+          30,
+          40,
+          44
+        ],
+        [
+          7,
+          20,
+          26,
+          37,
+          46
+        ],
+        [
+          2,
+          11,
+          41,
+          45,
+          47
+        ],
+        [
+          0,
+          22,
+          30,
+          42,
+          45
+        ],
+        [
+          8,
+          17,
+          25,
+          36,
+          40
+        ],
+        [
+          2,
+          3,
+          12,
+          30,
+          38,
+          44
+        ],
+        [
+          4,
+          20,
+          30,
+          33,
+          35
+        ],
+        [
+          3,
+          4,
+          10,
+          19,
+          25,
+          28,
+          30
+        ],
+        [
+          6,
+          14,
+          17,
+          21,
+          30,
+          37
+        ],
+        [
+          0,
+          1,
+          9,
+          10,
+          16,
+          24,
+          47
+        ],
+        [
+          2,
+          10,
+          16,
+          21,
+          26,
+          46
+        ]
+      ],
+      "loopless_graph_verification": {
+        "schema_version": 1,
+        "valid_graph": true,
+        "mode": "general_ch",
+        "n": 48,
+        "r": 4,
+        "ch_threshold": 12,
+        "arc_count": 280,
+        "outdegree": {
+          "minimum": 4,
+          "maximum": 8,
+          "exactly_r": false
+        },
+        "digon_count": 18,
+        "digons": [
+          [
+            0,
+            10
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            2,
+            28
+          ],
+          [
+            3,
+            17
+          ],
+          [
+            3,
+            24
+          ],
+          [
+            9,
+            30
+          ],
+          [
+            11,
+            26
+          ],
+          [
+            17,
+            27
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            18,
+            22
+          ],
+          [
+            19,
+            44
+          ],
+          [
+            21,
+            28
+          ],
+          [
+            21,
+            45
+          ],
+          [
+            24,
+            29
+          ],
+          [
+            27,
+            36
+          ],
+          [
+            33,
+            43
+          ],
+          [
+            36,
+            41
+          ],
+          [
+            46,
+            47
+          ]
+        ],
+        "raw_file_sha256": null,
+        "canonical_adjacency_sha256": "c7ffd882562a9e26c7d45af3a7131d981b443b248753c5c8fcb7f277d32d05ed",
+        "bfs_girth": 2,
+        "bfs_shortest_cycle": [
+          0,
+          10,
+          0
+        ],
+        "boolean_matrix_girth": 2,
+        "algorithms_agree": true,
+        "positive_degree_cycle_exists": true,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "ch77_parameters_match": false,
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "verdict": "not_counterexample"
+      },
+      "loopless_graph_permuted_certificate": {
+        "demand": 1,
+        "lower_weight": 0,
+        "optimum": "1105/147",
+        "primal": [
+          "61/441",
+          "0",
+          "23/441",
+          "86/441",
+          "0",
+          "0",
+          "0",
+          "5/63",
+          "118/441",
+          "0",
+          "59/441",
+          "25/147",
+          "16/49",
+          "121/441",
+          "0",
+          "0",
+          "2/9",
+          "323/441",
+          "1/21",
+          "34/147",
+          "220/441",
+          "176/441",
+          "0",
+          "0",
+          "100/441",
+          "0",
+          "0",
+          "0",
+          "34/147",
+          "16/49",
+          "92/441",
+          "16/441",
+          "68/441",
+          "2/441",
+          "0",
+          "127/441",
+          "0",
+          "0",
+          "155/441",
+          "0",
+          "0",
+          "0",
+          "107/441",
+          "0",
+          "211/441",
+          "181/441",
+          "62/147",
+          "18/49"
+        ],
+        "dual": [
+          "0",
+          "22/147",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1/3",
+          "4/147",
+          "68/147",
+          "0",
+          "4/21",
+          "10/147",
+          "0",
+          "5/21",
+          "2/49",
+          "0",
+          "23/147",
+          "55/147",
+          "16/147",
+          "0",
+          "3/7",
+          "0",
+          "17/147",
+          "8/21",
+          "17/147",
+          "50/147",
+          "18/49",
+          "0",
+          "53/147",
+          "0",
+          "11/147",
+          "8/21",
+          "0",
+          "67/147",
+          "0",
+          "53/147",
+          "8/147",
+          "0",
+          "4/21",
+          "5/49",
+          "31/49",
+          "94/147",
+          "0",
+          "2/7",
+          "4/49",
+          "0",
+          "0",
+          "0"
+        ],
+        "certificate_checked_with": "fractions.Fraction"
+      },
+      "note": "The loopless matching is only a control; no girth optimization was performed."
+    }
+  ],
+  "small_control": [
+    {
+      "seed": 80401,
+      "column_weight": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "demand": 4,
+      "target_girth": 4,
+      "set_system": [
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          7
+        ]
+      ],
+      "fractional_domination": {
+        "demand": 1,
+        "lower_weight": 0,
+        "optimum": "2",
+        "primal": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "dual": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "certificate_checked_with": "fractions.Fraction"
+      },
+      "least_primal_denominator": 1,
+      "positive_primal_values": [
+        "1"
+      ],
+      "permutations_tested": 40320,
+      "assignment_girth_distribution": {
+        "has_loop": 39242,
+        "2": 1078
+      },
+      "maximum_girth": 2,
+      "best_row_assignment": [
+        1,
+        3,
+        0,
+        4,
+        2,
+        6,
+        7,
+        5
+      ],
+      "best_graph": [
+        [
+          4,
+          6
+        ],
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          7
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "best_graph_verification": {
+        "schema_version": 1,
+        "valid_graph": true,
+        "mode": "general_ch",
+        "n": 8,
+        "r": 2,
+        "ch_threshold": 4,
+        "arc_count": 23,
+        "outdegree": {
+          "minimum": 2,
+          "maximum": 4,
+          "exactly_r": false
+        },
+        "digon_count": 5,
+        "digons": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "raw_file_sha256": null,
+        "canonical_adjacency_sha256": "b40ef796ec6b9c74f299959552ca16fb7dc7bd09bf27ad16eafa86511e2cb890",
+        "bfs_girth": 2,
+        "bfs_shortest_cycle": [
+          0,
+          4,
+          0
+        ],
+        "boolean_matrix_girth": 2,
+        "algorithms_agree": true,
+        "positive_degree_cycle_exists": true,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "ch77_parameters_match": false,
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "verdict": "not_counterexample"
+      },
+      "best_graph_permuted_certificate": {
+        "demand": 1,
+        "lower_weight": 0,
+        "optimum": "2",
+        "primal": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "dual": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "certificate_checked_with": "fractions.Fraction"
+      }
+    },
+    {
+      "seed": 80402,
+      "column_weight": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "demand": 4,
+      "target_girth": 4,
+      "set_system": [
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          7
+        ]
+      ],
+      "fractional_domination": {
+        "demand": 1,
+        "lower_weight": 0,
+        "optimum": "3",
+        "primal": [
+          "0",
+          "0",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2"
+        ],
+        "dual": [
+          "1/2",
+          "0",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "0"
+        ],
+        "certificate_checked_with": "fractions.Fraction"
+      },
+      "least_primal_denominator": 2,
+      "positive_primal_values": [
+        "1/2"
+      ],
+      "permutations_tested": 40320,
+      "assignment_girth_distribution": {
+        "has_loop": 39082,
+        "2": 1236,
+        "3": 2
+      },
+      "maximum_girth": 3,
+      "best_row_assignment": [
+        0,
+        5,
+        7,
+        2,
+        1,
+        6,
+        4,
+        3
+      ],
+      "best_graph": [
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          7
+        ],
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "best_graph_verification": {
+        "schema_version": 1,
+        "valid_graph": true,
+        "mode": "general_ch",
+        "n": 8,
+        "r": 2,
+        "ch_threshold": 4,
+        "arc_count": 23,
+        "outdegree": {
+          "minimum": 2,
+          "maximum": 4,
+          "exactly_r": false
+        },
+        "digon_count": 0,
+        "digons": [],
+        "raw_file_sha256": null,
+        "canonical_adjacency_sha256": "63fa258d4ad18fd38f05d1e92b82cce9cc78e8bff1f33a9ddbdf1afec8ccf719",
+        "bfs_girth": 3,
+        "bfs_shortest_cycle": [
+          0,
+          1,
+          6,
+          0
+        ],
+        "boolean_matrix_girth": 3,
+        "algorithms_agree": true,
+        "positive_degree_cycle_exists": true,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "ch77_parameters_match": false,
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "verdict": "not_counterexample"
+      },
+      "best_graph_permuted_certificate": {
+        "demand": 1,
+        "lower_weight": 0,
+        "optimum": "3",
+        "primal": [
+          "0",
+          "0",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2"
+        ],
+        "dual": [
+          "1/2",
+          "1/2",
+          "0",
+          "1/2",
+          "0",
+          "1/2",
+          "1/2",
+          "1/2"
+        ],
+        "certificate_checked_with": "fractions.Fraction"
+      }
+    },
+    {
+      "seed": 80403,
+      "column_weight": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "demand": 4,
+      "target_girth": 4,
+      "set_system": [
+        [
+          0,
+          2,
+          6
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          0,
+          2,
+          5
+        ]
+      ],
+      "fractional_domination": {
+        "demand": 1,
+        "lower_weight": 0,
+        "optimum": "3",
+        "primal": [
+          "0",
+          "0",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2"
+        ],
+        "dual": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0"
+        ],
+        "certificate_checked_with": "fractions.Fraction"
+      },
+      "least_primal_denominator": 2,
+      "positive_primal_values": [
+        "1/2"
+      ],
+      "permutations_tested": 40320,
+      "assignment_girth_distribution": {
+        "has_loop": 38156,
+        "2": 2151,
+        "3": 13
+      },
+      "maximum_girth": 3,
+      "best_row_assignment": [
+        2,
+        5,
+        3,
+        0,
+        6,
+        1,
+        7,
+        4
+      ],
+      "best_graph": [
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "best_graph_verification": {
+        "schema_version": 1,
+        "valid_graph": true,
+        "mode": "general_ch",
+        "n": 8,
+        "r": 2,
+        "ch_threshold": 4,
+        "arc_count": 20,
+        "outdegree": {
+          "minimum": 2,
+          "maximum": 3,
+          "exactly_r": false
+        },
+        "digon_count": 0,
+        "digons": [],
+        "raw_file_sha256": null,
+        "canonical_adjacency_sha256": "74d15819e233a5c56401339f3727a027a0424d85327aa914e8e02df41f74776c",
+        "bfs_girth": 3,
+        "bfs_shortest_cycle": [
+          0,
+          4,
+          5,
+          0
+        ],
+        "boolean_matrix_girth": 3,
+        "algorithms_agree": true,
+        "positive_degree_cycle_exists": true,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "ch77_parameters_match": false,
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "verdict": "not_counterexample"
+      },
+      "best_graph_permuted_certificate": {
+        "demand": 1,
+        "lower_weight": 0,
+        "optimum": "3",
+        "primal": [
+          "0",
+          "0",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2"
+        ],
+        "dual": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1"
+        ],
+        "certificate_checked_with": "fractions.Fraction"
+      }
+    }
+  ],
+  "sage_version": "SageMath version 10.9, Release Date: 2026-05-04",
+  "source_sha256": {
+    "direction_constructive.py": "74b0f3c6d18132220f15236dbe1060fb40cad102d1418c06b44710b45c02fca9",
+    "fractional_search.py": "911945e8975858936a5175aa077250384fb68e664d5f5f1e0757c56587ce3c38",
+    "weighted_probe.py": "ccab1ea63c7dddda9d64760579e617ce487edcb0b9bb540428245a62ecfb92db",
+    "weighted_verify.py": "cba6b5fe2a9a733a97a71b89ac7d341699037b5cfc5d83f0695f6505747eebb7",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  },
+  "scope": "Exact LP and one loopless matching for at most four 48-point set systems; exhaustive row assignments only for three 8-point controls. No main-target girth search."
+}

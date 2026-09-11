@@ -4,6 +4,8 @@ The target is a complete counterexample to the Caccetta–Häggkvist conjecture,
 
 The exploration is active. No counterexample has been established. Restricted exclusions and unsuccessful searches will be recorded with their actual scope.
 
+The [direction review](work/direction.md) records the 2026-09-12 reassessment requested by Owner. Automatic local circulant variants are paused. Current alternatives include unrestricted short-cycle search, global assignment of fixed neighborhood systems, and separately reviewed graph composition. The first two redirected diagnostics are complete; neither produced a counterexample.
+
 The current [research assessment](output/report.md) collects reviewed progress and the remaining gap. The main records are the [deleted-circulant obstruction](work/structure.md), [outgoing-row obstruction](work/row_obstruction.md), [exact SAT route](work/sat-note.md), [bounded ejection search](work/heuristic.md), [weighted route](work/weighted.md), [cycle decomposition](work/cycle_anchor.md), and [verification basis](work/verification-note.md). The [research log](work/log.md) preserves coordination and course corrections.
 
 ## Workspace
@@ -40,7 +42,7 @@ The verifier reads exact JSON data with `n`, `r` and `adjacency` keys. It indepe
 
 The 16-test suite passed under the pinned Python version, including exhaustive comparison against simple-cycle enumeration on all 4,165 loopless digraphs with one through four vertices. This validates the small-graph behavior and relevant input boundaries; acceptance of any future large candidate still requires running both algorithms on that exact object.
 
-The [anchored SAT implementation](work/sat_anchor.md) uses the reviewed cycle decomposition and has its own eight-test suite. Its completed 90-second CH77 run remains UNKNOWN. The [weighted SAT search](work/sat_weighted.md), combined with the [small-base lemma](work/weighted_small_base.md) and [three-outsider enumeration](work/weighted_three.md), requires at least 17 vertices in every viable positive weighted CH77 sink component. Orders 15 and 16 have independently checked UNSAT certificates. Both the initial and [refined order-17 search](work/sat_weighted_refined.md) remain UNKNOWN after their 60-second limits. All 60 current tests pass. The [weighted verifier](work/verify_weighted.py) checks expansion, thinning, padding and exported graph bytes; its schema and reproduction command are in the verification note. The [fractional search](work/fractional_search.md) checked 178 distinct graphs without improving the best value of 67/6.
+The [anchored SAT implementation](work/sat_anchor.md) uses the reviewed cycle decomposition and has its own eight-test suite. Its completed 90-second CH77 run remains UNKNOWN. The [weighted SAT search](work/sat_weighted.md), combined with the [small-base lemma](work/weighted_small_base.md) and [three-outsider enumeration](work/weighted_three.md), requires at least 17 vertices in every viable positive weighted CH77 sink component. Orders 15 and 16 have independently checked UNSAT certificates. Both the initial and [refined order-17 search](work/sat_weighted_refined.md) remain UNKNOWN after their 60-second limits. That stage's 60 tests passed. The [weighted verifier](work/verify_weighted.py) checks expansion, thinning, padding and exported graph bytes; its schema and reproduction command are in the verification note. The [fractional search](work/fractional_search.md) checked 178 distinct graphs without improving the best value of 67/6.
 
 ## Coordination
 

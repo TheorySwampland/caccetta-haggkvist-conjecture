@@ -1,0 +1,5 @@
+{"main_seed": 4801101, "tau": "1105/147", "q": 441, "positive_values": 27, "novelty": true, "control_girth": 2}
+{"small_seed": 80401, "tau": "2", "counts": {"has_loop": 39242, "2": 1078}, "maximum_girth": 2}
+{"small_seed": 80402, "tau": "3", "counts": {"has_loop": 39082, "2": 1236, "3": 2}, "maximum_girth": 3}
+{"small_seed": 80403, "tau": "3", "counts": {"has_loop": 38156, "2": 2151, "3": 13}, "maximum_girth": 3}
+{"elapsed": 0.482798, "main_matrices": 1, "small_matrices": 3}

@@ -1,0 +1,66 @@
+{
+  "status": "pass",
+  "scope": "Frozen50 incidence: checked absence of size<=11 transversals, verified girth4 ownership and exact unique positive optimum, girth6 target UNKNOWN. Actual girth12 target was not run.",
+  "independent_review": "Full encoding semantics, conditional experiment gates, pinned decode and proof timeout retention accepted before solving.",
+  "record": [
+    {
+      "report": "ownership_transversal50.json",
+      "report_sha256": "a6c81aa923f8581b92d9297b0439a5681a1e22b7828349572d28b4ade2de24d8",
+      "status": "unsat_proof_checked",
+      "variables": 584,
+      "clauses": 2125,
+      "cnf_sha256": "29db11d669b3d525f8908918631b8e6a66e3101260add1ff6cd99592777cf87a",
+      "cnf_regenerated_and_matched": true,
+      "proof_recheck": {
+        "returncode": 0,
+        "verified": true,
+        "elapsed_seconds": 0.451066,
+        "stdout_tail": "\nc turning on binary mode checking\n\nc parsing input formula with 584 variables and 2125 clauses\n\nc finished parsing, read 1006188 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 1245 of 2125 clauses in core                            \n\nc 26499 of 35773 lemmas in core using 1030495 resolution steps\n\nc 0 RAT lemmas in core; 7535 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.446 seconds\n"
+      }
+    },
+    {
+      "report": "ownership_50_bound3.json",
+      "report_sha256": "84b9b1b6e1f70e08222930631b654de4b2fa42bc2f809de99944decb9a48253f",
+      "status": "sat_independently_verified",
+      "variables": 7175,
+      "clauses": 237750,
+      "cnf_sha256": "accc703bf5df5bd300d3f4eadc9efb4885ce7c8ac173d418ab2d7d3b91cb779c",
+      "cnf_regenerated_and_matched": true,
+      "full_graph_reverified": true,
+      "girth": 4,
+      "exact_covering_optimum": "75/7",
+      "positive_primal_and_permuted_dual_verified": true,
+      "unique_primal_from_nonsingular_incidence": true
+    },
+    {
+      "report": "ownership_50_bound5.json",
+      "report_sha256": "71cd17a950a0c62ee7db7b3f114c19eb5cdd45cfc0f1c2de0ec5285124fb9dc3",
+      "status": "unknown",
+      "variables": 9625,
+      "clauses": 357800,
+      "cnf_sha256": "f409c482f4f6a75d924978180e06f65924853155df8778403b90b0ca2f633073",
+      "cnf_regenerated_and_matched": true,
+      "no_graph_or_exclusion": true,
+      "solver_seconds": 15.016191
+    }
+  ],
+  "root_test_replay": {
+    "passed": 5,
+    "elapsed_seconds": 0.146,
+    "small_incidence_ownership_cases": 8202,
+    "cycle_threshold_cases": 40,
+    "transversal_cardinality_cases": 3076
+  },
+  "peer_test_replay_seconds": 0.15,
+  "conditional_schedule_obeyed": true,
+  "source_sha256": {
+    "ownership_search.py": "bc50fe84f59a5261f0c69e4f8e7e45d83f09be9f0484bffb7a651ce3661cca16",
+    "ownership_search.md": "3af336ce37c456ebedb1fde91bb3e7f9cd62f6070519c80c8c30d7959b664662",
+    "ownership_search_test.py": "360d862447ef59de821af350f390e9f3f1f554241c5c841b8dfb34f8b5d139b0",
+    "transversal_filter.py": "331a7ca95324cb225cfafe3c5be17bab63a8ca46c39217b70f04b76d511956a9",
+    "ownership_pilot.json": "169af5c28dffd268f02809bd291ab9142fdcbdbc6fba3928e8c5b333a139446d",
+    "direction_duality.py": "faa7ec046ac303a4bfedc1087a12f728a9c1e39e94c505a129e435610ecd2d10",
+    "direction_duality.md": "2c244d9ca5f9ebfc4f4e8091839e1af65cd7b66001e57f88f6511a92208760d1",
+    "direction_duality_result.json": "3e435fc4bca7801b53d7a46327428efa359d25bf2c2e4c26543c250a1cb48256"
+  }
+}

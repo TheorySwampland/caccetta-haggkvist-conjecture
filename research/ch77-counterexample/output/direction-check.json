@@ -1,0 +1,88 @@
+{
+  "status": "pass",
+  "scope": "Global direction review, unrestricted triangle pilot, two independent incidence constructions, and original composition proofs with exact controls. No counterexample or lift feasibility claim.",
+  "exact_record": [
+    {
+      "report": "direction_exact_boundary22.json",
+      "report_sha256": "c038f07d77d62fb3b46f7a77acc04bedfe4c0e03759a773cdaa5e5d5c94e4a13",
+      "status": "sat_independently_verified",
+      "cnf_regenerated_and_matched": true,
+      "girth": 4,
+      "full_control_graph_and_map_checked": true
+    },
+    {
+      "report": "direction_exact_target21.json",
+      "report_sha256": "a9f759e3ad1d5fd9e85c5a2077de2590aebfae8f66fcf72dff43f46144e7e401",
+      "status": "unknown",
+      "cnf_regenerated_and_matched": true,
+      "no_graph_or_exclusion": true
+    }
+  ],
+  "root_exact_semantic_cases": 5832,
+  "root_exact_decoder_tests": {
+    "passed": 3,
+    "elapsed_seconds": 0.011
+  },
+  "root_random_incidence": {
+    "exact_optimum": "1105/147",
+    "incidence_rank": 48,
+    "optimal_face_rank": 48,
+    "optimal_support_size": 29,
+    "exhaustive_small_ownerships": 120960,
+    "explicit_transversal_size": 9,
+    "hitting8_proof_recheck": [
+      {
+        "restriction": "all_columns",
+        "verified": true,
+        "elapsed_seconds": 0.175655,
+        "cnf_regenerated_and_matched": true
+      },
+      {
+        "restriction": "positive_support",
+        "verified": true,
+        "elapsed_seconds": 0.034251,
+        "cnf_regenerated_and_matched": true
+      }
+    ]
+  },
+  "positive_incidence_regenerated_and_matched": true,
+  "composition_control_replay_matched_except_runtime": true,
+  "independent_mathematical_review": "Exact and verification agents accepted the stated scope and proofs; core degree1 and zero-support route distinctions were explicitly reviewed.",
+  "source_sha256": {
+    "direction.md": "b5ead9953c80ec81a3857892b693199f5c89d849b012a9faaf85bf031259dc15",
+    "direction_composition.md": "5794fc36867c1bc45027a369375dbff20fcc14a30cfcf3ae6a47e0b90658fa5c",
+    "direction_composition.py": "b727537325b38d815f1a60f3fc699d26c8dd090e59d5557123104bdb0b9fe5c1",
+    "direction_composition_result.json": "55eed165417e608cad2c2d8787244a13ebee12b5cf6df947063d380ad7e5ee09",
+    "direction_constructive.md": "130429396e739fe8e5beb636d74ac05d95da70f8aa4de48d196ef48fa004faec",
+    "direction_constructive.py": "74b0f3c6d18132220f15236dbe1060fb40cad102d1418c06b44710b45c02fca9",
+    "direction_constructive_check.json": "e20b6eae9fcbfb5a62f51e1e758c1f833a2351f98078c96a9dfd998498b68f50",
+    "direction_constructive_check.py": "03bf85d11127381be36230503afb87d0690f0e15cf6a316cf460a4f31eeeb5fc",
+    "direction_constructive_hitting.cnf": "64ddd870b8e6ace89a12ab05b64fda832cd369c14781038ade8057210bcb874a",
+    "direction_constructive_hitting.drat": "546019eca9389c71ef0bb1cc4f9b1a1a1878158c1c2037d61edb3fc0bb3403a5",
+    "direction_constructive_hitting.log": "556e206e2b712fd452fecdf1a956fe4e925191f978764e465c8ca7f0164f7bfb",
+    "direction_constructive_hitting8.json": "c187d43755eaa2e6598f0ae3ae035b543cf18201ea611893b780169420119b8b",
+    "direction_constructive_hitting8.py": "e5efe116c5af236ee8595ecb8c8b89bb94d416a7efe8d02024ebf015d70735e0",
+    "direction_constructive_hitting8_all_columns.cnf": "b24aeb62ad9a96923d1e58cccb3d74beaa43e4c928ff15847712929481436ac9",
+    "direction_constructive_hitting8_all_columns.drat": "f2e84df82d22177e18753cf245242751f5476b68252e16a81a7fb32d58227f40",
+    "direction_constructive_hitting8_all_columns.log": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+    "direction_constructive_hitting8_all_columns.proof.log": "f92863bb1b85925432f199c75eba2d22e632247d5df154225d2fea0a1e07b625",
+    "direction_constructive_hitting8_positive_support.cnf": "6fe19734ea828b2690c5bd5aa678ad20c258f8d5ea48da76c2e282d9175b4689",
+    "direction_constructive_hitting8_positive_support.drat": "8e9d57a83b45d73d21eb1172281e80b9fe84a792088f1afb748f33ddf8f0c2c1",
+    "direction_constructive_hitting8_positive_support.log": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+    "direction_constructive_hitting8_positive_support.proof.log": "8665129dd21ca8875e17150f8eb877b104325841bdf73450712d8d657810a6ee",
+    "direction_constructive_result.json": "1fa4b0e058fe9b50976a727d46faaf0adfbc4d6a30194af078685e85be790303",
+    "direction_constructive_run.jsonl": "1f35bed8b7bf7edc09307ec6a585f1b433e116d2b218f42de834ced9a1345c9f",
+    "direction_duality.md": "2c244d9ca5f9ebfc4f4e8091839e1af65cd7b66001e57f88f6511a92208760d1",
+    "direction_duality.py": "faa7ec046ac303a4bfedc1087a12f728a9c1e39e94c505a129e435610ecd2d10",
+    "direction_duality_result.json": "3e435fc4bca7801b53d7a46327428efa359d25bf2c2e4c26543c250a1cb48256",
+    "direction_exact.md": "dd96e36cfe4df95f8556cadb584e8f94ec3ad36532e231b95e043c299bb538c8",
+    "direction_exact_boundary22.json": "c038f07d77d62fb3b46f7a77acc04bedfe4c0e03759a773cdaa5e5d5c94e4a13",
+    "direction_exact_probe.py": "1398a79e0503983692257355a990581e06cf4931493d85b5e72283810e96033b",
+    "direction_exact_probe_result.json": "83474d50bef915731c954e1f965dd82be1cda9ae5ff463e3cb871047a57dc824",
+    "direction_exact_search.py": "95aaa359441b4ba342c4ce97079223d3b47ffb6b3624eac04bdadc6d5466ace4",
+    "direction_exact_target21.json": "a9f759e3ad1d5fd9e85c5a2077de2590aebfae8f66fcf72dff43f46144e7e401",
+    "direction_exact_test.py": "318c3c5d27b064d8a5aa5d34e5ef38ade4dff72aa1dd8f9c5d4d0848afce30db",
+    "direction_exact_test_result.json": "48bf2ccfe2e9e0eaaf0cd49fde9d45df727763d7c330e6f39cae19827b7b8133"
+  },
+  "documentation_review": "Removed one trailing blank line from the composition note after mathematical review; all proof text, code and data are unchanged."
+}
