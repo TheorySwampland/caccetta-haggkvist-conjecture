@@ -1,0 +1,10 @@
+.DS_Store
+.venv/
+__pycache__/
+.aux/
+/tmp/
+
+# Obsidian workspace metadata
+/.obsidian/
+/.vscode/
+/.trash/
