@@ -1,0 +1,64 @@
+{
+  "status": "unsat_proof_checked",
+  "scope": "fixed_steps_1_through_4_plus_three_distinct_bounded_extras_per_row",
+  "encoding": {
+    "n": 77,
+    "degree": 7,
+    "fixed_step_interval": [
+      1,
+      4
+    ],
+    "extra_step_interval": [
+      5,
+      18
+    ],
+    "extra_steps_per_row": 3,
+    "forbidden_cycle_bound": 11,
+    "lift_cap": 154,
+    "forbidden_lift": [
+      77,
+      154
+    ],
+    "variables": 60984,
+    "choice_variables": 1078,
+    "counter_variables": 3850,
+    "reach_variables": 56056,
+    "all_roots": true,
+    "nonbaseline": false,
+    "fixed_extras": null
+  },
+  "unsat_independently_checked": true,
+  "full_family_coverage_dependency": "analytic maximum-extra bound in three_extension_structure.md",
+  "source_sha256": {
+    "three_extension.py": "e4e54d3b830e654ae48502ccd1a72251d5b73150844b0e1d565e0280c49d1487",
+    "three_extension_structure.md": "e66fddf0c14ee52a807b0d9b9b8b3542490cda99f7e44404c7d2e4b5700c5047",
+    "step_extension.py": "48c9f354b94687e86359ab24817bd8650ac7e50b56b9fd60cc97f87212754e5d",
+    "sat_search.py": "1f4fb1f3df63581a1dbe287eab7f0ce2b457d3a59162bf83ec615dbedc659d42",
+    "sat_anchor.py": "c674943d64766ee470f172c155d6acd33692a5034fe341ea0ee264eaeeb55ebb",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  },
+  "solver": "/opt/homebrew/bin/cadical",
+  "solver_version": "3.0.1",
+  "limit": {
+    "solver_wall_seconds": 30.0,
+    "proof_wall_seconds": 120
+  },
+  "clauses": 918610,
+  "cnf_sha256": "bdb0809c30f3e692fd6579955a1646099b4b6d55ba2fc74c7ab663e39442f5f1",
+  "encoding_seconds": 1.13331,
+  "solver_seconds": 3.898716,
+  "solver_returncode": 20,
+  "proof_check": {
+    "checker": "/Users/Reiko/.local/bin/drat-trim",
+    "returncode": 0,
+    "stdout_tail": "\nc turning on binary mode checking\n\nc parsing input formula with 60984 variables and 918610 clauses\n\nc finished parsing, read 9562623 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 18874 of 918610 clauses in core                            \n\nc 10709 of 173731 lemmas in core using 282046 resolution steps\n\nc 0 RAT lemmas in core; 1222 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 1.158 seconds\n",
+    "stderr_tail": ""
+  },
+  "checker_seconds": 1.169725,
+  "cnf_file": "three_extension_77.cnf.gz",
+  "cnf_archive_sha256": "feaa50d3b046b6c572bde21963e9f19e7989c740e6c516b4de3f72ddbc321099",
+  "proof_file": "three_extension_77.drat.gz",
+  "proof_sha256": "aeac01826d7a58457dc065f7facd34b6214944752eca87310b4e234ed405b189",
+  "proof_archive_sha256": "e093e7b17a2c336b1cf18296f63b0b4771a8b6e685f264dd2e5b1a313df6bb72",
+  "elapsed_seconds": 10.039606
+}

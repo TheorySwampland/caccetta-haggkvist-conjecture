@@ -1,0 +1,33 @@
+{
+  "status": "pass",
+  "scope": "Independent mathematical review and lead arithmetic replay of both additional fourth-power reductions; no additional SAT run and no extra CNF premise.",
+  "review": "Three-choice closing constant51, maximum12 translation contradiction at77, maximum16 coset classification at78, and independent bridge/propagation exclusion of maximum16 all pass.",
+  "combined_possible_global_maxima": {
+    "77": [
+      8,
+      9
+    ],
+    "78": [
+      7,
+      8,
+      9,
+      10,
+      12,
+      13
+    ]
+  },
+  "lift_maximum_cases": 61,
+  "maximum_first_crossing_states": 373,
+  "maximum_numeric_transitions": 4106,
+  "bridge_target_values": 29,
+  "frozen_record_replays_matched": true,
+  "source_sha256": {
+    "three_extension_lift.md": "b0180312abd70bf3ac8c8f31af54365a52856d54155a284b2e43f93f06ebd5ab",
+    "three_extension_lift.py": "da8a82a692d52298da99b4d1a406c56550af6d4dac472330cc47c94edfbf618f",
+    "three_extension_lift_result.json": "2d1b5967ebf9d0ae25496bf8621fe00e476a478497d6faf0ea8ea66cb7c706f4",
+    "three_extension_structure.md": "e66fddf0c14ee52a807b0d9b9b8b3542490cda99f7e44404c7d2e4b5700c5047",
+    "three_extension_structure_maximum.md": "5888eb5262697139d11a5198412782ce15b160f1090e3626fdada10128b62756",
+    "three_extension_structure_maximum.py": "1021a2844457d092ad387a9abd497025b71ac618d49fd8524e12a3770fb424ed",
+    "three_extension_structure_maximum_result.json": "870e9a0e176c4cb1c44e0d3620888abea36f3ff749ee8e510454d0cf7d0aa2d4"
+  }
+}

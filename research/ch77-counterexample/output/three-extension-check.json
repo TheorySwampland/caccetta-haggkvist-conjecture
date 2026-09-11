@@ -1,0 +1,62 @@
+{
+  "status": "pass",
+  "scope": "Raw lifted CNFs exclude the reduced domains. The reviewed 18/22 maximum-step bound extends coverage to every graph retaining cyclic steps one through four and exact outdegree seven. No stronger maximum-step argument was used in the CNF.",
+  "record": [
+    {
+      "report": "three_extension_control.json",
+      "report_sha256": "1a28404489c952cc239beda092ff337afe1e5948d22bb7b94eec60f467079dc8",
+      "status": "sat_independently_verified",
+      "variables": 82992,
+      "clauses": 1499316,
+      "cnf_sha256": "82543feb013784f337b6d53677aa85e896cf25518bbed8035924c0d3d5c151d2",
+      "cnf_regenerated_and_matched": true,
+      "control_graph_reverified": true,
+      "girth": 12
+    },
+    {
+      "report": "three_extension_77.json",
+      "report_sha256": "b0f9c777547280b688bd844a6e529e2b9212315214a381f7437be44177fb0ce5",
+      "status": "unsat_proof_checked",
+      "variables": 60984,
+      "clauses": 918610,
+      "cnf_sha256": "bdb0809c30f3e692fd6579955a1646099b4b6d55ba2fc74c7ab663e39442f5f1",
+      "cnf_regenerated_and_matched": true,
+      "archives_verified": true,
+      "proof_check": {
+        "verified": true,
+        "returncode": 0,
+        "elapsed_seconds": 1.339212,
+        "stdout_tail": "\nc turning on binary mode checking\n\nc parsing input formula with 60984 variables and 918610 clauses\n\nc finished parsing, read 9562623 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 18874 of 918610 clauses in core                            \n\nc 10709 of 173731 lemmas in core using 282046 resolution steps\n\nc 0 RAT lemmas in core; 1222 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 1.324 seconds\n"
+      }
+    },
+    {
+      "report": "three_extension_78.json",
+      "report_sha256": "5fe2332a71487cc22d571853d2a52db410ba0e125a55cb3eb3469b77afb1c001",
+      "status": "unsat_proof_checked",
+      "variables": 82992,
+      "clauses": 1499083,
+      "cnf_sha256": "8c13c2cee7ac004778b572a83fac0549772137e4e8fecfc0b02f6f1c6021f28f",
+      "cnf_regenerated_and_matched": true,
+      "archives_verified": true,
+      "proof_check": {
+        "verified": true,
+        "returncode": 0,
+        "elapsed_seconds": 4.159833,
+        "stdout_tail": "\nc turning on binary mode checking\n\nc parsing input formula with 82992 variables and 1499083 clauses\n\nc finished parsing, read 24277950 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 63190 of 1499083 clauses in core                            \n\nc 41421 of 370079 lemmas in core using 1058439 resolution steps\n\nc 0 RAT lemmas in core; 4639 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 4.146 seconds\n"
+      }
+    }
+  ],
+  "root_test_replay": {
+    "discovery_pattern": "three_extension_test.py",
+    "passed": 5,
+    "elapsed_seconds": 4.463
+  },
+  "source_sha256": {
+    "three_extension.py": "e4e54d3b830e654ae48502ccd1a72251d5b73150844b0e1d565e0280c49d1487",
+    "three_extension_test.py": "cdf5ae1226d3fd99ec0c380082511e9a069b29c1297e6fd8f468344196fa2111",
+    "three_extension_structure.md": "e66fddf0c14ee52a807b0d9b9b8b3542490cda99f7e44404c7d2e4b5700c5047",
+    "three_extension.md": "280b80b393a4550b0e2d8015333ea31e0e074f659eaf6fa4d359fd03490ef0e9"
+  },
+  "independent_review": "Exact-three threshold counters, full lifted-walk equivalence, 18/22 domain reduction and minimum-degree thinning/uniqueness all passed without corrections.",
+  "minimum_degree_consequence": "The fourth-power containment condition and minimum outdegree at least seven imply exclusion at77 and exact baseline at78."
+}
