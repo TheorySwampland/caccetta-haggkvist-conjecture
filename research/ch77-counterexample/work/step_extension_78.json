@@ -1,0 +1,59 @@
+{
+  "status": "unsat_proof_checked",
+  "scope": "fixed_steps_1_through_6_plus_one_forward_choice_per_row",
+  "encoding": {
+    "n": 78,
+    "degree": 7,
+    "fixed_step_interval": [
+      1,
+      6
+    ],
+    "choice_step_interval": [
+      7,
+      17
+    ],
+    "forbidden_cycle_bound": 11,
+    "lift_cap": 156,
+    "forbidden_lift": [
+      78,
+      156
+    ],
+    "variables": 46410,
+    "choice_variables": 858,
+    "reach_variables": 45552,
+    "all_roots": true,
+    "nonbaseline": true,
+    "fixed_choices": null
+  },
+  "unsat_independently_checked": true,
+  "source_sha256": {
+    "step_extension.py": "48c9f354b94687e86359ab24817bd8650ac7e50b56b9fd60cc97f87212754e5d",
+    "sat_search.py": "1f4fb1f3df63581a1dbe287eab7f0ce2b457d3a59162bf83ec615dbedc659d42",
+    "sat_anchor.py": "c674943d64766ee470f172c155d6acd33692a5034fe341ea0ee264eaeeb55ebb",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  },
+  "solver": "/opt/homebrew/bin/cadical",
+  "solver_version": "3.0.1",
+  "limit": {
+    "solver_wall_seconds": 30.0,
+    "proof_wall_seconds": 120
+  },
+  "clauses": 684061,
+  "cnf_sha256": "99694b1bd905af5cce895fe31b9700626c7a5c72f454a9b017d6eba2765e698b",
+  "encoding_seconds": 0.894292,
+  "solver_seconds": 0.295886,
+  "solver_returncode": 20,
+  "proof_check": {
+    "checker": "/Users/Reiko/.local/bin/drat-trim",
+    "returncode": 0,
+    "stdout_tail": "\nc turning on binary mode checking\n\nc parsing input formula with 46410 variables and 684061 clauses\n\nc finished parsing, read 4066953 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 4725 of 684061 clauses in core                            \n\nc 1367 of 60600 lemmas in core using 42539 resolution steps\n\nc 0 RAT lemmas in core; 210 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.527 seconds\n",
+    "stderr_tail": ""
+  },
+  "checker_seconds": 0.537649,
+  "cnf_file": "step_extension_78.cnf.gz",
+  "cnf_archive_sha256": "a2abbc3b385971d9d3ff4c402e2d4c62be84833391a338fc7e2561c153460eda",
+  "proof_file": "step_extension_78.drat.gz",
+  "proof_sha256": "2c5bd5af2cd4f70ecb3bf846b7fca56082f0a2efcbb84666d0d0ea1420992476",
+  "proof_archive_sha256": "ce934f68ca53c5fe3d3f0b67966f4cc5c7d974d6ac0d3cbbeb20fa12cad40227",
+  "elapsed_seconds": 4.664447
+}

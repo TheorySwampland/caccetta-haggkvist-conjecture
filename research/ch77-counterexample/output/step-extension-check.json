@@ -1,0 +1,65 @@
+{
+  "arithmetic_cases": 19,
+  "arithmetic_replay_matched": true,
+  "independent_encoder_review": "One-hot choices, full necessary domain, all return multiples, actual-reachability converse, decoder and exact CH77 scope passed.",
+  "independent_proof_review": "Both analytic proofs and their minimum-degree corollaries passed. The 77-vertex family is excluded; at 78 only the original circulant survives.",
+  "record": [
+    {
+      "clauses": 684138,
+      "cnf_regenerated_and_matched": true,
+      "cnf_sha256": "a2a40a543743d073130e35c2c486470fbd0ca6423dea68b81e03c3111b78f8c7",
+      "control_graph_reverified": true,
+      "girth": 12,
+      "report": "step_extension_control.json",
+      "report_sha256": "925e6be979d29d8856b985be660f230a49bfe6b372b03ebd62e9242f7dea30b7",
+      "status": "sat_independently_verified",
+      "variables": 46410
+    },
+    {
+      "archives_verified": true,
+      "clauses": 580349,
+      "cnf_regenerated_and_matched": true,
+      "cnf_sha256": "324d300364e6b9727d6c47c59b9d2ab20c86881308abf9c7a7a054a98e1bc605",
+      "proof_check": {
+        "elapsed_seconds": 0.314959,
+        "returncode": 0,
+        "stdout_tail": "\nc turning on binary mode checking\n\nc parsing input formula with 42119 variables and 580349 clauses\n\nc finished parsing, read 340760 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 1373 of 580349 clauses in core                            \n\nc 84 of 15382 lemmas in core using 6696 resolution steps\n\nc 0 RAT lemmas in core; 11 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.305 seconds\n",
+        "verified": true
+      },
+      "report": "step_extension_77.json",
+      "report_sha256": "fdc68e67bb0430185a6db4de5916cb8e60b01a46021b7d006d3f2bc744b97dc5",
+      "status": "unsat_proof_checked",
+      "variables": 42119
+    },
+    {
+      "archives_verified": true,
+      "clauses": 684061,
+      "cnf_regenerated_and_matched": true,
+      "cnf_sha256": "99694b1bd905af5cce895fe31b9700626c7a5c72f454a9b017d6eba2765e698b",
+      "proof_check": {
+        "elapsed_seconds": 0.535981,
+        "returncode": 0,
+        "stdout_tail": "\nc turning on binary mode checking\n\nc parsing input formula with 46410 variables and 684061 clauses\n\nc finished parsing, read 4066953 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 4725 of 684061 clauses in core                            \n\nc 1367 of 60600 lemmas in core using 42539 resolution steps\n\nc 0 RAT lemmas in core; 210 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.526 seconds\n",
+        "verified": true
+      },
+      "report": "step_extension_78.json",
+      "report_sha256": "7d6658246bad0ddfb5b02511927fbfd30463b458e35d33ffaccff010e42f857a",
+      "status": "unsat_proof_checked",
+      "variables": 46410
+    }
+  ],
+  "root_test_replay": {
+    "discovery_pattern": "step_extension_test.py",
+    "passed": 4
+  },
+  "source_sha256": {
+    "step_extension.md": "4519e052626df0706da7b40db06fa20a76cc5379cb71e90da4dd8f03a747621a",
+    "step_extension.py": "48c9f354b94687e86359ab24817bd8650ac7e50b56b9fd60cc97f87212754e5d",
+    "step_extension_lift.md": "552233a5fcaad2f4c6bad00401783788266a5cfb2ff86e60e048b6b62a646e33",
+    "step_extension_lift.py": "bf0989c8972139dab6d8a0c771a025ed9df28975ba84704e1ab4339b74e59a2e",
+    "step_extension_lift_result.json": "f49d28a5399f3c17919bc2f8671ad6c70ba66e288a0ec54c1679054e7ebe87c7",
+    "step_extension_structure.md": "8b5112416e1b4e323f8d9fd3d6c9f04b873506b3008e45e7229006efab952b31",
+    "step_extension_test.py": "7790754ba3402e37f5e910bb92c9fa7f8e0e1a3332ff04701e5792394ae338f3"
+  },
+  "status": "pass"
+}
