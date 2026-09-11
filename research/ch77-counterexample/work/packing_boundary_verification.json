@@ -1,0 +1,666 @@
+{
+  "dag": [
+    {
+      "model_count": 17309,
+      "outside_arc": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 5460,
+      "outside_arc": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 2233,
+      "outside_arc": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 7283,
+      "outside_arc": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 3416,
+      "outside_arc": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rotation_anchor": 1,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 7738,
+      "outside_arc": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 3871,
+      "outside_arc": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 3392,
+      "outside_arc": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 3871,
+      "outside_arc": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 3416,
+      "outside_arc": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rotation_anchor": 1,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 3392,
+      "outside_arc": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 3871,
+      "outside_arc": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 3168,
+      "outside_arc": [
+        [
+          0,
+          1
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 1584,
+      "outside_arc": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 2136,
+      "outside_arc": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 2904,
+      "outside_arc": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 856,
+      "outside_arc": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 2400,
+      "outside_arc": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 1760,
+      "outside_arc": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 1100,
+      "outside_arc": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 1318,
+      "outside_arc": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 1232,
+      "outside_arc": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 1108,
+      "outside_arc": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 1496,
+      "outside_arc": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 828,
+      "outside_arc": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 960,
+      "outside_arc": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 1696,
+      "outside_arc": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 1696,
+      "outside_arc": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 1496,
+      "outside_arc": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 1696,
+      "outside_arc": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    },
+    {
+      "model_count": 3456,
+      "outside_arc": [],
+      "rotation_anchor": 0,
+      "six_row_packing_verified": true
+    }
+  ],
+  "dag_class_count": 31,
+  "generator_file": "work/packing_boundary.py",
+  "generator_sha256": "7a23fe2c0556c1cfca1195c1eb99b6433bda84dffad7fa98de341fde340e6632",
+  "girth": 6,
+  "input_file": "work/packing_boundary_result.json",
+  "input_sha256": "4906d9b0e81deb80da7cbef514322996b98121e934d0afef9fffb9000a5e49b2",
+  "model_count": 98142,
+  "order": 10,
+  "outside_vertex_count": 4,
+  "packing_oracle": "Exhaustive six-row subsets with direct target-disjointness checks.",
+  "python_version": "3.13.2",
+  "scope": "Independent complete reconstruction of girth6/order10 only; no incomplete case is run.",
+  "status": "pass",
+  "verifier_sha256": "e86bc6463246af951be96649e185238987532faa18c41c6821244830a3337e43"
+}

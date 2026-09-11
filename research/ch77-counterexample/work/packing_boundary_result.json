@@ -1,0 +1,3552 @@
+{
+  "all_requested_cases_complete": false,
+  "case": [
+    {
+      "complete": true,
+      "dag": [
+        {
+          "assignment_order": [
+            0
+          ],
+          "candidate_count": [
+            2
+          ],
+          "candidate_product": 2,
+          "complete": true,
+          "count": {
+            "maximal_graph": 2,
+            "packing_certificate": 2,
+            "partial_assignment": 3
+          },
+          "outside_arc": [],
+          "packing_certificate_sha256": "86e5877586314542691810f5bbab36ad71e292c8b1c7d13b95404a406d25453d",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        }
+      ],
+      "dag_class_count": 1,
+      "girth": 3,
+      "maximal_graph_count": 2,
+      "order": 4,
+      "outside_count": 1
+    },
+    {
+      "complete": true,
+      "dag": [
+        {
+          "assignment_order": [
+            0
+          ],
+          "candidate_count": [
+            2
+          ],
+          "candidate_product": 2,
+          "complete": true,
+          "count": {
+            "maximal_graph": 2,
+            "packing_certificate": 2,
+            "partial_assignment": 3
+          },
+          "outside_arc": [],
+          "packing_certificate_sha256": "2d82e79246ba193aadeadd853be0a2e1a5fabe14223fe66505b6334b9241eb02",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        }
+      ],
+      "dag_class_count": 1,
+      "girth": 4,
+      "maximal_graph_count": 2,
+      "order": 5,
+      "outside_count": 1
+    },
+    {
+      "complete": true,
+      "dag": [
+        {
+          "assignment_order": [
+            0,
+            1
+          ],
+          "candidate_count": [
+            4,
+            9
+          ],
+          "candidate_product": 36,
+          "complete": true,
+          "count": {
+            "maximal_graph": 25,
+            "packing_certificate": 25,
+            "partial_assignment": 30
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ]
+          ],
+          "packing_certificate_sha256": "b04af69f581e461b2eccfb0c83fa32b964f860bfe03b72c6d3490390b7a29679",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            1
+          ],
+          "candidate_count": [
+            2,
+            8
+          ],
+          "candidate_product": 16,
+          "complete": true,
+          "count": {
+            "maximal_graph": 16,
+            "packing_certificate": 16,
+            "partial_assignment": 19
+          },
+          "outside_arc": [],
+          "packing_certificate_sha256": "645c2a6cc5102d4018ef4c526921374f736f734b9b98b656dab5c3d52b29105d",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        }
+      ],
+      "dag_class_count": 2,
+      "girth": 4,
+      "maximal_graph_count": 41,
+      "order": 6,
+      "outside_count": 2
+    },
+    {
+      "complete": true,
+      "dag": [
+        {
+          "assignment_order": [
+            0
+          ],
+          "candidate_count": [
+            2
+          ],
+          "candidate_product": 2,
+          "complete": true,
+          "count": {
+            "maximal_graph": 2,
+            "packing_certificate": 2,
+            "partial_assignment": 3
+          },
+          "outside_arc": [],
+          "packing_certificate_sha256": "89326d3653439f849e76a03c7922e344e4182781a1ee04c9c33f44059bb1459a",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        }
+      ],
+      "dag_class_count": 1,
+      "girth": 5,
+      "maximal_graph_count": 2,
+      "order": 6,
+      "outside_count": 1
+    },
+    {
+      "complete": true,
+      "dag": [
+        {
+          "assignment_order": [
+            0,
+            1
+          ],
+          "candidate_count": [
+            4,
+            11
+          ],
+          "candidate_product": 44,
+          "complete": true,
+          "count": {
+            "maximal_graph": 22,
+            "packing_certificate": 22,
+            "partial_assignment": 27
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ]
+          ],
+          "packing_certificate_sha256": "67d1d29d32297429d70067e87f459294dcbc6cb64f7933b083ded316b1dead7f",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            1
+          ],
+          "candidate_count": [
+            2,
+            10
+          ],
+          "candidate_product": 20,
+          "complete": true,
+          "count": {
+            "maximal_graph": 20,
+            "packing_certificate": 20,
+            "partial_assignment": 23
+          },
+          "outside_arc": [],
+          "packing_certificate_sha256": "2b89dbd9b28974666dca3e07f2d67ff9cc1162ffd68f84d3488cedca6d344913",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        }
+      ],
+      "dag_class_count": 2,
+      "girth": 5,
+      "maximal_graph_count": 42,
+      "order": 7,
+      "outside_count": 2
+    },
+    {
+      "complete": true,
+      "dag": [
+        {
+          "assignment_order": [
+            0,
+            2,
+            1
+          ],
+          "candidate_count": [
+            6,
+            21,
+            11
+          ],
+          "candidate_product": 1386,
+          "complete": true,
+          "count": {
+            "maximal_graph": 418,
+            "packing_certificate": 418,
+            "partial_assignment": 469
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "66e295cb364f6348205f88b60ab4e00304775ae7e06cbb2d3a8e369b18e3e63f",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            1
+          ],
+          "candidate_count": [
+            4,
+            11,
+            10
+          ],
+          "candidate_product": 440,
+          "complete": true,
+          "count": {
+            "maximal_graph": 220,
+            "packing_certificate": 220,
+            "partial_assignment": 265
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ]
+          ],
+          "packing_certificate_sha256": "bccf70023d7feb202ec555ba9235354f06ce604c7b8dcb6dc679546908f5405c",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            1,
+            2
+          ],
+          "candidate_count": [
+            4,
+            11,
+            11
+          ],
+          "candidate_product": 484,
+          "complete": true,
+          "count": {
+            "maximal_graph": 132,
+            "packing_certificate": 132,
+            "partial_assignment": 159
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "d6cd72c28449349c0c27cfac4b7d14c0b95eebd84ec8ae009dc8b17b38423f12",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            1
+          ],
+          "candidate_count": [
+            4,
+            20,
+            11
+          ],
+          "candidate_product": 880,
+          "complete": true,
+          "count": {
+            "maximal_graph": 178,
+            "packing_certificate": 178,
+            "partial_assignment": 205
+          },
+          "outside_arc": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "4cb35949ba17c2d471d7b5398012ebd47968667a0467f29c38e8774ed4ef68e2",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            1
+          ],
+          "candidate_count": [
+            4,
+            21,
+            11
+          ],
+          "candidate_product": 924,
+          "complete": true,
+          "count": {
+            "maximal_graph": 200,
+            "packing_certificate": 200,
+            "partial_assignment": 227
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "71648f56be33ed31487e1da19f5d653b036570004a523c93e2d252b47e1b43de",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            1,
+            2
+          ],
+          "candidate_count": [
+            2,
+            10,
+            10
+          ],
+          "candidate_product": 200,
+          "complete": true,
+          "count": {
+            "maximal_graph": 200,
+            "packing_certificate": 200,
+            "partial_assignment": 223
+          },
+          "outside_arc": [],
+          "packing_certificate_sha256": "9f39874fdfac7d70786600e99774d1a77dd51f67ea5100b91a97383dc12f67c2",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        }
+      ],
+      "dag_class_count": 6,
+      "girth": 5,
+      "maximal_graph_count": 1348,
+      "order": 8,
+      "outside_count": 3
+    },
+    {
+      "complete": true,
+      "dag": [
+        {
+          "assignment_order": [
+            0
+          ],
+          "candidate_count": [
+            2
+          ],
+          "candidate_product": 2,
+          "complete": true,
+          "count": {
+            "maximal_graph": 2,
+            "packing_certificate": 2,
+            "partial_assignment": 3
+          },
+          "outside_arc": [],
+          "packing_certificate_sha256": "51694dcc6e4b9a956d7bdc6a942b2b506c87b74a607b95cf466663253f695386",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        }
+      ],
+      "dag_class_count": 1,
+      "girth": 6,
+      "maximal_graph_count": 2,
+      "order": 7,
+      "outside_count": 1
+    },
+    {
+      "complete": true,
+      "dag": [
+        {
+          "assignment_order": [
+            0,
+            1
+          ],
+          "candidate_count": [
+            4,
+            13
+          ],
+          "candidate_product": 52,
+          "complete": true,
+          "count": {
+            "maximal_graph": 22,
+            "packing_certificate": 22,
+            "partial_assignment": 27
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ]
+          ],
+          "packing_certificate_sha256": "7030dafef2ea88ba31a52d418c0f8373c95eb800712398c9cf769f286bca8e08",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            1
+          ],
+          "candidate_count": [
+            2,
+            12
+          ],
+          "candidate_product": 24,
+          "complete": true,
+          "count": {
+            "maximal_graph": 24,
+            "packing_certificate": 24,
+            "partial_assignment": 27
+          },
+          "outside_arc": [],
+          "packing_certificate_sha256": "a48ef2fc066f3f86a1e121985e494b47192a81c9bba508c4f246eb0bbfd7397d",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        }
+      ],
+      "dag_class_count": 2,
+      "girth": 6,
+      "maximal_graph_count": 46,
+      "order": 8,
+      "outside_count": 2
+    },
+    {
+      "complete": true,
+      "dag": [
+        {
+          "assignment_order": [
+            0,
+            2,
+            1
+          ],
+          "candidate_count": [
+            8,
+            25,
+            13
+          ],
+          "candidate_product": 2600,
+          "complete": true,
+          "count": {
+            "maximal_graph": 455,
+            "packing_certificate": 455,
+            "partial_assignment": 513
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "c2c9f13fd8a96430cc1afdc58717190d4ed27b461adc722d8332bd72fa76baa0",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            1
+          ],
+          "candidate_count": [
+            4,
+            13,
+            12
+          ],
+          "candidate_product": 624,
+          "complete": true,
+          "count": {
+            "maximal_graph": 264,
+            "packing_certificate": 264,
+            "partial_assignment": 317
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ]
+          ],
+          "packing_certificate_sha256": "03cae23487199dd2a2b85ac1ee9c6a82913ef607ab6e1d27eb32b46387de1a74",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            1,
+            2
+          ],
+          "candidate_count": [
+            4,
+            13,
+            13
+          ],
+          "candidate_product": 676,
+          "complete": true,
+          "count": {
+            "maximal_graph": 132,
+            "packing_certificate": 132,
+            "partial_assignment": 159
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "e402cf38e02dadbeec938b3cefcdbc33cf44bf34cace11ad8f047a32c43ba4ae",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            1
+          ],
+          "candidate_count": [
+            4,
+            24,
+            13
+          ],
+          "candidate_product": 1248,
+          "complete": true,
+          "count": {
+            "maximal_graph": 178,
+            "packing_certificate": 178,
+            "partial_assignment": 205
+          },
+          "outside_arc": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "4de7556f80c40b416116ebe55223541a9f4b334f01fcc111a643c0b4e52d9fb4",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            1
+          ],
+          "candidate_count": [
+            4,
+            25,
+            13
+          ],
+          "candidate_product": 1300,
+          "complete": true,
+          "count": {
+            "maximal_graph": 200,
+            "packing_certificate": 200,
+            "partial_assignment": 227
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "c60397cde554cbd7a6325a39f21ddd9b8a29a36c1f00e48be9c74d48d4a8f829",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            1,
+            2
+          ],
+          "candidate_count": [
+            2,
+            12,
+            12
+          ],
+          "candidate_product": 288,
+          "complete": true,
+          "count": {
+            "maximal_graph": 288,
+            "packing_certificate": 288,
+            "partial_assignment": 315
+          },
+          "outside_arc": [],
+          "packing_certificate_sha256": "4a818c5dad7f17360e03852bb32d68dab3158dad52baa4597f39de12e0685d0a",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        }
+      ],
+      "dag_class_count": 6,
+      "girth": 6,
+      "maximal_graph_count": 1517,
+      "order": 9,
+      "outside_count": 3
+    },
+    {
+      "complete": true,
+      "dag": [
+        {
+          "assignment_order": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "candidate_count": [
+            12,
+            46,
+            25,
+            13
+          ],
+          "candidate_product": 179400,
+          "complete": true,
+          "count": {
+            "maximal_graph": 17309,
+            "packing_certificate": 17309,
+            "partial_assignment": 18431
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "4854fb12f273f2cfd935825eca636738f1c08a74f257c58b091e902aa981766b",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "candidate_count": [
+            8,
+            25,
+            13,
+            12
+          ],
+          "candidate_product": 31200,
+          "complete": true,
+          "count": {
+            "maximal_graph": 5460,
+            "packing_certificate": 5460,
+            "partial_assignment": 6153
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "593d9741aedc910f63177806795d17bd1f28369ce1cce3fab88be4737cd2947d",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "candidate_count": [
+            8,
+            25,
+            13,
+            13
+          ],
+          "candidate_product": 33800,
+          "complete": true,
+          "count": {
+            "maximal_graph": 2233,
+            "packing_certificate": 2233,
+            "partial_assignment": 2624
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "f5d6f6f54ec14c1513e772d2060f709d76916ce16e3f700078cc813e891e747f",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "candidate_count": [
+            8,
+            45,
+            25,
+            13
+          ],
+          "candidate_product": 117000,
+          "complete": true,
+          "count": {
+            "maximal_graph": 7283,
+            "packing_certificate": 7283,
+            "partial_assignment": 7796
+          },
+          "outside_arc": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "0df82928c7d4fe91a54ee830689c5ae5a38961143f34dea34579975e7367690f",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "candidate_count": [
+            24,
+            8,
+            25,
+            13
+          ],
+          "candidate_product": 62400,
+          "complete": true,
+          "count": {
+            "maximal_graph": 3416,
+            "packing_certificate": 3416,
+            "partial_assignment": 3880
+          },
+          "outside_arc": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "fba6b0a43e05e818c6f0c356210472200d171ebfe3020d2209e6825be4b8641c",
+          "packing_defect": null,
+          "rotation_anchor": 1
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "candidate_count": [
+            8,
+            46,
+            25,
+            13
+          ],
+          "candidate_product": 119600,
+          "complete": true,
+          "count": {
+            "maximal_graph": 7738,
+            "packing_certificate": 7738,
+            "partial_assignment": 8251
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "8698c95a3187c3a3b2ce8fa6513dedfe3fdd69b4dc3652ba5ab636f78a7a01cf",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "candidate_count": [
+            8,
+            25,
+            25,
+            13
+          ],
+          "candidate_product": 65000,
+          "complete": true,
+          "count": {
+            "maximal_graph": 3871,
+            "packing_certificate": 3871,
+            "partial_assignment": 4384
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "34eb79b22d5ae41193c3cf265d9c6042154e0b1a5100a15f49d1cfba760f322f",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "candidate_count": [
+            4,
+            46,
+            25,
+            13
+          ],
+          "candidate_product": 59800,
+          "complete": true,
+          "count": {
+            "maximal_graph": 3392,
+            "packing_certificate": 3392,
+            "partial_assignment": 3619
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "e1f0beccf3f145e3defb1a6bc27b6b507676684f8b46462299a89f0daea39e66",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "candidate_count": [
+            8,
+            25,
+            25,
+            13
+          ],
+          "candidate_product": 65000,
+          "complete": true,
+          "count": {
+            "maximal_graph": 3871,
+            "packing_certificate": 3871,
+            "partial_assignment": 4384
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "6b4d766d7c8639637c0077bb6a3678e877c037afc0fd38c9fefb8a5258b7048a",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "candidate_count": [
+            24,
+            8,
+            25,
+            13
+          ],
+          "candidate_product": 62400,
+          "complete": true,
+          "count": {
+            "maximal_graph": 3416,
+            "packing_certificate": 3416,
+            "partial_assignment": 3880
+          },
+          "outside_arc": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "4d1bbc98c4489e62b7e230f349c6c12107a4416c8b15342709515a37848a943a",
+          "packing_defect": null,
+          "rotation_anchor": 1
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "candidate_count": [
+            4,
+            46,
+            25,
+            13
+          ],
+          "candidate_product": 59800,
+          "complete": true,
+          "count": {
+            "maximal_graph": 3392,
+            "packing_certificate": 3392,
+            "partial_assignment": 3619
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "634674de2a16d79ab481fc7a8c60ea810e165deead0bccddce656353e3bb6a01",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "candidate_count": [
+            8,
+            25,
+            25,
+            13
+          ],
+          "candidate_product": 65000,
+          "complete": true,
+          "count": {
+            "maximal_graph": 3871,
+            "packing_certificate": 3871,
+            "partial_assignment": 4384
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "61d156c16fea2d6a496d96610391319f52b32ff2cbd295a744da7eba8819e1f3",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "candidate_count": [
+            4,
+            13,
+            12,
+            12
+          ],
+          "candidate_product": 7488,
+          "complete": true,
+          "count": {
+            "maximal_graph": 3168,
+            "packing_certificate": 3168,
+            "partial_assignment": 3797
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ]
+          ],
+          "packing_certificate_sha256": "c47ce90b52005f70f32b5e0ee31033afa4d25a6406a56e014668a81b2eaf83b3",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "candidate_count": [
+            4,
+            13,
+            13,
+            12
+          ],
+          "candidate_product": 8112,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1584,
+            "packing_certificate": 1584,
+            "partial_assignment": 1901
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "f5fd89420ff0e8d79d4cb850530df90484188dc08b5406b41f2d17d0f257262f",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "candidate_count": [
+            4,
+            24,
+            13,
+            12
+          ],
+          "candidate_product": 14976,
+          "complete": true,
+          "count": {
+            "maximal_graph": 2136,
+            "packing_certificate": 2136,
+            "partial_assignment": 2453
+          },
+          "outside_arc": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "acfe99380b8afeb2d8fec6d0ac8030da8833307be24438cced375e292da47b99",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "candidate_count": [
+            4,
+            24,
+            13,
+            13
+          ],
+          "candidate_product": 16224,
+          "complete": true,
+          "count": {
+            "maximal_graph": 2904,
+            "packing_certificate": 2904,
+            "partial_assignment": 3247
+          },
+          "outside_arc": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "0615021cba5cf019d98d3efe4c5cf488e9df5fb55456f9d6d2d4adb23070104a",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "candidate_count": [
+            4,
+            13,
+            13,
+            13
+          ],
+          "candidate_product": 8788,
+          "complete": true,
+          "count": {
+            "maximal_graph": 856,
+            "packing_certificate": 856,
+            "partial_assignment": 1015
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "b79e416eef65c65f2e8b7e221552ca3bcce2aaeed2393f270dee6e80daecc075",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "candidate_count": [
+            4,
+            25,
+            13,
+            12
+          ],
+          "candidate_product": 15600,
+          "complete": true,
+          "count": {
+            "maximal_graph": 2400,
+            "packing_certificate": 2400,
+            "partial_assignment": 2717
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "b2765d1fe76a9b6bd768e588fab71e2efd7b24f7babdb8f096bf77859d107421",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "candidate_count": [
+            4,
+            25,
+            13,
+            13
+          ],
+          "candidate_product": 16900,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1760,
+            "packing_certificate": 1760,
+            "partial_assignment": 1971
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "bf5b349924085d3aa75a2d9f9e64b9df4b1fd242310f992463303175a2f147a5",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "candidate_count": [
+            4,
+            24,
+            13,
+            13
+          ],
+          "candidate_product": 16224,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1100,
+            "packing_certificate": 1100,
+            "partial_assignment": 1259
+          },
+          "outside_arc": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "6ba1121b07bd329915f0f4c51d5d2b36cae180979de761275f345314f876d2a1",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "candidate_count": [
+            4,
+            24,
+            24,
+            13
+          ],
+          "candidate_product": 29952,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1318,
+            "packing_certificate": 1318,
+            "partial_assignment": 1523
+          },
+          "outside_arc": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "6031cc6d77c6d55ee6277ab243c385df120f984cb3992e4524d6b55f26ec9a3a",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "candidate_count": [
+            4,
+            25,
+            13,
+            13
+          ],
+          "candidate_product": 16900,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1232,
+            "packing_certificate": 1232,
+            "partial_assignment": 1391
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "013fe6f71779711f23811c295491acede2275ab544bc216c6c1273db33a3e77e",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "candidate_count": [
+            4,
+            25,
+            13,
+            13
+          ],
+          "candidate_product": 16900,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1108,
+            "packing_certificate": 1108,
+            "partial_assignment": 1311
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "7889e465cdd32f4954db9a82ab85eeebaa66ebe1b9f38c9b52de541f95280d27",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "candidate_count": [
+            4,
+            25,
+            24,
+            13
+          ],
+          "candidate_product": 31200,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1496,
+            "packing_certificate": 1496,
+            "partial_assignment": 1701
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "3d9bc0f6070dfeecbde36f34e90b6cbb514a841c0254ffeb10e53dcbbe16bf35",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "candidate_count": [
+            4,
+            24,
+            13,
+            13
+          ],
+          "candidate_product": 16224,
+          "complete": true,
+          "count": {
+            "maximal_graph": 828,
+            "packing_certificate": 828,
+            "partial_assignment": 987
+          },
+          "outside_arc": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "3d7ffec3327ed33b6766da77042a2de3cca0440c6661f3c7886c08fc5670f6a4",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "candidate_count": [
+            4,
+            25,
+            13,
+            13
+          ],
+          "candidate_product": 16900,
+          "complete": true,
+          "count": {
+            "maximal_graph": 960,
+            "packing_certificate": 960,
+            "partial_assignment": 1119
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "b1bf78b566de99ae5e50431814cc0066025a20f39a4042b018c4f52f6ccbff64",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "candidate_count": [
+            4,
+            25,
+            25,
+            13
+          ],
+          "candidate_product": 32500,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1696,
+            "packing_certificate": 1696,
+            "partial_assignment": 1923
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "11af6fb2f1b544547d8a31b0e13a8a452f193489a40fd669008b34cb92338d2b",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "candidate_count": [
+            4,
+            25,
+            25,
+            13
+          ],
+          "candidate_product": 32500,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1696,
+            "packing_certificate": 1696,
+            "partial_assignment": 1923
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "e1dad158f8b267222fa9594e707f3ffa2ebcce64a3b9f504f664623956480a83",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "candidate_count": [
+            4,
+            24,
+            25,
+            13
+          ],
+          "candidate_product": 31200,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1496,
+            "packing_certificate": 1496,
+            "partial_assignment": 1701
+          },
+          "outside_arc": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "1b22a578aeee8e46f05642b5f4e471d203ee377a1cf025f3a198bc4da479419a",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "candidate_count": [
+            4,
+            25,
+            25,
+            13
+          ],
+          "candidate_product": 32500,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1696,
+            "packing_certificate": 1696,
+            "partial_assignment": 1923
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "e63d114ed9170f3213b0c0cc2c8e6a9c460c0314448473e0a53e2865ff542e22",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "candidate_count": [
+            2,
+            12,
+            12,
+            12
+          ],
+          "candidate_product": 3456,
+          "complete": true,
+          "count": {
+            "maximal_graph": 3456,
+            "packing_certificate": 3456,
+            "partial_assignment": 3771
+          },
+          "outside_arc": [],
+          "packing_certificate_sha256": "de4c92f9cfae27256bd48954eab4c69aff3023f6a2e3ef06bd51d884888fa63d",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        }
+      ],
+      "dag_class_count": 31,
+      "girth": 6,
+      "maximal_graph_count": 98142,
+      "order": 10,
+      "outside_count": 4
+    },
+    {
+      "complete": true,
+      "dag": [
+        {
+          "assignment_order": [
+            0
+          ],
+          "candidate_count": [
+            2
+          ],
+          "candidate_product": 2,
+          "complete": true,
+          "count": {
+            "maximal_graph": 2,
+            "packing_certificate": 2,
+            "partial_assignment": 3
+          },
+          "outside_arc": [],
+          "packing_certificate_sha256": "a70f0ecb5696d5b71ad0fa09ec8bb2e24b1656fa24c3b343ff26078a63c04d3a",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        }
+      ],
+      "dag_class_count": 1,
+      "girth": 7,
+      "maximal_graph_count": 2,
+      "order": 8,
+      "outside_count": 1
+    },
+    {
+      "complete": true,
+      "dag": [
+        {
+          "assignment_order": [
+            0,
+            1
+          ],
+          "candidate_count": [
+            4,
+            15
+          ],
+          "candidate_product": 60,
+          "complete": true,
+          "count": {
+            "maximal_graph": 22,
+            "packing_certificate": 22,
+            "partial_assignment": 27
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ]
+          ],
+          "packing_certificate_sha256": "8ac2c5b0c506826a822116515cdada14abe37193bf715994c803a56d1565d9c3",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            1
+          ],
+          "candidate_count": [
+            2,
+            14
+          ],
+          "candidate_product": 28,
+          "complete": true,
+          "count": {
+            "maximal_graph": 28,
+            "packing_certificate": 28,
+            "partial_assignment": 31
+          },
+          "outside_arc": [],
+          "packing_certificate_sha256": "025ffe9d649ce2a562e74d9c63b853d67c6c4eb61c90baeb93a3b69e886379c5",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        }
+      ],
+      "dag_class_count": 2,
+      "girth": 7,
+      "maximal_graph_count": 50,
+      "order": 9,
+      "outside_count": 2
+    },
+    {
+      "complete": true,
+      "dag": [
+        {
+          "assignment_order": [
+            0,
+            2,
+            1
+          ],
+          "candidate_count": [
+            8,
+            29,
+            15
+          ],
+          "candidate_product": 3480,
+          "complete": true,
+          "count": {
+            "maximal_graph": 424,
+            "packing_certificate": 424,
+            "partial_assignment": 479
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "1be8fe0883f896d626bbd671800866d46f0507c2b28ee043ffe415249e861931",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            1
+          ],
+          "candidate_count": [
+            4,
+            15,
+            14
+          ],
+          "candidate_product": 840,
+          "complete": true,
+          "count": {
+            "maximal_graph": 308,
+            "packing_certificate": 308,
+            "partial_assignment": 369
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ]
+          ],
+          "packing_certificate_sha256": "5e0100f1ac8556ea57826f1375ce7cc722f75783e46774216be503a6b8132cf4",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            1,
+            2
+          ],
+          "candidate_count": [
+            4,
+            15,
+            15
+          ],
+          "candidate_product": 900,
+          "complete": true,
+          "count": {
+            "maximal_graph": 132,
+            "packing_certificate": 132,
+            "partial_assignment": 159
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "f595f5ba8f89eabaf6354bd48531b4b8841faa6f9633ad02e9d521e400cd72c7",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            1
+          ],
+          "candidate_count": [
+            4,
+            28,
+            15
+          ],
+          "candidate_product": 1680,
+          "complete": true,
+          "count": {
+            "maximal_graph": 178,
+            "packing_certificate": 178,
+            "partial_assignment": 205
+          },
+          "outside_arc": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "8cb89329e7b879ba23b48fd53bc7f8f6cf6894a3d36acde178e5900e442d5838",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            1
+          ],
+          "candidate_count": [
+            4,
+            29,
+            15
+          ],
+          "candidate_product": 1740,
+          "complete": true,
+          "count": {
+            "maximal_graph": 200,
+            "packing_certificate": 200,
+            "partial_assignment": 227
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "ca7c5758cae62d9229b733b79bba42abc41228358625973505decf5e56bbc925",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            1,
+            2
+          ],
+          "candidate_count": [
+            2,
+            14,
+            14
+          ],
+          "candidate_product": 392,
+          "complete": true,
+          "count": {
+            "maximal_graph": 392,
+            "packing_certificate": 392,
+            "partial_assignment": 423
+          },
+          "outside_arc": [],
+          "packing_certificate_sha256": "eab3ba27635c55e4f669ad2f1a38c223bba713e3e5d797ed48fe46ed1910688b",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        }
+      ],
+      "dag_class_count": 6,
+      "girth": 7,
+      "maximal_graph_count": 1634,
+      "order": 10,
+      "outside_count": 3
+    },
+    {
+      "complete": true,
+      "dag": [
+        {
+          "assignment_order": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "candidate_count": [
+            14,
+            57,
+            29,
+            15
+          ],
+          "candidate_product": 347130,
+          "complete": true,
+          "count": {
+            "maximal_graph": 14906,
+            "packing_certificate": 14906,
+            "partial_assignment": 15883
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "47b4fa30ae3f6926106acee10b80a40023835487ebd835e5d699827b2513ec45",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "candidate_count": [
+            8,
+            29,
+            15,
+            14
+          ],
+          "candidate_product": 48720,
+          "complete": true,
+          "count": {
+            "maximal_graph": 5936,
+            "packing_certificate": 5936,
+            "partial_assignment": 6701
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "79977765048ccc6ade9c58a115e1f15568771590d44651ebaf42284e32599e79",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "candidate_count": [
+            8,
+            29,
+            15,
+            15
+          ],
+          "candidate_product": 52200,
+          "complete": true,
+          "count": {
+            "maximal_graph": 2088,
+            "packing_certificate": 2088,
+            "partial_assignment": 2443
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "51c46d204467defe4838c5afd550d7411dd323cde78f002c959733c3579c00a7",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "candidate_count": [
+            8,
+            56,
+            29,
+            15
+          ],
+          "candidate_product": 194880,
+          "complete": true,
+          "count": {
+            "maximal_graph": 6808,
+            "packing_certificate": 6808,
+            "partial_assignment": 7287
+          },
+          "outside_arc": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "c449b91cf0b8176e5d50763c1fb58c02428ea7c34ab43fcd35f21dcd73fabd9f",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "candidate_count": [
+            28,
+            8,
+            29,
+            15
+          ],
+          "candidate_product": 97440,
+          "complete": true,
+          "count": {
+            "maximal_graph": 3192,
+            "packing_certificate": 3192,
+            "partial_assignment": 3625
+          },
+          "outside_arc": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "61baf5bbf630a722a281a7d882e1cfef16c640d8f2a07b4259ebfe2e8e1b2b6a",
+          "packing_defect": null,
+          "rotation_anchor": 1
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "candidate_count": [
+            8,
+            57,
+            29,
+            15
+          ],
+          "candidate_product": 198360,
+          "complete": true,
+          "count": {
+            "maximal_graph": 7232,
+            "packing_certificate": 7232,
+            "partial_assignment": 7711
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "c72fa8ff807d97d077f11f742460b6c2569e3cc87ccde9db1f03358a6bcd4f4b",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "candidate_count": [
+            8,
+            29,
+            29,
+            15
+          ],
+          "candidate_product": 100920,
+          "complete": true,
+          "count": {
+            "maximal_graph": 3616,
+            "packing_certificate": 3616,
+            "partial_assignment": 4095
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "d09a97f6a41a5c3cc308b418f358cc6455ed967f06b52842e466b1dc4bd306d2",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "candidate_count": [
+            4,
+            57,
+            29,
+            15
+          ],
+          "candidate_product": 99180,
+          "complete": true,
+          "count": {
+            "maximal_graph": 3392,
+            "packing_certificate": 3392,
+            "partial_assignment": 3619
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "2401461f720747b430e05567fb876c4f5ef3f95fdc2cae9c4e64431bd898c61b",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "candidate_count": [
+            8,
+            29,
+            29,
+            15
+          ],
+          "candidate_product": 100920,
+          "complete": true,
+          "count": {
+            "maximal_graph": 3616,
+            "packing_certificate": 3616,
+            "partial_assignment": 4095
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "a78f9e39cee1dc1efc463026f8815ab23f1105c7a5e396106998c616e6066c11",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "candidate_count": [
+            28,
+            8,
+            29,
+            15
+          ],
+          "candidate_product": 97440,
+          "complete": true,
+          "count": {
+            "maximal_graph": 3192,
+            "packing_certificate": 3192,
+            "partial_assignment": 3625
+          },
+          "outside_arc": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "49e720b37b2c1a008c984874992d5fd63239ec232f8333946c27b6a5e1b8678b",
+          "packing_defect": null,
+          "rotation_anchor": 1
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "candidate_count": [
+            4,
+            57,
+            29,
+            15
+          ],
+          "candidate_product": 99180,
+          "complete": true,
+          "count": {
+            "maximal_graph": 3392,
+            "packing_certificate": 3392,
+            "partial_assignment": 3619
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "0ef0639f55dacea89d793e1570df9bb353de6804494f2fac956dad5a7b2c7be8",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "candidate_count": [
+            8,
+            29,
+            29,
+            15
+          ],
+          "candidate_product": 100920,
+          "complete": true,
+          "count": {
+            "maximal_graph": 3616,
+            "packing_certificate": 3616,
+            "partial_assignment": 4095
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "b0e03c2907918e38d4db2e17b2ca71f105073dba6ed337dc47470bc30a56cf8d",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "candidate_count": [
+            4,
+            15,
+            14,
+            14
+          ],
+          "candidate_product": 11760,
+          "complete": true,
+          "count": {
+            "maximal_graph": 4312,
+            "packing_certificate": 4312,
+            "partial_assignment": 5157
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ]
+          ],
+          "packing_certificate_sha256": "095254a6827bffd62735a63a0615fe9e12779f4edcdf749ec31dc8949a4c1d3f",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "candidate_count": [
+            4,
+            15,
+            15,
+            14
+          ],
+          "candidate_product": 12600,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1848,
+            "packing_certificate": 1848,
+            "partial_assignment": 2217
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "62b1f30340ea958e7134cf526fb478a263f4e0bddbe29ba37d4628feee006452",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "candidate_count": [
+            4,
+            28,
+            15,
+            14
+          ],
+          "candidate_product": 23520,
+          "complete": true,
+          "count": {
+            "maximal_graph": 2492,
+            "packing_certificate": 2492,
+            "partial_assignment": 2861
+          },
+          "outside_arc": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "cd9b5a3cd139e44ecad2ae2b6fff15fa1d970ba33d7bf1342bc4bdc4b977c3cc",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "candidate_count": [
+            4,
+            28,
+            15,
+            15
+          ],
+          "candidate_product": 25200,
+          "complete": true,
+          "count": {
+            "maximal_graph": 3388,
+            "packing_certificate": 3388,
+            "partial_assignment": 3783
+          },
+          "outside_arc": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "591cd1d574060ab662c6e82cdcc7cdc4435502015f61bcea6500f0d0d0fceff1",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "candidate_count": [
+            4,
+            15,
+            15,
+            15
+          ],
+          "candidate_product": 13500,
+          "complete": true,
+          "count": {
+            "maximal_graph": 856,
+            "packing_certificate": 856,
+            "partial_assignment": 1015
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "d50b3cd5040a8a469e6865d9ef1b078283d02e0eb9e126dca54ee1ea79d149e8",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "candidate_count": [
+            4,
+            29,
+            15,
+            14
+          ],
+          "candidate_product": 24360,
+          "complete": true,
+          "count": {
+            "maximal_graph": 2800,
+            "packing_certificate": 2800,
+            "partial_assignment": 3169
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "404593a0e9298b27ab3648401decfa8de50e8f67cd5f99a2067c2ba1f86ad290",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "candidate_count": [
+            4,
+            29,
+            15,
+            15
+          ],
+          "candidate_product": 26100,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1760,
+            "packing_certificate": 1760,
+            "partial_assignment": 1971
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "97007c75d8628e1c603916bd3dee8cb011d1bd61a079ca31000e0edc94568a24",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "candidate_count": [
+            4,
+            28,
+            15,
+            15
+          ],
+          "candidate_product": 25200,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1100,
+            "packing_certificate": 1100,
+            "partial_assignment": 1259
+          },
+          "outside_arc": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "aab45b48989f064c76472b26ccdb64204b43dc524468e930ece7d933cd11d469",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "candidate_count": [
+            4,
+            28,
+            28,
+            15
+          ],
+          "candidate_product": 47040,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1318,
+            "packing_certificate": 1318,
+            "partial_assignment": 1523
+          },
+          "outside_arc": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "0e3b13b7e1047cfc05be6b630a4146ce22f39205b3ed4b8f2e23b287c6f7e974",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "candidate_count": [
+            4,
+            29,
+            15,
+            15
+          ],
+          "candidate_product": 26100,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1232,
+            "packing_certificate": 1232,
+            "partial_assignment": 1391
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "packing_certificate_sha256": "d314ed70aec4e1b434b6563b2f5565f64ae3fb0e292bab3a8231c9a699050250",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "candidate_count": [
+            4,
+            29,
+            15,
+            15
+          ],
+          "candidate_product": 26100,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1108,
+            "packing_certificate": 1108,
+            "partial_assignment": 1311
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "3f1a8af1f3f7ed430eac77e1223e9cd2b7bdb52fac72765adea16c0c88d9df30",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "candidate_count": [
+            4,
+            29,
+            28,
+            15
+          ],
+          "candidate_product": 48720,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1496,
+            "packing_certificate": 1496,
+            "partial_assignment": 1701
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "9ba81f573e2a36b42e4c358989662ece9595509da310483a9f38e859cb35fa07",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "candidate_count": [
+            4,
+            28,
+            15,
+            15
+          ],
+          "candidate_product": 25200,
+          "complete": true,
+          "count": {
+            "maximal_graph": 828,
+            "packing_certificate": 828,
+            "partial_assignment": 987
+          },
+          "outside_arc": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "f5ccbe82620bd3f97ce321b56edd08d4031a6aa21db4a1f65a6b4cecf0ab29f2",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "candidate_count": [
+            4,
+            29,
+            15,
+            15
+          ],
+          "candidate_product": 26100,
+          "complete": true,
+          "count": {
+            "maximal_graph": 960,
+            "packing_certificate": 960,
+            "partial_assignment": 1119
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "c4e6823319286496fc8af546b6f753a555db253e4c99277d3e43d3abcea39bd9",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "candidate_count": [
+            4,
+            29,
+            29,
+            15
+          ],
+          "candidate_product": 50460,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1696,
+            "packing_certificate": 1696,
+            "partial_assignment": 1923
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "21dbbbeb3158a4b59f59be594b413d6cfad581a94c6eced17b54de931affe048",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "candidate_count": [
+            4,
+            29,
+            29,
+            15
+          ],
+          "candidate_product": 50460,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1696,
+            "packing_certificate": 1696,
+            "partial_assignment": 1923
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "6c77676ef02c7ecc92581089df42a489365ea57b5dc93eb8fda07dadcc8ef42a",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "candidate_count": [
+            4,
+            28,
+            29,
+            15
+          ],
+          "candidate_product": 48720,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1496,
+            "packing_certificate": 1496,
+            "partial_assignment": 1701
+          },
+          "outside_arc": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "2fc5efd72526f031cb1f4b5f4743c547db3727205f754f2b69c668bbc7610cf6",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "candidate_count": [
+            4,
+            29,
+            29,
+            15
+          ],
+          "candidate_product": 50460,
+          "complete": true,
+          "count": {
+            "maximal_graph": 1696,
+            "packing_certificate": 1696,
+            "partial_assignment": 1923
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "c8437fd9086fb6cf77c6261e98c81b33e7f033ce889439effa64fc34bd26d900",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "candidate_count": [
+            2,
+            14,
+            14,
+            14
+          ],
+          "candidate_product": 5488,
+          "complete": true,
+          "count": {
+            "maximal_graph": 5488,
+            "packing_certificate": 5488,
+            "partial_assignment": 5911
+          },
+          "outside_arc": [],
+          "packing_certificate_sha256": "3c7987bdf9e4c41c72f4ddd5a5a6ddaecfa06599b8e9cf6e0fa63fae7f2882e1",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        }
+      ],
+      "dag_class_count": 31,
+      "girth": 7,
+      "maximal_graph_count": 98556,
+      "order": 11,
+      "outside_count": 4
+    },
+    {
+      "complete": false,
+      "dag": [
+        {
+          "assignment_order": [
+            0,
+            4,
+            3,
+            2,
+            1
+          ],
+          "candidate_count": [
+            18,
+            99,
+            57,
+            29,
+            15
+          ],
+          "candidate_product": 44184690,
+          "complete": true,
+          "count": {
+            "maximal_graph": 999164,
+            "packing_certificate": 999164,
+            "partial_assignment": 1031235
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "packing_certificate_sha256": "c0c2ab8a8e32d26223a304cf63a6769e7f9f9b1c35512154925e8deea96134c6",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        },
+        {
+          "assignment_order": [
+            0,
+            4,
+            3,
+            2,
+            1
+          ],
+          "candidate_count": [
+            14,
+            57,
+            29,
+            15,
+            14
+          ],
+          "candidate_product": 4859820,
+          "complete": false,
+          "count": {
+            "maximal_graph": 121133,
+            "packing_certificate": 121133,
+            "partial_assignment": 128768
+          },
+          "outside_arc": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "packing_certificate_sha256": "f236f8a199e0f7794d7937a101ddacecedfb1c94d8979b5160c43dc76b19d717",
+          "packing_defect": null,
+          "rotation_anchor": 0
+        }
+      ],
+      "dag_class_count": 302,
+      "girth": 7,
+      "maximal_graph_count": 1120297,
+      "order": 12,
+      "outside_count": 5
+    }
+  ],
+  "cycle_only_case": "For n=g, chordlessness forces the directedcycle and its gdisjointsingleton neighborhoods.",
+  "elapsed_seconds": 23.003616583009716,
+  "max_girth_requested": 7,
+  "packing_defect_found": false,
+  "runtime_limit_seconds": 23.0,
+  "scope": "SCdigraph packing condition, girth3throughrequestedmaximum, order<=2g\u22122; fixedshortestcycle attachments",
+  "script_sha256": "7a23fe2c0556c1cfca1195c1eb99b6433bda84dffad7fa98de341fde340e6632"
+}

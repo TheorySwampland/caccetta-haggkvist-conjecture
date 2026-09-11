@@ -1,0 +1,29 @@
+{
+  "boundary_example_replayed": true,
+  "boundary_examples_bfs_and_matrix_checked": true,
+  "complete_case_records_and_certificate_stream_hashes_matched": true,
+  "complete_enumeration_replayed_girth": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "incomplete_girth7_order12_not_replayed": true,
+  "independent_reconstruction": {
+    "dag_classes": 31,
+    "girth": 6,
+    "models": 98142,
+    "order": 10,
+    "verification_report_replay_equal": true
+  },
+  "source_sha256": {
+    "packing_boundary.md": "3fb13555ca49251c894263e4b21f643aaa94340ddf37d86b104e0e035d747fcc",
+    "packing_boundary.py": "7a23fe2c0556c1cfca1195c1eb99b6433bda84dffad7fa98de341fde340e6632",
+    "packing_boundary_example.py": "9d1ab8f22f8dbcf605c38c63dfa19c5e7b64222e4f0a00b4e75117f26bad4015",
+    "packing_boundary_example_result.json": "9bcee872d4d99548f81a38a867108dc95d89b9bf0b2d9e5814bdedabb07cae2c",
+    "packing_boundary_result.json": "4906d9b0e81deb80da7cbef514322996b98121e934d0afef9fffb9000a5e49b2",
+    "packing_boundary_verification.json": "3671cf891725f38a1cdc48e1315c1d68b97c11de52f9d48fcd9b2f37d83933c2",
+    "packing_boundary_verify.py": "e86bc6463246af951be96649e185238987532faa18c41c6821244830a3337e43"
+  },
+  "status": "pass"
+}

@@ -1,0 +1,376 @@
+{
+  "example": [
+    {
+      "adjacency": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "fractional_dual": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "fractional_primal": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "girth": 3,
+      "is_ch_counterexample": false,
+      "lies_inside_conjectured_order_bound": false,
+      "maximum_disjoint_neighborhood_packing": 2,
+      "order": 5,
+      "packing_witness": [
+        0,
+        2
+      ],
+      "tau": "5/2"
+    },
+    {
+      "adjacency": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "fractional_dual": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "fractional_primal": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "girth": 4,
+      "is_ch_counterexample": false,
+      "lies_inside_conjectured_order_bound": false,
+      "maximum_disjoint_neighborhood_packing": 3,
+      "order": 7,
+      "packing_witness": [
+        0,
+        2,
+        4
+      ],
+      "tau": "7/2"
+    },
+    {
+      "adjacency": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "fractional_dual": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "fractional_primal": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "girth": 5,
+      "is_ch_counterexample": false,
+      "lies_inside_conjectured_order_bound": false,
+      "maximum_disjoint_neighborhood_packing": 4,
+      "order": 9,
+      "packing_witness": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "tau": "9/2"
+    },
+    {
+      "adjacency": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "fractional_dual": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "fractional_primal": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "girth": 6,
+      "is_ch_counterexample": false,
+      "lies_inside_conjectured_order_bound": false,
+      "maximum_disjoint_neighborhood_packing": 5,
+      "order": 11,
+      "packing_witness": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "tau": "11/2"
+    },
+    {
+      "adjacency": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "fractional_dual": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "fractional_primal": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "girth": 7,
+      "is_ch_counterexample": false,
+      "lies_inside_conjectured_order_bound": false,
+      "maximum_disjoint_neighborhood_packing": 6,
+      "order": 13,
+      "packing_witness": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "tau": "13/2"
+    }
+  ],
+  "scope": "C_(2g\u22121)(1,2), girth3through7; one vertex outside proposed packing threshold",
+  "script_sha256": "9d1ab8f22f8dbcf605c38c63dfa19c5e7b64222e4f0a00b4e75117f26bad4015"
+}
