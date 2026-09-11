@@ -1,0 +1,9 @@
+[project]
+name = "ch77-counterexample"
+version = "0.1.0"
+description = "Reproducible exploration of the Caccetta–Häggkvist counterexample direction"
+requires-python = ">=3.13,<3.14"
+dependencies = []
+
+[tool.uv]
+package = false
