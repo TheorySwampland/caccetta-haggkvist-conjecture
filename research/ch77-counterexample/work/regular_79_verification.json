@@ -1,0 +1,180 @@
+{
+  "verified": true,
+  "result_sha256": "9307a9cff203af68d314d4b37778012f40b6c06497cf8316ed424b09421ec4f6",
+  "verifier_source_sha256": "794df0693eb68dae04d361ece2e00f7d950ed9c1fbebafa2b7dceb143cc23c5b",
+  "record": [
+    {
+      "record": 0,
+      "pattern": [],
+      "tau": "79/7",
+      "q": 7,
+      "indegree_distribution": {
+        "7": 79
+      },
+      "support_size": 79,
+      "support_circulant_degree": null,
+      "strongly_connected_by_fixed_plus_one_cycle": true
+    },
+    {
+      "record": 1,
+      "pattern": [
+        0
+      ],
+      "tau": "45/4",
+      "q": 4,
+      "indegree_distribution": {
+        "6": 1,
+        "7": 77,
+        "8": 1
+      },
+      "support_size": 45,
+      "support_circulant_degree": 4,
+      "strongly_connected_by_fixed_plus_one_cycle": true
+    },
+    {
+      "record": 2,
+      "pattern": [
+        0,
+        17
+      ],
+      "tau": "45/4",
+      "q": 4,
+      "indegree_distribution": {
+        "6": 2,
+        "7": 75,
+        "8": 2
+      },
+      "support_size": 45,
+      "support_circulant_degree": 4,
+      "strongly_connected_by_fixed_plus_one_cycle": true
+    },
+    {
+      "record": 3,
+      "pattern": [
+        0,
+        4,
+        21,
+        30,
+        65
+      ],
+      "tau": "45/4",
+      "q": 4,
+      "indegree_distribution": {
+        "6": 5,
+        "7": 69,
+        "8": 5
+      },
+      "support_size": 45,
+      "support_circulant_degree": 4,
+      "strongly_connected_by_fixed_plus_one_cycle": true
+    },
+    {
+      "record": 4,
+      "pattern": [
+        0,
+        17,
+        52
+      ],
+      "tau": "45/4",
+      "q": 4,
+      "indegree_distribution": {
+        "6": 3,
+        "7": 73,
+        "8": 3
+      },
+      "support_size": 45,
+      "support_circulant_degree": 4,
+      "strongly_connected_by_fixed_plus_one_cycle": true
+    },
+    {
+      "record": 5,
+      "pattern": [
+        0,
+        11,
+        38,
+        55
+      ],
+      "tau": "56/5",
+      "q": 5,
+      "indegree_distribution": {
+        "6": 4,
+        "7": 71,
+        "8": 4
+      },
+      "support_size": 56,
+      "support_circulant_degree": 5,
+      "strongly_connected_by_fixed_plus_one_cycle": true
+    },
+    {
+      "record": 6,
+      "pattern": [
+        0,
+        1,
+        63,
+        75
+      ],
+      "tau": "45/4",
+      "q": 4,
+      "indegree_distribution": {
+        "6": 3,
+        "7": 73,
+        "8": 3
+      },
+      "support_size": 45,
+      "support_circulant_degree": 4,
+      "strongly_connected_by_fixed_plus_one_cycle": true
+    },
+    {
+      "record": 7,
+      "pattern": [
+        0,
+        11,
+        27,
+        38,
+        55
+      ],
+      "tau": "56/5",
+      "q": 5,
+      "indegree_distribution": {
+        "6": 5,
+        "7": 69,
+        "8": 5
+      },
+      "support_size": 56,
+      "support_circulant_degree": 5,
+      "strongly_connected_by_fixed_plus_one_cycle": true
+    },
+    {
+      "record": 8,
+      "pattern": [
+        0,
+        3,
+        16,
+        44,
+        49,
+        58,
+        68
+      ],
+      "tau": "45/4",
+      "q": 4,
+      "indegree_distribution": {
+        "6": 7,
+        "7": 65,
+        "8": 7
+      },
+      "support_size": 45,
+      "support_circulant_degree": 4,
+      "strongly_connected_by_fixed_plus_one_cycle": true
+    }
+  ],
+  "trace_entries": 18,
+  "toggle_proposals": 16,
+  "proposal_status": {
+    "new_valid": 7,
+    "short_cycle_rejected": 9
+  },
+  "best_tau": "56/5",
+  "complete_seed_and_chain_replay": true,
+  "counterexample": false,
+  "scope": "All nine persisted LPs, full graphs, supports, explicit maps and all 18 deterministic trace entries; no unsearched-pattern claim."
+}
