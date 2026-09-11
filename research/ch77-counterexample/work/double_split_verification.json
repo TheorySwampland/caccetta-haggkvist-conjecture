@@ -1,0 +1,455 @@
+{
+  "verified": true,
+  "result_sha256": "b0bcde5d90dbb5bb321a1d905ec546b6f6faf10108f75ea0dd48431ab14db3dd",
+  "verifier_source_sha256": "9c598768be634a8dad8f827c90c7be05246e7ad717b756a06f5aac8022dc31f1",
+  "verifier_helper_sha256": "737bee8d261e7bde6677220e4dbfbd1d265570462dfbbc88c1f4574c7d935997",
+  "record": [
+    {
+      "record": 0,
+      "label": "base_c78",
+      "tau": "78/7",
+      "arc_count": 546,
+      "q": 7,
+      "support_degree": 7
+    },
+    {
+      "record": 1,
+      "label": "seed_7_0",
+      "tau": "67/6",
+      "arc_count": 560,
+      "q": 6,
+      "support_degree": 6
+    },
+    {
+      "record": 2,
+      "label": "saturated_7_0_0",
+      "tau": "67/6",
+      "arc_count": 577,
+      "q": 6,
+      "support_degree": 6
+    },
+    {
+      "record": 3,
+      "label": "seed_13_0",
+      "tau": "56/5",
+      "arc_count": 560,
+      "q": 5,
+      "support_degree": 5
+    },
+    {
+      "record": 4,
+      "label": "saturated_13_0_0",
+      "tau": "78/7",
+      "arc_count": 576,
+      "q": 7,
+      "support_degree": 7
+    },
+    {
+      "record": 5,
+      "label": "seed_39_0",
+      "tau": "56/5",
+      "arc_count": 560,
+      "q": 5,
+      "support_degree": 5
+    },
+    {
+      "record": 6,
+      "label": "saturated_39_0_0",
+      "tau": "56/5",
+      "arc_count": 576,
+      "q": 5,
+      "support_degree": 5
+    },
+    {
+      "record": 7,
+      "label": "seed_1_0",
+      "tau": "56/5",
+      "arc_count": 560,
+      "q": 5,
+      "support_degree": 5
+    },
+    {
+      "record": 8,
+      "label": "saturated_1_0_0",
+      "tau": "78/7",
+      "arc_count": 577,
+      "q": 7,
+      "support_degree": 7
+    },
+    {
+      "record": 9,
+      "label": "seed_7_1",
+      "tau": "67/6",
+      "arc_count": 560,
+      "q": 6,
+      "support_degree": 6
+    },
+    {
+      "record": 10,
+      "label": "saturated_7_1_0",
+      "tau": "67/6",
+      "arc_count": 576,
+      "q": 6,
+      "support_degree": 6
+    },
+    {
+      "record": 11,
+      "label": "seed_13_1",
+      "tau": "56/5",
+      "arc_count": 560,
+      "q": 5,
+      "support_degree": 5
+    },
+    {
+      "record": 12,
+      "label": "saturated_13_1_0",
+      "tau": "78/7",
+      "arc_count": 576,
+      "q": 7,
+      "support_degree": 7
+    },
+    {
+      "record": 13,
+      "label": "seed_39_1",
+      "tau": "56/5",
+      "arc_count": 560,
+      "q": 5,
+      "support_degree": 5
+    },
+    {
+      "record": 14,
+      "label": "saturated_39_1_0",
+      "tau": "78/7",
+      "arc_count": 576,
+      "q": 7,
+      "support_degree": 7
+    },
+    {
+      "record": 15,
+      "label": "seed_1_1",
+      "tau": "67/6",
+      "arc_count": 560,
+      "q": 6,
+      "support_degree": 6
+    },
+    {
+      "record": 16,
+      "label": "saturated_1_1_0",
+      "tau": "67/6",
+      "arc_count": 577,
+      "q": 6,
+      "support_degree": 6
+    }
+  ],
+  "saturation": [
+    {
+      "case_index": 0,
+      "pair": [
+        0,
+        7
+      ],
+      "variant": 0,
+      "mode": 0,
+      "record": 2,
+      "candidate_count": 24,
+      "added_arc_count": 17,
+      "first_invalidating_arc": [
+        75,
+        0
+      ],
+      "source_dual_survives": false,
+      "collapse_breaking_arc_count": 7,
+      "seed_tau": "67/6",
+      "completed_tau": "67/6"
+    },
+    {
+      "case_index": 0,
+      "pair": [
+        0,
+        7
+      ],
+      "variant": 0,
+      "mode": 1,
+      "record": 2,
+      "candidate_count": 24,
+      "added_arc_count": 17,
+      "first_invalidating_arc": [
+        74,
+        0
+      ],
+      "source_dual_survives": false,
+      "collapse_breaking_arc_count": 7,
+      "seed_tau": "67/6",
+      "completed_tau": "67/6"
+    },
+    {
+      "case_index": 1,
+      "pair": [
+        0,
+        13
+      ],
+      "variant": 0,
+      "mode": 0,
+      "record": 4,
+      "candidate_count": 27,
+      "added_arc_count": 16,
+      "first_invalidating_arc": [
+        6,
+        79
+      ],
+      "source_dual_survives": false,
+      "collapse_breaking_arc_count": 7,
+      "seed_tau": "56/5",
+      "completed_tau": "78/7"
+    },
+    {
+      "case_index": 1,
+      "pair": [
+        0,
+        13
+      ],
+      "variant": 0,
+      "mode": 1,
+      "record": 4,
+      "candidate_count": 27,
+      "added_arc_count": 16,
+      "first_invalidating_arc": [
+        8,
+        79
+      ],
+      "source_dual_survives": false,
+      "collapse_breaking_arc_count": 7,
+      "seed_tau": "56/5",
+      "completed_tau": "78/7"
+    },
+    {
+      "case_index": 2,
+      "pair": [
+        0,
+        39
+      ],
+      "variant": 0,
+      "mode": 0,
+      "record": 6,
+      "candidate_count": 22,
+      "added_arc_count": 16,
+      "first_invalidating_arc": null,
+      "source_dual_survives": true,
+      "collapse_breaking_arc_count": 6,
+      "seed_tau": "56/5",
+      "completed_tau": "56/5"
+    },
+    {
+      "case_index": 2,
+      "pair": [
+        0,
+        39
+      ],
+      "variant": 0,
+      "mode": 1,
+      "record": 6,
+      "candidate_count": 22,
+      "added_arc_count": 16,
+      "first_invalidating_arc": null,
+      "source_dual_survives": true,
+      "collapse_breaking_arc_count": 6,
+      "seed_tau": "56/5",
+      "completed_tau": "56/5"
+    },
+    {
+      "case_index": 3,
+      "pair": [
+        0,
+        1
+      ],
+      "variant": 0,
+      "mode": 0,
+      "record": 8,
+      "candidate_count": 25,
+      "added_arc_count": 17,
+      "first_invalidating_arc": [
+        75,
+        78
+      ],
+      "source_dual_survives": false,
+      "collapse_breaking_arc_count": 5,
+      "seed_tau": "56/5",
+      "completed_tau": "78/7"
+    },
+    {
+      "case_index": 3,
+      "pair": [
+        0,
+        1
+      ],
+      "variant": 0,
+      "mode": 1,
+      "record": 8,
+      "candidate_count": 25,
+      "added_arc_count": 17,
+      "first_invalidating_arc": [
+        75,
+        78
+      ],
+      "source_dual_survives": false,
+      "collapse_breaking_arc_count": 5,
+      "seed_tau": "56/5",
+      "completed_tau": "78/7"
+    },
+    {
+      "case_index": 4,
+      "pair": [
+        0,
+        7
+      ],
+      "variant": 1,
+      "mode": 0,
+      "record": 10,
+      "candidate_count": 32,
+      "added_arc_count": 16,
+      "first_invalidating_arc": [
+        78,
+        8
+      ],
+      "source_dual_survives": false,
+      "collapse_breaking_arc_count": 15,
+      "seed_tau": "67/6",
+      "completed_tau": "67/6"
+    },
+    {
+      "case_index": 4,
+      "pair": [
+        0,
+        7
+      ],
+      "variant": 1,
+      "mode": 1,
+      "record": 10,
+      "candidate_count": 32,
+      "added_arc_count": 16,
+      "first_invalidating_arc": [
+        78,
+        8
+      ],
+      "source_dual_survives": false,
+      "collapse_breaking_arc_count": 15,
+      "seed_tau": "67/6",
+      "completed_tau": "67/6"
+    },
+    {
+      "case_index": 5,
+      "pair": [
+        0,
+        13
+      ],
+      "variant": 1,
+      "mode": 0,
+      "record": 12,
+      "candidate_count": 31,
+      "added_arc_count": 16,
+      "first_invalidating_arc": [
+        10,
+        13
+      ],
+      "source_dual_survives": false,
+      "collapse_breaking_arc_count": 14,
+      "seed_tau": "56/5",
+      "completed_tau": "78/7"
+    },
+    {
+      "case_index": 5,
+      "pair": [
+        0,
+        13
+      ],
+      "variant": 1,
+      "mode": 1,
+      "record": 12,
+      "candidate_count": 31,
+      "added_arc_count": 16,
+      "first_invalidating_arc": [
+        10,
+        13
+      ],
+      "source_dual_survives": false,
+      "collapse_breaking_arc_count": 14,
+      "seed_tau": "56/5",
+      "completed_tau": "78/7"
+    },
+    {
+      "case_index": 6,
+      "pair": [
+        0,
+        39
+      ],
+      "variant": 1,
+      "mode": 0,
+      "record": 14,
+      "candidate_count": 32,
+      "added_arc_count": 16,
+      "first_invalidating_arc": [
+        71,
+        78
+      ],
+      "source_dual_survives": false,
+      "collapse_breaking_arc_count": 14,
+      "seed_tau": "56/5",
+      "completed_tau": "78/7"
+    },
+    {
+      "case_index": 6,
+      "pair": [
+        0,
+        39
+      ],
+      "variant": 1,
+      "mode": 1,
+      "record": 14,
+      "candidate_count": 32,
+      "added_arc_count": 16,
+      "first_invalidating_arc": [
+        71,
+        78
+      ],
+      "source_dual_survives": false,
+      "collapse_breaking_arc_count": 14,
+      "seed_tau": "56/5",
+      "completed_tau": "78/7"
+    },
+    {
+      "case_index": 7,
+      "pair": [
+        0,
+        1
+      ],
+      "variant": 1,
+      "mode": 0,
+      "record": 16,
+      "candidate_count": 35,
+      "added_arc_count": 17,
+      "first_invalidating_arc": [
+        78,
+        1
+      ],
+      "source_dual_survives": false,
+      "collapse_breaking_arc_count": 16,
+      "seed_tau": "67/6",
+      "completed_tau": "67/6"
+    }
+  ],
+  "trace_entries": 24,
+  "duplicate_trace_count": 7,
+  "candidate_decisions_replayed": 421,
+  "arc_additions_replayed": 245,
+  "source_dual_invalidated_trace_count": 13,
+  "saturated_tau_distribution": {
+    "67/6": 3,
+    "78/7": 4,
+    "56/5": 1
+  },
+  "all_saturations_maximal": true,
+  "full_deterministic_replay": true,
+  "best_tau": "78/7",
+  "counterexample": false,
+  "scope": "All 17 LP graphs, complete support maps and 24 routing/saturation trace entries; no untested-routing claim."
+}

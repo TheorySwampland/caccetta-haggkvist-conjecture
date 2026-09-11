@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "scope": "Universal theorem for k>=2,d>=2; exhaustive computations cover only k,d=2,3,4 and all proper normalized single splits and all individually safe arc subsets.",
+  "completed_parameter_grid": true,
+  "total_subsets_checked": 18624,
+  "total_admissible_certificates": 4171,
+  "support_isomorphisms_checked": 4171,
+  "k_one_hypothesis_control_checked": true,
+  "both_girth_algorithms_agreed_on_every_subset": true,
+  "frozen_replay_matched_except_runtime": true,
+  "source_sha256": {
+    "circulant_split_classification.md": "14901ddcc72543f90fd777ab49f4ecc034d770e52dba8b0844524747d21fc943",
+    "circulant_split_classification.py": "300a7bf067b799d3f3558ed7fb5dabaa22c1d030b5d10e2177e32025f4c257fc",
+    "circulant_split_classification.json": "5eb3626f1f04a1344db30492efa1c28dbbfe987e45319db5353e131f8e47711a"
+  }
+}

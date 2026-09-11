@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "scope": "All individually safe arcs for every proper C78 split seed, plus universal fixed-row covering classification for every girth-preserving completion. No arbitrary support-deletion claim.",
+  "arc_partitions": 63,
+  "distance_entries": 393183,
+  "safe_arcs": 807,
+  "certificate_fixtures": 80,
+  "both_full_cornercases_checked": true,
+  "negative_two_cycle_rejected": true,
+  "frozen_replays_matched": true,
+  "source_sha256": {
+    "split_extension_arc.md": "2d73576ee5c4212a2396eff7484c66bca9486af68f23fdd7c332a2b9103e8f24",
+    "split_extension_arc.py": "186f3f8c627bae4a720779afbd00f965d684a92cca6480245f5a9fe5c7be7fe7",
+    "split_extension_arc_result.json": "9b71bd2534cac2140fa8205b556a558567d21b569da4d8cf8752b4ad788f558a",
+    "split_extension_dual.md": "e5ce996de343d9ada40278d1994f7f0985679d7c8bb6c6fcd9586eca6921ccb0",
+    "split_extension_dual.py": "182d4517e02c9b83ad74692a5d18b6a65eb0242fca3883e2499e027d6ce1fae1",
+    "split_extension_dual_result.json": "16ee180a2e6800f81381b360787696011657c0b934f66cb10be024ff27764df9"
+  }
+}

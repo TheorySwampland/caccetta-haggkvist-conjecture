@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "test_count": 5,
+  "unittest_seconds": 13.392,
+  "command": "python -m unittest discover -s work -p four_extension_incoming_test.py -v",
+  "source_sha256": {
+    "four_extension_incoming.py": "35e0b5bde3b552aba5d0854921f1b1849edc21757ed0aab1a4135810251fe050",
+    "four_extension_incoming_test.py": "1f6be33e740aca0355a5ee7348569a729366e27a24a570daf6a58048a65c846c",
+    "four_extension.py": "2c7fa55a3e8749562034020e2062455ccdda29b3b76aeec8ceb82200d823d118",
+    "four_extension_test.py": "1d9f2feaab4e03a95672a47d201aa03cf6e73350aa64e0a6ca56cdbe1b91ae0c",
+    "four_extension_structure.py": "4241aaf7590319a63197c898ce7be4833f09df98323e9ace81c263d20d8e239c",
+    "four_extension_structure.md": "6829cdad67fe93e14a26e05c6c1824be2367ac5aad70c05277d4842d046c3fe1",
+    "sat_search.py": "1f4fb1f3df63581a1dbe287eab7f0ce2b457d3a59162bf83ec615dbedc659d42",
+    "sat_anchor.py": "c674943d64766ee470f172c155d6acd33692a5034fe341ea0ee264eaeeb55ebb",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  },
+  "independent_domain_enumeration": {
+    "77": {
+      "singletons": 43,
+      "pairs": 903,
+      "triples": 12341,
+      "minimal_pairs": 74,
+      "minimal_triples": 264
+    },
+    "78": {
+      "singletons": 44,
+      "pairs": 946,
+      "triples": 13244,
+      "minimal_pairs": 70,
+      "minimal_triples": 312
+    }
+  },
+  "translated_clauses_checked": 55822,
+  "base_formula_streaming_equality_orders": [
+    77,
+    78
+  ],
+  "full_positive_control_extensions": [
+    "baseline78",
+    "p3_78"
+  ],
+  "inherited_semantic_suite_rerun": false
+}

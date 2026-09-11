@@ -1,0 +1,59 @@
+{
+  "status": "unknown",
+  "scope": "all_fixed_steps_1_through_3_plus_four_extras_with_optional_rotated_indegree_witness",
+  "control": null,
+  "encoding": {
+    "n": 78,
+    "degree": 7,
+    "fixed_step_interval": [
+      1,
+      3
+    ],
+    "extra_step_interval": [
+      4,
+      47
+    ],
+    "extra_steps_per_row": 4,
+    "forbidden_cycle_bound": 11,
+    "method": "modular_exact_length_reachability_with_incoming_capacity_clauses",
+    "variables": 64950,
+    "choice_variables": 3432,
+    "row_counter_variables": 16380,
+    "indegree_counter_variables": 210,
+    "reach_variables": 44928,
+    "all_roots": true,
+    "nonregular": true,
+    "indegree_witness_vertex": 0,
+    "required_extra_indegree_at_zero": 5,
+    "fixed_extras": null,
+    "incoming_pairs_per_head": 70,
+    "incoming_triples_per_head": 312,
+    "incoming_capacity_clauses": 29796,
+    "incoming_capacity_auxiliary_variables": 0,
+    "additional_structural_constraints": "only_minimal_incoming_pairs_and_triples",
+    "incoming_capacity_theorem": "four_extension_structure.md"
+  },
+  "unsat_independently_checked": false,
+  "source_sha256": {
+    "four_extension_incoming.py": "35e0b5bde3b552aba5d0854921f1b1849edc21757ed0aab1a4135810251fe050",
+    "four_extension.py": "2c7fa55a3e8749562034020e2062455ccdda29b3b76aeec8ceb82200d823d118",
+    "four_extension_structure.py": "4241aaf7590319a63197c898ce7be4833f09df98323e9ace81c263d20d8e239c",
+    "four_extension_structure.md": "6829cdad67fe93e14a26e05c6c1824be2367ac5aad70c05277d4842d046c3fe1",
+    "sat_search.py": "1f4fb1f3df63581a1dbe287eab7f0ce2b457d3a59162bf83ec615dbedc659d42",
+    "sat_anchor.py": "c674943d64766ee470f172c155d6acd33692a5034fe341ea0ee264eaeeb55ebb",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  },
+  "solver": "/opt/homebrew/bin/cadical",
+  "solver_version": "3.0.1",
+  "limit": {
+    "solver_wall_seconds": 30.0,
+    "proof_wall_seconds": 120
+  },
+  "clauses": 2118570,
+  "cnf_sha256": "c04b15c2d37d9e142fd6c84de7f14f08d193e4b0c9d39264aabca58a99210d1f",
+  "encoding_seconds": 2.394179,
+  "solver_seconds": 30.044068,
+  "solver_returncode": 0,
+  "stop_reason": "solver_limit",
+  "elapsed_seconds": 32.438995
+}

@@ -176,11 +176,12 @@
   "scope": "All 15 persisted graph/LP certificates, full support maps and 18 trace entries; no claim about untested partitions or saturation orders.",
   "lead_replay_matched_persisted_verification": true,
   "source_sha256": {
-    "vertex_split.md": "477061a3969ac3da9d03e8cfa7a14c01d4db071cb2196062912839036c7a20bf",
+    "vertex_split.md": "007c42accbe8135385023bf4b1fd163e5af1495d045a9bde740f615df8849729",
     "vertex_split.py": "b922fc32d1d5d043b49ffdbc0ff0946190ee8adcf87383309d017984c20c7156",
     "vertex_split_verify.py": "737bee8d261e7bde6677220e4dbfbd1d265570462dfbbc88c1f4574c7d935997",
     "vertex_split_result.json": "b46987b189108222196430ecceab82e436b43ceb22bf0e4a5cdf8909d4c01f33",
     "vertex_split_verification.json": "ff00aacdba1958349a8189db435e5b1431729a887779568b2fc77201312a6661",
     "vertex_split_run.jsonl": "a22d466acec0450f8655228a3189f8e17a7cf1cbf125282fe2f580ca6124ea4f"
-  }
+  },
+  "documentation_review": "Note-only clarification: the first safe arc has zero dual mass at its tail and preserves the universal 67/6 certificate. Existing search data, code and verification are unchanged."
 }

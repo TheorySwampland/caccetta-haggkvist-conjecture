@@ -35,6 +35,8 @@ excluding the clone as well. Assign both primal and dual weight \(1/6\) on \(T\)
 
 Saturation weakens the primal row demands by adding neighbors and can improve on \(67/6\). The sampled completions recovered \(78/7\) in three cases, but made no further improvement. Their optimal positive supports have uniform weights \(1/7\) on 78 vertices or \(1/6\) on 67 vertices. Complete adjacency maps identify the induced supports as the corresponding standard circulants. Uniform primal and dual certificates on those induced supports establish their own optima, so deleting the zero-weight vertices of these particular stored optima cannot lower the value.
 
+The first safe arc \(78\to8\) alone preserves the universal \(67/6\) certificate for all 63 partitions. Adding an arc preserves primal feasibility, and the added arc's tail has dual weight zero, so every dual column sum is unchanged. Thus all singly augmented seeds still have exact optimum \(67/6\), even though their collapse homomorphism is broken. A later arc from a positive-dual tail can invalidate this particular dual certificate if its target column has insufficient slack; full saturation can therefore lower the optimum, as the sampled completions demonstrate.
+
 ## Scope
 
 The canonical partition order starts with masks \(0,21,42,62\), then lists the remaining masks increasingly. Two saturation orders are available per partition. The run tested masks \(0,21,42,62,1,2\) and stopped after the first saturation order for mask 2.
