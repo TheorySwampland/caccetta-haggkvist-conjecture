@@ -1,0 +1,100 @@
+{
+  "status": "pass",
+  "scope": "One unrestricted injection of 48 original rows onto 29 positive owners, supported girth nine: UNKNOWN. The contained tight square subsystem and critical-transversal conditions are structural results, not target feasibility or exclusions.",
+  "independent_review": "Encoder, full controls and runner reviewed before the single solve. Separate structure review confirmed rank 29 by determinant 91 modulo 101, all 813 transversal proof nodes via selected-column sets, and tight packing six by a 658-state independent include/exclude DP.",
+  "target": {
+    "status": "unknown",
+    "variables": 6876,
+    "clauses": 181172,
+    "cnf_sha256": "54a51baf1985c40e00bc09c06cc56aa71099331c54cd919accf8266b1698acd0",
+    "CNF_metadata_archive_and_logs_matched": true,
+    "solver_seconds": 30.015693,
+    "all_48_rows_remain_available": true,
+    "zero_weight_owner_conditions": false,
+    "solver_repeated": false,
+    "proof_check_needed": false
+  },
+  "root_tests": {
+    "passed": 6,
+    "seconds": 0.334,
+    "peer_seconds": 0.318,
+    "two_support_existential_CNF_cases": 3888,
+    "three_support_injection_cases": 16464,
+    "cycle_boundaries": 100
+  },
+  "structure_replay": {
+    "all_mathematical_fields_matched": true,
+    "rank": 29,
+    "unique_positive_tight_optimum": "1105/147",
+    "transversal_number": 9,
+    "transversal_proof_nodes": 813,
+    "packing_all_and_tight": [
+      7,
+      6
+    ],
+    "expanded_n": 3315,
+    "demand": 441,
+    "CH_threshold": 8,
+    "loopless_control_girth": 2,
+    "loopless_control_independently_reverified": true
+  },
+  "critical_transversal_filter": {
+    "local_vertices": [
+      5,
+      7,
+      10,
+      13,
+      14,
+      23,
+      25,
+      26,
+      28
+    ],
+    "eligible_pairs": 1063,
+    "initial_pairs": 1192,
+    "owner_to_original_row_matching": {
+      "17": 4,
+      "8": 5,
+      "11": 6,
+      "27": 8,
+      "6": 11,
+      "9": 13,
+      "12": 12,
+      "4": 15,
+      "18": 16,
+      "24": 0,
+      "22": 2,
+      "21": 1,
+      "20": 3,
+      "23": 18,
+      "0": 20,
+      "16": 19,
+      "3": 7,
+      "28": 21,
+      "19": 9,
+      "25": 22,
+      "2": 10,
+      "26": 23,
+      "1": 14,
+      "10": 27,
+      "13": 28,
+      "14": 30,
+      "15": 17,
+      "7": 32,
+      "5": 31
+    },
+    "scope": "Necessary unary critical-cycle domains only; matching is not a girth witness. No such extra clauses were added to the target formula."
+  },
+  "source_sha256": {
+    "support_ownership.md": "685f58f23c7b7fcb51953b7c552aabf54bb21109f4d695765843f7197db1c323",
+    "support_ownership.py": "d5d54cfd5039dc1833620509adb077670c2f60c3e310318a50ae127a096977e3",
+    "support_ownership_preparation.json": "f50d042d2bc555ded7a14b45bba409144693079ca8375c8fbdefe62311a22a3d",
+    "support_ownership_structure.md": "f572b06c4e222daa330ffb7315a35dda2661ab0e5c25cda6003fb6f9765c86b0",
+    "support_ownership_structure.py": "22300a135e51fac3a032cb7fee85a1329ccb428bfcd02526c1b2642b6cf41a28",
+    "support_ownership_structure_result.json": "89b64a8b61f0c7d2d7a5e95185156e5dc298c0401505084c8466b5f32d8817db",
+    "support_ownership_target.json": "3c609b8a242bdec386886b5b63ac578018c7cc4d1bd030e35d2c7346c9c8cd88",
+    "support_ownership_target.py": "0d3c7a6b13c034c1279b7e0e182d50117dc228c5f6d7f3d44f083bb1cb2e8bca",
+    "support_ownership_test.py": "634715d772255f3c2792aba3eef1902b5a72487150646fc831c320c1cc8295e5",
+    "support_ownership_test_result.json": "861f44edcf0ef46b12f04cd94e4c6e6ce8cfecdf059896c7c4cc58bedef97135"
+  }
+}

@@ -1,0 +1,605 @@
+{
+  "schema_version": 1,
+  "source_sha256": {
+    "partial_owner_structure.md": "c644d1ac8ca493b37499901895534098bdd85d13c89678af7661a57d626ed5d1",
+    "partial_owner_structure.py": "a3ebb3d99db40d8de2a0a5b9729960a8e8108048b882f17a2dd5768523fe7961"
+  },
+  "four_vertex_control": {
+    "incidence_rows": [
+      [
+        1,
+        3
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        2
+      ]
+    ],
+    "target_girth": 3,
+    "partial_ownership": {
+      "0": 0,
+      "2": 1
+    },
+    "partial_graph_girth": null,
+    "safe_domains": {
+      "1": [
+        3
+      ],
+      "3": [
+        3
+      ]
+    },
+    "maximum_safe_matching": {
+      "1": 3
+    },
+    "hall_certificate": {
+      "owners": [
+        1,
+        3
+      ],
+      "safe_row_superset": [
+        3
+      ],
+      "forbidden_pair_return_paths": [
+        {
+          "owner": 1,
+          "row": 2,
+          "path": [
+            0,
+            1
+          ]
+        },
+        {
+          "owner": 3,
+          "row": 2,
+          "path": [
+            0,
+            3
+          ]
+        }
+      ]
+    },
+    "positive_full_ownership": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "positive_full_girth": 3,
+    "loopless_extension_of_rejected_prefix": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "loopless_extension_girth": 2,
+    "minimum_transversal_size": 3,
+    "minimum_transversal": [
+      0,
+      1,
+      2
+    ],
+    "isolated_small_set_acyclic_assignment": [
+      {
+        "vertices": [
+          0
+        ],
+        "ownership": {
+          "0": 0
+        }
+      },
+      {
+        "vertices": [
+          1
+        ],
+        "ownership": {
+          "1": 1
+        }
+      },
+      {
+        "vertices": [
+          2
+        ],
+        "ownership": {
+          "2": 0
+        }
+      },
+      {
+        "vertices": [
+          3
+        ],
+        "ownership": {
+          "3": 1
+        }
+      },
+      {
+        "vertices": [
+          0,
+          1
+        ],
+        "ownership": {
+          "0": 0,
+          "1": 3
+        }
+      },
+      {
+        "vertices": [
+          0,
+          2
+        ],
+        "ownership": {
+          "0": 0,
+          "2": 1
+        }
+      },
+      {
+        "vertices": [
+          0,
+          3
+        ],
+        "ownership": {
+          "0": 0,
+          "3": 3
+        }
+      },
+      {
+        "vertices": [
+          1,
+          2
+        ],
+        "ownership": {
+          "1": 1,
+          "2": 0
+        }
+      },
+      {
+        "vertices": [
+          1,
+          3
+        ],
+        "ownership": {
+          "1": 1,
+          "3": 2
+        }
+      },
+      {
+        "vertices": [
+          2,
+          3
+        ],
+        "ownership": {
+          "2": 0,
+          "3": 1
+        }
+      }
+    ],
+    "all_full_ownership_girth_histogram": {
+      "2": 4,
+      "1": 18,
+      "3": 2
+    },
+    "prefix_extension_girth_histogram": {
+      "2": 2
+    }
+  },
+  "nonsingleton_six_vertex_control": {
+    "incidence_rows": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4
+      ],
+      [
+        4
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "target_girth": 3,
+    "partial_ownership": {
+      "0": 0
+    },
+    "partial_graph_girth": null,
+    "safe_domains": {
+      "1": [
+        1,
+        2
+      ],
+      "2": [
+        1,
+        2
+      ],
+      "3": [
+        1,
+        2
+      ],
+      "4": [
+        3,
+        4,
+        5
+      ],
+      "5": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "maximum_safe_matching": {
+      "2": 1,
+      "1": 2,
+      "5": 3,
+      "4": 4
+    },
+    "hall_certificate": {
+      "owners": [
+        1,
+        2,
+        3
+      ],
+      "safe_row_superset": [
+        1,
+        2
+      ],
+      "forbidden_pair_return_paths": [
+        {
+          "owner": 1,
+          "row": 3,
+          "path": [
+            0,
+            1
+          ]
+        },
+        {
+          "owner": 1,
+          "row": 4,
+          "path": [
+            0,
+            1
+          ]
+        },
+        {
+          "owner": 1,
+          "row": 5,
+          "path": [
+            0,
+            1
+          ]
+        },
+        {
+          "owner": 2,
+          "row": 3,
+          "path": [
+            0,
+            2
+          ]
+        },
+        {
+          "owner": 2,
+          "row": 4,
+          "path": [
+            0,
+            2
+          ]
+        },
+        {
+          "owner": 2,
+          "row": 5,
+          "path": [
+            0,
+            2
+          ]
+        },
+        {
+          "owner": 3,
+          "row": 3,
+          "path": [
+            0,
+            3
+          ]
+        },
+        {
+          "owner": 3,
+          "row": 4,
+          "path": [
+            0,
+            3
+          ]
+        },
+        {
+          "owner": 3,
+          "row": 5,
+          "path": [
+            0,
+            3
+          ]
+        }
+      ]
+    },
+    "positive_full_ownership": [
+      1,
+      3,
+      4,
+      5,
+      0,
+      2
+    ],
+    "positive_full_girth": 3,
+    "loopless_extension_of_rejected_prefix": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "loopless_extension_girth": 2,
+    "minimum_transversal_size": 3,
+    "minimum_transversal": [
+      0,
+      1,
+      4
+    ],
+    "isolated_small_set_acyclic_assignment": [
+      {
+        "vertices": [
+          0
+        ],
+        "ownership": {
+          "0": 0
+        }
+      },
+      {
+        "vertices": [
+          1
+        ],
+        "ownership": {
+          "1": 1
+        }
+      },
+      {
+        "vertices": [
+          2
+        ],
+        "ownership": {
+          "2": 1
+        }
+      },
+      {
+        "vertices": [
+          3
+        ],
+        "ownership": {
+          "3": 1
+        }
+      },
+      {
+        "vertices": [
+          4
+        ],
+        "ownership": {
+          "4": 0
+        }
+      },
+      {
+        "vertices": [
+          5
+        ],
+        "ownership": {
+          "5": 0
+        }
+      },
+      {
+        "vertices": [
+          0,
+          1
+        ],
+        "ownership": {
+          "0": 0,
+          "1": 1
+        }
+      },
+      {
+        "vertices": [
+          0,
+          2
+        ],
+        "ownership": {
+          "0": 0,
+          "2": 1
+        }
+      },
+      {
+        "vertices": [
+          0,
+          3
+        ],
+        "ownership": {
+          "0": 0,
+          "3": 1
+        }
+      },
+      {
+        "vertices": [
+          0,
+          4
+        ],
+        "ownership": {
+          "0": 0,
+          "4": 3
+        }
+      },
+      {
+        "vertices": [
+          0,
+          5
+        ],
+        "ownership": {
+          "0": 0,
+          "5": 1
+        }
+      },
+      {
+        "vertices": [
+          1,
+          2
+        ],
+        "ownership": {
+          "1": 1,
+          "2": 2
+        }
+      },
+      {
+        "vertices": [
+          1,
+          3
+        ],
+        "ownership": {
+          "1": 1,
+          "3": 2
+        }
+      },
+      {
+        "vertices": [
+          1,
+          4
+        ],
+        "ownership": {
+          "1": 1,
+          "4": 3
+        }
+      },
+      {
+        "vertices": [
+          1,
+          5
+        ],
+        "ownership": {
+          "1": 1,
+          "5": 0
+        }
+      },
+      {
+        "vertices": [
+          2,
+          3
+        ],
+        "ownership": {
+          "2": 1,
+          "3": 2
+        }
+      },
+      {
+        "vertices": [
+          2,
+          4
+        ],
+        "ownership": {
+          "2": 1,
+          "4": 3
+        }
+      },
+      {
+        "vertices": [
+          2,
+          5
+        ],
+        "ownership": {
+          "2": 1,
+          "5": 0
+        }
+      },
+      {
+        "vertices": [
+          3,
+          4
+        ],
+        "ownership": {
+          "3": 1,
+          "4": 3
+        }
+      },
+      {
+        "vertices": [
+          3,
+          5
+        ],
+        "ownership": {
+          "3": 1,
+          "5": 0
+        }
+      },
+      {
+        "vertices": [
+          4,
+          5
+        ],
+        "ownership": {
+          "4": 0,
+          "5": 1
+        }
+      }
+    ],
+    "all_full_ownership_girth_histogram": {
+      "2": 144,
+      "1": 564,
+      "3": 12
+    },
+    "prefix_extension_girth_histogram": {
+      "2": 72,
+      "1": 48
+    },
+    "reverse_safe_domains": {
+      "1": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "2": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "3": [
+        4,
+        5
+      ],
+      "4": [
+        4,
+        5
+      ],
+      "5": [
+        4,
+        5
+      ]
+    }
+  },
+  "four_vertex_exhaustive_semantics": {
+    "partial_target_pairs": 836,
+    "admissible_partial_target_pairs": 238,
+    "single_row_safety_comparisons": 990,
+    "full_completion_oracle_checks": 666,
+    "hall_certificate_checks": 103,
+    "matching_passes_without_valid_completion": 34
+  },
+  "scope": "Exact partial-branch pruning and finite controls. Both incidence systems admit target-girth ownerships; no full-family exclusion follows from rejecting their specified prefixes.",
+  "status": "all exact assertions passed"
+}

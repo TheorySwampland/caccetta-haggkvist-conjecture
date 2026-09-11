@@ -49,7 +49,7 @@
   "composition_control_replay_matched_except_runtime": true,
   "independent_mathematical_review": "Exact and verification agents accepted the stated scope and proofs; core degree1 and zero-support route distinctions were explicitly reviewed.",
   "source_sha256": {
-    "direction.md": "6f516d966f845267980eeba7dd9ed37512d3eb716b658b0f9cb0d645743c246e",
+    "direction.md": "75f9d3eb0d16e91e5449aebb8845dfd5cd2f48581bcfc085e3e2b7f2548e5f75",
     "direction_composition.md": "5794fc36867c1bc45027a369375dbff20fcc14a30cfcf3ae6a47e0b90658fa5c",
     "direction_composition.py": "b727537325b38d815f1a60f3fc699d26c8dd090e59d5557123104bdb0b9fe5c1",
     "direction_composition_result.json": "55eed165417e608cad2c2d8787244a13ebee12b5cf6df947063d380ad7e5ee09",
@@ -84,5 +84,5 @@
     "direction_exact_test.py": "318c3c5d27b064d8a5aa5d34e5ef38ade4dff72aa1dd8f9c5d4d0848afce30db",
     "direction_exact_test_result.json": "48bf2ccfe2e9e0eaaf0cd49fde9d45df727763d7c330e6f39cae19827b7b8133"
   },
-  "documentation_review": "The composition note remains frozen after its earlier whitespace-only correction. The current direction note now records the completed lift exclusion, incidence-filter limitations and weighted two-cycle UNKNOWN; the new output audits bind those later results. Earlier code, data and verification claims are unchanged."
+  "documentation_review": "Earlier proposal notes, code, data and verification claims remain frozen. The current direction now records the universal frozen-50 girth-at-most-ten exclusion, the completed partial-owner diagnostic without a performance gain, and the separate 48-row/29-owner UNKNOWN target with its critical-cycle structure. Three new output audits bind those later results. The expansion-screen transfer explicitly distinguishes full ownership from selected-row injection."
 }

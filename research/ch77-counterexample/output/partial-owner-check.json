@@ -1,0 +1,65 @@
+{
+  "status": "pass",
+  "scope": "Sound path and Hall pruning for partial ownership; strict finite controls and two fully replayed bounded girth-five traversals on the frozen 50-row system. These traversals found no complete ownership and exclude no family.",
+  "independent_review": "Full safety iff, maximum-matching certificate, prefix scope, strict controls and core DFS reviewed. Separate trace reconstruction checked every recorded assignment, empty domain and Hall path without repeating a target search.",
+  "root_tiny_oracle": {
+    "incidence_systems": 344,
+    "partial_states": 11871,
+    "valid_target_states": 7804,
+    "safe_domain_pairs": 9785,
+    "matching_failures": 5875,
+    "nonempty_domain_matching_failures": 250,
+    "matching_passes_without_girth_completion": 502,
+    "hall_path_certificates_checked": 5875
+  },
+  "root_structure_replay": {
+    "partial_target_pairs": 836,
+    "admissible_partial_target_pairs": 238,
+    "single_row_safety_comparisons": 990,
+    "full_completion_oracle_checks": 666,
+    "hall_certificate_checks": 103,
+    "matching_passes_without_valid_completion": 34
+  },
+  "root_control_replay": {
+    "all_mathematical_fields_matched": true,
+    "known_positive_prefixes": 102,
+    "strict_fixtures": 4,
+    "wall_seconds": 0.039858
+  },
+  "root_trace_replay": {
+    "all_fields_matched": true,
+    "wall_seconds": 1.604642,
+    "trace_events": 17401,
+    "safe_assignments": 5000,
+    "hall_rejections": 1132,
+    "forbidden_pair_paths": 157224,
+    "target_searches_repeated": 0
+  },
+  "observed_pilot": {
+    "forward_only_seconds": 0.281245,
+    "Hall_seconds": 1.572417,
+    "nodes_each": 2500,
+    "maximum_depths": [
+      30,
+      26
+    ],
+    "complete_ownerships": 0,
+    "performance_improvement_established": false
+  },
+  "source_sha256": {
+    "partial_owner_check.json": "afb108975f0875c72dd6e21be2e1e3a607e9ce37c59fd8f85289aca7bf1ec1d5",
+    "partial_owner_check.py": "3b3289b781f8485567c7a83a6319faec6ddffe0beaf20c6ead2027fd395e5e86",
+    "partial_owner_search.md": "da1696d7457a91acc1529ebceb74371eb4b9557c7f91667f9c9e4e3a60d776fe",
+    "partial_owner_search.py": "249c2766d9c658fe6bf79e4d9e3c8f34dbb6b3890b54fb9011679ed86fbe5dde",
+    "partial_owner_search_archive.py": "ff7e69936572437358b8477486c245e19c8fa9f585e0e0b5bc1238ee361a8642",
+    "partial_owner_search_control.json": "e2e6b3f5c948e07d1e16c4274869a43d5fe7233b2127cadb80a00b4343d7b660",
+    "partial_owner_search_control.py": "50e9be237eea8a632e1c005c226e61223bd40d12757d117f20b184d8b7bab502",
+    "partial_owner_search_pilot.json": "7d14f336a4fb5d19d0070074ddaa86c0b92fdbb2b7778fac1692bcafdf8f6f85",
+    "partial_owner_search_pilot.py": "e6d1dff34687d36f654d9e54c403da38224cd363739b059792c8991f04aa98ca",
+    "partial_owner_search_verification.json": "96f9a4fdade80272324c5bb17ad4d7cdae5fba7aed353ea30e51032447adbf94",
+    "partial_owner_search_verify.py": "13928080335c8ecba709f06a52e03ae1fab574f665e90163f05d98a3a7d0389f",
+    "partial_owner_structure.md": "c644d1ac8ca493b37499901895534098bdd85d13c89678af7661a57d626ed5d1",
+    "partial_owner_structure.py": "a3ebb3d99db40d8de2a0a5b9729960a8e8108048b882f17a2dd5768523fe7961",
+    "partial_owner_structure_result.json": "38e304f167a5f512e3ec9fcbc0fe38e318b1cad901031b4b56cade8c6aff4523"
+  }
+}

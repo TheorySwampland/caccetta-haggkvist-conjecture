@@ -1,0 +1,43 @@
+{
+  "status": "pass",
+  "scope": "Every full ownership of the exact frozen 50-row incidence has directed girth at most 10; its girth-twelve counterexample construction is excluded.",
+  "scope_exclusions": [
+    "Other incidence systems",
+    "Arbitrary zero-weight support deletion",
+    "The separate 48-row/29-owner injection",
+    "A conclusion about the earlier girth-six UNKNOWN pilot",
+    "The unrestricted mother conjecture"
+  ],
+  "root_review": "Read full proof and source; checked ownership invariance in both directions, preserved orthogonal subspaces and adjoint norm, exact matrix argument, prefix monotonicity, closed-ball increment, and positive closed-walk implication.",
+  "root_replay": {
+    "all_fields_matched_except_runtime": true,
+    "elapsed_seconds": 0.14267079200362787,
+    "exact_subsets_tested": 502350,
+    "positive_principal_minors": 48,
+    "class_count_cases": 675,
+    "positive_ball_lower_bounds": [
+      0,
+      4,
+      10,
+      15,
+      20,
+      26
+    ],
+    "collision_radii": [
+      5,
+      5
+    ],
+    "positive_ball_sum": 52,
+    "available_nonroot_vertices": 49,
+    "universal_girth_upper_bound": 10
+  },
+  "independent_review": "Verification agent reconstructed the matrix from incidence data, performed exact rational LDL factorization with all 48 positive pivots and complete matrix reconstruction, matched every principal minor, independently enumerated 502350 small unions and all 675 class-count cases, and accepted the complete universal ownership proof and final scope.",
+  "incidence_sha256": "e2c15191e2e9758b73255a5bc1bc7fde798169d081dc39e2cb40dab6bf4388ec",
+  "source_sha256": {
+    "ownership_expansion.md": "dbb58324d2f103fbd25fd727b3adc7a1939eeeb68156a8ee73720ee69c371780",
+    "ownership_expansion.py": "f75f2a5245ad3049dec25173e3798b8c03f99a53542789e9c59a0618aa7bc6dd",
+    "ownership_expansion_result.json": "08a6f5f739901a4cac5df71e2e7bb624b1510af1c08853b395678bd8b5dc5497",
+    "direction_duality_result.json": "3e435fc4bca7801b53d7a46327428efa359d25bf2c2e4c26543c250a1cb48256"
+  },
+  "target_searches_run": 0
+}

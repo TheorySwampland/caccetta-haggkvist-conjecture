@@ -1,0 +1,4300 @@
+{
+  "verified": true,
+  "target_search_calls": 0,
+  "solver_calls": 0,
+  "predeclared_proposal": {
+    "status": "proposal_only_requires_research_lead_review",
+    "input": "direction_duality_result.json:set_system",
+    "initial_assignment": "all fifty owners unassigned; no seed graph or prescribed cycle",
+    "first_target_girth": 5,
+    "ultimate_target_girth": 12,
+    "comparison": [
+      {
+        "use_hall": false
+      },
+      {
+        "use_hall": true
+      }
+    ],
+    "common_seed": 5041203,
+    "per_mode_node_limit": 2500,
+    "per_mode_wall_seconds": 5,
+    "maximum_total_search_seconds": 10,
+    "success_gate": "A complete independently verified ownership with actual girth at least five, retaining all indexed rows and full exact covering certificates.",
+    "no_automatic_escalation": true,
+    "failure_scope": "Budget stops and rejected partial states exclude no ownership family.",
+    "comparison_measure": "First complete girth, visited nodes, assigned depth, empty-domain and Hall rejections, matching calls, total elapsed time; same branching priorities."
+  },
+  "source_sha256": {
+    "partial_owner_search.py": "249c2766d9c658fe6bf79e4d9e3c8f34dbb6b3890b54fb9011679ed86fbe5dde",
+    "partial_owner_search_control.py": "50e9be237eea8a632e1c005c226e61223bd40d12757d117f20b184d8b7bab502",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+    "verify_weighted.py": "38f530ae4194b466f9d1d84492dfefdac666d485142407cf6077bec3280fad92",
+    "weighted_verify.py": "cba6b5fe2a9a733a97a71b89ac7d341699037b5cfc5d83f0695f6505747eebb7"
+  },
+  "input_binding": {
+    "file": "direction_duality_result.json",
+    "sha256": "3e435fc4bca7801b53d7a46327428efa359d25bf2c2e4c26543c250a1cb48256",
+    "known_control_file": "ownership_50_bound3.json",
+    "known_control_sha256": "84b9b1b6e1f70e08222930631b654de4b2fa42bc2f809de99944decb9a48253f"
+  },
+  "incidence_rows": [
+    [
+      17,
+      29,
+      44,
+      47
+    ],
+    [
+      14,
+      30,
+      31,
+      42
+    ],
+    [
+      10,
+      25,
+      34,
+      36
+    ],
+    [
+      20,
+      25,
+      40,
+      46
+    ],
+    [
+      4,
+      32,
+      42,
+      46
+    ],
+    [
+      5,
+      33,
+      45,
+      47
+    ],
+    [
+      16,
+      25,
+      35,
+      40
+    ],
+    [
+      22,
+      28,
+      33,
+      34
+    ],
+    [
+      19,
+      26,
+      31,
+      44
+    ],
+    [
+      9,
+      28,
+      36,
+      37
+    ],
+    [
+      8,
+      30,
+      38,
+      47
+    ],
+    [
+      12,
+      34,
+      35,
+      36
+    ],
+    [
+      7,
+      37,
+      39,
+      45
+    ],
+    [
+      24,
+      30,
+      37,
+      42
+    ],
+    [
+      11,
+      43,
+      45,
+      49
+    ],
+    [
+      23,
+      33,
+      41,
+      43
+    ],
+    [
+      2,
+      29,
+      46,
+      48
+    ],
+    [
+      15,
+      27,
+      44,
+      48
+    ],
+    [
+      18,
+      32,
+      39,
+      43
+    ],
+    [
+      0,
+      29,
+      38,
+      49
+    ],
+    [
+      3,
+      26,
+      27,
+      32
+    ],
+    [
+      6,
+      39,
+      41,
+      49
+    ],
+    [
+      13,
+      38,
+      40,
+      48
+    ],
+    [
+      21,
+      26,
+      28,
+      31
+    ],
+    [
+      1,
+      27,
+      35,
+      41
+    ],
+    [
+      4,
+      16,
+      21,
+      40,
+      41
+    ],
+    [
+      4,
+      12,
+      22,
+      34,
+      36
+    ],
+    [
+      7,
+      16,
+      24,
+      40,
+      45
+    ],
+    [
+      0,
+      13,
+      22,
+      28,
+      47
+    ],
+    [
+      10,
+      11,
+      12,
+      43,
+      45
+    ],
+    [
+      3,
+      7,
+      11,
+      25,
+      32
+    ],
+    [
+      1,
+      13,
+      17,
+      30,
+      31
+    ],
+    [
+      5,
+      9,
+      15,
+      27,
+      42
+    ],
+    [
+      3,
+      8,
+      23,
+      33,
+      37
+    ],
+    [
+      8,
+      13,
+      20,
+      37,
+      41
+    ],
+    [
+      14,
+      18,
+      21,
+      31,
+      49
+    ],
+    [
+      10,
+      11,
+      19,
+      34,
+      46
+    ],
+    [
+      6,
+      8,
+      9,
+      32,
+      33
+    ],
+    [
+      9,
+      16,
+      23,
+      42,
+      48
+    ],
+    [
+      17,
+      20,
+      21,
+      38,
+      44
+    ],
+    [
+      5,
+      14,
+      17,
+      39,
+      47
+    ],
+    [
+      0,
+      15,
+      22,
+      30,
+      49
+    ],
+    [
+      1,
+      2,
+      18,
+      25,
+      38
+    ],
+    [
+      5,
+      7,
+      14,
+      29,
+      46
+    ],
+    [
+      6,
+      19,
+      23,
+      29,
+      35
+    ],
+    [
+      2,
+      15,
+      24,
+      26,
+      35
+    ],
+    [
+      0,
+      3,
+      10,
+      44,
+      48
+    ],
+    [
+      2,
+      4,
+      6,
+      26,
+      43
+    ],
+    [
+      1,
+      12,
+      24,
+      27,
+      39
+    ],
+    [
+      18,
+      19,
+      20,
+      28,
+      36
+    ]
+  ],
+  "known_ownership_control": {
+    "row_assignment": [
+      21,
+      19,
+      35,
+      14,
+      41,
+      16,
+      17,
+      22,
+      38,
+      46,
+      40,
+      5,
+      28,
+      10,
+      0,
+      20,
+      43,
+      4,
+      37,
+      12,
+      29,
+      27,
+      8,
+      39,
+      18,
+      15,
+      30,
+      2,
+      47,
+      49,
+      42,
+      6,
+      24,
+      9,
+      1,
+      25,
+      23,
+      11,
+      32,
+      33,
+      48,
+      7,
+      45,
+      36,
+      13,
+      31,
+      26,
+      44,
+      3,
+      34
+    ],
+    "adjacency": [
+      [
+        6,
+        39,
+        41,
+        49
+      ],
+      [
+        0,
+        29,
+        38,
+        49
+      ],
+      [
+        14,
+        18,
+        21,
+        31,
+        49
+      ],
+      [
+        11,
+        43,
+        45,
+        49
+      ],
+      [
+        0,
+        15,
+        22,
+        30,
+        49
+      ],
+      [
+        2,
+        29,
+        46,
+        48
+      ],
+      [
+        15,
+        27,
+        44,
+        48
+      ],
+      [
+        13,
+        38,
+        40,
+        48
+      ],
+      [
+        9,
+        16,
+        23,
+        42,
+        48
+      ],
+      [
+        0,
+        3,
+        10,
+        44,
+        48
+      ],
+      [
+        5,
+        14,
+        17,
+        39,
+        47
+      ],
+      [
+        5,
+        33,
+        45,
+        47
+      ],
+      [
+        0,
+        13,
+        22,
+        28,
+        47
+      ],
+      [
+        8,
+        30,
+        38,
+        47
+      ],
+      [
+        17,
+        29,
+        44,
+        47
+      ],
+      [
+        3,
+        26,
+        27,
+        32
+      ],
+      [
+        5,
+        7,
+        14,
+        29,
+        46
+      ],
+      [
+        4,
+        32,
+        42,
+        46
+      ],
+      [
+        6,
+        8,
+        9,
+        32,
+        33
+      ],
+      [
+        7,
+        37,
+        39,
+        45
+      ],
+      [
+        10,
+        11,
+        12,
+        43,
+        45
+      ],
+      [
+        7,
+        16,
+        24,
+        40,
+        45
+      ],
+      [
+        19,
+        26,
+        31,
+        44
+      ],
+      [
+        17,
+        20,
+        21,
+        38,
+        44
+      ],
+      [
+        18,
+        32,
+        39,
+        43
+      ],
+      [
+        23,
+        33,
+        41,
+        43
+      ],
+      [
+        3,
+        7,
+        11,
+        25,
+        32
+      ],
+      [
+        10,
+        25,
+        34,
+        36
+      ],
+      [
+        2,
+        4,
+        6,
+        26,
+        43
+      ],
+      [
+        18,
+        19,
+        20,
+        28,
+        36
+      ],
+      [
+        1,
+        2,
+        18,
+        25,
+        38
+      ],
+      [
+        16,
+        25,
+        35,
+        40
+      ],
+      [
+        1,
+        27,
+        35,
+        41
+      ],
+      [
+        9,
+        28,
+        36,
+        37
+      ],
+      [
+        14,
+        30,
+        31,
+        42
+      ],
+      [
+        4,
+        16,
+        21,
+        40,
+        41
+      ],
+      [
+        21,
+        26,
+        28,
+        31
+      ],
+      [
+        12,
+        34,
+        35,
+        36
+      ],
+      [
+        5,
+        9,
+        15,
+        27,
+        42
+      ],
+      [
+        3,
+        8,
+        23,
+        33,
+        37
+      ],
+      [
+        1,
+        12,
+        24,
+        27,
+        39
+      ],
+      [
+        22,
+        28,
+        33,
+        34
+      ],
+      [
+        2,
+        15,
+        24,
+        26,
+        35
+      ],
+      [
+        10,
+        11,
+        19,
+        34,
+        46
+      ],
+      [
+        24,
+        30,
+        37,
+        42
+      ],
+      [
+        1,
+        13,
+        17,
+        30,
+        31
+      ],
+      [
+        4,
+        12,
+        22,
+        34,
+        36
+      ],
+      [
+        6,
+        19,
+        23,
+        29,
+        35
+      ],
+      [
+        20,
+        25,
+        40,
+        46
+      ],
+      [
+        8,
+        13,
+        20,
+        37,
+        41
+      ]
+    ],
+    "fractional_domination": {
+      "demand": 1,
+      "lower_weight": 0,
+      "optimum": "75/7",
+      "primal": [
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "2/7"
+      ],
+      "dual": [
+        "1/7",
+        "1/7",
+        "2/7",
+        "1/7",
+        "2/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "1/7",
+        "2/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "2/7",
+        "1/7",
+        "2/7",
+        "1/7",
+        "2/7",
+        "2/7",
+        "1/7",
+        "2/7",
+        "1/7",
+        "1/7",
+        "2/7",
+        "1/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "1/7",
+        "2/7",
+        "1/7",
+        "1/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "1/7",
+        "2/7",
+        "2/7",
+        "1/7",
+        "2/7",
+        "2/7",
+        "2/7",
+        "1/7",
+        "2/7"
+      ]
+    },
+    "graph_verification": {
+      "schema_version": 1,
+      "valid_graph": true,
+      "mode": "general_ch",
+      "n": 50,
+      "r": 4,
+      "ch_threshold": 13,
+      "arc_count": 225,
+      "outdegree": {
+        "minimum": 4,
+        "maximum": 5,
+        "exactly_r": false
+      },
+      "digon_count": 0,
+      "digons": [],
+      "raw_file_sha256": null,
+      "canonical_adjacency_sha256": "b4134a98d2c27cea15e02abc2c1f097678ae5fa915a102ab16a9f14574071ff8",
+      "bfs_girth": 4,
+      "bfs_shortest_cycle": [
+        0,
+        39,
+        8,
+        9,
+        0
+      ],
+      "boolean_matrix_girth": 4,
+      "algorithms_agree": true,
+      "positive_degree_cycle_exists": true,
+      "no_cycle_at_or_below_ch_threshold": false,
+      "ch77_parameters_match": false,
+      "is_ch77_counterexample": false,
+      "is_counterexample": false,
+      "verdict": "not_counterexample"
+    },
+    "weighted_verification": {
+      "schema_version": 1,
+      "valid_construction": true,
+      "meets_required_girth": true,
+      "required_girth": 4,
+      "satisfies_declared_model": true,
+      "weighted_input_sha256": null,
+      "base_n": 50,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "r": 7,
+      "target_n": 75,
+      "expanded_n": 75,
+      "weighted_outdegrees": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "capped_weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "capped_total_weight": 75,
+      "capped_weighted_outdegrees": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "base_verification": {
+        "schema_version": 1,
+        "valid_graph": true,
+        "mode": "general_ch",
+        "n": 50,
+        "r": 1,
+        "ch_threshold": 50,
+        "arc_count": 225,
+        "outdegree": {
+          "minimum": 4,
+          "maximum": 5,
+          "exactly_r": false
+        },
+        "digon_count": 0,
+        "digons": [],
+        "raw_file_sha256": null,
+        "canonical_adjacency_sha256": "b4134a98d2c27cea15e02abc2c1f097678ae5fa915a102ab16a9f14574071ff8",
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          39,
+          8,
+          9,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "algorithms_agree": true,
+        "positive_degree_cycle_exists": true,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "ch77_parameters_match": false,
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "verdict": "not_counterexample"
+      },
+      "expanded_verification": {
+        "schema_version": 1,
+        "valid_graph": true,
+        "mode": "general_ch",
+        "n": 75,
+        "r": 7,
+        "ch_threshold": 11,
+        "arc_count": 525,
+        "outdegree": {
+          "minimum": 7,
+          "maximum": 7,
+          "exactly_r": true
+        },
+        "digon_count": 0,
+        "digons": [],
+        "raw_file_sha256": null,
+        "canonical_adjacency_sha256": "ed187ce53439e879a109ad48ccfe73106a32277b0988c4fd23b697e365b31810",
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          53,
+          8,
+          9,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "algorithms_agree": true,
+        "positive_degree_cycle_exists": true,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "ch77_parameters_match": false,
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "verdict": "not_counterexample"
+      },
+      "thinned_verification": {
+        "schema_version": 1,
+        "valid_graph": true,
+        "mode": "general_ch",
+        "n": 75,
+        "r": 7,
+        "ch_threshold": 11,
+        "arc_count": 525,
+        "outdegree": {
+          "minimum": 7,
+          "maximum": 7,
+          "exactly_r": true
+        },
+        "digon_count": 0,
+        "digons": [],
+        "raw_file_sha256": null,
+        "canonical_adjacency_sha256": "ed187ce53439e879a109ad48ccfe73106a32277b0988c4fd23b697e365b31810",
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          53,
+          8,
+          9,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "algorithms_agree": true,
+        "positive_degree_cycle_exists": true,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "ch77_parameters_match": false,
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "verdict": "not_counterexample"
+      },
+      "padding": {
+        "requested": false,
+        "added_vertex_count": 0,
+        "target_threshold": 11,
+        "reason": "already_at_target"
+      },
+      "graph": {
+        "n": 75,
+        "r": 7,
+        "adjacency": [
+          [
+            6,
+            53,
+            54,
+            57,
+            58,
+            73,
+            74
+          ],
+          [
+            0,
+            33,
+            34,
+            51,
+            52,
+            73,
+            74
+          ],
+          [
+            14,
+            18,
+            21,
+            37,
+            38,
+            73,
+            74
+          ],
+          [
+            11,
+            61,
+            62,
+            65,
+            66,
+            73,
+            74
+          ],
+          [
+            0,
+            15,
+            22,
+            35,
+            36,
+            73,
+            74
+          ],
+          [
+            2,
+            33,
+            34,
+            67,
+            68,
+            71,
+            72
+          ],
+          [
+            15,
+            29,
+            30,
+            63,
+            64,
+            71,
+            72
+          ],
+          [
+            13,
+            51,
+            52,
+            55,
+            56,
+            71,
+            72
+          ],
+          [
+            9,
+            16,
+            23,
+            59,
+            60,
+            71,
+            72
+          ],
+          [
+            0,
+            3,
+            10,
+            63,
+            64,
+            71,
+            72
+          ],
+          [
+            5,
+            14,
+            17,
+            53,
+            54,
+            69,
+            70
+          ],
+          [
+            5,
+            41,
+            42,
+            65,
+            66,
+            69,
+            70
+          ],
+          [
+            0,
+            13,
+            22,
+            31,
+            32,
+            69,
+            70
+          ],
+          [
+            8,
+            35,
+            36,
+            51,
+            52,
+            69,
+            70
+          ],
+          [
+            17,
+            33,
+            34,
+            63,
+            64,
+            69,
+            70
+          ],
+          [
+            3,
+            27,
+            28,
+            29,
+            30,
+            39,
+            40
+          ],
+          [
+            5,
+            7,
+            14,
+            33,
+            34,
+            67,
+            68
+          ],
+          [
+            4,
+            39,
+            40,
+            59,
+            60,
+            67,
+            68
+          ],
+          [
+            6,
+            8,
+            9,
+            39,
+            40,
+            41,
+            42
+          ],
+          [
+            7,
+            49,
+            50,
+            53,
+            54,
+            65,
+            66
+          ],
+          [
+            10,
+            11,
+            12,
+            61,
+            62,
+            65,
+            66
+          ],
+          [
+            7,
+            16,
+            24,
+            55,
+            56,
+            65,
+            66
+          ],
+          [
+            19,
+            27,
+            28,
+            37,
+            38,
+            63,
+            64
+          ],
+          [
+            17,
+            20,
+            21,
+            51,
+            52,
+            63,
+            64
+          ],
+          [
+            18,
+            39,
+            40,
+            53,
+            54,
+            61,
+            62
+          ],
+          [
+            23,
+            41,
+            42,
+            57,
+            58,
+            61,
+            62
+          ],
+          [
+            23,
+            41,
+            42,
+            57,
+            58,
+            61,
+            62
+          ],
+          [
+            3,
+            7,
+            11,
+            25,
+            26,
+            39,
+            40
+          ],
+          [
+            3,
+            7,
+            11,
+            25,
+            26,
+            39,
+            40
+          ],
+          [
+            10,
+            25,
+            26,
+            43,
+            44,
+            47,
+            48
+          ],
+          [
+            10,
+            25,
+            26,
+            43,
+            44,
+            47,
+            48
+          ],
+          [
+            2,
+            4,
+            6,
+            27,
+            28,
+            61,
+            62
+          ],
+          [
+            2,
+            4,
+            6,
+            27,
+            28,
+            61,
+            62
+          ],
+          [
+            18,
+            19,
+            20,
+            31,
+            32,
+            47,
+            48
+          ],
+          [
+            18,
+            19,
+            20,
+            31,
+            32,
+            47,
+            48
+          ],
+          [
+            1,
+            2,
+            18,
+            25,
+            26,
+            51,
+            52
+          ],
+          [
+            1,
+            2,
+            18,
+            25,
+            26,
+            51,
+            52
+          ],
+          [
+            16,
+            25,
+            26,
+            45,
+            46,
+            55,
+            56
+          ],
+          [
+            16,
+            25,
+            26,
+            45,
+            46,
+            55,
+            56
+          ],
+          [
+            1,
+            29,
+            30,
+            45,
+            46,
+            57,
+            58
+          ],
+          [
+            1,
+            29,
+            30,
+            45,
+            46,
+            57,
+            58
+          ],
+          [
+            9,
+            31,
+            32,
+            47,
+            48,
+            49,
+            50
+          ],
+          [
+            9,
+            31,
+            32,
+            47,
+            48,
+            49,
+            50
+          ],
+          [
+            14,
+            35,
+            36,
+            37,
+            38,
+            59,
+            60
+          ],
+          [
+            14,
+            35,
+            36,
+            37,
+            38,
+            59,
+            60
+          ],
+          [
+            4,
+            16,
+            21,
+            55,
+            56,
+            57,
+            58
+          ],
+          [
+            4,
+            16,
+            21,
+            55,
+            56,
+            57,
+            58
+          ],
+          [
+            21,
+            27,
+            28,
+            31,
+            32,
+            37,
+            38
+          ],
+          [
+            21,
+            27,
+            28,
+            31,
+            32,
+            37,
+            38
+          ],
+          [
+            12,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48
+          ],
+          [
+            12,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48
+          ],
+          [
+            5,
+            9,
+            15,
+            29,
+            30,
+            59,
+            60
+          ],
+          [
+            5,
+            9,
+            15,
+            29,
+            30,
+            59,
+            60
+          ],
+          [
+            3,
+            8,
+            23,
+            41,
+            42,
+            49,
+            50
+          ],
+          [
+            3,
+            8,
+            23,
+            41,
+            42,
+            49,
+            50
+          ],
+          [
+            1,
+            12,
+            24,
+            29,
+            30,
+            53,
+            54
+          ],
+          [
+            1,
+            12,
+            24,
+            29,
+            30,
+            53,
+            54
+          ],
+          [
+            22,
+            31,
+            32,
+            41,
+            42,
+            43,
+            44
+          ],
+          [
+            22,
+            31,
+            32,
+            41,
+            42,
+            43,
+            44
+          ],
+          [
+            2,
+            15,
+            24,
+            27,
+            28,
+            45,
+            46
+          ],
+          [
+            2,
+            15,
+            24,
+            27,
+            28,
+            45,
+            46
+          ],
+          [
+            10,
+            11,
+            19,
+            43,
+            44,
+            67,
+            68
+          ],
+          [
+            10,
+            11,
+            19,
+            43,
+            44,
+            67,
+            68
+          ],
+          [
+            24,
+            35,
+            36,
+            49,
+            50,
+            59,
+            60
+          ],
+          [
+            24,
+            35,
+            36,
+            49,
+            50,
+            59,
+            60
+          ],
+          [
+            1,
+            13,
+            17,
+            35,
+            36,
+            37,
+            38
+          ],
+          [
+            1,
+            13,
+            17,
+            35,
+            36,
+            37,
+            38
+          ],
+          [
+            4,
+            12,
+            22,
+            43,
+            44,
+            47,
+            48
+          ],
+          [
+            4,
+            12,
+            22,
+            43,
+            44,
+            47,
+            48
+          ],
+          [
+            6,
+            19,
+            23,
+            33,
+            34,
+            45,
+            46
+          ],
+          [
+            6,
+            19,
+            23,
+            33,
+            34,
+            45,
+            46
+          ],
+          [
+            20,
+            25,
+            26,
+            55,
+            56,
+            67,
+            68
+          ],
+          [
+            20,
+            25,
+            26,
+            55,
+            56,
+            67,
+            68
+          ],
+          [
+            8,
+            13,
+            20,
+            49,
+            50,
+            57,
+            58
+          ],
+          [
+            8,
+            13,
+            20,
+            49,
+            50,
+            57,
+            58
+          ]
+        ]
+      },
+      "graph_json_encoding": "UTF-8 json.dumps(graph, indent=2, sort_keys=True) followed by one newline",
+      "graph_json_sha256": "c88aeacfcdba3644d50058d88bd691154ff01aefba6c47867582fbcb20b4db78",
+      "graph_verification": {
+        "schema_version": 1,
+        "valid_graph": true,
+        "mode": "general_ch",
+        "n": 75,
+        "r": 7,
+        "ch_threshold": 11,
+        "arc_count": 525,
+        "outdegree": {
+          "minimum": 7,
+          "maximum": 7,
+          "exactly_r": true
+        },
+        "digon_count": 0,
+        "digons": [],
+        "raw_file_sha256": "c88aeacfcdba3644d50058d88bd691154ff01aefba6c47867582fbcb20b4db78",
+        "canonical_adjacency_sha256": "ed187ce53439e879a109ad48ccfe73106a32277b0988c4fd23b697e365b31810",
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          53,
+          8,
+          9,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "algorithms_agree": true,
+        "positive_degree_cycle_exists": true,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "ch77_parameters_match": false,
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "verdict": "not_counterexample"
+      },
+      "is_counterexample": false,
+      "is_target_counterexample": false,
+      "is_ch77_counterexample": false,
+      "verdict": "not_counterexample"
+    }
+  },
+  "known_ownership_prefix_replay": [
+    {
+      "owner_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "prefix": [
+        {
+          "assigned_count": 0,
+          "domain_sha256": "2975095e4e4319441b88172e9a9029bcf7c973242362e8c4328816b2d730a09b",
+          "allowed_pair_count": 2275,
+          "minimum_domain_size": 45,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 1,
+          "domain_sha256": "2f075f163630fd8f357746f2e0f1dd74e02da5e3562820829248af23d1d160e2",
+          "allowed_pair_count": 2170,
+          "minimum_domain_size": 41,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 2,
+          "domain_sha256": "e912e83e32c7c6e1a4fb445e6b3a60184ffd2da597f75f6e271e80dfcff78504",
+          "allowed_pair_count": 2062,
+          "minimum_domain_size": 38,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 3,
+          "domain_sha256": "63ce76bffddbabb5c12c6a978f13ea3b63dc70f8725821d112b5295467978321",
+          "allowed_pair_count": 1958,
+          "minimum_domain_size": 36,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 4,
+          "domain_sha256": "455aa6af9a87fbb8812a2192ccb9031ce8f87babffb645540daa3dd27aa191cc",
+          "allowed_pair_count": 1859,
+          "minimum_domain_size": 33,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 5,
+          "domain_sha256": "272b9c647e69f190de4dc2946d5666e9187c1726a19d4e0579d2cf4d7622b7ac",
+          "allowed_pair_count": 1755,
+          "minimum_domain_size": 30,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 6,
+          "domain_sha256": "f559fcf3e81fe77eec8646038c36fb13083a71dceaf1a69a3a2920ed9b6afcbc",
+          "allowed_pair_count": 1650,
+          "minimum_domain_size": 26,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 7,
+          "domain_sha256": "cd7f7759e3cdb91e59f9ae2b5e0b7695a08b0b988c04f7887c75ea0bc9233c12",
+          "allowed_pair_count": 1562,
+          "minimum_domain_size": 25,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 8,
+          "domain_sha256": "f8b1010f4ed31b6e189b9290a4e80ab3161074102c8d14766c0b838f4369ad6d",
+          "allowed_pair_count": 1471,
+          "minimum_domain_size": 24,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 9,
+          "domain_sha256": "2e49d93fe1fe475ecb1a57d168f9d8b57793f0c1da101757d23f5bc81f428ae6",
+          "allowed_pair_count": 1380,
+          "minimum_domain_size": 23,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 10,
+          "domain_sha256": "cbd049afce4895a205974c6e2bc7e0963535a5e4999448791d9fcfd196d1b9c8",
+          "allowed_pair_count": 1287,
+          "minimum_domain_size": 21,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 11,
+          "domain_sha256": "8295032d1dfa88967689eae1b1e661cf66b0b89dde8ed8fbdac8680b66c05519",
+          "allowed_pair_count": 1200,
+          "minimum_domain_size": 21,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 12,
+          "domain_sha256": "9de1e7cdd304f5a7cc278d6d25cc38cf02781c79d8576405c02bb933bba03e32",
+          "allowed_pair_count": 1132,
+          "minimum_domain_size": 21,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 13,
+          "domain_sha256": "a87522e2e92b8d368dac9368c41b180c9e00da2906362fa2442b582096129430",
+          "allowed_pair_count": 1053,
+          "minimum_domain_size": 19,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 14,
+          "domain_sha256": "3f3036526a5d02ebf8be9ac537879fa9e737acc4fecf9b999df6659e69f20c39",
+          "allowed_pair_count": 977,
+          "minimum_domain_size": 18,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 15,
+          "domain_sha256": "b8b7cb54dc9f31c9c9387c8b37962d3139ddcb27227724917e1036b5b8ff011e",
+          "allowed_pair_count": 902,
+          "minimum_domain_size": 14,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 16,
+          "domain_sha256": "73505d270406839928590222d09dd686da02802a8a8cf0c7a656139e912a8698",
+          "allowed_pair_count": 831,
+          "minimum_domain_size": 14,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 17,
+          "domain_sha256": "def87d74f6670d77c14392c46b34fe8d6e0a8867ef35e9035dc8c6f64c22f5c9",
+          "allowed_pair_count": 760,
+          "minimum_domain_size": 12,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 18,
+          "domain_sha256": "72925c52aa5126a2cbd5c0b18f6eec973ef5f8812236ace5910bb647eebe1dc5",
+          "allowed_pair_count": 703,
+          "minimum_domain_size": 11,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 19,
+          "domain_sha256": "6e0b4a1e841c17a62b1c9b80bde32e4b07d5d152a20b31cbf448eae52c286a71",
+          "allowed_pair_count": 641,
+          "minimum_domain_size": 11,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 20,
+          "domain_sha256": "d69cf88c39b45a1ce354a7d8bbfb52040f5907971cad1477647ecc9673b93ee1",
+          "allowed_pair_count": 573,
+          "minimum_domain_size": 11,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 21,
+          "domain_sha256": "5acd30e81aed25c157c90a93ea47ab4b10a7210713a2c6e0095014fbbcbf3d2c",
+          "allowed_pair_count": 513,
+          "minimum_domain_size": 8,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 22,
+          "domain_sha256": "1a1d4d16df3a03346ee2efa6d3746109cb45262e30c5a27ad9d1c5968e673851",
+          "allowed_pair_count": 453,
+          "minimum_domain_size": 8,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 23,
+          "domain_sha256": "27cd0fa650f715a3f3280234a2bf35d9d1d505f465f2ef779f39682f4a0eb69f",
+          "allowed_pair_count": 401,
+          "minimum_domain_size": 7,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 24,
+          "domain_sha256": "9a82eef99fdb9af953d9790905a753eb36f1ceecce575c746bd0f111b89d0d67",
+          "allowed_pair_count": 357,
+          "minimum_domain_size": 6,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 25,
+          "domain_sha256": "98d172bd9c7ab846238375c37ea39fdafce1bb140e225eb92ed86d5f84c97cd2",
+          "allowed_pair_count": 312,
+          "minimum_domain_size": 5,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 26,
+          "domain_sha256": "5af322716a5b933f1fd2b7835001179ef6f4b251b96f7a1062149c78945d7f89",
+          "allowed_pair_count": 265,
+          "minimum_domain_size": 4,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 27,
+          "domain_sha256": "d1573c66a53aeff3bd7ef82f0731c6c0a6dd3ad50b95bbfe59b0bcd92bcbe692",
+          "allowed_pair_count": 233,
+          "minimum_domain_size": 3,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 28,
+          "domain_sha256": "d93f11da1941dd63e0bc0c5b1987b90c768d2f6b17c7810aac1f69d8bd5651ae",
+          "allowed_pair_count": 196,
+          "minimum_domain_size": 3,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 29,
+          "domain_sha256": "2612864739fa0438e858ec5daf664e1285f8ce25ef8a8dea2348d98e7e3ab08c",
+          "allowed_pair_count": 165,
+          "minimum_domain_size": 3,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 30,
+          "domain_sha256": "8595a60ce004926949d1a535e1f27d8172f31cfda2a834ab815eb01cc714d591",
+          "allowed_pair_count": 148,
+          "minimum_domain_size": 3,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 31,
+          "domain_sha256": "9a37e669f824b6605f4912f53befc90b86556ca7b1d0d6e3c6e429a22b925a8c",
+          "allowed_pair_count": 124,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 32,
+          "domain_sha256": "c104090601e4df335b064ab6935d2c29e8bed8e72f8ce83eba5810cc868d6c06",
+          "allowed_pair_count": 101,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 33,
+          "domain_sha256": "0cbfa9acc0941d221ea1ff668acb1da4187d3776538036c3309edb67cbcf5b0f",
+          "allowed_pair_count": 87,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 34,
+          "domain_sha256": "007e25f2952bcad17acf094fcc4d88c0e225a2f9e0d7ae1a2e37169d63a74822",
+          "allowed_pair_count": 72,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 35,
+          "domain_sha256": "f598fa5e002daf6c3c9e54aa73df99f489b0a1c90de21cc5c2ee51f126f191b7",
+          "allowed_pair_count": 52,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 36,
+          "domain_sha256": "bc1c1c6cce653e84c559e62b098e4c99ecf458d967cdd66009258fdcba79c23f",
+          "allowed_pair_count": 41,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 37,
+          "domain_sha256": "5b78eccc35d75ae959b5de02f7f67a44637760d2969a1f0455d9c077142e7911",
+          "allowed_pair_count": 36,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 38,
+          "domain_sha256": "6fe3f79f03adea60dbf5d20d28715d4ccb03d0d0a81b22500951f2db2a4414c0",
+          "allowed_pair_count": 26,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 39,
+          "domain_sha256": "12b3fe0bbe6c5777dcfe9e2e6274ccddcedb589642bfc626bd0b6813beccec13",
+          "allowed_pair_count": 24,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 40,
+          "domain_sha256": "2cb3b071fcc0ab281941bcae45cec8a0cedc3a8e518067fba4aca011fc21863c",
+          "allowed_pair_count": 21,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 41,
+          "domain_sha256": "20212cb05d661ddeb4600f986aaedadf6647960ff9fcb5ef227eb17a144f5c55",
+          "allowed_pair_count": 18,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 42,
+          "domain_sha256": "3891d2e58bb16d7b77240aaa04fd75c560ad84843869ea003594e29483670664",
+          "allowed_pair_count": 15,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 43,
+          "domain_sha256": "f5fef3bcd611cd086f7f7e43614dd9550ab5261ce5a58c09df8580be8eb2f22a",
+          "allowed_pair_count": 13,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 44,
+          "domain_sha256": "8841682f735987177c77def034c38941cd8be90bde5ef5384c92609426728e36",
+          "allowed_pair_count": 10,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 45,
+          "domain_sha256": "bd16b6d6e4e1fc250402680a94d62b71d6e3c02106f6783d09e0991ba84db555",
+          "allowed_pair_count": 6,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 46,
+          "domain_sha256": "5a76a1338158dd31a9ad634aebc58c3c16a383564fd48f0f3950d9a170c3dfb0",
+          "allowed_pair_count": 5,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 47,
+          "domain_sha256": "37ee827e81d3977deae33be59feace0c931ecf586c658c31b748b2d98febe4ef",
+          "allowed_pair_count": 3,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 48,
+          "domain_sha256": "33c92a0ac6a24176fbba2c42b366063e3e38636354c48469015f6f3bc2dc33ca",
+          "allowed_pair_count": 2,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 49,
+          "domain_sha256": "f49582a6acd5c6eb453dd0c8320cb0c46b331f6b530f5f8df7c89ed3719acbe9",
+          "allowed_pair_count": 1,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 50,
+          "domain_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "allowed_pair_count": 0,
+          "minimum_domain_size": 0,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        }
+      ]
+    },
+    {
+      "owner_order": [
+        39,
+        5,
+        7,
+        48,
+        46,
+        29,
+        37,
+        19,
+        17,
+        31,
+        22,
+        33,
+        45,
+        34,
+        6,
+        25,
+        10,
+        35,
+        24,
+        21,
+        41,
+        2,
+        44,
+        26,
+        27,
+        3,
+        1,
+        16,
+        8,
+        30,
+        36,
+        12,
+        14,
+        13,
+        18,
+        11,
+        40,
+        9,
+        42,
+        4,
+        20,
+        15,
+        47,
+        49,
+        32,
+        38,
+        43,
+        23,
+        0,
+        28
+      ],
+      "prefix": [
+        {
+          "assigned_count": 0,
+          "domain_sha256": "2975095e4e4319441b88172e9a9029bcf7c973242362e8c4328816b2d730a09b",
+          "allowed_pair_count": 2275,
+          "minimum_domain_size": 45,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 1,
+          "domain_sha256": "d0fb091118d3ecf130e677bd892218ea89eca72d4b7cb89bc5712a47c2840cf4",
+          "allowed_pair_count": 2162,
+          "minimum_domain_size": 40,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 2,
+          "domain_sha256": "cb7eadfce0305f72fb9e7bf272fb6de162209c9acb15b08d3f1d98030e0e8c09",
+          "allowed_pair_count": 2059,
+          "minimum_domain_size": 39,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 3,
+          "domain_sha256": "0a8ec546a5b518f19edd8136d17ca9384e886d693f894bbb1904c25628c25de3",
+          "allowed_pair_count": 1958,
+          "minimum_domain_size": 37,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 4,
+          "domain_sha256": "e74ba15a56d07a490a18f5fe1f453ea88d22363b42aea1d4f342f1ddacfc5c93",
+          "allowed_pair_count": 1848,
+          "minimum_domain_size": 33,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 5,
+          "domain_sha256": "ee19e7a29bddb11b51738ba0c1bccf4cdd03ae332e8a39bd4adeedc651ec3349",
+          "allowed_pair_count": 1731,
+          "minimum_domain_size": 32,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 6,
+          "domain_sha256": "8eb8cf2b23125fc2d93b94d4583f74cec4f5ddffdb631c10dc7fc85a5d7fa6b4",
+          "allowed_pair_count": 1628,
+          "minimum_domain_size": 29,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 7,
+          "domain_sha256": "8fe102c940d907232a4a21ca02f60ceedd1445c7cae454ebfa3dbf79a3d86023",
+          "allowed_pair_count": 1526,
+          "minimum_domain_size": 23,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 8,
+          "domain_sha256": "fa120cef7704691aeec4c4b54558f7ca96657f721e81e2a7efc528fa7e177ad0",
+          "allowed_pair_count": 1431,
+          "minimum_domain_size": 22,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 9,
+          "domain_sha256": "3e7865d60c5714623e135214cc8808cf425ef2c254ba669b51e7854e2a550acd",
+          "allowed_pair_count": 1337,
+          "minimum_domain_size": 20,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 10,
+          "domain_sha256": "a9ef581dd408f5713c59c3852c01461a310ab5e7f1c4d40d43c1bae1b6091bb6",
+          "allowed_pair_count": 1247,
+          "minimum_domain_size": 19,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 11,
+          "domain_sha256": "8037708a98a788ec1a955650fad356b620f492df31012b51aced62f36b6e48e5",
+          "allowed_pair_count": 1173,
+          "minimum_domain_size": 19,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 12,
+          "domain_sha256": "20f28f99d33d05270acba7ac4c6a48cc314bd2948ce16002a9898f1504d6bdcf",
+          "allowed_pair_count": 1089,
+          "minimum_domain_size": 16,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 13,
+          "domain_sha256": "3347dce638a8fdf91527f325e271e16621273205aec12e39880a48fde64c86b5",
+          "allowed_pair_count": 1003,
+          "minimum_domain_size": 15,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 14,
+          "domain_sha256": "99a7d1a0765344573442554a48c92bf91da44753229cf0241b847a64322e5c2f",
+          "allowed_pair_count": 938,
+          "minimum_domain_size": 14,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 15,
+          "domain_sha256": "cc42d2056a1729458ea390d1417e755a6ab86593a6d9925e282a881a5804d874",
+          "allowed_pair_count": 858,
+          "minimum_domain_size": 13,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 16,
+          "domain_sha256": "50094e2e48df9ae71b388c1ce4eeb2105770a63705a0a959775ec7458ec974d4",
+          "allowed_pair_count": 791,
+          "minimum_domain_size": 12,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 17,
+          "domain_sha256": "c9ba6630c3ba6bed8cdb0da6788166df67ccdacc2ed186fbb425855b6a48c1db",
+          "allowed_pair_count": 724,
+          "minimum_domain_size": 12,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 18,
+          "domain_sha256": "350fc24a98b87d69a8ca39148c904b6844a7b0bddb4b76c3032f425d40b14065",
+          "allowed_pair_count": 660,
+          "minimum_domain_size": 8,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 19,
+          "domain_sha256": "8f4e139d10774a11db51468897b5886dcae32eb24ee84e59e00f7cdf7e6d5f71",
+          "allowed_pair_count": 591,
+          "minimum_domain_size": 7,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 20,
+          "domain_sha256": "a65ac3583110b8533423b24883c06501ad00b485ab143dae8877d146b27989b1",
+          "allowed_pair_count": 535,
+          "minimum_domain_size": 6,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 21,
+          "domain_sha256": "1e5a1e0339967be6d8b64a7db4e65dadcadead24d69748d15807b775ecaf2d6b",
+          "allowed_pair_count": 483,
+          "minimum_domain_size": 6,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 22,
+          "domain_sha256": "5ca2efd3925f1bad28ab20b0267131d7cba4bfb70c3212881aa6b57592e653fc",
+          "allowed_pair_count": 434,
+          "minimum_domain_size": 5,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 23,
+          "domain_sha256": "c2732bdd46f694b0924af7e82bd1d75002b0b7899b08aa65db270460c49bab01",
+          "allowed_pair_count": 394,
+          "minimum_domain_size": 5,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 24,
+          "domain_sha256": "19d140f4d82c40813727f27066a3ffdccc11a184fe6d401cb83dfaca4c9f4957",
+          "allowed_pair_count": 341,
+          "minimum_domain_size": 4,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 25,
+          "domain_sha256": "c7e1a4bb28c18889b7d05738ffdd5e20c02583bcafbd2ce40657e193bb434173",
+          "allowed_pair_count": 296,
+          "minimum_domain_size": 4,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 26,
+          "domain_sha256": "0e7ae8d921a48bb41098919aa5f7211c57cfc4d57c7162fddff8db0550c1c22f",
+          "allowed_pair_count": 259,
+          "minimum_domain_size": 4,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 27,
+          "domain_sha256": "4138aa947c9ab20c24e3cef62eb9e55fd1528e9871053d37bd848244c1bb3ad3",
+          "allowed_pair_count": 215,
+          "minimum_domain_size": 3,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 28,
+          "domain_sha256": "86e3be5fb488cec4f21d4b1be520594546721a0b3fc266f3a3dd32c3416cb5e3",
+          "allowed_pair_count": 189,
+          "minimum_domain_size": 3,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 29,
+          "domain_sha256": "e2a0665fd0fe68626e66dc98316453678818ddfc47a877e63d0dbfa1b3516665",
+          "allowed_pair_count": 161,
+          "minimum_domain_size": 2,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 30,
+          "domain_sha256": "e1f34d5c08ae1ea5f659a0d041df19af22592b5b1b41236fdf80ba5b150439fd",
+          "allowed_pair_count": 138,
+          "minimum_domain_size": 2,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 31,
+          "domain_sha256": "45d827029c3a9607851db67909ea499696cfbe4bd7e97360e285b516ce49c5c3",
+          "allowed_pair_count": 123,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 32,
+          "domain_sha256": "84b589a8b9b6af4edcfd54a2a5d10da39c5c40314a5a96d85f3ed1bc43188e60",
+          "allowed_pair_count": 101,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 33,
+          "domain_sha256": "1bdba2566d9e969fa3f525a5cea5572298664e95c3a1229e55f7ae8052447f4f",
+          "allowed_pair_count": 90,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 34,
+          "domain_sha256": "70b73ea91da65d4e505246a7709c39d1b642357c8cc44a6fb1207b3ebb74b0eb",
+          "allowed_pair_count": 77,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 35,
+          "domain_sha256": "87959a89744cc310ee442903d59418887e9a7abe0ae738f45811ee54f5164b3d",
+          "allowed_pair_count": 62,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 36,
+          "domain_sha256": "6274418f0cdce01a8d230875261b4244292543fb1720e7855d838df8c43e926f",
+          "allowed_pair_count": 51,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 37,
+          "domain_sha256": "f421fe8a6460e1b7b180066b4c891cc9e0834fd6b0c13b20fa9d9d4f6930bb1d",
+          "allowed_pair_count": 48,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 38,
+          "domain_sha256": "43c29aa153e180c880f7a117483b9eae12aaefc70d091a5e01ef1d65bbd90f23",
+          "allowed_pair_count": 42,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 39,
+          "domain_sha256": "38db68a241bbff8b370f6028aa56eae292e424534e5ff54b39e870ba3471e3c4",
+          "allowed_pair_count": 35,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 40,
+          "domain_sha256": "b621af0cdba901d3d583822c22b7962a2e09c1e5a4a611b8307e1418f188ca97",
+          "allowed_pair_count": 22,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 41,
+          "domain_sha256": "634535855b8420332bb58dd18b5452325739a802bb469a222e6ea3a552d597be",
+          "allowed_pair_count": 14,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 42,
+          "domain_sha256": "7789ed660f4aa84d740b5e3b5693bc78aa912502d305cb931e4c26683530adc1",
+          "allowed_pair_count": 11,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 43,
+          "domain_sha256": "096d85e3c7613a9144067538208955f71564e05243c55606a4f173883f6f0116",
+          "allowed_pair_count": 9,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 44,
+          "domain_sha256": "81db3f40cac8f76de2c1818cc337612bf1377f50cbd0730bc2fb52e9c7fe3ee8",
+          "allowed_pair_count": 6,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 45,
+          "domain_sha256": "c4379348709ae24cbb69b8c313bcd2d9588b224c39c60dc25f0aa16fc64cc5b6",
+          "allowed_pair_count": 5,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 46,
+          "domain_sha256": "a13cc99f90aa97ba75377222e4d33b463ff6a32158cf77944b779c8279f48edb",
+          "allowed_pair_count": 4,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 47,
+          "domain_sha256": "5797e48e4b276083003140f2b0e7d565a935e8bb835872158faefe3607743fa0",
+          "allowed_pair_count": 3,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 48,
+          "domain_sha256": "47c15caf18eb64ba7eaaf41058f48d1956e647b623005c86a2937448f23b4a97",
+          "allowed_pair_count": 2,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 49,
+          "domain_sha256": "29b039c5a0ae04b2c128e9a62a941d693b48596ea9170e221c53da68291bfc95",
+          "allowed_pair_count": 1,
+          "minimum_domain_size": 1,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        },
+        {
+          "assigned_count": 50,
+          "domain_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "allowed_pair_count": 0,
+          "minimum_domain_size": 0,
+          "remaining_known_ownership_allowed": true,
+          "matching_perfect": true
+        }
+      ]
+    }
+  ],
+  "known_four_cycle_threshold_control": {
+    "partial_assignment": [
+      21,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      38,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      33,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "owner": 9,
+    "row": 46,
+    "return_path": [
+      0,
+      39,
+      8,
+      9
+    ],
+    "allowed_at_girth4": true,
+    "rejected_at_girth5": true
+  },
+  "strict_hall_fixture": [
+    {
+      "name": "four_row_strict_branch",
+      "rows": [
+        [
+          1,
+          3
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ]
+      ],
+      "partial_assignment": [
+        0,
+        -1,
+        1,
+        -1
+      ],
+      "positive_ownership": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "loopless_completion_of_dead_prefix": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "target_girth": 3,
+      "safe_domains": {
+        "1": [
+          3
+        ],
+        "3": [
+          3
+        ]
+      },
+      "matching": {
+        "perfect": false,
+        "matching": {
+          "1": 3
+        },
+        "hall_owners": [
+          1,
+          3
+        ],
+        "hall_rows": [
+          3
+        ]
+      },
+      "hall_certificate": {
+        "partial_assignment": [
+          0,
+          -1,
+          1,
+          -1
+        ],
+        "target_girth": 3,
+        "hall_owners": [
+          1,
+          3
+        ],
+        "hall_rows": [
+          3
+        ],
+        "unused_rows": [
+          2,
+          3
+        ],
+        "forbidden_pair_witnesses": [
+          {
+            "owner": 1,
+            "row": 2,
+            "return_path": [
+              0,
+              1
+            ]
+          },
+          {
+            "owner": 3,
+            "row": 2,
+            "return_path": [
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      "positive_graph_verification": {
+        "schema_version": 1,
+        "valid_graph": true,
+        "mode": "general_ch",
+        "n": 4,
+        "r": 1,
+        "ch_threshold": 4,
+        "arc_count": 5,
+        "outdegree": {
+          "minimum": 1,
+          "maximum": 2,
+          "exactly_r": false
+        },
+        "digon_count": 0,
+        "digons": [],
+        "raw_file_sha256": null,
+        "canonical_adjacency_sha256": "dc7305a308b5f8e77d4dcb3f925e41abd978fc8c8f62216c4b5a6cdd4cd95d85",
+        "bfs_girth": 3,
+        "bfs_shortest_cycle": [
+          0,
+          2,
+          1,
+          0
+        ],
+        "boolean_matrix_girth": 3,
+        "algorithms_agree": true,
+        "positive_degree_cycle_exists": true,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "ch77_parameters_match": false,
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "verdict": "not_counterexample"
+      },
+      "loopless_completion_girth": 2
+    },
+    {
+      "name": "six_row_strict_branch",
+      "rows": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "partial_assignment": [
+        0,
+        2,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "positive_ownership": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "loopless_completion_of_dead_prefix": [
+        0,
+        2,
+        3,
+        4,
+        1,
+        5
+      ],
+      "target_girth": 3,
+      "safe_domains": {
+        "2": [
+          3
+        ],
+        "3": [
+          3
+        ],
+        "4": [
+          1
+        ],
+        "5": [
+          1
+        ]
+      },
+      "matching": {
+        "perfect": false,
+        "matching": {
+          "2": 3,
+          "4": 1
+        },
+        "hall_owners": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "hall_rows": [
+          1,
+          3
+        ]
+      },
+      "hall_certificate": {
+        "partial_assignment": [
+          0,
+          2,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "target_girth": 3,
+        "hall_owners": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "hall_rows": [
+          1,
+          3
+        ],
+        "unused_rows": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "forbidden_pair_witnesses": [
+          {
+            "owner": 2,
+            "row": 4,
+            "return_path": [
+              0,
+              2
+            ]
+          },
+          {
+            "owner": 2,
+            "row": 5,
+            "return_path": [
+              0,
+              2
+            ]
+          },
+          {
+            "owner": 3,
+            "row": 4,
+            "return_path": [
+              0,
+              3
+            ]
+          },
+          {
+            "owner": 3,
+            "row": 5,
+            "return_path": [
+              0,
+              3
+            ]
+          },
+          {
+            "owner": 4,
+            "row": 4,
+            "return_path": [
+              1,
+              4
+            ]
+          },
+          {
+            "owner": 4,
+            "row": 5,
+            "return_path": [
+              1,
+              4
+            ]
+          },
+          {
+            "owner": 5,
+            "row": 4,
+            "return_path": [
+              1,
+              5
+            ]
+          },
+          {
+            "owner": 5,
+            "row": 5,
+            "return_path": [
+              1,
+              5
+            ]
+          }
+        ]
+      },
+      "positive_graph_verification": {
+        "schema_version": 1,
+        "valid_graph": true,
+        "mode": "general_ch",
+        "n": 6,
+        "r": 2,
+        "ch_threshold": 3,
+        "arc_count": 12,
+        "outdegree": {
+          "minimum": 2,
+          "maximum": 2,
+          "exactly_r": true
+        },
+        "digon_count": 0,
+        "digons": [],
+        "raw_file_sha256": null,
+        "canonical_adjacency_sha256": "caeea68b5059b9158328c6dc6ee6cda4c227f3580ad551b5ed19bd95f8f648e7",
+        "bfs_girth": 3,
+        "bfs_shortest_cycle": [
+          0,
+          2,
+          4,
+          0
+        ],
+        "boolean_matrix_girth": 3,
+        "algorithms_agree": true,
+        "positive_degree_cycle_exists": true,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "ch77_parameters_match": false,
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "verdict": "not_counterexample"
+      },
+      "loopless_completion_girth": 2
+    },
+    {
+      "name": "nine_row_nonsingleton_branch",
+      "rows": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "partial_assignment": [
+        0,
+        3,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "positive_ownership": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "loopless_completion_of_dead_prefix": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        1,
+        2,
+        8
+      ],
+      "target_girth": 3,
+      "safe_domains": {
+        "2": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "3": [
+          4,
+          5
+        ],
+        "4": [
+          4,
+          5
+        ],
+        "5": [
+          4,
+          5
+        ],
+        "6": [
+          1,
+          2
+        ],
+        "7": [
+          1,
+          2
+        ],
+        "8": [
+          1,
+          2
+        ]
+      },
+      "matching": {
+        "perfect": false,
+        "matching": {
+          "4": 4,
+          "3": 5,
+          "7": 1,
+          "6": 2
+        },
+        "hall_owners": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "hall_rows": [
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      "hall_certificate": {
+        "partial_assignment": [
+          0,
+          3,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "target_girth": 3,
+        "hall_owners": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "hall_rows": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "unused_rows": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "forbidden_pair_witnesses": [
+          {
+            "owner": 2,
+            "row": 6,
+            "return_path": [
+              2
+            ]
+          },
+          {
+            "owner": 2,
+            "row": 7,
+            "return_path": [
+              2
+            ]
+          },
+          {
+            "owner": 2,
+            "row": 8,
+            "return_path": [
+              2
+            ]
+          },
+          {
+            "owner": 3,
+            "row": 6,
+            "return_path": [
+              0,
+              3
+            ]
+          },
+          {
+            "owner": 3,
+            "row": 7,
+            "return_path": [
+              0,
+              3
+            ]
+          },
+          {
+            "owner": 3,
+            "row": 8,
+            "return_path": [
+              0,
+              3
+            ]
+          },
+          {
+            "owner": 4,
+            "row": 6,
+            "return_path": [
+              0,
+              4
+            ]
+          },
+          {
+            "owner": 4,
+            "row": 7,
+            "return_path": [
+              0,
+              4
+            ]
+          },
+          {
+            "owner": 4,
+            "row": 8,
+            "return_path": [
+              0,
+              4
+            ]
+          },
+          {
+            "owner": 5,
+            "row": 6,
+            "return_path": [
+              0,
+              5
+            ]
+          },
+          {
+            "owner": 5,
+            "row": 7,
+            "return_path": [
+              0,
+              5
+            ]
+          },
+          {
+            "owner": 5,
+            "row": 8,
+            "return_path": [
+              0,
+              5
+            ]
+          },
+          {
+            "owner": 6,
+            "row": 6,
+            "return_path": [
+              1,
+              6
+            ]
+          },
+          {
+            "owner": 6,
+            "row": 7,
+            "return_path": [
+              1,
+              6
+            ]
+          },
+          {
+            "owner": 6,
+            "row": 8,
+            "return_path": [
+              1,
+              6
+            ]
+          },
+          {
+            "owner": 7,
+            "row": 6,
+            "return_path": [
+              1,
+              7
+            ]
+          },
+          {
+            "owner": 7,
+            "row": 7,
+            "return_path": [
+              1,
+              7
+            ]
+          },
+          {
+            "owner": 7,
+            "row": 8,
+            "return_path": [
+              1,
+              7
+            ]
+          },
+          {
+            "owner": 8,
+            "row": 6,
+            "return_path": [
+              1,
+              8
+            ]
+          },
+          {
+            "owner": 8,
+            "row": 7,
+            "return_path": [
+              1,
+              8
+            ]
+          },
+          {
+            "owner": 8,
+            "row": 8,
+            "return_path": [
+              1,
+              8
+            ]
+          }
+        ]
+      },
+      "positive_graph_verification": {
+        "schema_version": 1,
+        "valid_graph": true,
+        "mode": "general_ch",
+        "n": 9,
+        "r": 3,
+        "ch_threshold": 3,
+        "arc_count": 27,
+        "outdegree": {
+          "minimum": 3,
+          "maximum": 3,
+          "exactly_r": true
+        },
+        "digon_count": 0,
+        "digons": [],
+        "raw_file_sha256": null,
+        "canonical_adjacency_sha256": "4f95cbd439a91e57d7c90e158203701d23f9c0985a0c5aa02f76758dfcba9cbb",
+        "bfs_girth": 3,
+        "bfs_shortest_cycle": [
+          0,
+          3,
+          6,
+          0
+        ],
+        "boolean_matrix_girth": 3,
+        "algorithms_agree": true,
+        "positive_degree_cycle_exists": true,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "ch77_parameters_match": false,
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "verdict": "not_counterexample"
+      },
+      "loopless_completion_girth": 2
+    },
+    {
+      "name": "six_row_two_sided_nonsingleton_branch",
+      "rows": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "partial_assignment": [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "positive_ownership": [
+        1,
+        3,
+        4,
+        5,
+        0,
+        2
+      ],
+      "loopless_completion_of_dead_prefix": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "target_girth": 3,
+      "safe_domains": {
+        "1": [
+          1,
+          2
+        ],
+        "2": [
+          1,
+          2
+        ],
+        "3": [
+          1,
+          2
+        ],
+        "4": [
+          3,
+          4,
+          5
+        ],
+        "5": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "matching": {
+        "perfect": false,
+        "matching": {
+          "2": 1,
+          "1": 2,
+          "5": 3,
+          "4": 4
+        },
+        "hall_owners": [
+          1,
+          2,
+          3
+        ],
+        "hall_rows": [
+          1,
+          2
+        ]
+      },
+      "hall_certificate": {
+        "partial_assignment": [
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "target_girth": 3,
+        "hall_owners": [
+          1,
+          2,
+          3
+        ],
+        "hall_rows": [
+          1,
+          2
+        ],
+        "unused_rows": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "forbidden_pair_witnesses": [
+          {
+            "owner": 1,
+            "row": 3,
+            "return_path": [
+              0,
+              1
+            ]
+          },
+          {
+            "owner": 1,
+            "row": 4,
+            "return_path": [
+              0,
+              1
+            ]
+          },
+          {
+            "owner": 1,
+            "row": 5,
+            "return_path": [
+              0,
+              1
+            ]
+          },
+          {
+            "owner": 2,
+            "row": 3,
+            "return_path": [
+              0,
+              2
+            ]
+          },
+          {
+            "owner": 2,
+            "row": 4,
+            "return_path": [
+              0,
+              2
+            ]
+          },
+          {
+            "owner": 2,
+            "row": 5,
+            "return_path": [
+              0,
+              2
+            ]
+          },
+          {
+            "owner": 3,
+            "row": 3,
+            "return_path": [
+              0,
+              3
+            ]
+          },
+          {
+            "owner": 3,
+            "row": 4,
+            "return_path": [
+              0,
+              3
+            ]
+          },
+          {
+            "owner": 3,
+            "row": 5,
+            "return_path": [
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      "positive_graph_verification": {
+        "schema_version": 1,
+        "valid_graph": true,
+        "mode": "general_ch",
+        "n": 6,
+        "r": 1,
+        "ch_threshold": 6,
+        "arc_count": 8,
+        "outdegree": {
+          "minimum": 1,
+          "maximum": 3,
+          "exactly_r": false
+        },
+        "digon_count": 0,
+        "digons": [],
+        "raw_file_sha256": null,
+        "canonical_adjacency_sha256": "12bcad0e9ab7888eb1fb84ab0f66e7eca86f83174d01ce0a92000cefce6028fb",
+        "bfs_girth": 3,
+        "bfs_shortest_cycle": [
+          0,
+          4,
+          1,
+          0
+        ],
+        "boolean_matrix_girth": 3,
+        "algorithms_agree": true,
+        "positive_degree_cycle_exists": true,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "ch77_parameters_match": false,
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "verdict": "not_counterexample"
+      },
+      "loopless_completion_girth": 2
+    }
+  ],
+  "tiny_from_empty_search_control": [
+    {
+      "n": 4,
+      "target_girth": 3,
+      "use_hall": false,
+      "seed": 5041203,
+      "initial_assignment": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "vertex_priority": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "row_priority": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "node_limit": 1000,
+      "seconds_limit": 1,
+      "stop_reason": "complete_ownership",
+      "counters": {
+        "visited_nodes": 7,
+        "empty_domain_rejections": 1,
+        "hall_rejections": 0,
+        "maximum_assigned_owners": 4,
+        "matching_calls": 0
+      },
+      "best_partial_assignment": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "complete_ownership": {
+        "row_assignment": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "adjacency": [
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0
+          ]
+        ],
+        "independent_graph_verification": {
+          "schema_version": 1,
+          "valid_graph": true,
+          "mode": "general_ch",
+          "n": 4,
+          "r": 1,
+          "ch_threshold": 4,
+          "arc_count": 5,
+          "outdegree": {
+            "minimum": 1,
+            "maximum": 2,
+            "exactly_r": false
+          },
+          "digon_count": 0,
+          "digons": [],
+          "raw_file_sha256": null,
+          "canonical_adjacency_sha256": "dc7305a308b5f8e77d4dcb3f925e41abd978fc8c8f62216c4b5a6cdd4cd95d85",
+          "bfs_girth": 3,
+          "bfs_shortest_cycle": [
+            0,
+            2,
+            1,
+            0
+          ],
+          "boolean_matrix_girth": 3,
+          "algorithms_agree": true,
+          "positive_degree_cycle_exists": true,
+          "no_cycle_at_or_below_ch_threshold": false,
+          "ch77_parameters_match": false,
+          "is_ch77_counterexample": false,
+          "is_counterexample": false,
+          "verdict": "not_counterexample"
+        }
+      },
+      "trace": [
+        {
+          "event": "visit",
+          "depth": 0
+        },
+        {
+          "event": "assign",
+          "depth": 0,
+          "owner": 0,
+          "row": 0
+        },
+        {
+          "event": "visit",
+          "depth": 1
+        },
+        {
+          "event": "assign",
+          "depth": 1,
+          "owner": 1,
+          "row": 3
+        },
+        {
+          "event": "visit",
+          "depth": 2
+        },
+        {
+          "event": "empty_domain",
+          "depth": 2,
+          "owners": [
+            3
+          ]
+        },
+        {
+          "event": "undo",
+          "depth": 1,
+          "owner": 1,
+          "row": 3
+        },
+        {
+          "event": "undo",
+          "depth": 0,
+          "owner": 0,
+          "row": 0
+        },
+        {
+          "event": "assign",
+          "depth": 0,
+          "owner": 0,
+          "row": 3
+        },
+        {
+          "event": "visit",
+          "depth": 1
+        },
+        {
+          "event": "assign",
+          "depth": 1,
+          "owner": 2,
+          "row": 0
+        },
+        {
+          "event": "visit",
+          "depth": 2
+        },
+        {
+          "event": "assign",
+          "depth": 2,
+          "owner": 1,
+          "row": 2
+        },
+        {
+          "event": "visit",
+          "depth": 3
+        },
+        {
+          "event": "assign",
+          "depth": 3,
+          "owner": 3,
+          "row": 1
+        },
+        {
+          "event": "visit",
+          "depth": 4
+        },
+        {
+          "event": "complete",
+          "depth": 4
+        }
+      ],
+      "elapsed_seconds": 7.9e-05
+    },
+    {
+      "n": 4,
+      "target_girth": 3,
+      "use_hall": true,
+      "seed": 5041203,
+      "initial_assignment": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "vertex_priority": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "row_priority": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "node_limit": 1000,
+      "seconds_limit": 1,
+      "stop_reason": "complete_ownership",
+      "counters": {
+        "visited_nodes": 6,
+        "empty_domain_rejections": 0,
+        "hall_rejections": 1,
+        "maximum_assigned_owners": 4,
+        "matching_calls": 5
+      },
+      "best_partial_assignment": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "complete_ownership": {
+        "row_assignment": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "adjacency": [
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0
+          ]
+        ],
+        "independent_graph_verification": {
+          "schema_version": 1,
+          "valid_graph": true,
+          "mode": "general_ch",
+          "n": 4,
+          "r": 1,
+          "ch_threshold": 4,
+          "arc_count": 5,
+          "outdegree": {
+            "minimum": 1,
+            "maximum": 2,
+            "exactly_r": false
+          },
+          "digon_count": 0,
+          "digons": [],
+          "raw_file_sha256": null,
+          "canonical_adjacency_sha256": "dc7305a308b5f8e77d4dcb3f925e41abd978fc8c8f62216c4b5a6cdd4cd95d85",
+          "bfs_girth": 3,
+          "bfs_shortest_cycle": [
+            0,
+            2,
+            1,
+            0
+          ],
+          "boolean_matrix_girth": 3,
+          "algorithms_agree": true,
+          "positive_degree_cycle_exists": true,
+          "no_cycle_at_or_below_ch_threshold": false,
+          "ch77_parameters_match": false,
+          "is_ch77_counterexample": false,
+          "is_counterexample": false,
+          "verdict": "not_counterexample"
+        }
+      },
+      "trace": [
+        {
+          "event": "visit",
+          "depth": 0
+        },
+        {
+          "event": "assign",
+          "depth": 0,
+          "owner": 0,
+          "row": 0
+        },
+        {
+          "event": "visit",
+          "depth": 1
+        },
+        {
+          "event": "hall_deficit",
+          "depth": 1,
+          "certificate": {
+            "partial_assignment": [
+              0,
+              -1,
+              -1,
+              -1
+            ],
+            "target_girth": 3,
+            "hall_owners": [
+              1,
+              3
+            ],
+            "hall_rows": [
+              3
+            ],
+            "unused_rows": [
+              1,
+              2,
+              3
+            ],
+            "forbidden_pair_witnesses": [
+              {
+                "owner": 1,
+                "row": 1,
+                "return_path": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "owner": 1,
+                "row": 2,
+                "return_path": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "owner": 3,
+                "row": 1,
+                "return_path": [
+                  0,
+                  3
+                ]
+              },
+              {
+                "owner": 3,
+                "row": 2,
+                "return_path": [
+                  0,
+                  3
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event": "undo",
+          "depth": 0,
+          "owner": 0,
+          "row": 0
+        },
+        {
+          "event": "assign",
+          "depth": 0,
+          "owner": 0,
+          "row": 3
+        },
+        {
+          "event": "visit",
+          "depth": 1
+        },
+        {
+          "event": "assign",
+          "depth": 1,
+          "owner": 2,
+          "row": 0
+        },
+        {
+          "event": "visit",
+          "depth": 2
+        },
+        {
+          "event": "assign",
+          "depth": 2,
+          "owner": 1,
+          "row": 2
+        },
+        {
+          "event": "visit",
+          "depth": 3
+        },
+        {
+          "event": "assign",
+          "depth": 3,
+          "owner": 3,
+          "row": 1
+        },
+        {
+          "event": "visit",
+          "depth": 4
+        },
+        {
+          "event": "complete",
+          "depth": 4
+        }
+      ],
+      "elapsed_seconds": 0.000244
+    }
+  ],
+  "scope": "Semantic controls and prepared search interface only; no fifty-row search or family exclusion.",
+  "control_seconds": 0.045082
+}

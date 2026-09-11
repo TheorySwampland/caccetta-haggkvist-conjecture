@@ -1,0 +1,58 @@
+{
+  "status": "pass",
+  "scope": "Exhaustive small incidence/partial states and a strict control only; no large-family exclusion.",
+  "counts": {
+    "incidence_systems": 344,
+    "partial_states": 11871,
+    "valid_target_states": 7804,
+    "safe_domain_pairs": 9785,
+    "matching_failures": 5875,
+    "nonempty_domain_matching_failures": 250,
+    "matching_passes_without_girth_completion": 502,
+    "hall_path_certificates_checked": 5875
+  },
+  "strict_control": {
+    "rows": [
+      [
+        1,
+        3
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        2
+      ]
+    ],
+    "partial": [
+      0,
+      -1,
+      1,
+      -1
+    ],
+    "target_girth": 3,
+    "safe_domains": {
+      "1": [
+        3
+      ],
+      "3": [
+        3
+      ]
+    },
+    "complete_valid_ownership": [
+      3,
+      1,
+      0,
+      2
+    ]
+  },
+  "source_sha256": {
+    "partial_owner_check.py": "3b3289b781f8485567c7a83a6319faec6ddffe0beaf20c6ead2027fd395e5e86",
+    "partial_owner_search.py": "249c2766d9c658fe6bf79e4d9e3c8f34dbb6b3890b54fb9011679ed86fbe5dde",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  },
+  "elapsed_seconds": 0.270409
+}

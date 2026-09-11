@@ -1,0 +1,21 @@
+{
+  "verified": true,
+  "solver_calls": 0,
+  "test_count": 6,
+  "test_seconds": 0.332,
+  "independent_replay_seconds": 0.318,
+  "two_support_exhaustive_cnf_extension_cases": 3888,
+  "three_support_full_model_and_propagation_cases": 16464,
+  "cycle_boundary_controls": 100,
+  "zero_owner_completion_regression": true,
+  "duplicate_row_identity_control": true,
+  "weighted_expansion_control": true,
+  "decoder_guards": true,
+  "frozen_target_negative_control_girth": 2,
+  "source_sha256": {
+    "support_ownership.py": "d5d54cfd5039dc1833620509adb077670c2f60c3e310318a50ae127a096977e3",
+    "support_ownership_test.py": "634715d772255f3c2792aba3eef1902b5a72487150646fc831c320c1cc8295e5",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+    "verify_weighted.py": "38f530ae4194b466f9d1d84492dfefdac666d485142407cf6077bec3280fad92"
+  }
+}

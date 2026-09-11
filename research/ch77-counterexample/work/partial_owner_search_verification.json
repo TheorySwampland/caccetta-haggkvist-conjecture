@@ -1,0 +1,48 @@
+{
+  "verified": true,
+  "pilot_artifact": "partial_owner_search_pilot.json.gz",
+  "pilot_metadata_sha256": "7d14f336a4fb5d19d0070074ddaa86c0b92fdbb2b7778fac1692bcafdf8f6f85",
+  "pilot_archive_sha256": "792df9aafc5733085ea32de9b128dd85d07a32619a1af366539c0ecfcf6bb3c0",
+  "pilot_raw_sha256": "9012a4e389e97493e93969344ed2f8520879722a7fb2f3c524fb9a5f13d38c9f",
+  "verifier_source_sha256": "13928080335c8ecba709f06a52e03ae1fab574f665e90163f05d98a3a7d0389f",
+  "target_search_calls_repeated": 0,
+  "solver_calls": 0,
+  "run": [
+    {
+      "use_hall": false,
+      "stop_reason": "node_limit",
+      "trace_events_checked": 8437,
+      "safe_chosen_pairs_checked": 2500,
+      "forbidden_pair_paths_checked": 0,
+      "counters": {
+        "visited_nodes": 2500,
+        "empty_domain_rejections": 960,
+        "hall_rejections": 0,
+        "maximum_assigned_owners": 30,
+        "matching_calls": 0
+      },
+      "empty_root_and_seed_priorities_verified": true,
+      "every_explored_branch_and_rejection_replayed": true,
+      "family_exclusion_claimed": false
+    },
+    {
+      "use_hall": true,
+      "stop_reason": "node_limit",
+      "trace_events_checked": 8964,
+      "safe_chosen_pairs_checked": 2500,
+      "forbidden_pair_paths_checked": 157224,
+      "counters": {
+        "visited_nodes": 2500,
+        "empty_domain_rejections": 354,
+        "hall_rejections": 1132,
+        "maximum_assigned_owners": 26,
+        "matching_calls": 2146
+      },
+      "empty_root_and_seed_priorities_verified": true,
+      "every_explored_branch_and_rejection_replayed": true,
+      "family_exclusion_claimed": false
+    }
+  ],
+  "all_source_and_input_hashes_match": true,
+  "scope": "Complete replay of both bounded explored traces; neither node-limited traversal excludes the ownership family."
+}
