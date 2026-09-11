@@ -1,0 +1,47 @@
+{
+  "status": "pass",
+  "scope": "Complete local row-domain obstructions and complete one/two-extra short-cycle constraints only; full modular girth remains required. No local cuts were emitted in the raw target formulas.",
+  "independent_replays_matched": true,
+  "orders": [
+    {
+      "n": 77,
+      "extra_domain": [
+        4,
+        46
+      ],
+      "pair_count": 74,
+      "triple_count": 264,
+      "translated_incoming_clause_count": 26026,
+      "representative_configurations_checked": 3509,
+      "two_extra_kernel_cases_checked": 142373,
+      "ordered_two_extra_kernel_size": 12652,
+      "two_extra_kernel_sha256": "28d12f4ee9655c5abaa890c8d05e33b5bbb651578fcd5f96bbc0d0714c5093b8",
+      "translated_distinct_two_extra_clause_count": 487102
+    },
+    {
+      "n": 78,
+      "extra_domain": [
+        4,
+        47
+      ],
+      "pair_count": 70,
+      "triple_count": 312,
+      "translated_incoming_clause_count": 29796,
+      "representative_configurations_checked": 3973,
+      "two_extra_kernel_cases_checked": 151008,
+      "ordered_two_extra_kernel_size": 13031,
+      "two_extra_kernel_sha256": "607dd938472e0fb82f5258e9fd57c0de49f69d6e2891ab054512510b2ca6fc4c",
+      "translated_distinct_two_extra_clause_count": 508209
+    }
+  ],
+  "six_winding_negative_control_preserved": true,
+  "positive_relabel_control_preserved": true,
+  "source_sha256": {
+    "four_extension_lift.md": "58189ac4715f10a3b240526b5c8babf25f12ae76515a95c10abbaabb1026bc6e",
+    "four_extension_lift.py": "4427b3ca2ea3c87c8942729c6b2d59bc7fd240d6b93a2032b4c8acfa68f1bd49",
+    "four_extension_lift_result.json": "aab5ef8511a6fcf55f31ef2d77706d37bc8242a426e5d5a16b17051e79fd17be",
+    "four_extension_structure.md": "6829cdad67fe93e14a26e05c6c1824be2367ac5aad70c05277d4842d046c3fe1",
+    "four_extension_structure.py": "4241aaf7590319a63197c898ce7be4833f09df98323e9ace81c263d20d8e239c",
+    "four_extension_structure_result.json": "2e0864bb387e10f2f36d5ed545e13331dc800b9fca66e4519a2c0e41935f8de9"
+  }
+}

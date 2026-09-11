@@ -1,0 +1,101 @@
+{
+  "status": "all_checks_pass",
+  "source_sha256": "4427b3ca2ea3c87c8942729c6b2d59bc7fd240d6b93a2032b4c8acfa68f1bd49",
+  "records": [
+    {
+      "n": 77,
+      "extra_domain": [
+        4,
+        46
+      ],
+      "relative_pair_tests": 142373,
+      "forbidden_ordered_relative_pairs": 12652,
+      "distinct_translated_binary_clauses": 487102,
+      "first_crossing_excluded_maxima": [
+        7
+      ],
+      "winding_upper_bound_by_extra_count": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        5,
+        6,
+        6
+      ],
+      "control_extra_patterns": [
+        [
+          39,
+          40,
+          41,
+          42
+        ]
+      ],
+      "control_girth": 11,
+      "control_pair_violations": 0,
+      "control_adjacency_sha256": "2c61fcdde1b37baaf3a646e13dbbbc80b415a9f21663c355bc990cd25c676bff"
+    },
+    {
+      "n": 78,
+      "extra_domain": [
+        4,
+        47
+      ],
+      "relative_pair_tests": 151008,
+      "forbidden_ordered_relative_pairs": 13031,
+      "distinct_translated_binary_clauses": 508209,
+      "first_crossing_excluded_maxima": [],
+      "winding_upper_bound_by_extra_count": [
+        0,
+        0,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        5,
+        6,
+        6
+      ],
+      "control_extra_patterns": [
+        [
+          39,
+          40,
+          41,
+          42
+        ],
+        [
+          40,
+          41,
+          42,
+          43
+        ]
+      ],
+      "control_girth": 12,
+      "control_pair_violations": 0,
+      "control_adjacency_sha256": "e2613f2a5c2e924c4dc67bdad67a5b9df7a81b61e104f03859747240122abcd9"
+    }
+  ],
+  "n77_six_winding_eleven_cycle": [
+    0,
+    42,
+    7,
+    49,
+    14,
+    56,
+    21,
+    63,
+    28,
+    70,
+    35
+  ],
+  "scope": "Exact one/two-extra-arc local obstruction; passing these constraints does not certify girth at least12.",
+  "elapsed_seconds": 0.0678593750053551
+}

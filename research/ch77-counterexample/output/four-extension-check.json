@@ -1,0 +1,96 @@
+{
+  "status": "pass",
+  "scope": "Six raw modular CNFs regenerated; two positive controls reverified and two matching regular-rejection proofs rechecked. Both unfixed targets remain UNKNOWN. No local pair/triple clauses or stronger maximum bound was used.",
+  "independent_review": "Full modular reachability, exact-four row cardinality and rotated high-indegree witness passed. Positive p3 relabeling preserved without nonregularity and rejected with it.",
+  "record": [
+    {
+      "report": "four_extension_control_baseline.json",
+      "report_sha256": "9b76cb55ef41fbaae5ebecbadcebfeef4179f143a9735aa59860f80f9aee2b07",
+      "status": "sat_independently_verified",
+      "variables": 64740,
+      "clauses": 2088294,
+      "cnf_sha256": "ba2307a1f9e97fbf71001410cffef77218cc4898f8b8330450034078a0bb366e",
+      "cnf_regenerated_and_matched": true,
+      "control_graph_reverified": true,
+      "girth": 12
+    },
+    {
+      "report": "four_extension_control_p3.json",
+      "report_sha256": "bea6b0c4b6888b0df93b1e2c4e1a45f716cf2605ca697ddc032716ef866ff7bf",
+      "status": "sat_independently_verified",
+      "variables": 64740,
+      "clauses": 2088294,
+      "cnf_sha256": "f6956750c76c12460206f2754a23c2dff9dc78e5ac01aaf418ed814d4ec29886",
+      "cnf_regenerated_and_matched": true,
+      "control_graph_reverified": true,
+      "girth": 12
+    },
+    {
+      "report": "four_extension_reject_baseline.json",
+      "report_sha256": "ca1d5402840e15c2ee48f5c221340927b3213281215a501db8b4168d33c755a2",
+      "status": "unsat_proof_checked",
+      "variables": 64950,
+      "clauses": 2089086,
+      "cnf_sha256": "1ecf9577445d49a1390ab8605b5e49f5e29dc4255558407312529e961946180d",
+      "cnf_regenerated_and_matched": true,
+      "archives_verified": true,
+      "proof_check": {
+        "verified": true,
+        "returncode": 0,
+        "elapsed_seconds": 1.648304,
+        "stdout_tail": "nit clause [0] -64259 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64315 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64316 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64317 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64371 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64372 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64373 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64444 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64445 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64446 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64514 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64515 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64516 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64582 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64583 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64584 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64648 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64649 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64650 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64712 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64713 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64714 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64774 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64775 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64776 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64834 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64835 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64836 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64892 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64893 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64894 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64948 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64949 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64950 0\n\nc finished parsing, read 18916332 bytes from proof file\n\nc UNSAT via unit propagation on the input instance\n\nc 313 of 2089086 clauses in core                            \n\nc 1 of 18267 lemmas in core using 313 resolution steps\n\nc 0 RAT lemmas in core; 0 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 1.630 seconds\n"
+      }
+    },
+    {
+      "report": "four_extension_reject_p3.json",
+      "report_sha256": "8b8abc36d2176ff600f29fc179d419cea3da5b2dd93b4be712edeaadee548367",
+      "status": "unsat_proof_checked",
+      "variables": 64950,
+      "clauses": 2089086,
+      "cnf_sha256": "061b210a85a27fbee18f7c7278fc4636a57ef823b1f064d23c5ae24fcda2027c",
+      "cnf_regenerated_and_matched": true,
+      "archives_verified": true,
+      "proof_check": {
+        "verified": true,
+        "returncode": 0,
+        "elapsed_seconds": 1.644999,
+        "stdout_tail": "nit clause [0] -64259 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64315 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64316 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64317 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64371 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64372 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64373 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64444 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64445 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64446 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64514 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64515 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64516 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64582 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64583 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64584 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64648 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64649 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64650 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64712 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64713 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64714 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64774 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64775 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64776 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64834 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64835 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64836 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64892 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64893 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64894 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64948 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64949 0\n\nc WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -64950 0\n\nc finished parsing, read 18919418 bytes from proof file\n\nc UNSAT via unit propagation on the input instance\n\nc 322 of 2089086 clauses in core                            \n\nc 1 of 18929 lemmas in core using 322 resolution steps\n\nc 0 RAT lemmas in core; 0 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 1.633 seconds\n"
+      }
+    },
+    {
+      "report": "four_extension_77.json",
+      "report_sha256": "31079cddd8099936ac49d8834651d0882c6d1394960596560db7fd5c18605d1b",
+      "status": "unknown",
+      "variables": 62755,
+      "clauses": 1985753,
+      "cnf_sha256": "72eb9fbe41e1d7b8664599f3aad27bf13bc9a8f6c58c2e94002fb55e70cf8d6a",
+      "cnf_regenerated_and_matched": true,
+      "solver_seconds": 30.043289,
+      "stop_reason": "solver_limit",
+      "no_graph_or_exclusion": true
+    },
+    {
+      "report": "four_extension_78.json",
+      "report_sha256": "0cbd31f5adad361af4c576259dea5ef3833b64e10767690cddb45b5062b955ea",
+      "status": "unknown",
+      "variables": 64950,
+      "clauses": 2088774,
+      "cnf_sha256": "b873ffa55dabd325e7e78ec1719c5e05c7b4637b21af2513cb63190f2b5141ae",
+      "cnf_regenerated_and_matched": true,
+      "solver_seconds": 30.038085,
+      "stop_reason": "solver_limit",
+      "no_graph_or_exclusion": true
+    }
+  ],
+  "root_test_replay": {
+    "pattern": "four_extension_test.py",
+    "passed": 5,
+    "elapsed_seconds": 5.861
+  },
+  "source_sha256": {
+    "four_extension.py": "2c7fa55a3e8749562034020e2062455ccdda29b3b76aeec8ceb82200d823d118",
+    "four_extension.md": "7026ff16b26e6353bf3e8e97b792e4d20f46a36225a4834546f46d0626d9267a",
+    "four_extension_test.py": "1d9f2feaab4e03a95672a47d201aa03cf6e73350aa64e0a6ca56cdbe1b91ae0c"
+  },
+  "documentation_review": "LP-before-counterexample wording narrowed to girth-twelve order78 weighted templates; direct graph witnesses are independently checked immediately."
+}
