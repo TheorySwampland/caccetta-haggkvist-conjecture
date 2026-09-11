@@ -1,0 +1,479 @@
+{
+  "schema_version": "STATEMENT-FORMALIZATION-20260908-v1",
+  "is_template": false,
+  "assessed_at_utc": "2026-09-08T04:44:46.895492+00:00",
+  "statement": {
+    "statement_id": "STATEMENT-CACCETTA-HAGGKVIST-FULL",
+    "title": "Caccetta–Häggkvist full universal directed-girth conjecture",
+    "full_statement": "For every positive integer n, every integer r with 1≤r≤n−1, and every loopless simple directed graph D=(V,E) with |V|=n and E⊆{(u,v):u,v∈V,u≠v}, if every vertex has at least r distinct out-neighbours, there exists an integer ℓ with 2≤ℓ≤ceil(n/r) and pairwise distinct v₀,…,v_{ℓ−1} such that (vᵢ,v_{i+1 mod ℓ})∈E. Opposite arcs are allowed in the parent. Their presence gives a length-two cycle. The parent is vacuous when the parameter range is empty.",
+    "source_refs": [
+      {
+        "path": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/statement-assessment-v1.json",
+        "sha256": "0784eda170a7ceacc2634ea76226df19fdcaedb6804f0464c1a34092868b228d"
+      },
+      {
+        "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/V1/B011-R1-01/Statement-review.json",
+        "sha256": "d7b1b3f170a8770fdaa9bc177780d3d6b069f7dfcef4034d5bf4b87594413ec5"
+      }
+    ],
+    "objects_quantifiers_parameters_boundaries": [
+      "Every positive integer n;1≤r≤n−1; finite vertex set of cardinal n.",
+      "Loopless directed adjacency relation, at most one arc per ordered pair; opposite arcs allowed in parent.",
+      "Every vertex has at least r distinct outgoing neighbours.",
+      "A directed cycle is an injective cyclic list of lengthℓ≥2, with closing arc; length≤ceil(n/r).",
+      "No directed-cycle existence or girth infinity convention should hide the looplessness or nonzero divisor.",
+      "Formalization scope is full parent, not merely the77×77 exactout7 no-short-cycle sufficient refutation branch."
+    ],
+    "parent_statement": null,
+    "scope_note": "The registered negative outcome refutes this complete parent if the77/r7 branch succeeds. Neither that branch nor an unsuccessful finite sweep replaces the full statement; no positive-proof formalization assessed."
+  },
+  "difficulty": {
+    "level": "medium",
+    "reason": "Finite adjacency/degree data and quantifiers are elementary, but the reviewed Mathlib Digraph structure permits loops. The exact source needs explicit looplessness, a finite outdegree count, simple directed-cycle distinctness/closure, and integer ceiling conventions. Conversion through undirected SimpleGraph would change the problem. These conventions require custom definitions and semantic checking, without a deep mathematical equivalence being necessary if written directly.",
+    "confidence": "medium-high",
+    "reusable_definition_basis": [
+      "Mathlib Digraph and Adj at pinned commit572e4d091bcee94b35bdae44ff5a55687740f7c9",
+      "Fin/Fintype/cardinality and finite directed adjacency relation; routine library components, no claimed reviewed CH declaration",
+      "FormalConjectures Digraph.IsOrientation is related to the oriented sufficient branch, while IsTournament is too strong."
+    ],
+    "version_basis": "Mathlib source pin uses Lean4 v4.34.0-rc2; FormalConjectures pin uses Lean4 v4.33.1. These separate sources have not been built together and no dependency compatibility is claimed."
+  },
+  "human_review": {
+    "state": "no_evidence",
+    "evidence": [],
+    "covered_scope": [],
+    "remaining_scope": [
+      "Whole CH Lean declaration and relevant custom definitions, all natural-to-formal quantifiers and boundaries."
+    ],
+    "P5_adoption_claimed": false
+  },
+  "reuse": {
+    "available_components": [
+      "Pinned Digraph adjacency relation",
+      "Finite type/cardinality primitives and related orientation definitions"
+    ],
+    "remaining_definition_work": [
+      "Loopless digraph assumption, finite outneighbour count and threshold.",
+      "Simple directed cycle with pairwise distinct vertices and closing edge.",
+      "Exact natural ceiling and zero/empty/vacuous boundary treatment.",
+      "Complete universal declaration separated from77/r7 finite witness branch."
+    ],
+    "remaining_human_checks": [
+      "Check entire eventual declaration against S01/S02, including allowed digons in parent.",
+      "Check looplessness, directedness, distinctness and closing arc conventions.",
+      "Check integer ceiling equivalence and nonzero r assumptions.",
+      "Pin compatible actual project/Mathlib/Lean versions and distinguish any later build evidence."
+    ]
+  },
+  "effort": {
+    "estimated_human_hours": null,
+    "observed_human_hours": null,
+    "evidence_refs": [
+      {
+        "path": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/statement-assessment-v1.json",
+        "sha256": "0784eda170a7ceacc2634ea76226df19fdcaedb6804f0464c1a34092868b228d"
+      },
+      {
+        "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/V1/B011-R1-01/Statement-review.json",
+        "sha256": "d7b1b3f170a8770fdaa9bc177780d3d6b069f7dfcef4034d5bf4b87594413ec5"
+      }
+    ],
+    "note": "Difficulty not converted into human hours. No human review evidence does not imply high cost. Bounded owner AI-work allowance10minutes; no Lean execution."
+  },
+  "assessment_review": {
+    "author": "R1",
+    "reviewer": "V1",
+    "state": "completed_with_explicit_gaps",
+    "reviewed_at_utc": "2026-09-08T04:53:48.415357+00:00",
+    "source_refs": [
+      {
+        "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/V1/B011-R1-01/Statement-review.json",
+        "sha256": "d7b1b3f170a8770fdaa9bc177780d3d6b069f7dfcef4034d5bf4b87594413ec5"
+      }
+    ],
+    "remaining_gaps": [
+      "No complete CH Lean declaration located or semantically matched.",
+      "Receiver must express and human-check the whole quantifier/degree/loop/cycle/ceiling statement at one compatible Lean/Mathlib version.",
+      "Search is bounded; unlocated is not nonexistent."
+    ]
+  },
+  "qualification_scores_sorting_open_dates_changed": false,
+  "assessment_id": "B011-STATEMENT-CH-FULL-20260908-R1-v1-registry-adapter-v1",
+  "original_assessment_ref": {
+    "path": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/statement-assessment-v1.json",
+    "sha256": "0784eda170a7ceacc2634ea76226df19fdcaedb6804f0464c1a34092868b228d"
+  },
+  "original_owner_assessment_ref": {
+    "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/R1/B011-R1-01/statement-assessment-v1.json",
+    "sha256": "247643a80787c9eaff98d14acef2ab456f9a72b8ffb1df4061e43e27758ce078"
+  },
+  "reviewer_document_ref": {
+    "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/V1/B011-R1-01/Statement-review.json",
+    "sha256": "d7b1b3f170a8770fdaa9bc177780d3d6b069f7dfcef4034d5bf4b87594413ec5"
+  },
+  "outcome_bindings": [
+    {
+      "record_id": "B011-R1-01-portable-20260908-v2",
+      "outcome_id": "B011-CH-FULL-COUNTEREXAMPLE",
+      "claim_id": "B011-CH-R7-N77-FULL-COUNTEREXAMPLE-v1",
+      "source_card": {
+        "path": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/source-card.json",
+        "sha256": "757074256afda615734dc0546ab98157dc81f47e57587b4a3ceaf4d37f48a6a7"
+      },
+      "assessed_scope": "full_question",
+      "relation_to_outcome": "refutes_statement",
+      "scope_note": "Full universal CH statement includes looplessness, allowed opposite arcs, distinct-vertex directed cycles and ceiling. The77-vertex outdegree7 no-cycle≤11 branch suffices to refute this full statement; it is not claimed equivalent to every negation."
+    }
+  ],
+  "public_formalization": {
+    "status": "related_only",
+    "checked_at_utc": "2026-09-08T04:44:46.895492+00:00",
+    "selected_source_ids": [
+      "mathlib-Basic",
+      "mathlib-Orientation",
+      "formal-Tournament"
+    ],
+    "search_log": [
+      {
+        "source": "web",
+        "query_or_scope": "{\"type\": \"web\", \"on\": \"2026-09-08\", \"queries\": [\"Caccetta Haggkvist formal-conjectures Lean\", \"Caccetta Haggkvist Lean mathlib\"], \"result\": \"No full CH declaration located; Erdos742 hit is an unrelated diameter-critical conjecture, not used as a CH formalization.\"}",
+        "searched_at_utc": "2026-09-08T04:44:46.895492+00:00",
+        "time_basis": "Original precise timestamp if given, otherwise the original parent assessment timestamp; original date granularity retained in query_or_scope.",
+        "result": "No full CH declaration located; Erdos742 hit is an unrelated diameter-critical conjecture, not used as a CH formalization.",
+        "source_refs": [
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/statement-assessment-v1.json",
+            "sha256": "0784eda170a7ceacc2634ea76226df19fdcaedb6804f0464c1a34092868b228d"
+          },
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/V1/B011-R1-01/Statement-review.json",
+            "sha256": "d7b1b3f170a8770fdaa9bc177780d3d6b069f7dfcef4034d5bf4b87594413ec5"
+          }
+        ]
+      },
+      {
+        "source": "pinned_repository_path_inventory",
+        "query_or_scope": "{\"type\": \"pinned_repository_path_inventory\", \"on\": \"2026-09-08\", \"scope\": \"Untruncated GitHub recursive path inventories: Formal Conjectures1684entries at2c817e975be7a95478b72a8429155ca568e1a3de; Mathlib10596entries at572e4d091bcee94b35bdae44ff5a55687740f7c9. Filename patterns cacc/hagg/digraph/directedgraph/quiver. Not a full content search of every Lean file.\", \"receipt\": \"statement-path-search.json\", \"result\": \"Related directed graph definitions; no CH-named path.\"}",
+        "searched_at_utc": "2026-09-08T04:44:46.895492+00:00",
+        "time_basis": "Original precise timestamp if given, otherwise the original parent assessment timestamp; original date granularity retained in query_or_scope.",
+        "result": "Related directed graph definitions; no CH-named path.",
+        "source_refs": [
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/statement-assessment-v1.json",
+            "sha256": "0784eda170a7ceacc2634ea76226df19fdcaedb6804f0464c1a34092868b228d"
+          },
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/V1/B011-R1-01/Statement-review.json",
+            "sha256": "d7b1b3f170a8770fdaa9bc177780d3d6b069f7dfcef4034d5bf4b87594413ec5"
+          }
+        ]
+      },
+      {
+        "source": "source_read",
+        "query_or_scope": "{\"type\": \"source_read\", \"on\": \"2026-09-08\", \"scope\": \"Pinned Mathlib Digraph.Basic/Orientation and FormalConjecturesForMathlib Digraph.Tournament, definitions/docstrings/imports.\", \"result\": \"Relation, orientation and tournament definitions inspected; no full universal CH declaration in these files.\"}",
+        "searched_at_utc": "2026-09-08T04:44:46.895492+00:00",
+        "time_basis": "Original precise timestamp if given, otherwise the original parent assessment timestamp; original date granularity retained in query_or_scope.",
+        "result": "Relation, orientation and tournament definitions inspected; no full universal CH declaration in these files.",
+        "source_refs": [
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/statement-assessment-v1.json",
+            "sha256": "0784eda170a7ceacc2634ea76226df19fdcaedb6804f0464c1a34092868b228d"
+          },
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/V1/B011-R1-01/Statement-review.json",
+            "sha256": "d7b1b3f170a8770fdaa9bc177780d3d6b069f7dfcef4034d5bf4b87594413ec5"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "mathlib-Basic",
+        "repository_url": "https://github.com/leanprover-community/mathlib4",
+        "commit": "572e4d091bcee94b35bdae44ff5a55687740f7c9",
+        "file_path": "Mathlib/Combinatorics/Digraph/Basic.lean",
+        "declaration": "Digraph; Digraph.Adj",
+        "checked_at_utc": "2026-09-08T04:44:46.895492+00:00",
+        "checked_time_basis": "Original exact timestamp when present; otherwise parent assessment timestamp. Original day-only locator remains in immutable source; no new read occurred.",
+        "source_basis": "Related graph definitions only; no complete CH statement in this file.",
+        "version_basis": "Full40hex commit independently confirmed by GitHub commits API; file bytes read and hashed.",
+        "source_refs": [
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/statement-assessment-v1.json",
+            "sha256": "0784eda170a7ceacc2634ea76226df19fdcaedb6804f0464c1a34092868b228d"
+          },
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/V1/B011-R1-01/Statement-review.json",
+            "sha256": "d7b1b3f170a8770fdaa9bc177780d3d6b069f7dfcef4034d5bf4b87594413ec5"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/572e4d091bcee94b35bdae44ff5a55687740f7c9/Mathlib/Combinatorics/Digraph/Basic.lean"
+          },
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/R1/B011-R1-01/statement-sources/mathlib-Basic.lean.txt",
+            "sha256": "9918a809220fefb8fe621c603aaf1d283a30f98fe585eb576a34c1cf6169374f"
+          }
+        ],
+        "lean_version": "v4.34.0-rc2",
+        "mathlib_version": "572e4d091bcee94b35bdae44ff5a55687740f7c9",
+        "statement_completeness": {
+          "state": "incomplete",
+          "note": "Related graph definitions only; no complete CH statement in this file.",
+          "load_bearing_gaps": [
+            "No complete corresponding full target declaration and all load-bearing definitions established in this bounded assessment."
+          ]
+        },
+        "build_evidence": {
+          "state": "unknown",
+          "note": "{\"state\": \"not_executed\", \"source_CI\": \"not_checked\", \"this_run\": \"No Lean install/build/checker execution.\", \"historical_build\": \"none relied upon\"}",
+          "evidence_refs": []
+        },
+        "original_entry_locator": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/statement-assessment-v1.json public_formalization.sources[mathlib-Basic]"
+      },
+      {
+        "source_id": "mathlib-Orientation",
+        "repository_url": "https://github.com/leanprover-community/mathlib4",
+        "commit": "572e4d091bcee94b35bdae44ff5a55687740f7c9",
+        "file_path": "Mathlib/Combinatorics/Digraph/Orientation.lean",
+        "declaration": "Digraph.toSimpleGraphInclusive; Digraph.toSimpleGraphStrict",
+        "checked_at_utc": "2026-09-08T04:44:46.895492+00:00",
+        "checked_time_basis": "Original exact timestamp when present; otherwise parent assessment timestamp. Original day-only locator remains in immutable source; no new read occurred.",
+        "source_basis": "Related graph definitions only; no complete CH statement in this file.",
+        "version_basis": "Full40hex commit independently confirmed by GitHub commits API; file bytes read and hashed.",
+        "source_refs": [
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/statement-assessment-v1.json",
+            "sha256": "0784eda170a7ceacc2634ea76226df19fdcaedb6804f0464c1a34092868b228d"
+          },
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/V1/B011-R1-01/Statement-review.json",
+            "sha256": "d7b1b3f170a8770fdaa9bc177780d3d6b069f7dfcef4034d5bf4b87594413ec5"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/leanprover-community/mathlib4/572e4d091bcee94b35bdae44ff5a55687740f7c9/Mathlib/Combinatorics/Digraph/Orientation.lean"
+          },
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/R1/B011-R1-01/statement-sources/mathlib-Orientation.lean.txt",
+            "sha256": "0cf246dc3c2cbecf11bebc087d277ba7f05345ab88d2c3bf6b111583252fdecf"
+          }
+        ],
+        "lean_version": "v4.34.0-rc2",
+        "mathlib_version": "572e4d091bcee94b35bdae44ff5a55687740f7c9",
+        "statement_completeness": {
+          "state": "incomplete",
+          "note": "Related graph definitions only; no complete CH statement in this file.",
+          "load_bearing_gaps": [
+            "No complete corresponding full target declaration and all load-bearing definitions established in this bounded assessment."
+          ]
+        },
+        "build_evidence": {
+          "state": "unknown",
+          "note": "{\"state\": \"not_executed\", \"source_CI\": \"not_checked\", \"this_run\": \"No Lean install/build/checker execution.\", \"historical_build\": \"none relied upon\"}",
+          "evidence_refs": []
+        },
+        "original_entry_locator": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/statement-assessment-v1.json public_formalization.sources[mathlib-Orientation]"
+      },
+      {
+        "source_id": "formal-Tournament",
+        "repository_url": "https://github.com/google-deepmind/formal-conjectures",
+        "commit": "2c817e975be7a95478b72a8429155ca568e1a3de",
+        "file_path": "FormalConjecturesForMathlib/Combinatorics/Digraph/Tournament.lean",
+        "declaration": "Digraph.IsTournament; Digraph.IsOrientation",
+        "checked_at_utc": "2026-09-08T04:44:46.895492+00:00",
+        "checked_time_basis": "Original exact timestamp when present; otherwise parent assessment timestamp. Original day-only locator remains in immutable source; no new read occurred.",
+        "source_basis": "Related graph definitions only; no complete CH statement in this file.",
+        "version_basis": "Full40hex commit independently confirmed by GitHub commits API; file bytes read and hashed.",
+        "source_refs": [
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/statement-assessment-v1.json",
+            "sha256": "0784eda170a7ceacc2634ea76226df19fdcaedb6804f0464c1a34092868b228d"
+          },
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/V1/B011-R1-01/Statement-review.json",
+            "sha256": "d7b1b3f170a8770fdaa9bc177780d3d6b069f7dfcef4034d5bf4b87594413ec5"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/2c817e975be7a95478b72a8429155ca568e1a3de/FormalConjecturesForMathlib/Combinatorics/Digraph/Tournament.lean"
+          },
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/R1/B011-R1-01/statement-sources/formal-Tournament.lean.txt",
+            "sha256": "ef0a1aeda5d26b33795d38adf57067cdebc316fc94b8671a063d0a2323e3bd50"
+          }
+        ],
+        "lean_version": "v4.33.1",
+        "mathlib_version": null,
+        "statement_completeness": {
+          "state": "incomplete",
+          "note": "Related graph definitions only; no complete CH statement in this file.",
+          "load_bearing_gaps": [
+            "No complete corresponding full target declaration and all load-bearing definitions established in this bounded assessment."
+          ]
+        },
+        "build_evidence": {
+          "state": "unknown",
+          "note": "{\"state\": \"not_executed\", \"source_CI\": \"not_checked\", \"this_run\": \"No Lean install/build/checker execution.\", \"historical_build\": \"none relied upon\"}",
+          "evidence_refs": []
+        },
+        "original_entry_locator": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/statement-assessment-v1.json public_formalization.sources[formal-Tournament]"
+      }
+    ],
+    "original_status": "not_found_in_search",
+    "normalization_note": "Original not_found refers to absence of a complete target in the bounded search. S1 uses related_only when inspected related foundations or reported restricted work exist. This does not establish a full located statement or semantic match."
+  },
+  "semantic_alignment": {
+    "state": "related_only",
+    "source_ids": [
+      "mathlib-Basic",
+      "mathlib-Orientation",
+      "formal-Tournament"
+    ],
+    "checks": [
+      {
+        "aspect": "quantifiers",
+        "state": "pending",
+        "note": "Full declaration-level comparison remains pending; original natural-statement/related-source observations are retained in original_component_checks_text and the linked original/review. No per-aspect match is inferred by this adapter.",
+        "source_ids": [
+          "mathlib-Basic",
+          "mathlib-Orientation",
+          "formal-Tournament"
+        ],
+        "source_refs": [
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/statement-assessment-v1.json",
+            "sha256": "0784eda170a7ceacc2634ea76226df19fdcaedb6804f0464c1a34092868b228d"
+          },
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/V1/B011-R1-01/Statement-review.json",
+            "sha256": "d7b1b3f170a8770fdaa9bc177780d3d6b069f7dfcef4034d5bf4b87594413ec5"
+          }
+        ]
+      },
+      {
+        "aspect": "parameters",
+        "state": "pending",
+        "note": "Full declaration-level comparison remains pending; original natural-statement/related-source observations are retained in original_component_checks_text and the linked original/review. No per-aspect match is inferred by this adapter.",
+        "source_ids": [
+          "mathlib-Basic",
+          "mathlib-Orientation",
+          "formal-Tournament"
+        ],
+        "source_refs": [
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/statement-assessment-v1.json",
+            "sha256": "0784eda170a7ceacc2634ea76226df19fdcaedb6804f0464c1a34092868b228d"
+          },
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/V1/B011-R1-01/Statement-review.json",
+            "sha256": "d7b1b3f170a8770fdaa9bc177780d3d6b069f7dfcef4034d5bf4b87594413ec5"
+          }
+        ]
+      },
+      {
+        "aspect": "definitions",
+        "state": "pending",
+        "note": "Full declaration-level comparison remains pending; original natural-statement/related-source observations are retained in original_component_checks_text and the linked original/review. No per-aspect match is inferred by this adapter.",
+        "source_ids": [
+          "mathlib-Basic",
+          "mathlib-Orientation",
+          "formal-Tournament"
+        ],
+        "source_refs": [
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/statement-assessment-v1.json",
+            "sha256": "0784eda170a7ceacc2634ea76226df19fdcaedb6804f0464c1a34092868b228d"
+          },
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/V1/B011-R1-01/Statement-review.json",
+            "sha256": "d7b1b3f170a8770fdaa9bc177780d3d6b069f7dfcef4034d5bf4b87594413ec5"
+          }
+        ]
+      },
+      {
+        "aspect": "boundaries",
+        "state": "pending",
+        "note": "Full declaration-level comparison remains pending; original natural-statement/related-source observations are retained in original_component_checks_text and the linked original/review. No per-aspect match is inferred by this adapter.",
+        "source_ids": [
+          "mathlib-Basic",
+          "mathlib-Orientation",
+          "formal-Tournament"
+        ],
+        "source_refs": [
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/statement-assessment-v1.json",
+            "sha256": "0784eda170a7ceacc2634ea76226df19fdcaedb6804f0464c1a34092868b228d"
+          },
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/V1/B011-R1-01/Statement-review.json",
+            "sha256": "d7b1b3f170a8770fdaa9bc177780d3d6b069f7dfcef4034d5bf4b87594413ec5"
+          }
+        ]
+      },
+      {
+        "aspect": "equivalence",
+        "state": "pending",
+        "note": "Full declaration-level comparison remains pending; original natural-statement/related-source observations are retained in original_component_checks_text and the linked original/review. No per-aspect match is inferred by this adapter.",
+        "source_ids": [
+          "mathlib-Basic",
+          "mathlib-Orientation",
+          "formal-Tournament"
+        ],
+        "source_refs": [
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/statement-assessment-v1.json",
+            "sha256": "0784eda170a7ceacc2634ea76226df19fdcaedb6804f0464c1a34092868b228d"
+          },
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/V1/B011-R1-01/Statement-review.json",
+            "sha256": "d7b1b3f170a8770fdaa9bc177780d3d6b069f7dfcef4034d5bf4b87594413ec5"
+          }
+        ]
+      }
+    ],
+    "equivalence_basis": [
+      "Direct finite adjacency formulation can avoid relying on an unproved equivalence to an undirected graph or a non-simple closed walk."
+    ],
+    "unresolved_load_bearing_differences": [
+      "No complete public CH Lean statement found within bounded search, so no full declaration-level match is claimed.",
+      "Cycle/degree/ceiling boundary definitions and formal quantifier scope still need a complete source-level comparison."
+    ],
+    "reviews": [
+      {
+        "actor_type": "ai",
+        "actor_id": "R1",
+        "method": "Read pinned definition sources and compare extracted natural statement boundaries, without proof checking.",
+        "scope": [
+          "Partial reusable-definition and natural-statement audit, not completed Lean statement alignment."
+        ],
+        "reviewed_at_utc": "2026-09-08T04:44:46.895492+00:00",
+        "review_time_basis": "Original precise timestamp if supplied, otherwise original assessment timestamp; original day retained in the immutable source.",
+        "source_ids": [
+          "mathlib-Basic",
+          "mathlib-Orientation",
+          "formal-Tournament"
+        ],
+        "source_refs": [
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/statement-assessment-v1.json",
+            "sha256": "0784eda170a7ceacc2634ea76226df19fdcaedb6804f0464c1a34092868b228d"
+          },
+          {
+            "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/V1/B011-R1-01/Statement-review.json",
+            "sha256": "d7b1b3f170a8770fdaa9bc177780d3d6b069f7dfcef4034d5bf4b87594413ec5"
+          }
+        ]
+      }
+    ],
+    "original_component_checks_text": "[{\"dimension\": \"full source natural statement\", \"result\": \"Object, quantifier,degree,ceiling and directed simplecycle boundaries extracted in this assessment.\"}, {\"dimension\": \"Mathlib graph conventions\", \"result\": \"Digraph.Adj supports directed edges and permits loops; source requires explicit loopless predicate.\"}, {\"dimension\": \"orientation\", \"result\": \"Sufficient branch forbids opposite arcs; full parent permits them. Tournament predicate is too restrictive and cannot be substituted.\"}, {\"dimension\": \"cycle semantics\", \"result\": \"No full reviewed CH cycle declaration found; injectivity/closing arc/ℓ≥2 and integer ceiling remain to be expressed and checked.\"}, {\"dimension\": \"scope binding\", \"result\": \"77/r7 is a sufficient negative branch to full CH, not the scope of the Statement difficulty/public-registration check.\"}]"
+  },
+  "registry_adapter": {
+    "created_at_utc": "2026-09-08T06:00:33.291059+00:00",
+    "actor_type": "ai",
+    "actor_id": "root",
+    "scope": "Exact identity and schema normalization only; full statement, difficulty/confidence, human evidence, source dates, gaps and original provenance retained. No source search, mathematical checking or research execution.",
+    "original_public_status": "not_found_in_search",
+    "original_semantic_state": "pending",
+    "original_full_statement_unchanged": true,
+    "original_difficulty_unchanged": true,
+    "unknowns_not_upgraded_to_complete_or_matched": true
+  }
+}

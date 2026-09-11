@@ -1,0 +1,260 @@
+{
+  "candidate_id": "B011-R1-01",
+  "outcome_id": "B011-CH-FULL-COUNTEREXAMPLE",
+  "claim_id": "B011-CH-R7-N77-FULL-COUNTEREXAMPLE-v1",
+  "route_id": "CH77-EXACT-OUT7-DIRECTED-BFS-ROW-EXCHANGE-v1",
+  "stage_id": "CH77-INITIAL-AND-ADAPTIVE-ALL-ROW-SWEEPS-v1",
+  "resource_profile": "HT-10P-2Studio-20260906-v1",
+  "selected_source_rater": "V1",
+  "selection_reason": "Both sealed originals independently establish full-outcome A1/common M4 and a source-supported complete feedback stage. The one comparison retains all grades and selects intact V1 costs and conditions, without splicing or treating engineering confirmation as a basic-qualification waiver.",
+  "planning_choice_not_consensus": true,
+  "complete_cost_scenario": {
+    "scenario_id": "V1-CH77-COMPLETE-38H-440CPUH-v1",
+    "source_rater": "V1",
+    "source_basis": "Complete locked neutral scenario independently assessed; values are prospective engineering allocations, not observations.",
+    "stage_id": "CH77-INITIAL-AND-ADAPTIVE-ALL-ROW-SWEEPS-v1",
+    "comparison_unit": "One initial and one feedback-adapted COMPLETE all-row sweep, including all preparation/failure/check/closure responsibilities.",
+    "startup": "Review source scope, code definitions and public dependencies; construct the deletion-template initializer only in authorized future research.",
+    "minimum_useful_output": "Two complete pass terminal graphs, exact defect patterns, retained policy/operations records and reasoned decision about the adapted policy; early successful object must receive full independent reception checks.",
+    "full_loop": "Policy proposal -> parsing/legal-domain controls -> every legal swap in all77 rows with complete directed feedback -> selected improvements or complete rejection -> diagnosis -> revised policy -> second complete pass -> report.",
+    "useful_count": 2,
+    "count_reason": "This completes one full feedback-adaptation comparison; count is tied to the specific research question rather than an arbitrary few calls. No claim of a complete counterexample search.",
+    "per_pass_max_proposals": 37191,
+    "stage_max_proposals": 74382,
+    "per_proposal_operation_envelope": 2000000,
+    "arithmetic_derivation": "77*7*69=37191; 37191*2000000/(200000*3600)=103.31 CPU-hours, padded to120 per pass.",
+    "rate_operations_per_CPU_second": 200000,
+    "rate_status": "unmeasured conservative engineering assumption; bounded small-integer work and tiny per-object memory give a plausible starting estimate, receiver confirmation remains necessary",
+    "resource_rows": [
+      {
+        "stage": "source_currentness_and_spec_review",
+        "epistemic_type": "engineering_planning_estimate",
+        "human_hours": 4,
+        "CPU_core_hours": 2,
+        "GPU_device_hours": 0,
+        "model_topup_USD": 20,
+        "calendar": "day1",
+        "included_once": true
+      },
+      {
+        "stage": "direct_engine_and_independent_predicate",
+        "epistemic_type": "engineering_planning_estimate",
+        "human_hours": 9,
+        "CPU_core_hours": 24,
+        "GPU_device_hours": 0,
+        "model_topup_USD": 90,
+        "calendar": "days1–3",
+        "included_once": true
+      },
+      {
+        "stage": "conformance_and_full_flow_timing",
+        "epistemic_type": "engineering_planning_estimate",
+        "human_hours": 5,
+        "CPU_core_hours": 24,
+        "GPU_device_hours": 0,
+        "model_topup_USD": 40,
+        "calendar": "days3–4",
+        "included_once": true
+      },
+      {
+        "stage": "initial_policy_complete_first_sweep_diagnosis",
+        "epistemic_type": "engineering_planning_estimate",
+        "human_hours": 5,
+        "CPU_core_hours": 120,
+        "GPU_device_hours": 0,
+        "model_topup_USD": 90,
+        "calendar": "days4–7",
+        "included_once": true
+      },
+      {
+        "stage": "adapted_policy_complete_second_sweep",
+        "epistemic_type": "engineering_planning_estimate",
+        "human_hours": 5,
+        "CPU_core_hours": 120,
+        "GPU_device_hours": 0,
+        "model_topup_USD": 90,
+        "calendar": "days7–10",
+        "included_once": true
+      },
+      {
+        "stage": "failed_format_retries_slow_run_contingency",
+        "epistemic_type": "engineering_planning_estimate",
+        "human_hours": 3,
+        "CPU_core_hours": 100,
+        "GPU_device_hours": 0,
+        "model_topup_USD": 30,
+        "calendar": "days4–11",
+        "included_once": true
+      },
+      {
+        "stage": "independent_final_checks_artifact_QA_report",
+        "epistemic_type": "engineering_planning_estimate",
+        "human_hours": 5,
+        "CPU_core_hours": 30,
+        "GPU_device_hours": 0,
+        "model_topup_USD": 30,
+        "calendar": "days11–13",
+        "included_once": true
+      },
+      {
+        "stage": "scheduling_service_wait_and_closeout",
+        "epistemic_type": "engineering_planning_estimate",
+        "human_hours": 2,
+        "CPU_core_hours": 20,
+        "GPU_device_hours": 0,
+        "model_topup_USD": 10,
+        "calendar": "days13–14",
+        "included_once": true
+      }
+    ],
+    "totals": {
+      "human_hours": 38,
+      "CPU_core_hours": 440,
+      "GPU_device_hours": 0,
+      "API_credits_USD": 400,
+      "calendar_days_max": 14,
+      "peak_RAM_GiB": 8,
+      "disk_GiB": 30,
+      "transfer_GiB_allowance": 2,
+      "transfer_basis": "Reviewer allowance within small public source/dependency/log scope, not a measured transfer",
+      "model_seats_planning_reference": 2,
+      "subscription_fees": "separate; not valued as API spend"
+    },
+    "profile_headroom": {
+      "human_hours": 2,
+      "API_credits_USD": 100,
+      "initial_CPU_core_hours": 560,
+      "RAM_GiB": 56,
+      "disk": "30GiB within initial1TiB"
+    },
+    "model_service": {
+      "model_version_effort": null,
+      "visible_tokens": null,
+      "hidden_reasoning_tokens": null,
+      "requests": null,
+      "observed_USD": null,
+      "state": "service allocation and feedback-delivery adapter conditional",
+      "action_scope": "A few structured initialization/order/tie policies and code adaptation; local interpreter drives all candidate tests. No graph-by-graph model call or literal ingestion of every raw feedback matrix is cost-supported.",
+      "feedback_interface_ambiguity": "Packet says AI sees all evaluated defects, while model use is bounded. Accept only an auditable bounded-access/extract interface with full feedback retained locally; transmission strategy must be fixed in the engineering/service check without omitting the full mathematical evaluations.",
+      "failure_account": "Formatting failures, retry requests and latency are inside stated rows; no quota transfer or unlimited reset throughput assumed."
+    },
+    "schedule": {
+      "host_assignment": "One of five initial shares on one adopted hypothetical Studio; no borrowing.",
+      "workers_max": 6,
+      "parallelism": "Row choices are sequential; swap evaluations within a row are independent and may use workers. No automatic6x speed claim is made.",
+      "critical_path": "Source/setup/conformance precede first pass; full first pass and diagnosis precede second; independent check and closure follow.",
+      "calendar_check": "At120CPUh each, two passes require240h if fully serial; the explicit days4–10 window therefore needs modest sustained parallelism or faster observed rate. Receiver must confirm allocation/throughput jointly rather than divide every unrelated CPU cost by6.",
+      "queue_wait_max_hours": 48,
+      "per_host_peaks_check": "If five shares all used6workers/8GiB/30GiB, aggregate30workers/40GiB/150GiB is below32workers/400GiB/8TiB. This is compatibility arithmetic, not actual reservation of other cases.",
+      "fleet_total_check": "440CPUh is inside this topic initial1000; even10 equal scenarios sum4400 within10000. No actual other-case amounts assumed.",
+      "shared_hardware_status": "Fixed hypothetical HT reference; no availability or benchmark claim."
+    },
+    "stop_rules": [
+      "No new full pass if total used+in-flight+complete tail cannot fit remaining stage amounts.",
+      "A timeout or interrupted pass is censored cost, not a useful completed pass.",
+      "Predicate disagreement pauses/rejects; never choose whichever implementation passes.",
+      "Stop after two full passes or earlier fully checked success.",
+      "Failure may use the already charged3humanh/100CPUh contingency once; beyond it stop/replan with a new complete scenario."
+    ],
+    "no_double_count": "Condition costs reference setup/conformance/service rows already in totals; complete rejected swap evaluations are included in pass costs, not charged again as failure-row attempts.",
+    "selected_as_planning_choice_not_consensus": true,
+    "success_time": null,
+    "mathematics_executed": false
+  },
+  "conditions": [
+    {
+      "condition_id": "V1-C1",
+      "responsibility": "S/T engineering",
+      "current_support": "Finite direct-graph specification and source-located exact-degree/reachability interface with complete analytic feedback work.",
+      "source_refs": [
+        "V1-S05",
+        "neutral packet reception/row-sweep specification"
+      ],
+      "remaining_gap": "Unimplemented direct engine, initializer, independent acceptance predicate and actual serial/parallel full-flow speed.",
+      "responsible_receiver_role": "receiving implementation lead",
+      "confirmation_method": "Within planned adaptation/conformance work, independently compare BFS and Boolean-power outcomes, legal swaps and complete-row accounting on planned conformance objects; log complete workflow costs and pessimistically extrapolate77 rows.",
+      "pass_criterion": "No predicate disagreement, no trusted CNF-TODO dependency; every full pass <=120CPUh, complete14day schedule achievable with actual allocation, peakRAM<=8GiB and totaldisk<=30GiB.",
+      "cost_included_rows": [
+        "direct_engine_and_independent_predicate",
+        "conformance_and_full_flow_timing"
+      ],
+      "confirmation_cost_upper_limits": {
+        "human_hours": 14,
+        "CPU_core_hours": 48,
+        "model_topup_USD": 130
+      },
+      "included_in_stage_totals": true,
+      "order": 1,
+      "failure_stop": "Use only the already charged contingency if a bounded fix preserves the same mathematical stage; otherwise stop before counting a partial pass as useful."
+    },
+    {
+      "condition_id": "V1-C2",
+      "responsibility": "H/T/S service and feedback-delivery engineering",
+      "current_support": "Only structured policy decisions are hosted-model work; exhaustive graph evaluation remains local. Complete exact feedback is mathematically defined.",
+      "source_refs": [
+        "neutral packet model service and AI interface"
+      ],
+      "remaining_gap": "All raw evaluated feedback is far too large to silently assume it is ingested in full; bounded accessible extracts/query policy, request/latency estimates and seat-specific limits need a concrete receiver record.",
+      "responsible_receiver_role": "receiving implementation lead and model-service coordinator",
+      "confirmation_method": "Specify the bounded feedback-access adapter and the exact graph/defect summaries available to policy choices; record source-backed service/version/reset limits, conservative request/input/output budget and all errors within existing rows.",
+      "pass_criterion": "All mathematical evaluations and raw retained records remain complete; the AI receives enough exact before/after graph and cycle evidence to justify the promised policy choices; combined topup<=USD400 scenario, at mosttwo planned seats, no guarantee inferred from subscription labels, and full38humanh/440CPUh/14day account remains intact.",
+      "cost_included_rows": [
+        "direct_engine_and_independent_predicate",
+        "conformance_and_full_flow_timing",
+        "scheduling_service_wait_and_closeout"
+      ],
+      "confirmation_cost_upper_limits": {
+        "human_hours": "within the same14h engineering plus2h scheduling, not additional",
+        "CPU_core_hours": "within existing48 plus20, not additional",
+        "model_topup_USD": "within existing130 plus10, not additional"
+      },
+      "included_in_stage_totals": true,
+      "order": 2,
+      "failure_stop": "If bounded access would lose the claimed feedback or service cost is unbounded, stop and issue a new stage/scenario; do not label it an executed or useful policy adaptation."
+    },
+    {
+      "condition_id": "V1-C3",
+      "responsibility": "H/T scheduling",
+      "current_support": "440CPUh/8GiB/30GiB and6workers fit the initial share and hypothetical host limits.",
+      "source_refs": [
+        "HT-10P-2Studio-20260906-v1",
+        "complete cost scenario"
+      ],
+      "remaining_gap": "Actual receiver host/seat availability, human-role calendar and scheduled parallel efficiency are unobserved.",
+      "responsible_receiver_role": "receiving coordinator",
+      "confirmation_method": "Confirm named human availability, up to6worker allocation, complete dependency schedule and service resets before first pass.",
+      "pass_criterion": "All rows including tail fit14days, waiting<=48h, human<=38 planned (hard40), additionalUSD<=400 planned (hard500), with no cross-host memory/extra cloud/account borrowing.",
+      "cost_included_rows": [
+        "scheduling_service_wait_and_closeout",
+        "failed_format_retries_slow_run_contingency"
+      ],
+      "confirmation_cost_upper_limits": {
+        "human_hours": "within2 scheduling plus at most3 contingency already charged",
+        "CPU_core_hours": "within20 scheduling plus at most100 contingency already charged",
+        "model_topup_USD": "within10 scheduling plus at most30 contingency already charged"
+      },
+      "included_in_stage_totals": true,
+      "order": 3,
+      "failure_stop": "Stop or revise complete scenario if actual queues/allocation break caps; no cheap partial-pass substitution."
+    }
+  ],
+  "unchanged_original_scenario": true,
+  "no_scenario_admitted": false,
+  "alternative_complete_scenario_refs": [
+    {
+      "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/R1/B011-R1-01/original.json",
+      "sha256": "c47d3704f9a4e00bf6479c04aca91b39b60a53a850ccfed69f3d8663b9071b7f"
+    }
+  ],
+  "conditions_executed": false,
+  "selected_condition_clarification_refs": [
+    {
+      "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/R1/B011-R1-01/comparison-response-v1.json",
+      "sha256": "e46167fdd984ec19b8be54be2673f20c9690f79f5c67265b22ee9bf073b0beae"
+    },
+    {
+      "path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/V1/B011-R1-01/comparison-response.json",
+      "sha256": "722034246984c02419e340213d5b6b4094d65b588056a1891948e86f7bdbc540"
+    }
+  ]
+}

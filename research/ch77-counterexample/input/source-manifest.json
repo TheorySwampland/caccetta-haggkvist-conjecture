@@ -1,0 +1,88 @@
+{
+  "recorded_on": "2026-09-11",
+  "files": [
+    {
+      "file": "atlas/card.md",
+      "source_repository": "https://github.com/chimingchang/selective-open-problems-atlas",
+      "source_commit": "ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9",
+      "source_path": "docs/catalogs/target-cards/B011-R1-01-portable-20260908-v2.md",
+      "source_url": "https://github.com/chimingchang/selective-open-problems-atlas/blob/ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9/docs/catalogs/target-cards/B011-R1-01-portable-20260908-v2.md",
+      "source_sha256": "f4dbb1dd72d86fa0dfbe505de1473c37ec80fe143f01d9f499a2dabea6a2639d",
+      "sha256": "bbe286921fda3f364deb234311467eabc729f0372f90d08e7b5f40ffa3b986a8",
+      "transformation": "relative Markdown links resolved to pinned source URLs"
+    },
+    {
+      "file": "atlas/packet.md",
+      "source_repository": "https://github.com/chimingchang/selective-open-problems-atlas",
+      "source_commit": "ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9",
+      "source_path": "research/unsolvedmath-targets/b011-20260908T041823Z/neutral/B011-R1-01/packet.md",
+      "source_url": "https://github.com/chimingchang/selective-open-problems-atlas/blob/ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9/research/unsolvedmath-targets/b011-20260908T041823Z/neutral/B011-R1-01/packet.md",
+      "source_sha256": "c9d05c0c63a971d28d32f32efc8bf10f1f900761604ccd541128d1f591cdbc9e",
+      "sha256": "c9d05c0c63a971d28d32f32efc8bf10f1f900761604ccd541128d1f591cdbc9e",
+      "transformation": "relative Markdown links resolved to pinned source URLs"
+    },
+    {
+      "file": "atlas/target.md",
+      "source_repository": "https://github.com/chimingchang/selective-open-problems-atlas",
+      "source_commit": "ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9",
+      "source_path": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/README.md",
+      "source_url": "https://github.com/chimingchang/selective-open-problems-atlas/blob/ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9/research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/README.md",
+      "source_sha256": "098577223253099aa7e72623032fce220794bf3658b3188d7f4463435f941da3",
+      "sha256": "7f6515b796ba212f6abd8ad74fec3a2b1b58042d3759fbd4a88df012b6c5c37a",
+      "transformation": "relative Markdown links resolved to pinned source URLs"
+    },
+    {
+      "file": "atlas/source-card.json",
+      "source_repository": "https://github.com/chimingchang/selective-open-problems-atlas",
+      "source_commit": "ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9",
+      "source_path": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/source-card.json",
+      "source_url": "https://github.com/chimingchang/selective-open-problems-atlas/blob/ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9/research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/source-card.json",
+      "source_sha256": "757074256afda615734dc0546ab98157dc81f47e57587b4a3ceaf4d37f48a6a7",
+      "sha256": "757074256afda615734dc0546ab98157dc81f47e57587b4a3ceaf4d37f48a6a7",
+      "transformation": "none"
+    },
+    {
+      "file": "atlas/source-index.json",
+      "source_repository": "https://github.com/chimingchang/selective-open-problems-atlas",
+      "source_commit": "ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9",
+      "source_path": "research/unsolvedmath-targets/b011-20260908T041823Z/neutral/B011-R1-01/source-index.json",
+      "source_url": "https://github.com/chimingchang/selective-open-problems-atlas/blob/ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9/research/unsolvedmath-targets/b011-20260908T041823Z/neutral/B011-R1-01/source-index.json",
+      "source_sha256": "a83dbf797b3a153c878fede0a5c2c0b6bf3d4daf9254775de0c278f4d040ef11",
+      "sha256": "a83dbf797b3a153c878fede0a5c2c0b6bf3d4daf9254775de0c278f4d040ef11",
+      "transformation": "none"
+    },
+    {
+      "file": "atlas/statement-formalization.json",
+      "source_repository": "https://github.com/chimingchang/selective-open-problems-atlas",
+      "source_commit": "ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9",
+      "source_path": "research/criteria-handoff-review/2026-09-08/b011-intake/statement-assessments/B011-R1-01-registry-adapter-v1.json",
+      "source_url": "https://github.com/chimingchang/selective-open-problems-atlas/blob/ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9/research/criteria-handoff-review/2026-09-08/b011-intake/statement-assessments/B011-R1-01-registry-adapter-v1.json",
+      "source_sha256": "5780ee3851c792a58bd89484fbdad880397903feeebd1d48671e6a55a080015e",
+      "sha256": "5780ee3851c792a58bd89484fbdad880397903feeebd1d48671e6a55a080015e",
+      "transformation": "none"
+    },
+    {
+      "file": "atlas/selected-cost-and-conditions.json",
+      "source_repository": "https://github.com/chimingchang/selective-open-problems-atlas",
+      "source_commit": "ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9",
+      "source_path": "research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/selected-cost-and-conditions.json",
+      "source_url": "https://github.com/chimingchang/selective-open-problems-atlas/blob/ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9/research/unsolvedmath-targets/b011-20260908T041823Z/targets/B011-R1-01/selected-cost-and-conditions.json",
+      "source_sha256": "e4e856d4620dd3eb6628bc2c061c39d9043350fefc42313a2197cae312a594c6",
+      "sha256": "e4e856d4620dd3eb6628bc2c061c39d9043350fefc42313a2197cae312a594c6",
+      "transformation": "none"
+    },
+    {
+      "file": "source/sat_dir_graphs.py.txt",
+      "source_repository": "https://github.com/chimingchang/selective-open-problems-atlas",
+      "source_commit": "ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9",
+      "source_path": "research/unsolvedmath-targets/b011-20260908T041823Z/scratch/R1/sources/sms-sat_dir_graphs.py.txt",
+      "source_url": "https://github.com/chimingchang/selective-open-problems-atlas/blob/ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9/research/unsolvedmath-targets/b011-20260908T041823Z/scratch/R1/sources/sms-sat_dir_graphs.py.txt",
+      "source_sha256": "dfa5ab704f8c686c719266f229ea194143babc53b7ef81e9c3de46da4be5c7be",
+      "sha256": "dfa5ab704f8c686c719266f229ea194143babc53b7ef81e9c3de46da4be5c7be",
+      "transformation": "none",
+      "upstream_repository": "https://github.com/BrianLi009/AlphaMapleSAT-CnC",
+      "upstream_commit": "6a164473e750490889b94886429bcc51b8ae4e37",
+      "upstream_path": "sms/scripts/encodings/sat_dir_graphs.py"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "role": "R1",
+  "sources": [
+    {
+      "source_id": "R1-S01",
+      "title": "Selected Conjectures and Open Problems on Directed Graphs",
+      "url": "https://ccj.pku.edu.cn/Article/DownLoad?id=367946141&type=ArticleFile",
+      "source_date": "2024-01",
+      "accessed_on": "2026-09-08",
+      "locator": "PDF p3 §3 Conj3.1, Theorem3.1, Problem3.1; p4 Conj3.3",
+      "read_scope_and_limits": "Primary specialist problem list; explicit first small fixed-degree question, exact Shen cutoff, same-outcome definition. No paper proof validation.",
+      "verbatim_words_in_authored_artifacts": 0
+    },
+    {
+      "source_id": "R1-S02",
+      "title": "A Summary of Results and Problems Related to the Caccetta–Häggkvist Conjecture",
+      "url": "https://aimath.org/WWN/caccetta/caccetta.pdf",
+      "source_date": "2006-04-14",
+      "accessed_on": "2026-09-08",
+      "locator": "PDF pp2–4 §§2–5.1",
+      "read_scope_and_limits": "Author workshop synthesis; trace formulation, sharp circulant, solved families and exact finite cutoff; dated historical support, not fresh currentness.",
+      "verbatim_words_in_authored_artifacts": 0
+    },
+    {
+      "source_id": "R1-S03",
+      "title": "Digraphs With Short Cycles",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5886712",
+      "source_date": "2025-12-08",
+      "accessed_on": "2026-09-08",
+      "locator": "Abstract only",
+      "read_scope_and_limits": "Primary author abstract calls full CH open, proves only r2 and proposes stronger extension; no proof validation or claimed all-r theorem.",
+      "verbatim_words_in_authored_artifacts": 0
+    },
+    {
+      "source_id": "R1-S04",
+      "title": "SAT Modulo Symmetries documentation",
+      "url": "https://sat-modulo-symmetries.readthedocs.io/en/latest/",
+      "source_date": null,
+      "accessed_on": "2026-09-08",
+      "locator": "Overview, constraints interfaces and requirements",
+      "read_scope_and_limits": "Primary software documentation: directed Boolean-edge interfaces; Linux-only official support. SAT algorithm/runtime not transferred to direct local feedback.",
+      "verbatim_words_in_authored_artifacts": 0
+    },
+    {
+      "source_id": "R1-S05",
+      "title": "Public CH exact-outdegree directed-reachability encoder",
+      "url": "https://github.com/BrianLi009/AlphaMapleSAT-CnC/blob/6a164473e750490889b94886429bcc51b8ae4e37/sms/scripts/encodings/sat_dir_graphs.py",
+      "source_date": null,
+      "accessed_on": "2026-09-08",
+      "locator": "lines113–146; syntax context lines24–80",
+      "read_scope_and_limits": "Pinned source read, never executed. Fixed exact outdegree, digon exclusion and reachability constraints give a concrete source interface. One inline TODO asks checking loop endpoint; selected route independently uses ordinary BFS, not this CNF as trusted checker.",
+      "verbatim_words_in_authored_artifacts": 0,
+      "commit": "6a164473e750490889b94886429bcc51b8ae4e37",
+      "local_copy": "sources/sms-sat_dir_graphs.py.txt",
+      "sha256": "dfa5ab704f8c686c719266f229ea194143babc53b7ef81e9c3de46da4be5c7be",
+      "source_code_not_executed": true
+    },
+    {
+      "source_id": "R1-S06",
+      "title": "Fixed outdegree six in the Caccetta–Haggkvist conjecture",
+      "url": "https://github.com/joshp123/solve-a-maths-problem-dont-care-which-make-no-mistakes/blob/main/paper/manuscript.md",
+      "source_date": null,
+      "accessed_on": "2026-09-08",
+      "locator": "Main theorem and §2 via indexed primary author-repository text",
+      "read_scope_and_limits": "Author repository claims full fixed r6 proof including n54. Mutable main, date not established, expert reception and validity unknown. Scope alert excludes r6 from proposed study; no all-r claim.",
+      "verbatim_words_in_authored_artifacts": 0
+    },
+    {
+      "source_id": "R1-S07",
+      "title": "A relaxation of the Bermond–Thomassen conjecture",
+      "url": "https://arxiv.org/html/2608.12948v1",
+      "source_date": "2026-08-13",
+      "accessed_on": "2026-09-08",
+      "locator": "Abstract and Introduction Conjecture1, Theorem1; full proof not read",
+      "read_scope_and_limits": "Primary Aug2026 authors explicitly leave k≥4 open; near-directed cycle relaxation differs; practical brute force warning supports feedback-cost gap.",
+      "verbatim_words_in_authored_artifacts": 0
+    },
+    {
+      "source_id": "R1-S08",
+      "title": "Disjoint directed cycles",
+      "url": "https://www.cs.tau.ac.il/~nogaa/PDFS/dicycles3.pdf",
+      "source_date": null,
+      "accessed_on": "2026-09-08",
+      "locator": "Concluding remarks item2 via indexed author PDF text",
+      "read_scope_and_limits": "Alon finite counterexample bound polynomial in k; historical statement about unsolved k2/k3 stale and not used for current status.",
+      "verbatim_words_in_authored_artifacts": 0
+    },
+    {
+      "source_id": "R1-S09",
+      "title": "PySMS Reference",
+      "url": "https://sat-modulo-symmetries.readthedocs.io/en/latest/reference/",
+      "source_date": null,
+      "accessed_on": "2026-09-08",
+      "locator": "GraphEncodingBuilder minGirth/ckFree, slimSingleStep and reachability excerpts",
+      "read_scope_and_limits": "Unoriented symmetry in ckFree and minGirth; not accepted as direct directed-girth checker. SLIM is an adjacent graph-edit interface, not evaluated target route.",
+      "verbatim_words_in_authored_artifacts": 0
+    }
+  ],
+  "access_failures": [
+    {
+      "url": "https://github.com/ccodel/AlphaMapleSAT-CnC",
+      "result": "wrong owner inferred, web fetch failed; corrected BrianLi009"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/BrianLi009/AlphaMapleSAT-CnC/main/sms/graph_builder.py",
+      "result": "wrong guessed path / web internal error"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/BrianLi009/AlphaMapleSAT-CnC/main/sms/README.md",
+      "result": "web cache miss"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/BrianLi009/AlphaMapleSAT-CnC/main/sms/pysms/digraph_builder.py",
+      "result": "wrong guessed file / web cache miss"
+    },
+    {
+      "url": "https://github.com/BrianLi009/AlphaMapleSAT-CnC/tree/main/sms/encodings",
+      "result": "web cache miss"
+    },
+    {
+      "url": "https://github.com/BrianLi009/AlphaMapleSAT-CnC/tree/main/sms/pysms",
+      "result": "web cache miss"
+    },
+    {
+      "url": "https://api.github.com/repos/BrianLi009/AlphaMapleSAT-CnC/git/trees/main?recursive=1",
+      "result": "sandbox DNS denied; authorized read escalation succeeded"
+    },
+    {
+      "url": "https://github.com/BrianLi009/AlphaMapleSAT-CnC/blob/main/sms/pysms/graph_builder.py",
+      "result": "web internal error"
+    }
+  ],
+  "mistaken_unrelated_open": {
+    "url": "https://arxiv.org/abs/2512.06382",
+    "note": "Guessed identifier was wrong; unrelated relativity abstract, discarded, not an additional candidate source quick"
+  },
+  "search_log": [
+    {
+      "queries": "Caccetta Haggkvist conjecture counterexample computational search local search 2025 2026; computer search critical digraphs degree6 2024",
+      "on": "2026-09-08"
+    },
+    {
+      "queries": "Bermond Thomassen conjecture 2025 2026 k4; Caccetta AlphaMapleSAT; Caccetta local search",
+      "on": "2026-09-08"
+    },
+    {
+      "queries": "AlphaMapleSAT-CnC github; Selected Conjectures and Open Problems on Directed Graphs 2024 pdf; Digraphs With Short Cycles Rockmael",
+      "on": "2026-09-08"
+    },
+    {
+      "queries": "Caccetta 2026 open arxiv; Caccetta 54 6 conjecture digraph",
+      "on": "2026-09-08"
+    }
+  ],
+  "scope": "Technical reliance only primary sources; incidental AI-research pages used only as discovery gateways or primary claims needing alerts; search absence never supports open."
+}
