@@ -1,0 +1,620 @@
+{
+  "C4_dual": [
+    "1",
+    "1",
+    "1",
+    "1"
+  ],
+  "C4_dual_mass": "4",
+  "C4_has_overloaded_column": false,
+  "cases": [
+    {
+      "D": 1,
+      "clauses": [
+        [
+          -4,
+          2,
+          3
+        ],
+        [
+          -4,
+          1,
+          3
+        ],
+        [
+          -4,
+          1,
+          2
+        ]
+      ],
+      "column": 0,
+      "maximal_bad_masks": [
+        1,
+        2,
+        4
+      ],
+      "name": "literal_C4_column_0",
+      "owners": [
+        1,
+        2,
+        3
+      ],
+      "truth_table": [
+        {
+          "mask": 0,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 0,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 1,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 1,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 2,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 2,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 3,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 3,
+          "satisfied": true,
+          "selector": true
+        },
+        {
+          "mask": 4,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 4,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 5,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 5,
+          "satisfied": true,
+          "selector": true
+        },
+        {
+          "mask": 6,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 6,
+          "satisfied": true,
+          "selector": true
+        },
+        {
+          "mask": 7,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 7,
+          "satisfied": true,
+          "selector": true
+        }
+      ],
+      "weights": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "D": 1,
+      "clauses": [
+        [
+          -4,
+          2,
+          3
+        ],
+        [
+          -4,
+          1,
+          3
+        ],
+        [
+          -4,
+          1,
+          2
+        ]
+      ],
+      "column": 1,
+      "maximal_bad_masks": [
+        1,
+        2,
+        4
+      ],
+      "name": "literal_C4_column_1",
+      "owners": [
+        0,
+        2,
+        3
+      ],
+      "truth_table": [
+        {
+          "mask": 0,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 0,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 1,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 1,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 2,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 2,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 3,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 3,
+          "satisfied": true,
+          "selector": true
+        },
+        {
+          "mask": 4,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 4,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 5,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 5,
+          "satisfied": true,
+          "selector": true
+        },
+        {
+          "mask": 6,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 6,
+          "satisfied": true,
+          "selector": true
+        },
+        {
+          "mask": 7,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 7,
+          "satisfied": true,
+          "selector": true
+        }
+      ],
+      "weights": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "D": 1,
+      "clauses": [
+        [
+          -4,
+          2,
+          3
+        ],
+        [
+          -4,
+          1,
+          3
+        ],
+        [
+          -4,
+          1,
+          2
+        ]
+      ],
+      "column": 2,
+      "maximal_bad_masks": [
+        1,
+        2,
+        4
+      ],
+      "name": "literal_C4_column_2",
+      "owners": [
+        0,
+        1,
+        3
+      ],
+      "truth_table": [
+        {
+          "mask": 0,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 0,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 1,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 1,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 2,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 2,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 3,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 3,
+          "satisfied": true,
+          "selector": true
+        },
+        {
+          "mask": 4,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 4,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 5,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 5,
+          "satisfied": true,
+          "selector": true
+        },
+        {
+          "mask": 6,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 6,
+          "satisfied": true,
+          "selector": true
+        },
+        {
+          "mask": 7,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 7,
+          "satisfied": true,
+          "selector": true
+        }
+      ],
+      "weights": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "D": 1,
+      "clauses": [
+        [
+          -4,
+          2,
+          3
+        ],
+        [
+          -4,
+          1,
+          3
+        ],
+        [
+          -4,
+          1,
+          2
+        ]
+      ],
+      "column": 3,
+      "maximal_bad_masks": [
+        1,
+        2,
+        4
+      ],
+      "name": "literal_C4_column_3",
+      "owners": [
+        0,
+        1,
+        2
+      ],
+      "truth_table": [
+        {
+          "mask": 0,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 0,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 1,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 1,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 2,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 2,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 3,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 3,
+          "satisfied": true,
+          "selector": true
+        },
+        {
+          "mask": 4,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 4,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 5,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 5,
+          "satisfied": true,
+          "selector": true
+        },
+        {
+          "mask": 6,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 6,
+          "satisfied": true,
+          "selector": true
+        },
+        {
+          "mask": 7,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 7,
+          "satisfied": true,
+          "selector": true
+        }
+      ],
+      "weights": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "D": 2,
+      "clauses": [
+        [
+          -4,
+          3
+        ],
+        [
+          -4,
+          2
+        ],
+        [
+          -4,
+          1
+        ]
+      ],
+      "column": 3,
+      "maximal_bad_masks": [
+        3,
+        5,
+        6
+      ],
+      "name": "three_half_weights_outside_destination",
+      "owners": [
+        0,
+        1,
+        2
+      ],
+      "truth_table": [
+        {
+          "mask": 0,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 0,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 1,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 1,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 2,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 2,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 3,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 3,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 4,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 4,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 5,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 5,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 6,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 6,
+          "satisfied": false,
+          "selector": true
+        },
+        {
+          "mask": 7,
+          "satisfied": true,
+          "selector": false
+        },
+        {
+          "mask": 7,
+          "satisfied": true,
+          "selector": true
+        }
+      ],
+      "weights": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "literal_C4": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      0
+    ]
+  ],
+  "scope": "Local encoding truth tables; no solver call; fractional control is not a gate certificate",
+  "status": "PASSED"
+}
