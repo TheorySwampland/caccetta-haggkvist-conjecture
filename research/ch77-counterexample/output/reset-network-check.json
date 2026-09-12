@@ -1,0 +1,33 @@
+{
+  "status": "pass",
+  "scope": "All finite one-reset digraphs with nonempty outgoing rows, including rational positive-support expansions. No exclusion of unrestricted digraphs.",
+  "root_proof_review": "Independently checked the decreasing-removal-time return paths, finite progress, disjoint-row dual, cycle certificate and positive-support closure; read the full source and note.",
+  "root_replay": {
+    "all_fields_match_except_runtime": true,
+    "replay_seconds": 0.001008
+  },
+  "result": {
+    "general_bound": "tau(G)>=g(G) when G-z is acyclic and every outgoing row is nonempty",
+    "mechanism_excluded": true,
+    "control_girth": 3,
+    "control_tau": "7/2",
+    "positive_expansion_order": 21,
+    "positive_expansion_minimum_outdegree": 6,
+    "fractional_gap": "3/2",
+    "integer_slack": 9,
+    "benchmark_improvement": false
+  },
+  "computation": {
+    "solver_calls": 0,
+    "target_search_calls": 0,
+    "graph_scan_calls": 0
+  },
+  "source_sha256": {
+    "direction_independent.md": "c79a6dd68014adb8f7900fe9ead1637c7e28df00c95c27223d98bc19fa15bdc1",
+    "direction_independent.py": "11dac72fbe3a0f7ea29a59019d63d81757a8be063799008d4f9e64a1fdeaf469",
+    "direction_independent.json": "24cb22c27ce9e0a1a58634d77f8239aa5b5f987d73cae7e4897b1004ecac9a78",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+    "verify_weighted.py": "38f530ae4194b466f9d1d84492dfefdac666d485142407cf6077bec3280fad92",
+    "weighted_verify.py": "cba6b5fe2a9a733a97a71b89ac7d341699037b5cfc5d83f0695f6505747eebb7"
+  }
+}

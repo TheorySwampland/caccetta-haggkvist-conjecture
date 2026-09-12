@@ -1,0 +1,2188 @@
+{
+  "verified": true,
+  "source_sha256": {
+    "port_type_control.py": "8ca3642a1cee99c883da646db97c5e94b78fef2bdc66675229326c941c489459"
+  },
+  "block_types": [
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "count_matrix": [
+    [
+      2,
+      2,
+      5,
+      2,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      7,
+      0,
+      0,
+      6,
+      0
+    ],
+    [
+      0,
+      7,
+      2,
+      2,
+      2,
+      0,
+      6,
+      2
+    ],
+    [
+      9,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      13,
+      2,
+      2,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      2,
+      15
+    ],
+    [
+      0,
+      0,
+      2,
+      2,
+      1,
+      14,
+      2,
+      0
+    ]
+  ],
+  "directed_cycles_by_length": {
+    "2": 28,
+    "3": 112,
+    "4": 420,
+    "5": 1344,
+    "6": 3360,
+    "7": 5760,
+    "8": 5040
+  },
+  "weaker_count_constraints_pass": true,
+  "projective_return_constraints_pass": false,
+  "forced_short_type_cycle_certificates": [
+    {
+      "cycle": [
+        4,
+        5
+      ],
+      "pool_sizes": [
+        2,
+        13
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        8,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        5,
+        7
+      ],
+      "pool_sizes": [
+        2,
+        14
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        9,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        6,
+        7
+      ],
+      "pool_sizes": [
+        15,
+        2
+      ],
+      "start_position": 1,
+      "return_bounds": [
+        1,
+        10,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        1,
+        2,
+        3
+      ],
+      "pool_sizes": [
+        2,
+        7,
+        7
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        3,
+        6,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        2,
+        6,
+        7
+      ],
+      "pool_sizes": [
+        6,
+        15,
+        2
+      ],
+      "start_position": 2,
+      "return_bounds": [
+        1,
+        2,
+        14,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        3,
+        6,
+        7
+      ],
+      "pool_sizes": [
+        6,
+        15,
+        2
+      ],
+      "start_position": 2,
+      "return_bounds": [
+        1,
+        1,
+        10,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        5,
+        6,
+        7
+      ],
+      "pool_sizes": [
+        2,
+        15,
+        14
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        10,
+        14,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "pool_sizes": [
+        5,
+        7,
+        7,
+        2
+      ],
+      "start_position": 3,
+      "return_bounds": [
+        1,
+        1,
+        3,
+        6,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "pool_sizes": [
+        5,
+        7,
+        2,
+        9
+      ],
+      "start_position": 2,
+      "return_bounds": [
+        1,
+        4,
+        4,
+        6,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        1,
+        5,
+        4,
+        3
+      ],
+      "pool_sizes": [
+        1,
+        13,
+        2,
+        7
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        8,
+        2,
+        6,
+        1
+      ]
+    },
+    {
+      "cycle": [
+        1,
+        7,
+        5,
+        3
+      ],
+      "pool_sizes": [
+        2,
+        14,
+        2,
+        7
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        9,
+        2,
+        6,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "pool_sizes": [
+        7,
+        6,
+        15,
+        2
+      ],
+      "start_position": 1,
+      "return_bounds": [
+        1,
+        10,
+        2,
+        6,
+        6
+      ]
+    },
+    {
+      "cycle": [
+        2,
+        6,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        6,
+        2,
+        13,
+        2
+      ],
+      "start_position": 3,
+      "return_bounds": [
+        1,
+        2,
+        1,
+        8,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        3,
+        6,
+        7,
+        5
+      ],
+      "pool_sizes": [
+        6,
+        15,
+        14,
+        2
+      ],
+      "start_position": 3,
+      "return_bounds": [
+        1,
+        1,
+        10,
+        14,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        4,
+        6,
+        7,
+        5
+      ],
+      "pool_sizes": [
+        2,
+        15,
+        14,
+        13
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        10,
+        14,
+        13,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        3,
+        1,
+        4
+      ],
+      "pool_sizes": [
+        5,
+        7,
+        7,
+        2,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        3,
+        6,
+        2,
+        8,
+        5
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        3,
+        1,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        2,
+        7,
+        1,
+        13,
+        9
+      ],
+      "start_position": 2,
+      "return_bounds": [
+        1,
+        8,
+        9,
+        2,
+        6,
+        1
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        6,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        5,
+        6,
+        2,
+        13,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        2,
+        1,
+        8,
+        9,
+        5
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        6,
+        7,
+        4
+      ],
+      "pool_sizes": [
+        5,
+        6,
+        15,
+        1,
+        9
+      ],
+      "start_position": 3,
+      "return_bounds": [
+        1,
+        4,
+        4,
+        5,
+        14,
+        1
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        3,
+        6,
+        7,
+        4
+      ],
+      "pool_sizes": [
+        2,
+        6,
+        15,
+        1,
+        9
+      ],
+      "start_position": 3,
+      "return_bounds": [
+        1,
+        4,
+        1,
+        1,
+        10,
+        1
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        6,
+        7,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        1,
+        15,
+        14,
+        13,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        10,
+        14,
+        13,
+        9,
+        1
+      ]
+    },
+    {
+      "cycle": [
+        1,
+        5,
+        4,
+        2,
+        3
+      ],
+      "pool_sizes": [
+        1,
+        13,
+        2,
+        7,
+        7
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        8,
+        2,
+        6,
+        7,
+        1
+      ]
+    },
+    {
+      "cycle": [
+        1,
+        2,
+        6,
+        7,
+        3
+      ],
+      "pool_sizes": [
+        2,
+        6,
+        15,
+        2,
+        7
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        2,
+        14,
+        2,
+        6,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        1,
+        7,
+        5,
+        4,
+        3
+      ],
+      "pool_sizes": [
+        2,
+        14,
+        13,
+        2,
+        7
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        9,
+        13,
+        2,
+        6,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        2,
+        3,
+        6,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        7,
+        6,
+        2,
+        13,
+        2
+      ],
+      "start_position": 2,
+      "return_bounds": [
+        1,
+        8,
+        2,
+        6,
+        6,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        2,
+        3,
+        7,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        7,
+        2,
+        14,
+        13,
+        2
+      ],
+      "start_position": 1,
+      "return_bounds": [
+        1,
+        9,
+        13,
+        2,
+        6,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        2,
+        6,
+        7,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        6,
+        15,
+        14,
+        13,
+        2
+      ],
+      "start_position": 2,
+      "return_bounds": [
+        1,
+        8,
+        2,
+        5,
+        14,
+        14
+      ]
+    },
+    {
+      "cycle": [
+        3,
+        6,
+        7,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        6,
+        15,
+        14,
+        13,
+        2
+      ],
+      "start_position": 2,
+      "return_bounds": [
+        1,
+        8,
+        2,
+        5,
+        14,
+        14
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        3,
+        1,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        5,
+        7,
+        7,
+        1,
+        13,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        3,
+        6,
+        1,
+        8,
+        9,
+        5
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        6,
+        7,
+        3,
+        1
+      ],
+      "pool_sizes": [
+        5,
+        6,
+        15,
+        2,
+        7,
+        2
+      ],
+      "start_position": 3,
+      "return_bounds": [
+        1,
+        2,
+        1,
+        1,
+        2,
+        14,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        3,
+        1,
+        7,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        2,
+        7,
+        2,
+        14,
+        13,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        2,
+        1,
+        9,
+        13,
+        9,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        6,
+        7,
+        3,
+        1,
+        4
+      ],
+      "pool_sizes": [
+        1,
+        15,
+        2,
+        7,
+        2,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        10,
+        2,
+        6,
+        2,
+        8,
+        1
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        3,
+        6,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        5,
+        7,
+        6,
+        2,
+        13,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        3,
+        5,
+        1,
+        8,
+        9,
+        5
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        3,
+        7,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        5,
+        7,
+        2,
+        14,
+        13,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        3,
+        1,
+        9,
+        13,
+        9,
+        5
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        3,
+        6,
+        7,
+        4
+      ],
+      "pool_sizes": [
+        5,
+        7,
+        6,
+        15,
+        1,
+        9
+      ],
+      "start_position": 2,
+      "return_bounds": [
+        1,
+        10,
+        1,
+        4,
+        4,
+        6,
+        6
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        6,
+        7,
+        2,
+        3,
+        4
+      ],
+      "pool_sizes": [
+        1,
+        15,
+        2,
+        7,
+        2,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        10,
+        2,
+        6,
+        2,
+        8,
+        1
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        6,
+        7,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        5,
+        6,
+        15,
+        14,
+        13,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        2,
+        14,
+        14,
+        13,
+        9,
+        5
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        3,
+        6,
+        7,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        2,
+        6,
+        15,
+        14,
+        13,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        1,
+        10,
+        14,
+        13,
+        9,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        1,
+        2,
+        6,
+        5,
+        4,
+        3
+      ],
+      "pool_sizes": [
+        2,
+        6,
+        2,
+        13,
+        2,
+        7
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        2,
+        1,
+        8,
+        2,
+        6,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        1,
+        7,
+        5,
+        4,
+        2,
+        3
+      ],
+      "pool_sizes": [
+        2,
+        14,
+        13,
+        2,
+        7,
+        7
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        9,
+        13,
+        2,
+        6,
+        7,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        1,
+        4,
+        6,
+        7,
+        2,
+        3
+      ],
+      "pool_sizes": [
+        2,
+        2,
+        15,
+        2,
+        7,
+        7
+      ],
+      "start_position": 3,
+      "return_bounds": [
+        1,
+        3,
+        6,
+        2,
+        1,
+        10,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        1,
+        2,
+        6,
+        7,
+        5,
+        3
+      ],
+      "pool_sizes": [
+        2,
+        6,
+        15,
+        14,
+        2,
+        7
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        2,
+        14,
+        14,
+        2,
+        6,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        1,
+        2,
+        6,
+        7,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        2,
+        6,
+        15,
+        14,
+        13,
+        2
+      ],
+      "start_position": 3,
+      "return_bounds": [
+        1,
+        8,
+        2,
+        1,
+        2,
+        14,
+        14
+      ]
+    },
+    {
+      "cycle": [
+        1,
+        3,
+        6,
+        7,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        2,
+        6,
+        15,
+        14,
+        13,
+        2
+      ],
+      "start_position": 3,
+      "return_bounds": [
+        1,
+        8,
+        2,
+        1,
+        1,
+        10,
+        14
+      ]
+    },
+    {
+      "cycle": [
+        1,
+        5,
+        4,
+        6,
+        7,
+        3
+      ],
+      "pool_sizes": [
+        1,
+        13,
+        2,
+        15,
+        2,
+        7
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        8,
+        2,
+        14,
+        2,
+        6,
+        1
+      ]
+    },
+    {
+      "cycle": [
+        2,
+        3,
+        6,
+        7,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        7,
+        6,
+        15,
+        14,
+        13,
+        2
+      ],
+      "start_position": 1,
+      "return_bounds": [
+        1,
+        10,
+        14,
+        13,
+        2,
+        6,
+        6
+      ]
+    },
+    {
+      "cycle": [
+        2,
+        6,
+        7,
+        5,
+        4,
+        3
+      ],
+      "pool_sizes": [
+        6,
+        15,
+        14,
+        13,
+        2,
+        2
+      ],
+      "start_position": 2,
+      "return_bounds": [
+        1,
+        8,
+        2,
+        1,
+        2,
+        14,
+        14
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        6,
+        3,
+        1,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        5,
+        6,
+        2,
+        7,
+        1,
+        13,
+        9
+      ],
+      "start_position": 4,
+      "return_bounds": [
+        1,
+        8,
+        9,
+        5,
+        6,
+        2,
+        6,
+        1
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        6,
+        5,
+        4,
+        3,
+        1
+      ],
+      "pool_sizes": [
+        5,
+        6,
+        2,
+        13,
+        2,
+        7,
+        2
+      ],
+      "start_position": 4,
+      "return_bounds": [
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        8,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        3,
+        1,
+        2,
+        6,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        2,
+        7,
+        2,
+        6,
+        2,
+        13,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        8,
+        9,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        3,
+        1,
+        7,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        5,
+        7,
+        7,
+        2,
+        14,
+        13,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        3,
+        6,
+        2,
+        13,
+        13,
+        9,
+        5
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        6,
+        7,
+        3,
+        1,
+        4
+      ],
+      "pool_sizes": [
+        5,
+        6,
+        15,
+        2,
+        7,
+        2,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        2,
+        14,
+        2,
+        6,
+        2,
+        8,
+        5
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        3,
+        1,
+        2,
+        6,
+        7,
+        4
+      ],
+      "pool_sizes": [
+        2,
+        7,
+        2,
+        6,
+        15,
+        1,
+        9
+      ],
+      "start_position": 5,
+      "return_bounds": [
+        1,
+        4,
+        1,
+        2,
+        1,
+        2,
+        14,
+        1
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        6,
+        7,
+        2,
+        3,
+        1,
+        4
+      ],
+      "pool_sizes": [
+        1,
+        15,
+        2,
+        7,
+        7,
+        2,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        10,
+        2,
+        6,
+        7,
+        2,
+        8,
+        1
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        6,
+        7,
+        5,
+        3,
+        1
+      ],
+      "pool_sizes": [
+        5,
+        6,
+        15,
+        14,
+        2,
+        7,
+        2
+      ],
+      "start_position": 4,
+      "return_bounds": [
+        1,
+        2,
+        1,
+        1,
+        2,
+        14,
+        14,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        1,
+        2,
+        6,
+        7,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        2,
+        2,
+        6,
+        15,
+        14,
+        13,
+        9
+      ],
+      "start_position": 4,
+      "return_bounds": [
+        1,
+        8,
+        9,
+        2,
+        1,
+        2,
+        14,
+        14
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        6,
+        7,
+        5,
+        4,
+        1
+      ],
+      "pool_sizes": [
+        5,
+        6,
+        15,
+        14,
+        13,
+        2,
+        2
+      ],
+      "start_position": 3,
+      "return_bounds": [
+        1,
+        8,
+        2,
+        1,
+        1,
+        2,
+        14,
+        14
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        1,
+        3,
+        6,
+        7,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        2,
+        2,
+        6,
+        15,
+        14,
+        13,
+        9
+      ],
+      "start_position": 4,
+      "return_bounds": [
+        1,
+        8,
+        9,
+        2,
+        1,
+        1,
+        10,
+        14
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        6,
+        7,
+        3,
+        1,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        1,
+        15,
+        2,
+        7,
+        1,
+        13,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        10,
+        2,
+        6,
+        1,
+        8,
+        9,
+        1
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        6,
+        7,
+        5,
+        3,
+        1,
+        4
+      ],
+      "pool_sizes": [
+        1,
+        15,
+        14,
+        2,
+        7,
+        2,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        10,
+        14,
+        2,
+        6,
+        2,
+        8,
+        1
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        3,
+        6,
+        7,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        5,
+        7,
+        6,
+        15,
+        14,
+        13,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        3,
+        5,
+        14,
+        14,
+        13,
+        9,
+        5
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        3,
+        2,
+        6,
+        7,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        2,
+        2,
+        6,
+        15,
+        14,
+        13,
+        9
+      ],
+      "start_position": 4,
+      "return_bounds": [
+        1,
+        8,
+        9,
+        2,
+        1,
+        2,
+        14,
+        14
+      ]
+    },
+    {
+      "cycle": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        2,
+        7,
+        6,
+        15,
+        14,
+        13,
+        2
+      ],
+      "start_position": 4,
+      "return_bounds": [
+        1,
+        8,
+        2,
+        1,
+        3,
+        5,
+        14,
+        14
+      ]
+    },
+    {
+      "cycle": [
+        1,
+        2,
+        6,
+        7,
+        5,
+        4,
+        3
+      ],
+      "pool_sizes": [
+        2,
+        6,
+        15,
+        14,
+        13,
+        2,
+        7
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        2,
+        14,
+        14,
+        13,
+        2,
+        6,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        1,
+        5,
+        4,
+        2,
+        6,
+        7,
+        3
+      ],
+      "pool_sizes": [
+        1,
+        13,
+        2,
+        6,
+        15,
+        2,
+        7
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        8,
+        2,
+        5,
+        14,
+        2,
+        6,
+        1
+      ]
+    },
+    {
+      "cycle": [
+        1,
+        5,
+        4,
+        6,
+        7,
+        2,
+        3
+      ],
+      "pool_sizes": [
+        1,
+        13,
+        2,
+        15,
+        2,
+        7,
+        7
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        8,
+        2,
+        14,
+        2,
+        6,
+        7,
+        1
+      ]
+    },
+    {
+      "cycle": [
+        1,
+        7,
+        5,
+        4,
+        2,
+        6,
+        3
+      ],
+      "pool_sizes": [
+        2,
+        14,
+        13,
+        2,
+        6,
+        2,
+        7
+      ],
+      "start_position": 3,
+      "return_bounds": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        9,
+        13,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        2,
+        2,
+        7,
+        6,
+        15,
+        14,
+        13,
+        9
+      ],
+      "start_position": 5,
+      "return_bounds": [
+        1,
+        8,
+        9,
+        2,
+        1,
+        3,
+        5,
+        14,
+        14
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        3,
+        6,
+        7,
+        5,
+        4,
+        1
+      ],
+      "pool_sizes": [
+        5,
+        7,
+        6,
+        15,
+        14,
+        13,
+        2,
+        2
+      ],
+      "start_position": 4,
+      "return_bounds": [
+        1,
+        8,
+        2,
+        1,
+        1,
+        3,
+        5,
+        14,
+        14
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        6,
+        3,
+        1,
+        7,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        5,
+        6,
+        2,
+        7,
+        2,
+        14,
+        13,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        9,
+        13,
+        9,
+        5
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        6,
+        7,
+        3,
+        1,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        5,
+        6,
+        15,
+        2,
+        7,
+        1,
+        13,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        2,
+        14,
+        2,
+        6,
+        1,
+        8,
+        9,
+        5
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        6,
+        7,
+        5,
+        3,
+        1,
+        4
+      ],
+      "pool_sizes": [
+        5,
+        6,
+        15,
+        14,
+        2,
+        7,
+        2,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        2,
+        14,
+        14,
+        2,
+        6,
+        2,
+        8,
+        5
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        2,
+        6,
+        7,
+        5,
+        4,
+        3,
+        1
+      ],
+      "pool_sizes": [
+        5,
+        6,
+        15,
+        14,
+        13,
+        2,
+        7,
+        2
+      ],
+      "start_position": 3,
+      "return_bounds": [
+        1,
+        8,
+        2,
+        6,
+        2,
+        4,
+        5,
+        14,
+        14
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        3,
+        1,
+        2,
+        6,
+        7,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        2,
+        7,
+        2,
+        6,
+        15,
+        14,
+        13,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        2,
+        1,
+        2,
+        14,
+        14,
+        13,
+        9,
+        2
+      ]
+    },
+    {
+      "cycle": [
+        0,
+        6,
+        7,
+        2,
+        3,
+        1,
+        5,
+        4
+      ],
+      "pool_sizes": [
+        1,
+        15,
+        2,
+        7,
+        7,
+        1,
+        13,
+        9
+      ],
+      "start_position": 0,
+      "return_bounds": [
+        1,
+        10,
+        2,
+        6,
+        7,
+        1,
+        8,
+        9,
+        1
+      ]
+    }
+  ],
+  "forced_digon": {
+    "cycle": [
+      4,
+      5
+    ],
+    "pool_sizes": [
+      2,
+      13
+    ],
+    "start_position": 0,
+    "return_bounds": [
+      1,
+      8,
+      2
+    ]
+  },
+  "provenance": {
+    "method": "One Sage 10.9 GLPK integer feasibility solve on the weaker count relaxation",
+    "solver_seconds": 0.43744187499396503,
+    "external_deadline_seconds": 25,
+    "setup_failures_before_solve": 2,
+    "target_wirings_assigned": 0,
+    "target_graph_solver_calls": 0,
+    "count_solver_calls": 1,
+    "solver_status_used_as_proof": false
+  },
+  "scope": "A countercontrol for insufficient count gates; every port realization of this matrix has a digon. No full-family exclusion.",
+  "diagnostic_seconds": 0.012135
+}

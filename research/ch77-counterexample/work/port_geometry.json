@@ -1,0 +1,275 @@
+{
+  "verified": true,
+  "source_sha256": "8e9f57b52c3c9e3baaa42aaf0d4b13a8b5917ef5717d6b77d2cfa019b3766f14",
+  "frozen_incidence_sha256": "d5d3753065dcf5970249fd09d84bbe4e97153e7215ac339f66e930b276428023",
+  "local_controls": [
+    {
+      "q": 3,
+      "pair_controls": 702,
+      "noncollinear_triple_controls": 234,
+      "cycle_avoiding_row_counts": [
+        13,
+        4,
+        1,
+        0
+      ],
+      "forced_cycle_avoiding_owner_bounds": [
+        0,
+        0,
+        5,
+        10
+      ],
+      "capacity_costs": [
+        0,
+        9,
+        17,
+        23
+      ]
+    },
+    {
+      "q": 4,
+      "pair_controls": 3360,
+      "noncollinear_triple_controls": 1120,
+      "cycle_avoiding_row_counts": [
+        21,
+        5,
+        1,
+        0
+      ],
+      "forced_cycle_avoiding_owner_bounds": [
+        0,
+        0,
+        11,
+        18
+      ],
+      "capacity_costs": [
+        0,
+        16,
+        31,
+        39
+      ]
+    }
+  ],
+  "profile_counts": [
+    {
+      "cycle_length": 12,
+      "all": 8092,
+      "basic_capacity_survivors": 4186,
+      "single_boundary_survivors": 2143
+    },
+    {
+      "cycle_length": 13,
+      "all": 7728,
+      "basic_capacity_survivors": 1178,
+      "single_boundary_survivors": 360
+    },
+    {
+      "cycle_length": 14,
+      "all": 6728,
+      "basic_capacity_survivors": 80,
+      "single_boundary_survivors": 50
+    },
+    {
+      "cycle_length": 15,
+      "all": 5328,
+      "basic_capacity_survivors": 0,
+      "single_boundary_survivors": 0
+    },
+    {
+      "cycle_length": 16,
+      "all": 3823,
+      "basic_capacity_survivors": 0,
+      "single_boundary_survivors": 0
+    },
+    {
+      "cycle_length": 17,
+      "all": 2472,
+      "basic_capacity_survivors": 0,
+      "single_boundary_survivors": 0
+    },
+    {
+      "cycle_length": 18,
+      "all": 1428,
+      "basic_capacity_survivors": 0,
+      "single_boundary_survivors": 0
+    },
+    {
+      "cycle_length": 19,
+      "all": 728,
+      "basic_capacity_survivors": 0,
+      "single_boundary_survivors": 0
+    },
+    {
+      "cycle_length": 20,
+      "all": 322,
+      "basic_capacity_survivors": 0,
+      "single_boundary_survivors": 0
+    },
+    {
+      "cycle_length": 21,
+      "all": 120,
+      "basic_capacity_survivors": 0,
+      "single_boundary_survivors": 0
+    },
+    {
+      "cycle_length": 22,
+      "all": 36,
+      "basic_capacity_survivors": 0,
+      "single_boundary_survivors": 0
+    },
+    {
+      "cycle_length": 23,
+      "all": 8,
+      "basic_capacity_survivors": 0,
+      "single_boundary_survivors": 0
+    },
+    {
+      "cycle_length": 24,
+      "all": 1,
+      "basic_capacity_survivors": 0,
+      "single_boundary_survivors": 0
+    }
+  ],
+  "minimum_capacity_cost": [
+    {
+      "cycle_length": 0,
+      "minimum": 0
+    },
+    {
+      "cycle_length": 1,
+      "minimum": 9
+    },
+    {
+      "cycle_length": 2,
+      "minimum": 17
+    },
+    {
+      "cycle_length": 3,
+      "minimum": 23
+    },
+    {
+      "cycle_length": 4,
+      "minimum": 32
+    },
+    {
+      "cycle_length": 5,
+      "minimum": 40
+    },
+    {
+      "cycle_length": 6,
+      "minimum": 46
+    },
+    {
+      "cycle_length": 7,
+      "minimum": 55
+    },
+    {
+      "cycle_length": 8,
+      "minimum": 63
+    },
+    {
+      "cycle_length": 9,
+      "minimum": 69
+    },
+    {
+      "cycle_length": 10,
+      "minimum": 85
+    },
+    {
+      "cycle_length": 11,
+      "minimum": 100
+    },
+    {
+      "cycle_length": 12,
+      "minimum": 108
+    },
+    {
+      "cycle_length": 13,
+      "minimum": 124
+    },
+    {
+      "cycle_length": 14,
+      "minimum": 139
+    },
+    {
+      "cycle_length": 15,
+      "minimum": 147
+    },
+    {
+      "cycle_length": 16,
+      "minimum": 163
+    },
+    {
+      "cycle_length": 17,
+      "minimum": 178
+    },
+    {
+      "cycle_length": 18,
+      "minimum": 186
+    },
+    {
+      "cycle_length": 19,
+      "minimum": 202
+    },
+    {
+      "cycle_length": 20,
+      "minimum": 217
+    },
+    {
+      "cycle_length": 21,
+      "minimum": 225
+    },
+    {
+      "cycle_length": 22,
+      "minimum": 241
+    },
+    {
+      "cycle_length": 23,
+      "minimum": 256
+    },
+    {
+      "cycle_length": 24,
+      "minimum": 264
+    }
+  ],
+  "fourteen_visit_classes": [
+    {
+      "q3": [
+        2,
+        3,
+        3
+      ],
+      "q4": [
+        0,
+        0,
+        0,
+        3,
+        3
+      ]
+    },
+    {
+      "q3": [
+        3,
+        3,
+        3
+      ],
+      "q4": [
+        0,
+        0,
+        0,
+        2,
+        3
+      ]
+    }
+  ],
+  "universal_girth_upper_bound": 14,
+  "remaining_target_girths": [
+    12,
+    13,
+    14
+  ],
+  "ownership_trials": 0,
+  "solver_calls": 0,
+  "scope": "Necessary shortest-cycle conditions for every complete wiring; surviving profiles are not graph witnesses.",
+  "seconds": 0.154869
+}

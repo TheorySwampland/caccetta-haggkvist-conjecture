@@ -1,0 +1,66 @@
+{
+  "date": "2026-09-12",
+  "status": "literature_check_complete_and_local_equivalence_proof_written",
+  "claim": "For each fixed g>=2, CH_g is equivalent to both strict and nonstrict universal Frobenius-square bounds g-1 for all finite column-constant doubly stochastic zero-diagonal binary supports with no cycles shorter than g.",
+  "claim_provenance": "Locally derived equivalence; not attributed to the primary papers. Neither side is proved.",
+  "independent_review": "Root and heuristic independently accepted the complete fixed-g equivalence, including equality removal, stationary cloning, girth preservation and the restricted-family limitation.",
+  "fixed_family_limitation": "Reduction preserves strong connectivity but generally introduces repeated rows and singular adjacency; does not preserve nonsingularity, unique primal optimum, specified singular spectrum, order144 or projective geometry.",
+  "literature_limit": "No applicable proved universal bound was found in the inspected primary sources. Search is not exhaustive.",
+  "target_solver_calls": 0,
+  "target_wirings_constructed": 0,
+  "sources": [
+    {
+      "id": "st_louis_gendron_hertz",
+      "title": "Total Domination and the Caccetta-Haggkvist Conjecture",
+      "authors": [
+        "Patrick St-Louis",
+        "Bernard Gendron",
+        "Alain Hertz"
+      ],
+      "inspected_version": "Author manuscript dated 2009-12-02, 10 PDF pages",
+      "url": "https://www.gerad.ca/~alainh/Caccetta.pdf",
+      "local_retrieval": "/private/tmp/ch77-port-weighted.pdf",
+      "published_version": "Discrete Optimization 9(4), 236-240 (2012)",
+      "doi": "10.1016/j.disopt.2012.07.004",
+      "published_record": "https://www.sciencedirect.com/science/article/pii/S1572528612000473",
+      "scope": "Manuscript Conjecture 2 states fractional total domination > girth-1; Theorem 6 proves equivalence to CH, not the conjectured inequality. Printed pages 2 and 4-6. Loopless/digon-free support.",
+      "pdf_sha256": "49aba2ff0c25f96bf04810ca527cfc95fb485999b1e54a9a46188f5913519684",
+      "pdf_bytes": 143145
+    },
+    {
+      "id": "steiner",
+      "title": "Openly disjoint cycles and directed tree-width of regular digraphs",
+      "authors": [
+        "Raphael Steiner"
+      ],
+      "inspected_version": "arXiv:2604.13700v2, submitted 2026-04-26",
+      "url": "https://arxiv.org/html/2604.13700v2",
+      "pdf_url": "https://arxiv.org/pdf/2604.13700v2",
+      "local_retrieval": "/private/tmp/ch77-port-steiner-v2.pdf",
+      "metadata_caveat": "ArXiv record gives version date 2026-04-26; rendered title page displays 2026-08-24. Version identifier is the primary binding.",
+      "scope": "Introduction, Conjectures 1 and 2, explicitly treats general and regular CH as open; no claim of a Frobenius theorem.",
+      "pdf_sha256": "8283598ad42388026f08c191d92859036d897fc75190dba631f33accb79203d1",
+      "pdf_bytes": 572237
+    },
+    {
+      "id": "kirkland",
+      "title": "Girth and subdominant eigenvalues for stochastic matrices",
+      "authors": [
+        "Stephen J. Kirkland"
+      ],
+      "inspected_version": "Electronic Journal of Linear Algebra 12, 25-41, January 2005",
+      "url": "https://journals.uwyo.edu/index.php/ela/article/download/287/287/287",
+      "doi": "10.13001/1081-3810.1143",
+      "local_retrieval": "/private/tmp/ch77-port-kirkland.pdf",
+      "scope": "Theorem 1.1, printed page 26: subdominant eigenvalue modulus >= (n-1)^(-1/(girth-1)). This is not the requested Frobenius lower bound.",
+      "pdf_sha256": "9e083abb668693ec31d8b74adc946be158f5f2a075ae3a0d54a551672de017b3",
+      "pdf_bytes": 227878
+    }
+  ],
+  "local_bindings": {
+    "port_literature.md": "15c928525195467837c7db1f2b1919f8af51bf5338d4b54f28629ca2c3f6fdd7",
+    "direction_alternative.md": "15217d30e38d958ca3d3d1e1e4a792e288bf762001ff941bb1ccf81fffed56df",
+    "direction_alternative.py": "bd9c9dda56016273291be9bb0669cdd53cb366110da7ecdce2142014b0d668f6",
+    "direction_alternative.json": "d5d3753065dcf5970249fd09d84bbe4e97153e7215ac339f66e930b276428023"
+  }
+}

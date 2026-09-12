@@ -49,7 +49,7 @@
   "composition_control_replay_matched_except_runtime": true,
   "independent_mathematical_review": "Exact and verification agents accepted the stated scope and proofs; core degree1 and zero-support route distinctions were explicitly reviewed.",
   "source_sha256": {
-    "direction.md": "5b4adb0227d0b0d5326e6e41fc745a0d747296bf225aaf1fff08de1fccf83e28",
+    "direction.md": "b034314a8c1274c2a7e4cab9766fb1a6d06b51782ce57335e40b9518f0da1f82",
     "direction_composition.md": "5794fc36867c1bc45027a369375dbff20fcc14a30cfcf3ae6a47e0b90658fa5c",
     "direction_composition.py": "b727537325b38d815f1a60f3fc699d26c8dd090e59d5557123104bdb0b9fe5c1",
     "direction_composition_result.json": "55eed165417e608cad2c2d8787244a13ebee12b5cf6df947063d380ad7e5ee09",
@@ -84,5 +84,5 @@
     "direction_exact_test.py": "318c3c5d27b064d8a5aa5d34e5ef38ade4dff72aa1dd8f9c5d4d0848afce30db",
     "direction_exact_test_result.json": "48bf2ccfe2e9e0eaaf0cd49fde9d45df727763d7c330e6f39cae19827b7b8133"
   },
-  "documentation_review": "Earlier proposal notes, code, data and verification claims remain frozen. The current direction records the complete fixed-support girth-nine exclusion, backed by critical-cycle-check.json, and the independently reviewed projective-block port proposal, backed by port-routing-check.json. Both frozen incidence targets are retired in their stated scopes. The port proposal has no target wiring or search; normalized moments and mixed point-line compatibility are the next analytical gate."
+  "documentation_review": "Current direction incorporates the independently reviewed universal projective-family girth14 bound, stronger type-return gates and two excluded count controls, the finite Gram relaxation and universal norm/CH equivalence, and the independent one-reset mechanism exclusion. New evidence is bound by port-analysis-check.json and reset-network-check.json. No target wiring, full port-family exclusion or benchmark improvement is asserted. Historical proposal sources remain frozen."
 }

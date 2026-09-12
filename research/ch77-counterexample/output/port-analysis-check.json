@@ -1,0 +1,72 @@
+{
+  "status": "pass",
+  "scope": "Universal girth bound14 for the fixed full projective wiring family, stronger necessary type-return gates, two excluded count controls, a feasible finite Gram relaxation, and the general matrix-bound equivalence. No target wiring or full-family girth12 exclusion.",
+  "root_proof_and_source_review": "Read all complete notes and executable sources. Independently reconstructed the capacity costs and girth14 inequality, two g14 cut-flow bounds, type-cycle peeling and fourth-owner argument, return recurrence and dense-cycle rotation, Gram constraints and their realization omissions, and the fixed-g cloning equivalence.",
+  "root_replay": {
+    "port_expansion": {
+      "all_fields_match_except_runtime": true,
+      "replay_seconds": 0.0864672499592416
+    },
+    "port_geometry": {
+      "all_fields_match_except_runtime": true,
+      "replay_seconds": 0.180922
+    },
+    "port_type_control": {
+      "all_fields_match_except_runtime": true,
+      "replay_seconds": 0.011523
+    },
+    "port_moment": {
+      "all_fields_match_except_runtime": true,
+      "replay_seconds": 0.02237
+    }
+  },
+  "independent_review": {
+    "port_expansion": "Structure independently accepted the simultaneous3k/2k cycle proofs. Root read all finite controls and replayed111556 abstract pairs, geometry and partial assignments.",
+    "port_geometry": "Verification independently reconstructed all local incidence counts and65536 profiles, accepted the algebraic bound and additional boundary/cut-flow conditions; final note extension separately accepted.",
+    "port_type_control": "Verification recursively enumerated all16064 cycles, matched75 recurrence certificates, checked5664 count-indicator assignments and360 categorized cycle clauses, and accepted the digon and scope.",
+    "port_moment": "Row_obstruction independently checked the residual positive-definite split into D+K and D-K-(2/143)J, all23 residual and11 contraction pivots, Schur complement285287/6672,22 moments,11 power caps, source hashes and the full realization gap. A wording clarification limits the common-projector claim to its Gram inner-product consequences; no source or numerical data changed.",
+    "port_literature": "Root and heuristic independently accepted the fixed-g equivalence; root checked all three retrieved primary PDF hashes and local bindings."
+  },
+  "result": {
+    "universal_girth_upper_bound": 14,
+    "remaining_target_girths": [
+      12,
+      13,
+      14
+    ],
+    "old_balanced_count_control_girth_upper_bound": 4,
+    "new_count_countercontrol_girth_upper_bound": 2,
+    "finite_gram_relaxation_feasible": true,
+    "actual_matrix_or_wiring_from_gram": false,
+    "universal_column_constant_stochastic_norm_bound": "Equivalent to fixed-g CH over all finite orders, not over the single projective family"
+  },
+  "computation": {
+    "target_graph_solver_calls": 0,
+    "target_wirings_assigned": 0,
+    "weaker_type_count_solver_calls": 1,
+    "count_solver_seconds": 0.43744187499396503,
+    "count_candidate_verified_then_excluded": true,
+    "count_family_infeasibility_claimed": false,
+    "gram_solver_calls": 0
+  },
+  "next_gate": "Couple shortest-cycle row capacity with mixed type-flow and exact return reachability; especially the forced cut flows in the two girth14 profiles. Other construction mechanisms remain eligible.",
+  "source_sha256": {
+    "port_expansion.md": "1b48ff6942048ac75628d9d08be65eca55306423c21ebe099b0badbbe11c9207",
+    "port_expansion.py": "537d3e1f73d816eb333657f6f4f87aea51dacfed2a4e3c413c400a706c9aa282",
+    "port_expansion.json": "b64f9b2d41a431f17d782165e05b1dff9b260a29f106b47feee0b7fffaafe59c",
+    "port_geometry.md": "1de019d16bac64adb02feb02a16936c6d777d69de54f81d8d8773232e63c3bd4",
+    "port_geometry.py": "8e9f57b52c3c9e3baaa42aaf0d4b13a8b5917ef5717d6b77d2cfa019b3766f14",
+    "port_geometry.json": "e6714859e6285869c07b02fb4fdb9e8c8e661bbf3fc78df4d2530f6936f75104",
+    "port_type_control.md": "a8c9fbc5ea4d9a80bfecfadb1c6ee12b90d57f69dcc34bceda92df0b0bb24108",
+    "port_type_control.py": "8ca3642a1cee99c883da646db97c5e94b78fef2bdc66675229326c941c489459",
+    "port_type_control.json": "fb2ebe8a6c7f8e2260961ce53114c1582213110cf1b443d040a1d36a8fa0703c",
+    "port_moment.md": "fac0fa68978d414c330f6ba088cc545760a680de02e555df5b2400201c74bcf9",
+    "port_moment.py": "968e6305e604abc5258a37e9b09a4c618e0f377ae589048e707619aa728e6474",
+    "port_moment.json": "a7cef31e4ed2a4304fdfdc207a414225d6fdb15656ceaee1b6f5c1cb64e858f2",
+    "port_literature.md": "15c928525195467837c7db1f2b1919f8af51bf5338d4b54f28629ca2c3f6fdd7",
+    "port_literature.json": "d62d4c53dbe59a923bdb8bc3704dd2fd25e301e16e657e97020407b43d5aff60",
+    "direction_alternative.md": "15217d30e38d958ca3d3d1e1e4a792e288bf762001ff941bb1ccf81fffed56df",
+    "direction_alternative.py": "bd9c9dda56016273291be9bb0669cdd53cb366110da7ecdce2142014b0d668f6",
+    "direction_alternative.json": "d5d3753065dcf5970249fd09d84bbe4e97153e7215ac339f66e930b276428023"
+  }
+}
