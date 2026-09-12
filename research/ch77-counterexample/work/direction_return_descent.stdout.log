@@ -1,0 +1,2 @@
+{"event": "ready", "pid": 3515, "monotonic": 339478.232939166, "wall_seconds": 60}
+{"status": "MOVE_LIMIT", "accepted_moves": 128, "complete_iterations": 128, "persistence_wall_seconds": 0.019090791989583522, "output": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_return_descent.json", "output_sha256": "2660814debe0eba2bb5a1a1a7006098cafc3dd51e8f10e95d91125cf787b8651"}

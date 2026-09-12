@@ -1,0 +1,6692 @@
+{
+  "accepted_moves": 128,
+  "complete_iterations_checked": 128,
+  "elapsed_seconds": 3.5005414999905042,
+  "exact_row_optima_checked": 9856,
+  "finished_utc": "2026-09-12T16:35:11.471957+00:00",
+  "generator_imported": false,
+  "generator_record_sha256": "2660814debe0eba2bb5a1a1a7006098cafc3dd51e8f10e95d91125cf787b8651",
+  "generator_source_sha256": "47f5f9eefbc723a6eb9a5f8fa02826c1dc2ae99a136c2dbb42dabf300c5b17c1",
+  "girth_histogram": {
+    "4": 56,
+    "5": 46,
+    "6": 20,
+    "7": 7
+  },
+  "input_model_sha256": "910300dcbf106309780477af8f7915cecab437de7dbefbf97f737e94b3e2c0b9",
+  "limit_seconds": 60,
+  "pending_metadata": null,
+  "pending_scope": "Phase/count chronology only; partial proposal values are not saved and are not claimed verified.",
+  "predecessor_acceptance_sha256": "83c154475f5b616868c98cf730deac6945323d5a3110cd4c282942960e882117",
+  "protocol_sha256": "8486410a314dac22e35be00b2f3e17112a4b745882e348bbb981f5071ea4b303",
+  "python": "3.13.2",
+  "recorded_computation_wall_seconds": 4.060654291999526,
+  "research_verdict": "UNKNOWN",
+  "schema_version": 1,
+  "scope": "Every complete saved graph and trace, all retained row optima and chosen steps. General row-subset coverage follows the independently reviewed sorting theorem; no all-graph exclusion.",
+  "semantic_control": {
+    "C12_proposals": [
+      {
+        "delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "new_row": [
+          1
+        ],
+        "root": 0
+      },
+      {
+        "delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "new_row": [
+          2
+        ],
+        "root": 1
+      },
+      {
+        "delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "new_row": [
+          3
+        ],
+        "root": 2
+      },
+      {
+        "delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "new_row": [
+          4
+        ],
+        "root": 3
+      },
+      {
+        "delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "new_row": [
+          5
+        ],
+        "root": 4
+      },
+      {
+        "delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "new_row": [
+          6
+        ],
+        "root": 5
+      },
+      {
+        "delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "new_row": [
+          7
+        ],
+        "root": 6
+      },
+      {
+        "delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "new_row": [
+          8
+        ],
+        "root": 7
+      },
+      {
+        "delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "new_row": [
+          9
+        ],
+        "root": 8
+      },
+      {
+        "delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "new_row": [
+          10
+        ],
+        "root": 9
+      },
+      {
+        "delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "new_row": [
+          11
+        ],
+        "root": 10
+      },
+      {
+        "delta": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "new_row": [
+          0
+        ],
+        "root": 11
+      }
+    ],
+    "C12_zero_trace_and_no_strict_move": true,
+    "case_sha256": "91c1a886d387184bbe636c15af4f3500101fb3bf2e533d600bbcad536ef0f5b7",
+    "graphs": 162,
+    "row_replacements": 1944
+  },
+  "single_row_minimum_certified": false,
+  "solver_calls": 0,
+  "source_sha256": "68607e0fbedc13b8d88f2bda10c47cafe846dfaf8ead7bd8441304d2453217c1",
+  "started_utc": "2026-09-12T16:35:07.971460+00:00",
+  "states": [
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          27,
+          75,
+          69,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "1395b46b52e88a970b8c042432c73a6002dea60982d84a448c0b12337f54d36c",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 0,
+      "traces": [
+        0,
+        0,
+        2112,
+        18365,
+        129234,
+        838138,
+        5682416,
+        39831705,
+        281793795,
+        1982065778
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          27,
+          75,
+          69,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "a0cfc754a212ae09f8a94253e4b60572f8c545b8ba9a2d1270105314cd40500b",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 1,
+      "traces": [
+        0,
+        0,
+        1980,
+        18320,
+        129564,
+        846503,
+        5701372,
+        39800655,
+        281159740,
+        1980147598
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          27,
+          75,
+          69,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "f059ca8834de6f65e21b193c48bcb31d890077a33311b86e0f5ed377f91e540d",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 2,
+      "traces": [
+        0,
+        0,
+        1876,
+        18305,
+        130086,
+        852327,
+        5708572,
+        39748293,
+        280792475,
+        1979378247
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          27,
+          75,
+          69,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "d1b16757b2473c8f1be061b83d2660ac6f93b07681daec5c5b647b2423acf3e1",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 3,
+      "traces": [
+        0,
+        0,
+        1792,
+        18015,
+        130242,
+        856968,
+        5734392,
+        39771747,
+        280508825,
+        1977606334
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          27,
+          75,
+          69,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "4476ae226f25bea7c240df9b1f332dc86f33a8edf006272bc5205684b26ad1b6",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 4,
+      "traces": [
+        0,
+        0,
+        1708,
+        18105,
+        130842,
+        860377,
+        5742716,
+        39727755,
+        280201595,
+        1976969335
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          27,
+          75,
+          69,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "38d3eafeee961a776873ee5ce915255d7c85a2f64be7069f675cfdae26a93cf8",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 5,
+      "traces": [
+        0,
+        0,
+        1616,
+        17960,
+        131712,
+        865774,
+        5754272,
+        39675663,
+        279732610,
+        1976238418
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          31,
+          74,
+          37,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "0d9587e72211b5f0cf9a8f90f33f2c41b7ff8fe91202b983d6113ae56bdb6637",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 6,
+      "traces": [
+        0,
+        0,
+        1544,
+        17675,
+        132174,
+        873138,
+        5787272,
+        39672450,
+        279064975,
+        1973073762
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          31,
+          74,
+          37,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "cc85c1a5be4e75afe51e352a8c84b749d54aebfc36ab258d8a284f0467b42e28",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 7,
+      "traces": [
+        0,
+        0,
+        1468,
+        17530,
+        132564,
+        880145,
+        5812916,
+        39652947,
+        278427890,
+        1970362834
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          31,
+          74,
+          37,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "049f98e888aca1138e410020c590a7ae2e990c89037178e1264731542f0b9003",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 8,
+      "traces": [
+        0,
+        0,
+        1396,
+        17435,
+        132762,
+        883351,
+        5823076,
+        39652227,
+        278273765,
+        1969446688
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          31,
+          74,
+          37,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "5e15a5b229482024e57f1a85a47caed3c45b37de1cb013f4418d26dd72f53461",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 9,
+      "traces": [
+        0,
+        0,
+        1332,
+        17320,
+        132642,
+        885787,
+        5838172,
+        39680154,
+        278140770,
+        1968024014
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          31,
+          74,
+          37,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "eaf30f0dcc7a1995ab9a4436850a3e56139a5460109870b45c94f924ffda134d",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 10,
+      "traces": [
+        0,
+        0,
+        1268,
+        17250,
+        132726,
+        890365,
+        5851692,
+        39672477,
+        277838680,
+        1966487039
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          31,
+          74,
+          37,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "09329433c2e70101f7297db88236c32c7a20f1133dceb341409881b138d89989",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 11,
+      "traces": [
+        0,
+        0,
+        1200,
+        17090,
+        133380,
+        896931,
+        5874232,
+        39667833,
+        277338680,
+        1963867191
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          31,
+          74,
+          37,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "5dea2b0d59f5fe5583848734f3cc75afbe419c2411e3ea0478c145f6ea9b99af",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 12,
+      "traces": [
+        0,
+        0,
+        1136,
+        16525,
+        131718,
+        904953,
+        5954704,
+        39961701,
+        277254825,
+        1956601284
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          31,
+          74,
+          37,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "033a7e2323319047f592489be4bb8803ca1b00096b71924e0866a893b8b01772",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 13,
+      "traces": [
+        0,
+        0,
+        1076,
+        16395,
+        133020,
+        912583,
+        5976500,
+        39886839,
+        276302495,
+        1952827811
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          12,
+          24,
+          65,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "ea594311cb24e5fb8455a977ef88ba7f2920138dc3b68791919c4ad3c13370b4",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 14,
+      "traces": [
+        0,
+        0,
+        1020,
+        16120,
+        132648,
+        916160,
+        6021580,
+        40056939,
+        276261430,
+        1948340119
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          12,
+          24,
+          65,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "1e3bb9e2f3d36451675fa048c7a92e0ef91e2181dd520bbad4896a7573acf579",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 15,
+      "traces": [
+        0,
+        0,
+        952,
+        16060,
+        132924,
+        921172,
+        6043272,
+        40052574,
+        275705990,
+        1945144377
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          12,
+          24,
+          65,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "71d19a3377308217f3c7a236896089ef9d572857cc2f543c77c673786c7ddbac",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 16,
+      "traces": [
+        0,
+        0,
+        880,
+        15800,
+        132330,
+        927703,
+        6105400,
+        40266846,
+        275558120,
+        1938603821
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          31,
+          74,
+          37,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "ccdbb697ad24718ec70df36252533f929b06e1e0787694d390f6c06464efe769",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 17,
+      "traces": [
+        0,
+        0,
+        828,
+        15510,
+        131202,
+        926471,
+        6127812,
+        40477329,
+        276417630,
+        1939190451
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          39,
+          7,
+          69,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "87e7d4cb676a4a365403cbfe1ffd1e622f07daf6fc3694a0e5046d21ce9482da",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 18,
+      "traces": [
+        0,
+        0,
+        776,
+        15455,
+        131688,
+        927990,
+        6137552,
+        40469130,
+        276171055,
+        1938373514
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          39,
+          7,
+          69,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "064faa7aab40be4e93fbc608a3694cc7bb17e92cb4d5169829e44d2530cba677",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 19,
+      "traces": [
+        0,
+        0,
+        732,
+        15285,
+        131358,
+        932246,
+        6158700,
+        40549023,
+        276188355,
+        1936412137
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          38,
+          5,
+          54,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "34372b44ce0f64c05dc49c196c406d6e54d9ca954b87a4e4bf4cfcf30eec4ccb",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 20,
+      "traces": [
+        0,
+        0,
+        688,
+        15220,
+        130680,
+        933723,
+        6170712,
+        40607136,
+        276303300,
+        1935558119
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          38,
+          5,
+          54,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "14b5a5a03c3f9bbeca49afdf47965d156efd999fe561947985d249ffb616f028",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 21,
+      "traces": [
+        0,
+        0,
+        648,
+        15100,
+        131358,
+        941150,
+        6194952,
+        40575951,
+        275501300,
+        1930734322
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          38,
+          73,
+          42,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "5df22a1eb59b7253373a1e5a4fce73faa65a331f8db039bbefbd0e3efa96c4db",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 22,
+      "traces": [
+        0,
+        0,
+        608,
+        15080,
+        131358,
+        942116,
+        6201224,
+        40577229,
+        275535890,
+        1930945280
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          38,
+          73,
+          42,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "b73e36a3f61549da81973e58d0c90f44e89e351cadc855a0a5cf6c8b86fc2b32",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 23,
+      "traces": [
+        0,
+        0,
+        572,
+        15010,
+        131514,
+        944104,
+        6215172,
+        40636080,
+        275559010,
+        1929534882
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          38,
+          73,
+          42,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "3296f97583c03f7e42936b88dd7e8cc960cf39d3aab8ef21d297fcd4c360b4d2",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 24,
+      "traces": [
+        0,
+        0,
+        536,
+        14865,
+        131790,
+        950047,
+        6246080,
+        40721256,
+        275238445,
+        1924807335
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          38,
+          73,
+          42,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "248484b5f93a38349f908337d7700727bf50921ff5814485c16207f73934c3b0",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 25,
+      "traces": [
+        0,
+        0,
+        500,
+        14870,
+        131826,
+        950719,
+        6254620,
+        40806036,
+        275752480,
+        1925506088
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          38,
+          73,
+          42,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "41852ef743dbb7d245077458aaebe3545ca43e58242df7f7257359844b504138",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 26,
+      "traces": [
+        0,
+        0,
+        468,
+        14640,
+        131796,
+        957033,
+        6291564,
+        40876839,
+        275209970,
+        1919993218
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          38,
+          73,
+          42,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "518b49f0ff11a90e49cf8ac01c9c18a1f97679a0c277224a2efbfe3663e6320e",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 27,
+      "traces": [
+        0,
+        0,
+        436,
+        14440,
+        130938,
+        957201,
+        6311060,
+        41002776,
+        275667870,
+        1920013359
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          12,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "42c99bb4f647196aeb93e11a681f7e9e92d8da5176c2a923ebb7a623ebf4f945",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 28,
+      "traces": [
+        0,
+        0,
+        404,
+        14460,
+        130866,
+        954737,
+        6303412,
+        41031855,
+        276168860,
+        1922389117
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          12,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "51d10641b7fe9a34817613c77c81f98dfe036ae5cae1a672436cdd1132dfb970",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 29,
+      "traces": [
+        0,
+        0,
+        368,
+        14350,
+        130674,
+        957929,
+        6331928,
+        41106294,
+        275962970,
+        1919124009
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          18,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "f3d27f25b25db2fb7c631239c09cb9fb96205bb8dcb36e80cfc7cd85b1e68775",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 30,
+      "traces": [
+        0,
+        0,
+        332,
+        14520,
+        131622,
+        960008,
+        6336676,
+        40960917,
+        275146930,
+        1917363448
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          18,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "cdbce38303062692450b46d5422534b5f314566d396ff070d473495220854766",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 31,
+      "traces": [
+        0,
+        0,
+        300,
+        14375,
+        131424,
+        960337,
+        6343924,
+        41014170,
+        275320855,
+        1917426357
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          18,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "e3dc4965052e16d2f138748fbcd4c6100d7248edaf864c48241aaaa3d648ef77",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 32,
+      "traces": [
+        0,
+        0,
+        272,
+        13755,
+        128832,
+        965552,
+        6444584,
+        41590980,
+        276462445,
+        1909355316
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          18,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "a91374cf20398085295b217671f7f045fdfeb507081ad07bb8e0e67b467cb706",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 33,
+      "traces": [
+        0,
+        0,
+        248,
+        13635,
+        128070,
+        967169,
+        6480216,
+        41822028,
+        277122525,
+        1907184158
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          18,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "06454590195f26964957b38eaae1a43fdb0f5451d50bf7eb354b1d786a836b06",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 34,
+      "traces": [
+        0,
+        0,
+        228,
+        13000,
+        126510,
+        970130,
+        6540404,
+        42217650,
+        278270110,
+        1905494063
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          18,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "ea3e2088dc4e9fe64a86890553cc4b27c39d693fce434c10d70b6702b73989d4",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 35,
+      "traces": [
+        0,
+        0,
+        208,
+        12680,
+        125424,
+        976010,
+        6611312,
+        42562215,
+        278575780,
+        1897230478
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          18,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "7230794962bfa28599115b378c92ca7f265cc8aacc62b39aa138c7ae9467f625",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 36,
+      "traces": [
+        0,
+        0,
+        184,
+        12490,
+        125424,
+        980497,
+        6656800,
+        42763896,
+        278628700,
+        1891976130
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          18,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "472e22e7f0a3e822f4623554f461127cc8e4d32345275077590af4d65b983b64",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 37,
+      "traces": [
+        0,
+        0,
+        168,
+        12365,
+        125070,
+        980602,
+        6674224,
+        42914475,
+        279317665,
+        1892480293
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          53,
+          36,
+          55,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "87e5c50e1c633a48ab6ec243755cf6b2ea3b19338325ca38369484d2f9acdb89",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 38,
+      "traces": [
+        0,
+        0,
+        152,
+        12425,
+        125880,
+        985026,
+        6687632,
+        42852528,
+        278609375,
+        1889227351
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          53,
+          36,
+          55,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "95d9af5347d290801d0c226824e7cad2b7a2982270e5b4fd0c8ebeae022bddeb",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 39,
+      "traces": [
+        0,
+        0,
+        140,
+        12185,
+        124320,
+        982485,
+        6728748,
+        43277193,
+        280514675,
+        1890493825
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          53,
+          36,
+          55,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "e0bfcbe94117fc4e0162a07c313bc7f2d50ea9a3523b040c9c0d103438ba2574",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 40,
+      "traces": [
+        0,
+        0,
+        128,
+        12100,
+        124824,
+        986804,
+        6741800,
+        43204896,
+        279473910,
+        1885685593
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          53,
+          36,
+          55,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "95e81ed3d3bbdcb4a6d84ac076a7f1a62c972db37268f2a3e68954ff1f441857",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 41,
+      "traces": [
+        0,
+        0,
+        116,
+        12035,
+        124554,
+        990507,
+        6775524,
+        43336845,
+        279439915,
+        1880993257
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          53,
+          36,
+          55,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "3dc353cc92d69068d2f70b34841fd33697150ea55c3dbaf13d858848a855a065",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 42,
+      "traces": [
+        0,
+        0,
+        108,
+        11470,
+        121734,
+        990479,
+        6856076,
+        43901991,
+        281260610,
+        1877320401
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          53,
+          66,
+          9,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "de19b8c482f390a68f9c88eea937c33e663576613fbe3a5efb211ba6f1c63287",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 43,
+      "traces": [
+        0,
+        0,
+        100,
+        11065,
+        119892,
+        988764,
+        6898788,
+        44281881,
+        282915305,
+        1879189807
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          53,
+          66,
+          9,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "bb792d054610077369e43e9f47662a28c1917d7fe5edaf093e7ed5247283340d",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 44,
+      "traces": [
+        0,
+        0,
+        92,
+        10690,
+        117672,
+        984767,
+        6941388,
+        44762904,
+        285230460,
+        1882350613
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          53,
+          66,
+          9,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "a90a4a733422d5920f8a7dcdf576e568773dfdcb742e3830bd2d61ee8431f154",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 45,
+      "traces": [
+        0,
+        0,
+        84,
+        10405,
+        117156,
+        985775,
+        6977252,
+        45023274,
+        286075305,
+        1881097680
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          53,
+          66,
+          9,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "fb77c1794613ee9177b0cf2276937ca76ad456116cc010a15e8d8fbe7d8c7104",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 46,
+      "traces": [
+        0,
+        0,
+        76,
+        10140,
+        116370,
+        986993,
+        7003412,
+        45240687,
+        286988900,
+        1881785246
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          53,
+          66,
+          9,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "7dfd731460c9c6f2f7df320c9e7b1646d55d33efe0d3822e6816041297d0e79b",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 47,
+      "traces": [
+        0,
+        0,
+        64,
+        10185,
+        116376,
+        985915,
+        6999552,
+        45235926,
+        286915275,
+        1881508365
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          53,
+          66,
+          9,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "fb44e9b65d255d44e9f8208981c741076b5839e3337cce4af2886a2f4a38bd72",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 48,
+      "traces": [
+        0,
+        0,
+        52,
+        10210,
+        116652,
+        984039,
+        6993268,
+        45274104,
+        287403270,
+        1884168935
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          53,
+          66,
+          9,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "882202593ce102b17c4dbb6dd529b75a01b3adf30139ac305d2203179b33c37e",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 49,
+      "traces": [
+        0,
+        0,
+        44,
+        10095,
+        116814,
+        991830,
+        7057124,
+        45522144,
+        287064885,
+        1872488618
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          53,
+          66,
+          9,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "2d853a1fb44bdbf37558a1b3d25f1ae8e086371bac6c7b5b933e21cd41cf8c6f",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 50,
+      "traces": [
+        0,
+        0,
+        36,
+        9980,
+        116592,
+        991473,
+        7058228,
+        45550764,
+        287314770,
+        1873900787
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          53,
+          66,
+          9,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "93075a4d43d54c0ec81f61911288b36d38f28db2087912748ffa4412c944c0f8",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 51,
+      "traces": [
+        0,
+        0,
+        28,
+        9945,
+        117324,
+        997647,
+        7079908,
+        45498924,
+        286253065,
+        1867096847
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          53,
+          66,
+          9,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "e9eb12c4e0321adc6a62727e3f192085b8c1bb80b51afcaf2c15d587c716b22a",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 52,
+      "traces": [
+        0,
+        0,
+        20,
+        9970,
+        118062,
+        1006677,
+        7122660,
+        45515925,
+        284964720,
+        1855225933
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          53,
+          66,
+          9,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "0af550c40c1a46f7cf869568681ac54943ff788e75358418a7a5cb074c76cf83",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 53,
+      "traces": [
+        0,
+        0,
+        12,
+        9975,
+        118848,
+        1011612,
+        7138884,
+        45447921,
+        283634365,
+        1846405759
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          1,
+          53,
+          66,
+          9,
+          1
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "b92315e1db38f7959dc64e6b39143db2f0f6ade3588965a9f3c5099aa97f9aaf",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 54,
+      "traces": [
+        0,
+        0,
+        8,
+        9660,
+        118680,
+        1017807,
+        7205792,
+        45737289,
+        283609740,
+        1836593176
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          6,
+          11,
+          45,
+          59,
+          6
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "a4f7deb314833fd2e9b59c68c05482bf2b18ea0cb64723942cd0b90d3c8bac95",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 55,
+      "traces": [
+        0,
+        0,
+        4,
+        9395,
+        117708,
+        1017625,
+        7234844,
+        46009557,
+        284848065,
+        1837595573
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "43b628c7795389c60aabc4d3389338d09bb543449228d4281f54643a87a94288",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 56,
+      "traces": [
+        0,
+        0,
+        0,
+        9300,
+        117348,
+        1019354,
+        7262080,
+        46150650,
+        285013120,
+        1834037744
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "c438e5d6c87ed9a167e90077de73c6fee012bcd9c15c0d8a8431268471b2d5a0",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 57,
+      "traces": [
+        0,
+        0,
+        0,
+        8605,
+        114306,
+        1025619,
+        7403168,
+        46984581,
+        287434735,
+        1826680944
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "673d240b04ad2d7d5f7a7a5613ad7a4aed1e4cedf1ed4453c8a2a8c7c07e93f2",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 58,
+      "traces": [
+        0,
+        0,
+        0,
+        8265,
+        110622,
+        1016533,
+        7471792,
+        47804400,
+        291919365,
+        1837516175
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "1a0c014bfcabe5a5e86ecd1aa9dd5741e4318af8feb41aea200af9145a3579da",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 59,
+      "traces": [
+        0,
+        0,
+        0,
+        7875,
+        108954,
+        1025059,
+        7623152,
+        48686616,
+        293964345,
+        1823878397
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "87b78fd78a37b8ac58ec51879a1994f9e39ae2ebca8b99d66615faf45823ac8d",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 60,
+      "traces": [
+        0,
+        0,
+        0,
+        7485,
+        107592,
+        1029392,
+        7709352,
+        49275639,
+        295842745,
+        1818326796
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "02a1ff5aad07d0ff8df4d7045bffe333154e5a1e7a1a0dbdda01ffcbc2f80c11",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 61,
+      "traces": [
+        0,
+        0,
+        0,
+        7155,
+        105528,
+        1029161,
+        7800232,
+        50047110,
+        298947175,
+        1816970463
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "3859fef2f95d6aefdc05eb22e99c3ab752d78265a886f3078884bef915a561ad",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 62,
+      "traces": [
+        0,
+        0,
+        0,
+        6780,
+        105048,
+        1043217,
+        7917416,
+        50555862,
+        298817430,
+        1795377540
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "90fbaaaf744857e7aea53821a2eac74774f1c32d1f830eae1a074faf6f1deb02",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 63,
+      "traces": [
+        0,
+        0,
+        0,
+        6470,
+        103698,
+        1042958,
+        7976280,
+        51065847,
+        300989960,
+        1795597023
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "599e0d6fa9d45dfb37aba261da8efe68d3d632c92fe14762c7dd67b1006617b9",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 64,
+      "traces": [
+        0,
+        0,
+        0,
+        6085,
+        99906,
+        1030078,
+        8040904,
+        52128171,
+        307857115,
+        1816575431
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "a0265f7403150221201357f8295832679aed080a1c21b1f9b186155b7a7c23f4",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 65,
+      "traces": [
+        0,
+        0,
+        0,
+        5775,
+        97380,
+        1028349,
+        8144760,
+        53108478,
+        312674775,
+        1822865803
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          20,
+          50,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "7deab8b96927f2b38645f4760e119f6a2e61df6177eaae0526acb167399d14a5",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 66,
+      "traces": [
+        0,
+        0,
+        0,
+        5465,
+        96900,
+        1042650,
+        8273584,
+        53662113,
+        312760045,
+        1801694862
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          20,
+          50,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "7b408f8cb3a017d940738fee6a94c9333a15324ceba4f66445eef88db8bc554e",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 67,
+      "traces": [
+        0,
+        0,
+        0,
+        5130,
+        94776,
+        1042377,
+        8377792,
+        54645210,
+        317295150,
+        1802834374
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          20,
+          50,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "ec9626b5bbdbab06a5873ca3f8eed9050753af84436d1382e7b83755f1879d6c",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 68,
+      "traces": [
+        0,
+        0,
+        0,
+        4815,
+        93114,
+        1052205,
+        8517552,
+        55373634,
+        318659525,
+        1788602244
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          20,
+          50,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "961673d76c519ae335acd180f0b91a3f11a7607861c13bdbef8f7124878eeeb6",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 69,
+      "traces": [
+        0,
+        0,
+        0,
+        4535,
+        90414,
+        1044603,
+        8562888,
+        56018061,
+        322872125,
+        1803844438
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          20,
+          50,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "0860a71597576752cdd114efbb9c4107016bc209ed6c2e187201a2c096d6b7ed",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 70,
+      "traces": [
+        0,
+        0,
+        0,
+        4275,
+        89574,
+        1051365,
+        8653544,
+        56530251,
+        324128995,
+        1795112484
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          20,
+          50,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "569e0e96747d0d699a0b84c5d6921870992a4b5ff855f2fd560c7a3d110bb356",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 71,
+      "traces": [
+        0,
+        0,
+        0,
+        4020,
+        87312,
+        1049384,
+        8765376,
+        57475035,
+        327702040,
+        1792341617
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          20,
+          50,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "f5ba288bdebfb88b623d38451f2211ae743f9bc1376b61a2e132ed46a8d60585",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 72,
+      "traces": [
+        0,
+        0,
+        0,
+        3685,
+        83094,
+        1034740,
+        8832728,
+        58537917,
+        334707595,
+        1819333175
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "2aaf272fad4e3d84f69090f1ce57c92aaad100158058c5bcdfa2a4030542f595",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 73,
+      "traces": [
+        0,
+        0,
+        0,
+        3440,
+        80406,
+        1033403,
+        8974368,
+        59711661,
+        339285480,
+        1818202078
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "44c0ec48a6775656864c97996d9313329a19c897a60df41ebdcc1816d88fa0ea",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 74,
+      "traces": [
+        0,
+        0,
+        0,
+        3135,
+        75264,
+        1001056,
+        8975296,
+        61095942,
+        351002155,
+        1873342350
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "ac2037e2e151daace99b3941b4e52190547b15dfcb0aa0773d31185f925e54c9",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 75,
+      "traces": [
+        0,
+        0,
+        0,
+        2830,
+        71232,
+        983437,
+        9021824,
+        62241399,
+        359172790,
+        1906554705
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "8bc90a98ffd3f1ca2363146a478fce255a071b95741687def572d35c2e049823",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 76,
+      "traces": [
+        0,
+        0,
+        0,
+        2520,
+        68382,
+        978082,
+        9149104,
+        63620631,
+        366032530,
+        1915799578
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "7809fba0879b7ac8212d7c41118a526210e9e1fcc04eb9f332ad8c2284315549",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 77,
+      "traces": [
+        0,
+        0,
+        0,
+        2275,
+        62136,
+        943299,
+        9172512,
+        65130309,
+        378248535,
+        1977305242
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "6369bb2092f1a2dc5614df83be891ac544e9d8325bdb7d866437a894597e3914",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 78,
+      "traces": [
+        0,
+        0,
+        0,
+        2040,
+        58290,
+        919135,
+        9163376,
+        66195522,
+        388544410,
+        2032826917
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "64b56c3d4858d937716e44bff8e4b27083168c0cb3606bd305d96983e364f005",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 79,
+      "traces": [
+        0,
+        0,
+        0,
+        1835,
+        58164,
+        945707,
+        9452648,
+        67714443,
+        390427165,
+        1986959216
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "eb7bd371c67cac300339afbbb986617a3c0e94bfa81eaf6c004b5aa7166ad7ae",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 80,
+      "traces": [
+        0,
+        0,
+        0,
+        1595,
+        54384,
+        927024,
+        9495016,
+        68865903,
+        398928055,
+        2024122199
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "200a793c274fadae646dfcbd422ad56077f12fccbc31ac6a8b44e2b7a0da7bc8",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 81,
+      "traces": [
+        0,
+        0,
+        0,
+        1445,
+        52944,
+        930951,
+        9619624,
+        69643863,
+        400462635,
+        2010684126
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "8362d6cfbb036e3124c9253c86e70366097e4205cc4eee0027c392880693028d",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 82,
+      "traces": [
+        0,
+        0,
+        0,
+        1290,
+        52272,
+        949242,
+        9903312,
+        71323884,
+        402626350,
+        1962029751
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "7c2a8fbb8c54924ad6e353fe721dec703357a4584dcf337b0fd5940780b9b754",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 83,
+      "traces": [
+        0,
+        0,
+        0,
+        1160,
+        50940,
+        947198,
+        9974288,
+        72129402,
+        406816870,
+        1967601086
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "0dc02be82f93e1bbd563cf0c8fe14738f4878c88739ffeeade854e4649cb6095",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 84,
+      "traces": [
+        0,
+        0,
+        0,
+        1030,
+        50166,
+        948339,
+        10042568,
+        72703161,
+        409001460,
+        1964739986
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "febc3829f49e7d23b3b9ef313217fb700dff911ad2c4bbbd1681a93d28226330",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 85,
+      "traces": [
+        0,
+        0,
+        0,
+        915,
+        43746,
+        876890,
+        9831976,
+        74253807,
+        430069685,
+        2099745780
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "ab77661bafd170450ca239589bb91217daf24d28083150f9a0ddc6aa508715bb",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 86,
+      "traces": [
+        0,
+        0,
+        0,
+        800,
+        41748,
+        867734,
+        9857408,
+        74811276,
+        434030080,
+        2118258153
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "ff16d36865050cc4e07daa349ac6e96c5b23d1fe10a0872705ff264786293be7",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 87,
+      "traces": [
+        0,
+        0,
+        0,
+        680,
+        39936,
+        855239,
+        9829616,
+        75213657,
+        439279570,
+        2151741108
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "999988d149c6a74efc1d96ff75230b19b4fa65db594f3b9283f7a769bb6eb28c",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 88,
+      "traces": [
+        0,
+        0,
+        0,
+        570,
+        38382,
+        858263,
+        10019360,
+        77093784,
+        447477450,
+        2145521785
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          40,
+          66,
+          46,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "d53f3fb712f31b4b8bb63c41bb1ee7dc7186564234451568d6d01a5e727bd8c1",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 89,
+      "traces": [
+        0,
+        0,
+        0,
+        455,
+        34512,
+        823431,
+        10005784,
+        78993729,
+        464001065,
+        2215957777
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          25,
+          27,
+          59,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "7cd05d2dba66f30c5255c8fb75bdf6b580dc5396187913d751033246887e0a0a",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 90,
+      "traces": [
+        0,
+        0,
+        0,
+        355,
+        34242,
+        840455,
+        10194488,
+        79727589,
+        462131985,
+        2171184125
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          36,
+          45,
+          3,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "b60e52e1d48b0540b90113a000bbd6ebe2e35734ef14c66695c62285a3d11104",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 91,
+      "traces": [
+        0,
+        0,
+        0,
+        270,
+        33216,
+        857178,
+        10465360,
+        80937270,
+        459904380,
+        2109855660
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          36,
+          45,
+          3,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "c6386e3a402d140f91af6358a9b3fe263e9b74542da106882e439b927a854849",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 92,
+      "traces": [
+        0,
+        0,
+        0,
+        210,
+        32214,
+        843465,
+        10372712,
+        81000675,
+        466084260,
+        2164160460
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          36,
+          45,
+          73,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "71d557a2884888155e9a2bfca5a0de497b74430af16146a65f81ffec8bcfb7e8",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 93,
+      "traces": [
+        0,
+        0,
+        0,
+        160,
+        29934,
+        817775,
+        10243424,
+        81342405,
+        475785830,
+        2237701785
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          36,
+          45,
+          73,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "da5a111888f61e3a0c78be7e5a80765018283e80692da533e2ab33e2e09bdbbb",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 94,
+      "traces": [
+        0,
+        0,
+        0,
+        125,
+        24048,
+        703283,
+        9497896,
+        81062361,
+        506639005,
+        2527456173
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          36,
+          45,
+          73,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "6a58c4c8715f19227dd190052aefcb9aa04f2077b0e2ceca50f506eb019b91a0",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 95,
+      "traces": [
+        0,
+        0,
+        0,
+        100,
+        22242,
+        677019,
+        9376840,
+        81457839,
+        515154500,
+        2587690765
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          0,
+          36,
+          45,
+          73,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "d73be4fe2f3e61d43af9629d59cf47524508abf0d95a841fc230393354177678",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 96,
+      "traces": [
+        0,
+        0,
+        0,
+        80,
+        20760,
+        660380,
+        9339512,
+        82096002,
+        522155480,
+        2623697131
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          2,
+          10,
+          14,
+          8,
+          64,
+          2
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "d30f48654cdd20b8d5aa2962a89be13d87dc09c0fd641712bd03e2b16b792d28",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 97,
+      "traces": [
+        0,
+        0,
+        0,
+        60,
+        17430,
+        602364,
+        9022032,
+        82582866,
+        540239200,
+        2763922458
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          2,
+          10,
+          14,
+          8,
+          64,
+          2
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "cf4ed055793067812b19a94a4d2c7ab6652c13d30f491de6a251830e8a8d8386",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 98,
+      "traces": [
+        0,
+        0,
+        0,
+        40,
+        16518,
+        587307,
+        8947808,
+        82775430,
+        544954390,
+        2798133459
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          8,
+          22,
+          52,
+          60,
+          70,
+          8
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "5a10dca8f30627440091fee09a56cf9a89f1476f04a41eadce24c4aa32cb56ca",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 99,
+      "traces": [
+        0,
+        0,
+        0,
+        25,
+        15726,
+        572495,
+        8803000,
+        82278945,
+        548926295,
+        2860213763
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          19,
+          68,
+          34,
+          59,
+          72,
+          19
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "1698d6808efba9f4b7ba984bdabd9c4c76f5b248b13652ed2694bbe5579ded9b",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 100,
+      "traces": [
+        0,
+        0,
+        0,
+        10,
+        15438,
+        570339,
+        8795528,
+        82308168,
+        549658790,
+        2866963759
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 5,
+        "bfs_shortest_cycle": [
+          26,
+          52,
+          60,
+          32,
+          35,
+          26
+        ],
+        "boolean_matrix_girth": 5,
+        "canonical_adjacency_sha256": "68371083a07ca2ecc27308788dc8828ecff0980932ad1b8962e1609df882a99e",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 101,
+      "traces": [
+        0,
+        0,
+        0,
+        5,
+        13338,
+        535318,
+        8635568,
+        82768725,
+        560020775,
+        2942485084
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 6,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          39,
+          5,
+          34,
+          71,
+          0
+        ],
+        "boolean_matrix_girth": 6,
+        "canonical_adjacency_sha256": "449488d9c2823b741f11add952d231b7677eea8af595883099ea3db106d0b345",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 102,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        13338,
+        535318,
+        8635568,
+        82768725,
+        560020770,
+        2942485084
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 6,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          39,
+          5,
+          34,
+          71,
+          0
+        ],
+        "boolean_matrix_girth": 6,
+        "canonical_adjacency_sha256": "b1b6d3287c9cdf541a3795f105185f6b025f5fa8a0ebb717da0adf9e634e3640",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 103,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        9438,
+        447230,
+        7969856,
+        82004634,
+        585296810,
+        3196242137
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 6,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          44,
+          45,
+          73,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 6,
+        "canonical_adjacency_sha256": "fa16ec4cb41b7b4a1d21c011a198685480c12fbc4e1d3849f88b6d4a194f3093",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 104,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        6432,
+        354277,
+        7094560,
+        79848927,
+        609333910,
+        3493349860
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 6,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          44,
+          45,
+          73,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 6,
+        "canonical_adjacency_sha256": "9dcd56ef9947c4573ed8c922c545cc18e5caf68bf631a7c4cb5478afa9bbf585",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 105,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        5226,
+        334033,
+        6995016,
+        80138430,
+        615895990,
+        3538933244
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 6,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          44,
+          45,
+          73,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 6,
+        "canonical_adjacency_sha256": "94d15a4b394f88ee0a24dd192ddc87385f30ac7f966b3f8f51271a44a6311c07",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 106,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        4200,
+        291375,
+        6457864,
+        77759406,
+        623749830,
+        3711104100
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 6,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          44,
+          45,
+          73,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 6,
+        "canonical_adjacency_sha256": "b2b4983528757c47ffbfd2aa2f88b64615a85bbc2ac3aa831eeaf26e291b14b8",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 107,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        3420,
+        268996,
+        6262664,
+        77324760,
+        629428800,
+        3779317949
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 6,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          44,
+          45,
+          73,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 6,
+        "canonical_adjacency_sha256": "254b73b92e567b72bcc31936564e138a708c5ec6130b87e66d1ab5212926facc",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 108,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        2820,
+        236985,
+        5826640,
+        74995065,
+        631755260,
+        3906016268
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 6,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          44,
+          45,
+          73,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 6,
+        "canonical_adjacency_sha256": "3f1fe314c93e23cfb86e41e03be30433239817795808a07ca66ba40ff4902bc9",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 109,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        2250,
+        211519,
+        5484296,
+        73286748,
+        634760950,
+        4008708187
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 6,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          44,
+          45,
+          73,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 6,
+        "canonical_adjacency_sha256": "4c697ce226b98eecaf7a20e6311d361e2663d133056161ee3310e5f35017a86a",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 110,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        1824,
+        186263,
+        5045928,
+        70312176,
+        632500620,
+        4128448764
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 6,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          44,
+          45,
+          73,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 6,
+        "canonical_adjacency_sha256": "8b86dcb26e717d6318ba90afd8fe1c5ec01da2500c069c0287eb3e902ffd946a",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 111,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        1410,
+        178143,
+        4986432,
+        70379469,
+        636764570,
+        4163994846
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 6,
+        "bfs_shortest_cycle": [
+          0,
+          30,
+          49,
+          10,
+          34,
+          71,
+          0
+        ],
+        "boolean_matrix_girth": 6,
+        "canonical_adjacency_sha256": "1775c4a40661f333f0f4b36334426e4a0c64176a10678ce263821bc1645ecfe9",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 112,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        1014,
+        161539,
+        4760584,
+        69045849,
+        636386540,
+        4223356566
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 6,
+        "bfs_shortest_cycle": [
+          0,
+          30,
+          49,
+          10,
+          34,
+          71,
+          0
+        ],
+        "boolean_matrix_girth": 6,
+        "canonical_adjacency_sha256": "58754ab6051e4b93f737c680aa8a34d092b859309383370ae6be68aa7aa5ac52",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 113,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        726,
+        147014,
+        4527408,
+        67536045,
+        635674000,
+        4288086374
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 6,
+        "bfs_shortest_cycle": [
+          0,
+          30,
+          49,
+          10,
+          34,
+          71,
+          0
+        ],
+        "boolean_matrix_girth": 6,
+        "canonical_adjacency_sha256": "580601147be8da53494687d64d84d812b91268359a14337daf489c2da19f3cfb",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 114,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        444,
+        127218,
+        4244928,
+        66159954,
+        638909670,
+        4375605619
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 6,
+        "bfs_shortest_cycle": [
+          1,
+          76,
+          53,
+          36,
+          9,
+          48,
+          1
+        ],
+        "boolean_matrix_girth": 6,
+        "canonical_adjacency_sha256": "0a5d215e759f29833893c1205bc11c66662c86650c26ae120951ddeacf85a62e",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 115,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        312,
+        115045,
+        3988976,
+        63790434,
+        630467810,
+        4418232907
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 6,
+        "bfs_shortest_cycle": [
+          1,
+          76,
+          53,
+          36,
+          9,
+          48,
+          1
+        ],
+        "boolean_matrix_girth": 6,
+        "canonical_adjacency_sha256": "074f1e122cc8a8440d21f0433d2719c16cec381a6fe09c60e272f314846dbd41",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 116,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        216,
+        104181,
+        3828848,
+        62950194,
+        631832970,
+        4467404865
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 6,
+        "bfs_shortest_cycle": [
+          1,
+          76,
+          53,
+          36,
+          9,
+          48,
+          1
+        ],
+        "boolean_matrix_girth": 6,
+        "canonical_adjacency_sha256": "c0231ea83007a8416f35a4698632750e50e4683dac07a557e77a60651ae095fb",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 117,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        150,
+        85729,
+        3420504,
+        59577507,
+        623797780,
+        4557921291
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 6,
+        "bfs_shortest_cycle": [
+          1,
+          76,
+          53,
+          36,
+          9,
+          48,
+          1
+        ],
+        "boolean_matrix_girth": 6,
+        "canonical_adjacency_sha256": "8a4843b5ed881934b5dcac57f3042be9334bdaf1ac730ff86ad6bcdfd2b33523",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 118,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        102,
+        74529,
+        3241984,
+        58611870,
+        625003720,
+        4610209461
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 6,
+        "bfs_shortest_cycle": [
+          1,
+          76,
+          53,
+          36,
+          9,
+          48,
+          1
+        ],
+        "boolean_matrix_girth": 6,
+        "canonical_adjacency_sha256": "a460b431530430d4bf1330701cd7854720a43ff7abf4c1a2b7cc852f5bf693aa",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 119,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        54,
+        63756,
+        2969840,
+        55793988,
+        613406510,
+        4650038525
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 6,
+        "bfs_shortest_cycle": [
+          4,
+          41,
+          30,
+          49,
+          10,
+          68,
+          4
+        ],
+        "boolean_matrix_girth": 6,
+        "canonical_adjacency_sha256": "22397e0fb821505f8b3aae803b58b77737a212a017e50c05e2b82329f1fd480b",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 120,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        30,
+        63035,
+        2948488,
+        55425996,
+        610119290,
+        4641017480
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 6,
+        "bfs_shortest_cycle": [
+          15,
+          27,
+          19,
+          57,
+          71,
+          18,
+          15
+        ],
+        "boolean_matrix_girth": 6,
+        "canonical_adjacency_sha256": "71b6bc56a3230ebe80c7a5f5f80d51ac4c4196962aaff1d65015c6128cec99fc",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 121,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        12,
+        55041,
+        2804320,
+        54522945,
+        609979660,
+        4680320172
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 7,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          15,
+          9,
+          7,
+          3,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 7,
+        "canonical_adjacency_sha256": "f0b6ea30f1565e6cd71bc2b0629f9a8072e6e073ef3c483e10849dc4f3fa3418",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 122,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        48615,
+        2662864,
+        53460711,
+        608447550,
+        4716238527
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 7,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          15,
+          27,
+          7,
+          3,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 7,
+        "canonical_adjacency_sha256": "3acb09de5bad965fb178c06498011e16ac80820f13d84aaa16d74f8f88dbea27",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 123,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        40285,
+        2418336,
+        51112755,
+        601305430,
+        4769871150
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 7,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          15,
+          27,
+          7,
+          3,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 7,
+        "canonical_adjacency_sha256": "9908533dca7a91d681a87a1a53e056eaba295e416885537a78be87560830cadc",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 124,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        33187,
+        2143264,
+        48080610,
+        590399890,
+        4827665128
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 7,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          15,
+          27,
+          7,
+          3,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 7,
+        "canonical_adjacency_sha256": "723fc942f0fd6913f18e9d3e1164710caa879854d1bd9761a48d3698e035b9db",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 125,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        27251,
+        1897600,
+        44430993,
+        566289480,
+        4802574667
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 7,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          15,
+          27,
+          7,
+          3,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 7,
+        "canonical_adjacency_sha256": "f46990bb673f6915ec7eb364d36bb01c8a329d0a6bb7d5d95ca3d46f060f400b",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 126,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        23296,
+        1769488,
+        43166502,
+        562248800,
+        4829557590
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 7,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          15,
+          27,
+          7,
+          3,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 7,
+        "canonical_adjacency_sha256": "bc4097015f13dd3b15a1ae6d1237ae82c22985ca2d5201e3f10257d6958d8c36",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 127,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        20237,
+        1693088,
+        42546114,
+        561082360,
+        4848550245
+      ]
+    },
+    {
+      "graph": {
+        "algorithms_agree": true,
+        "arc_count": 539,
+        "bfs_girth": 7,
+        "bfs_shortest_cycle": [
+          0,
+          11,
+          15,
+          27,
+          7,
+          3,
+          75,
+          0
+        ],
+        "boolean_matrix_girth": 7,
+        "canonical_adjacency_sha256": "01c9eb88954ff9a705442c5158a7e702b12f96098ebd51dfcb6f368e1e3a2361",
+        "ch77_parameters_match": true,
+        "ch_threshold": 11,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "ch77",
+        "n": 77,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 7,
+          "minimum": 7
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 7,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      },
+      "state_index": 128,
+      "traces": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        17227,
+        1598976,
+        41646915,
+        558470380,
+        4869470496
+      ]
+    }
+  ],
+  "status": "ACCEPTED",
+  "strict_verifier_sha256": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+  "target_exclusion_certified": false,
+  "target_status": "MOVE_LIMIT",
+  "terminal_row_boundary_ties": [],
+  "terminal_rows_with_cost_preserving_alternatives": 0,
+  "theory_sha256": "1d29df51ffb26b691dd7257afa356856d167cf09aa60c664a7f5a4b1733851b7"
+}

@@ -1,0 +1,853 @@
+{
+  "combined": {
+    "checkpoint_shared": true,
+    "complete_77_row_scans": 168,
+    "distinct_labeled_graphs": 168,
+    "final_girth": 8,
+    "first_state_by_girth": {
+      "4": 0,
+      "5": 56,
+      "6": 102,
+      "7": 122,
+      "8": 150
+    },
+    "girth_histogram": {
+      "4": 56,
+      "5": 46,
+      "6": 20,
+      "7": 28,
+      "8": 18
+    },
+    "initial_girth": 4,
+    "isomorphism_classes_computed": false,
+    "max_optimal_sets_including_incumbent": 2186189400,
+    "optimal_subsets_counted_not_enumerated": true,
+    "row_optima_independently_verified": 12936,
+    "rows_with_cost_preserving_alternatives": 25,
+    "rows_with_unique_optimal_set": 52,
+    "single_row_minimum_certified": true,
+    "stored_graph_occurrences": 169,
+    "strict_moves": 167
+  },
+  "counterexample": false,
+  "direction": {
+    "assessment": "A free-adjacency start and all-return cost produced a real girth gain, but a single-row neighborhood converged to a familiar cyclic core.",
+    "decision": "Complete this fixed trajectory and its one continuation. No third run, tie scan, local circulant-core repair, input-bank scan or parameter change is selected.",
+    "domain": "Complete mother-conjecture target remains active; CH77 preferred, other parameters and both global-method and independent-construction lanes available.",
+    "historical_unknown_status_changed": false,
+    "independent_construction_screen": "Common-row sharing, shortest-cycle sharing and one-branch rules overlapped prior work. A seven-by-eleven strict-preference grid has a row sink of outdegree at most six; independent review passed, no graph run or neighboring scan.",
+    "independent_screen_progress_claim": false,
+    "new_followup_search_selected": false,
+    "next_question": "Require a concrete mechanism changing the active cyclic structure or an independently motivated graph; the multirow interaction identity is available but not an implemented optimizer."
+  },
+  "entry_reread_in_full": true,
+  "execution": {
+    "all_process_handles_terminal": true,
+    "component_verification_invocations": 1,
+    "continuation_selected_after_first_acceptance": true,
+    "continuation_semantic_controls_reexecuted": false,
+    "dependencies": "standard library",
+    "descent_process_invocations": 2,
+    "generator_semantic_control_suites": 1,
+    "independent_semantic_control_reconstructions": 1,
+    "lp_calls": 0,
+    "other_read_only_analysis": "Saved JSON count, trace and component extractions; no new graphs or search.",
+    "post_execution_source_corrections": 0,
+    "python": "3.13.2",
+    "repeated_acceptance_invocations": 0,
+    "sat_or_external_optimizer_calls": 0,
+    "separate_build_or_import_only_invocations": 0,
+    "sequential_continuations": 1,
+    "target_restart_or_replay": 0,
+    "tie_moves": 0,
+    "time_scope": "Each descent computation has one sixty-second alarm; finite final persistence outside the alarm is timed separately. Each acceptor and component checker has its own sixty-second bound.",
+    "trajectory_acceptor_invocations": 2
+  },
+  "goal_status": "active",
+  "historical_record": {
+    "baseline_commit": "1750694d2c355333de304af8a8892d97e77c75cf",
+    "old_audits_modified": false,
+    "old_execution_fields_modified": false,
+    "older_audits_checked": 67
+  },
+  "method": {
+    "all_graph_exclusion": false,
+    "indegree_constraint": false,
+    "input_selection": "Fixed last graph (model0032) of the accepted corrected incremental sequence; no input-bank screening.",
+    "isomorphism_filter": false,
+    "move": "Best strict lexicographic trace delta among all 77 exact single-row optima, then root label, then sorted outgoing set.",
+    "n": 77,
+    "objective": "Exact integer trace vector in lexicographic order; later coordinates can increase when an earlier one decreases.",
+    "overlap_comparison": "Historical ejection preserved girth with deficient rows; historical exact-degree repair accepted only girth12 results. This descent retains complete cyclic intermediate graphs and counts all short returns.",
+    "r": 7,
+    "row_domain": "All seven-element outgoing sets avoiding the root; exact optimum by lexicographic root-deleted return profiles.",
+    "simultaneous_row_optimization": false,
+    "supplied_circulant": false,
+    "symmetry_constraint": false,
+    "theory": "direction_return_row.md",
+    "trace_lengths": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "new_extremal_benchmark": false,
+  "previous_commit": "1750694d2c355333de304af8a8892d97e77c75cf",
+  "previous_goal_turn": "progress: committed unrestricted incremental-order sequences, their measured witness-coverage correction and stopping decision",
+  "recorded_on": "2026-09-13",
+  "review": "Independent general row proof, root complete source and protocol reads, separate trajectory acceptors and static reviews, separate full component-source review, independent reporting and direction review. Time-limit wording and incumbent-inclusive tie count clarified before audit; frozen executable bytes unchanged.",
+  "run": {
+    "descent": {
+      "acceptance": {
+        "accepted_moves": 128,
+        "complete_iterations_checked": 128,
+        "elapsed_seconds": 3.5005414999905042,
+        "exact_row_optima_checked": 9856,
+        "finished_utc": "2026-09-12T16:35:11.471957+00:00",
+        "generator_imported": false,
+        "generator_record_sha256": "2660814debe0eba2bb5a1a1a7006098cafc3dd51e8f10e95d91125cf787b8651",
+        "generator_source_sha256": "47f5f9eefbc723a6eb9a5f8fa02826c1dc2ae99a136c2dbb42dabf300c5b17c1",
+        "girth_histogram": {
+          "4": 56,
+          "5": 46,
+          "6": 20,
+          "7": 7
+        },
+        "input_model_sha256": "910300dcbf106309780477af8f7915cecab437de7dbefbf97f737e94b3e2c0b9",
+        "limit_seconds": 60,
+        "pending_metadata": null,
+        "pending_scope": "Phase/count chronology only; partial proposal values are not saved and are not claimed verified.",
+        "predecessor_acceptance_sha256": "83c154475f5b616868c98cf730deac6945323d5a3110cd4c282942960e882117",
+        "protocol_sha256": "8486410a314dac22e35be00b2f3e17112a4b745882e348bbb981f5071ea4b303",
+        "python": "3.13.2",
+        "record": "direction_return_descent_accept.json",
+        "recorded_computation_wall_seconds": 4.060654291999526,
+        "research_verdict": "UNKNOWN",
+        "schema_version": 1,
+        "scope": "Every complete saved graph and trace, all retained row optima and chosen steps. General row-subset coverage follows the independently reviewed sorting theorem; no all-graph exclusion.",
+        "semantic_control": {
+          "C12_proposals": [
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                1
+              ],
+              "root": 0
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                2
+              ],
+              "root": 1
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                3
+              ],
+              "root": 2
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                4
+              ],
+              "root": 3
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                5
+              ],
+              "root": 4
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                6
+              ],
+              "root": 5
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                7
+              ],
+              "root": 6
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                8
+              ],
+              "root": 7
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                9
+              ],
+              "root": 8
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                10
+              ],
+              "root": 9
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                11
+              ],
+              "root": 10
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                0
+              ],
+              "root": 11
+            }
+          ],
+          "C12_zero_trace_and_no_strict_move": true,
+          "case_sha256": "91c1a886d387184bbe636c15af4f3500101fb3bf2e533d600bbcad536ef0f5b7",
+          "graphs": 162,
+          "row_replacements": 1944
+        },
+        "single_row_minimum_certified": false,
+        "solver_calls": 0,
+        "source": "direction_return_descent_accept.py",
+        "source_sha256": "68607e0fbedc13b8d88f2bda10c47cafe846dfaf8ead7bd8441304d2453217c1",
+        "started_utc": "2026-09-12T16:35:07.971460+00:00",
+        "states_checked": 129,
+        "status": "ACCEPTED",
+        "strict_verifier_sha256": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+        "target_exclusion_certified": false,
+        "target_status": "MOVE_LIMIT",
+        "terminal_rows_with_cost_preserving_alternatives": 0,
+        "theory_sha256": "1d29df51ffb26b691dd7257afa356856d167cf09aa60c664a7f5a4b1733851b7"
+      },
+      "accepted_moves": 128,
+      "alarm_fired": false,
+      "complete_scans": 128,
+      "computation_wall_seconds": 4.060654291999526,
+      "error": null,
+      "final_adjacency_sha256": "01c9eb88954ff9a705442c5158a7e702b12f96098ebd51dfcb6f368e1e3a2361",
+      "final_traces": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        17227,
+        1598976,
+        41646915,
+        558470380,
+        4869470496
+      ],
+      "finished_computation_utc": "2026-09-12T16:33:18.144323+00:00",
+      "girth_histogram": {
+        "4": 56,
+        "5": 46,
+        "6": 20,
+        "7": 7
+      },
+      "initial_adjacency_sha256": "1395b46b52e88a970b8c042432c73a6002dea60982d84a448c0b12337f54d36c",
+      "initial_traces": [
+        0,
+        0,
+        2112,
+        18365,
+        129234,
+        838138,
+        5682416,
+        39831705,
+        281793795,
+        1982065778
+      ],
+      "move_limit": 128,
+      "normal_exit_code": 0,
+      "pending": null,
+      "persistence_wall_seconds": 0.019090791989583522,
+      "protocol": "direction_return_descent.md",
+      "record": "direction_return_descent.json",
+      "resource": {
+        "maximum_rss_native": 39223296,
+        "rss_unit": "bytes",
+        "system_cpu_seconds": 0.022890999999999998,
+        "user_cpu_seconds": 4.07915
+      },
+      "source": "direction_return_descent.py",
+      "started_utc": "2026-09-12T16:33:14.083230+00:00",
+      "status": "MOVE_LIMIT",
+      "stored_states": 129,
+      "time_limit_seconds": 60
+    },
+    "finish": {
+      "acceptance": {
+        "accepted_moves": 39,
+        "complete_iterations_checked": 40,
+        "elapsed_seconds": 0.8879107079701498,
+        "engine_sha256": "47f5f9eefbc723a6eb9a5f8fa02826c1dc2ae99a136c2dbb42dabf300c5b17c1",
+        "exact_row_optima_checked": 3080,
+        "finished_utc": "2026-09-12T16:43:06.031632+00:00",
+        "generator_imported": false,
+        "generator_record_sha256": "b8e934e939907a08b1b0f7f9ea282df92db871777ca1c66ef619f631c15928f9",
+        "generator_source_sha256": "5f2abbdb879d6782e839a9ee43b67d1d9fb7136b75e26c36c6624c10b0478119",
+        "girth_histogram": {
+          "7": 22,
+          "8": 18
+        },
+        "input_model_sha256": "2660814debe0eba2bb5a1a1a7006098cafc3dd51e8f10e95d91125cf787b8651",
+        "limit_seconds": 60,
+        "pending_metadata": null,
+        "pending_scope": "Phase/count chronology only; partial proposal values are not saved and are not claimed verified.",
+        "predecessor_acceptance_sha256": "9b6805fc2140617883ea7194ee0ee97cf5167578f108bf9069e8bf38f5bc2b66",
+        "predecessor_acceptor_sha256": "68607e0fbedc13b8d88f2bda10c47cafe846dfaf8ead7bd8441304d2453217c1",
+        "protocol_sha256": "6956fcae1700f564afbd26758494a9f10c5abd8c972e07d7744974c5bb15b342",
+        "python": "3.13.2",
+        "record": "direction_return_finish_accept.json",
+        "recorded_computation_wall_seconds": 1.1109268330037594,
+        "research_verdict": "UNKNOWN",
+        "schema_version": 1,
+        "scope": "Every complete saved graph and trace, all retained row optima and chosen steps. General row-subset coverage follows the independently reviewed sorting theorem; no all-graph exclusion.",
+        "semantic_control": {
+          "C12_proposals": [
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                1
+              ],
+              "root": 0
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                2
+              ],
+              "root": 1
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                3
+              ],
+              "root": 2
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                4
+              ],
+              "root": 3
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                5
+              ],
+              "root": 4
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                6
+              ],
+              "root": 5
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                7
+              ],
+              "root": 6
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                8
+              ],
+              "root": 7
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                9
+              ],
+              "root": 8
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                10
+              ],
+              "root": 9
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                11
+              ],
+              "root": 10
+            },
+            {
+              "delta": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "new_row": [
+                0
+              ],
+              "root": 11
+            }
+          ],
+          "C12_zero_trace_and_no_strict_move": true,
+          "case_sha256": "91c1a886d387184bbe636c15af4f3500101fb3bf2e533d600bbcad536ef0f5b7",
+          "graphs": 162,
+          "row_replacements": 1944
+        },
+        "semantic_control_reexecuted": false,
+        "single_row_minimum_certified": true,
+        "solver_calls": 0,
+        "source": "direction_return_finish_accept.py",
+        "source_sha256": "0a97f46dd9adf3486b875cef4da132e1dc68cef92678673d2fb397a35e2c1a0c",
+        "started_utc": "2026-09-12T16:43:05.143763+00:00",
+        "states_checked": 40,
+        "status": "ACCEPTED",
+        "strict_verifier_sha256": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+        "target_exclusion_certified": false,
+        "target_status": "ROW_LOCAL_MINIMUM",
+        "terminal_rows_with_cost_preserving_alternatives": 25,
+        "theory_sha256": "1d29df51ffb26b691dd7257afa356856d167cf09aa60c664a7f5a4b1733851b7"
+      },
+      "accepted_moves": 39,
+      "alarm_fired": false,
+      "complete_scans": 40,
+      "computation_wall_seconds": 1.1109268330037594,
+      "error": null,
+      "final_adjacency_sha256": "efd9b5f5e5c8e0123b758db3ec977b7317eb585436fb7ecf8d7e31e1fc2fbc44",
+      "final_traces": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        17160,
+        3698604,
+        158048800,
+        3039888852
+      ],
+      "finished_computation_utc": "2026-09-12T16:42:32.300443+00:00",
+      "girth_histogram": {
+        "7": 22,
+        "8": 18
+      },
+      "initial_adjacency_sha256": "01c9eb88954ff9a705442c5158a7e702b12f96098ebd51dfcb6f368e1e3a2361",
+      "initial_traces": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        17227,
+        1598976,
+        41646915,
+        558470380,
+        4869470496
+      ],
+      "move_limit": 1024,
+      "normal_exit_code": 0,
+      "pending": null,
+      "persistence_wall_seconds": 0.006330333009827882,
+      "protocol": "direction_return_finish.md",
+      "record": "direction_return_finish.json",
+      "resource": {
+        "maximum_rss_native": 50528256,
+        "rss_unit": "bytes",
+        "system_cpu_seconds": 0.012142,
+        "user_cpu_seconds": 1.152421
+      },
+      "source": "direction_return_finish.py",
+      "started_utc": "2026-09-12T16:42:31.189032+00:00",
+      "status": "ROW_LOCAL_MINIMUM",
+      "stored_states": 40,
+      "time_limit_seconds": 60
+    }
+  },
+  "source_resolution": {
+    "kind": "record_commit",
+    "path_base": "research/ch77-counterexample/work",
+    "record_path": "research/ch77-counterexample/output/return-descent-check.json",
+    "rule": "Resolve top-level source_sha256 against the unique Git commit introducing this immutable audit path, using git log --diff-filter=A from repository root. Before its first commit only, use worktree bytes. Missing or ambiguous history after commit is unresolved, never a live-tree fallback. Corrections require a new audit path."
+  },
+  "source_sha256": {
+    "../.python-version": "f8237a9fc32a95b709a7ebe37ce43ffe209e90001405f777fc6075d93bce1eb8",
+    "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
+    "../README.md": "ca745b20d0dff72aa12b3c66c58f2d7372d84e24a90018a46f06dad92f2a5ae1",
+    "../input/statement.md": "028b34f17e3f5a910a84aa485ab1f208d5edf5883ed46f42105ce23f09251d9c",
+    "../output/incremental-order-check.json": "84800f29a67f06d90e150f646419f19f8d71e9e56af801233025b3e648983afb",
+    "../output/report.md": "82a1f3784456cefe6e5b4bf43644d49a51b1c465a0213cfcc1c5f85e34c98a71",
+    "cycle_anchor.md": "4f4a3e3a5dfe4cb0e405a5afed90fb869b8173cc7ee7545f41e1cda5413cb648",
+    "direction.md": "1d12165c3e8908850e3d3b6df401688109cea1d8cb84260a93313104c0fd2bd1",
+    "direction_cycle_branch.md": "c2e40182ba2edaeb89042048bb79a9d800d87ac9f5dc8e0f1f27966d56c6f1df",
+    "direction_exact.md": "dd96e36cfe4df95f8556cadb584e8f94ec3ad36532e231b95e043c299bb538c8",
+    "direction_incremental_complete.md": "ad29c287e1bcba2a5f058acdc0316e52d18c7f575139b55c54d479d0660dd079",
+    "direction_incremental_complete.py": "d0739c92f3cd2422c1ee9d87808f3ae3fed60ea9b1495cf286fc6461d235fd09",
+    "direction_incremental_complete_accept.json": "83c154475f5b616868c98cf730deac6945323d5a3110cd4c282942960e882117",
+    "direction_incremental_complete_accept.py": "0f0c72cd502f8fcec2ab103df3fcb590a78daf7c818131ef7b57f3f445e72a8f",
+    "direction_incremental_complete_artifact/target/model-0032.json.gz": "910300dcbf106309780477af8f7915cecab437de7dbefbf97f737e94b3e2c0b9",
+    "direction_incremental_order_result.md": "9ce7305a3e8a8880703c87531c76da6df9c7630494e2891c07b805a14692fa63",
+    "direction_return_component.json": "0e61465d35cd08f0f7d255ac3e37175281ee3b57cbd8694b88a19ee50c42e631",
+    "direction_return_component.py": "75b525e113b1c1281cf79d7e57b0bd8268f6050e8d09387afcc89390418da929",
+    "direction_return_descent.json": "2660814debe0eba2bb5a1a1a7006098cafc3dd51e8f10e95d91125cf787b8651",
+    "direction_return_descent.md": "8486410a314dac22e35be00b2f3e17112a4b745882e348bbb981f5071ea4b303",
+    "direction_return_descent.py": "47f5f9eefbc723a6eb9a5f8fa02826c1dc2ae99a136c2dbb42dabf300c5b17c1",
+    "direction_return_descent.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "direction_return_descent.stdout.log": "e86c1f26fccdcfcd6a2b54de20028b1c8da24cf7b0b71841f74d1469c6f2f079",
+    "direction_return_descent_accept.json": "9b6805fc2140617883ea7194ee0ee97cf5167578f108bf9069e8bf38f5bc2b66",
+    "direction_return_descent_accept.py": "68607e0fbedc13b8d88f2bda10c47cafe846dfaf8ead7bd8441304d2453217c1",
+    "direction_return_finish.json": "b8e934e939907a08b1b0f7f9ea282df92db871777ca1c66ef619f631c15928f9",
+    "direction_return_finish.md": "6956fcae1700f564afbd26758494a9f10c5abd8c972e07d7744974c5bb15b342",
+    "direction_return_finish.py": "5f2abbdb879d6782e839a9ee43b67d1d9fb7136b75e26c36c6624c10b0478119",
+    "direction_return_finish.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "direction_return_finish.stdout.log": "133e082b5c37c9fffb22e1b1edffc0886868cf43ecb66ef67753804532724638",
+    "direction_return_finish_accept.json": "d2788ef33053f36206f4681df4bc22a7d413107ccabb7c677f3a9dc431c8759b",
+    "direction_return_finish_accept.py": "0a97f46dd9adf3486b875cef4da132e1dc68cef92678673d2fb397a35e2c1a0c",
+    "direction_return_result.md": "da16ebbb1e12dad2d5795e1f4d471d5431bc5ccbaecfdd1e3d779aed8457dbc6",
+    "direction_return_row.md": "1d29df51ffb26b691dd7257afa356856d167cf09aa60c664a7f5a4b1733851b7",
+    "heuristic.md": "234552bbdedf81bab90faf7b10bb6202e3bfbfa649e12ef3f1fe23b3845d1cef",
+    "log.md": "3d5795ad081161d59290463fd8cbfa6fbe2f811fe3d0d80d32e487940168b08a",
+    "new_fractional.md": "0c4710dd74c3351e7845292d583bddf731a1246bb391e20dafba3adbea636311",
+    "regular_heuristic.md": "d933331b8c3639edcfb6a47b85cb726a77ea3451fd59ceda1dc799efde96fdc1",
+    "sat-note.md": "2da75a7aebe035a7f5f7597233e735355a543fc1e68d211c76a289c19cbc2ab0",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  },
+  "status": "complete_finite_exact_return_descent_and_one_justified_continuation_with_known_core_certificate",
+  "target_exclusion_certified": false,
+  "target_research_verdict": "UNKNOWN",
+  "terminal_component": {
+    "acyclic_exterior_vertices": 25,
+    "all_alternative_rows_exactly_acyclic_exterior": true,
+    "alternative_row_labels": [
+      2,
+      8,
+      10,
+      13,
+      16,
+      17,
+      22,
+      23,
+      26,
+      28,
+      29,
+      32,
+      35,
+      40,
+      42,
+      50,
+      52,
+      53,
+      59,
+      60,
+      61,
+      63,
+      64,
+      66,
+      76
+    ],
+    "components": 26,
+    "core_cover_gap": "3/7",
+    "core_exact_cover": "52/7",
+    "core_exact_in_outdegree": 7,
+    "core_girth": 8,
+    "core_integer_slack": 3,
+    "cyclic_components": 1,
+    "cyclic_core_order": 52,
+    "elapsed_seconds": 0.015408959006890655,
+    "full_graph_cover_computed": false,
+    "known_same_degree_same_girth_critical_comparison": {
+      "exact_cover": "50/7",
+      "graph": "C50(1,...,7)",
+      "graph_generated": false,
+      "integer_slack": 1
+    },
+    "limit_seconds": 60,
+    "recognition": "Explicit complete-row isomorphism to C52(1,...,7); no inference from trace equality.",
+    "record": "direction_return_component.json",
+    "scope": "Every SCC of the one fixed accepted endpoint; all closed walks lie in its known cyclic core. Exterior-only rewiring leaves the existing core cycles. No other support or graph search.",
+    "source": "direction_return_component.py",
+    "status": "VERIFIED_COMPONENT_EXTRACTION"
+  }
+}
