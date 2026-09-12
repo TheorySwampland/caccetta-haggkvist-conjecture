@@ -1,0 +1,6938 @@
+{
+  "acceptance_seconds_before_serialization": 2.351713874959387,
+  "acceptor_sha256": "05eb08bca9caf551731aaae4107b27f4c0a3e8f4389560d9d43c9466ad1e5916",
+  "artifact_sha256": {
+    "bindings.json": "e31645b40217ab0b93c916ce2dcbf7548e7d2cd50cd5401d41cbdc9ff873f690",
+    "encoding_control.json": "5f9faee44e8c01cc644615bbf315818a00c07ad1aa00f5137da6035cf8d562a0",
+    "manifest.json": "73137112e6a1c95a2791959bb7cac78f720871e5e83b017524d8160ba8a70b65",
+    "progress.json": "8177ca1fbd9ce2de462e8712c21db43f319e5d1a30b9c667cf8e9b7d5427e271",
+    "round_000.cnf": "45f1fe01c227c8efd8765acc8959f70b470ce88abc2708540feb20287741f4eb",
+    "round_000.json": "16ebc9419e6eecdf948754b8a8d5590d881bb1f7a98676b0018b1833dbf57dab",
+    "round_000.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_000.sat.stdout": "1372e91b1a5dd6ecc93ee415b98a46cdd2e371d02b1a4f84e6f1670ffd14fb79",
+    "round_001.cnf": "4064f6b740f6353876a77725d39b36cef8271a8dfac5877e8e52f41eeb8b2c0f",
+    "round_001.json": "8a336e87c9fa6613f4bda0dd2bb36aed85d1c233a0069bb2ac2e3a59fe1e7042",
+    "round_001.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_001.sat.stdout": "1d77ce53eaad7261399f26595b3b345bc016828fd7a5425b24a19d1da196bae3",
+    "round_002.cnf": "5e00a19441640ebe27fe8116f5e08f6305529f5ee97980e620e64f05a448fc00",
+    "round_002.json": "8364e5eff01e81bae643b58fcb45d80aea0825a7fadb72d4a25a6ad8eb4f5b8e",
+    "round_002.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_002.sat.stdout": "1385d1f49a64b081d61f9676b1040232da299b80477985cc59fcf7882cdd285a",
+    "round_003.cnf": "524e5fbe7f46ff96d70c5e9ebcc35caad606629f3739a095e6a1f9528771e04e",
+    "round_003.json": "3baa54076558c7a5ec3959df526517caf9f08142d20b624ccbe542a6d10d38f8",
+    "round_003.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_003.sat.stdout": "9a67a39860c9367be346d2b140a00917eba5186bbe3173ba89808a7d67639f68",
+    "round_004.cnf": "9dea2085dff3ddbb30352c46e7d3bef8466cae3dc72c71fef75df9c0df08a692",
+    "round_004.json": "9b0b29b8a0a090cccf5dd980ae7053d77d858b42513633566d9f254c3568f84c",
+    "round_004.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_004.sat.stdout": "7bbadcbcbf8c6567ba113beeca0bf96b436fea7cc8f3f13b5c4b23420301edd1",
+    "round_005.cnf": "005ba3bce9505ae77a470e7630d8ab1597ada9aeaf1d560f1338fc9f82c88ad1",
+    "round_005.json": "8e415a41d007bb65f786e07d9b194ff5917b593a249f2fa6e73b5399abf002b7",
+    "round_005.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_005.sat.stdout": "887d4ea4410cbe624000eb977192123944f53972fab63137cef34e89c7991575",
+    "round_006.cnf": "0671fa57e8caf71862be30e1033e211858dd57290640fc217918e87a3ec6e7c5",
+    "round_006.json": "2b284a295a2f28000ba0867d875737abc3527415b7481a2de38cd82a0fe07716",
+    "round_006.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_006.sat.stdout": "df279d5cd59c482df3566ea256981587fbd0aa77f110b03d066016fd8fe07ce1",
+    "round_007.cnf": "076851c48ac703898d0da4472a5b126e5bd062dfd88636ca46fcbe6fae77ef4d",
+    "round_007.json": "1646ac547de3b45aac2809c9ba7d48b873e1f257ebad6839e0bde398adf40a08",
+    "round_007.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_007.sat.stdout": "168acf2c95ff180452ba9adf7f78fd89c5165ad3bc9daf0a978e1b848e8bd39f",
+    "round_008.cnf": "b9469e628fad8187008c71156f6927cdbe3dfd47bb6724b098998ca0628f6195",
+    "round_008.json": "f10760e0d63047969b6693bedc3b6b367f686fa1a3d58ae7a2076d99f724ee09",
+    "round_008.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_008.sat.stdout": "3b8304161d7164dd40bf32f3768270c9864bda095d54a29728dcaa252d4a8121",
+    "round_009.cnf": "d61dfd76e7171fa2443f6925ffa64d1e662c79a5720cb2a4c8649f55c4e78919",
+    "round_009.json": "d61f5a2c8068af91c2f98da9180aa40665c830f6ea94208d4be7363cb19eb004",
+    "round_009.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_009.sat.stdout": "1c4df96926589f9ad7804f9de981fd1ef78858ba9880a8e61504997c4a0b86f4",
+    "round_010.cnf": "0e05e3b17afc9a0f02084798ef6f56479b9f614d77dc883b7f53643b28f8760c",
+    "round_010.json": "30a86308d251c04942bd04eafc9d637443d3a6fb1e4123c55488ff484af7e671",
+    "round_010.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_010.sat.stdout": "4c0f0d148ec491744e7417c34673aab56bc41ff622f7f0ef06a3254a60f593b5",
+    "round_011.cnf": "a16bb6969cdb5638566e92f439b20f6fdb615bd050920f436b84596198e37796",
+    "round_011.json": "6f692275e209f63968c64c7695e113a7c124e903b17e78bd5d2fab25b65289d1",
+    "round_011.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_011.sat.stdout": "3ea29a700358d49717ce726a930cf89dc035aea2518ad05d6e887bc01fd64ac2",
+    "round_012.cnf": "25785d438ff17a0a87f10ccd78fec6ab1cf1c36f8ef4c5e5926bb3629c364a08",
+    "round_012.json": "64d0ac21bbcabed68f0cbaf72ef10b4c918a5977f0cd05a182509d10101be1d9",
+    "round_012.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_012.sat.stdout": "eb15cec4e59c69c17870ada08713e987fcf6cad427655492be819d1a58355103",
+    "round_013.cnf": "d04e0036698945b8b9011c54e8cc385296fec5895f43214419342475e0f611fc",
+    "round_013.json": "9030541d359a4a74508f4d90027dd0e2186e02e75a14364995fe29f9cf03cd81",
+    "round_013.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_013.sat.stdout": "c3f3448b3271cab133247b52ef5b272099842ef0a4f9625c5936a9c634fa37f6",
+    "round_014.cnf": "985ccba0e8f85efce383c56693682e8e91e7f4b7474ac58d15d59cce749d0385",
+    "round_014.json": "2d97d511277500f7ab32d44c8594128735d617144214ec71fe91ffa5d02696b6",
+    "round_014.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_014.sat.stdout": "af2f33ac457688789b59b51cb5f7fb193fb95f04bd8c106828796a738fda7a4e",
+    "round_015.cnf": "d8279bde70fc9ba00702f850d70d6c3c2238edba89d5f7599156ad1a2952661c",
+    "round_015.json": "6b802395b1dc24e318dcd6fe00449af4b15bc9463aa98454c80b9b933cd3301c",
+    "round_015.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_015.sat.stdout": "b61c43787719481dc56cc364fe99298f88c217314ca9b6852c97e51a69050fcd",
+    "round_016.cnf": "ebcc6fe1f3a14aafa30947dff8e306d0a12c26a0cec9490b7092d7e5df5349d5",
+    "round_016.json": "dd05ef4b0139030ea9891b2c745ba41963db31e9de93d75433caca41649ed42d",
+    "round_016.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_016.sat.stdout": "f44bdc4ab1785fe3593fbc4fc62681162936b802f2963f5fd9522891ad0b433a",
+    "round_017.cnf": "213c3a6e2129c274b86db33d98d7fa91f2df27bd404a46e7210eff572dc12837",
+    "round_017.json": "793f7de4fb94d4bc3d453b9a0a59b0176c3112603434f0991f80448bcec4e1bd",
+    "round_017.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_017.sat.stdout": "e3eea6c3d57def163e73e6af58ff02f9fcaf7f470d367ed335f1becda62b7a8c",
+    "round_018.cnf": "c88bd085622424aa51ec8a9de0d757fcf56f73172c1c2ba9d3b3379d5821e560",
+    "round_018.json": "85908a96e3a787921d00556becec07346e500081034b350479a55dee2362beb4",
+    "round_018.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_018.sat.stdout": "e3e6c8c1170d9a3909cd0449872172b519bb3af85770f7d99ee17c317f362abf",
+    "round_019.cnf": "531ec84afc2c0374749aa7ca001fb4d778ab503a0acb05521f0cad6976de523c",
+    "round_019.json": "14eb38ddd04f47cc77cf9799cd6c7f74a85f7cf483ef6adbaf14ea5c96f1641e",
+    "round_019.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_019.sat.stdout": "3b54f78afbc00bb1980df3f071d4e49ae251353d6c6ee67da3664e570f6e9f71",
+    "round_020.cnf": "b7420acc1b7aa60a3c38e26b04c9c23f9490b92f4144969f72091f83a7da0980",
+    "round_020.json": "13b9cb0fa3a4b822ef879e2af0ef83ab2d5eb7de248a0665ade7b3cb5c546706",
+    "round_020.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_020.sat.stdout": "c7eaf8b6c1f9513938b7e2cbda7ccf61c0ab9194f58548cbe83a389c13dd969f",
+    "round_021.cnf": "a4c520927a0a5f82d21630a038cc2f07818419189e8275a715b4fe18117bc54f",
+    "round_021.json": "88c6dd9ea39c7602996c224fcbb47228ad40d9a2e6eca125c2795950a562eafe",
+    "round_021.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_021.sat.stdout": "920dfd2c11fd6f0b92a96e8f3718efce6d17467b4e5bf7bb6c87aa96fd0550db",
+    "round_022.cnf": "9c7f2c8c82c0f6fb987c3fcd66645174afe5fd5b16292a09b829a4e4dd2e9f00",
+    "round_022.json": "6228d8a5c9e3ee482742ea9d8b9d50da3b6befee3def06c929acb97e629c1657",
+    "round_022.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_022.sat.stdout": "eeecfc8e6939096a9ac6f7bdb1eafe49f4c3e783f26298d93cbeb57ab1cd0cf3",
+    "round_023.cnf": "2d2a91a78ced0d83f27be95c17ddf74dc8c51b5d2b4427873540eeab7220669e",
+    "round_023.json": "d2c1e8dc2a1d51beb24cf6f59751d33bc222de4d56677f7b5cc1fec8a7b1ef13",
+    "round_023.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_023.sat.stdout": "9de232397703a4484e1206c77d62c503e3de2b3c8c14cc125b577b8a68a835bf",
+    "round_024.cnf": "8a9e5696d39ba257f32a8d7c2486b938284741152290f42550d2168455d7d1f7",
+    "round_024.json": "4aeaae4314956b11e5f5591c23790e9b77d1a947aaaecc627e7efd6844a488f4",
+    "round_024.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_024.sat.stdout": "315b83337c1540662d81cdb92f21978d8c75194433b0e2d87340aa8f663fdcc9",
+    "round_025.cnf": "68e81aaaa2d2308e060cd161532e6a9ce9192e2c6b6a931c2e72a08bd04a4898",
+    "round_025.json": "37b6b3e36ab3ac5fb393d8e32977f239b693aa2296a705bff794b4726f4471ae",
+    "round_025.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_025.sat.stdout": "1c77ec9f5ed8a79c33e5082f668c3577217db1ecd9f889b3e029b0f4ade8f331",
+    "round_026.cnf": "8d6d15fcd6403d06a4ffdbb0c7e780f82e79ba61b6eb35a8e5c6ba20f96ea2d9",
+    "round_026.json": "294718eb4c6447e99808af23d973435b9f05eca24580e88033c9e9e588a95425",
+    "round_026.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_026.sat.stdout": "a823f3d921f9fb9c02aa28280f133bba965dc4b8dbfea4fe61bae3af4aadfbf7",
+    "round_027.cnf": "d18586b5de963b2f59c4dc3be966120b0022cd72ff256ae4bf3816d41cf23ef4",
+    "round_027.json": "3f6af6b0e245e7034ad7068f8a54643ab241cda7123e58054392328a3db2ef53",
+    "round_027.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_027.sat.stdout": "827272791a750d528969dab4dd37dcdfacef90a1a9d7060ec03123dde5bfb168",
+    "round_028.cnf": "0f3d2984506fe27ef9386598cec8d0d00ab4d6c47bc97206c79012fcc8cc21de",
+    "round_028.json": "f745f978342984905194c607280fb3a338f2664d4123951296c2afa4a844cf84",
+    "round_028.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_028.sat.stdout": "4d14d8c9271511813f0d136f209125c3372317c706da0b70226e6ee9617245c3",
+    "round_029.cnf": "4d7bb81f43efe425559a64c3947d9ab4aa124bfa5320fe1d30dc34288b2ac60b",
+    "round_029.json": "2751bae4f4ad29b0073ad15d76c81cb26ea82dc5f6be6fed5b3b19e7ac0a75d3",
+    "round_029.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_029.sat.stdout": "dd35bf5489b8dda70acb7b677ed40c9891c829ca0fb9dd8181f3b6da76a6728e",
+    "round_030.cnf": "65763d265c39e5ce653bf355ccd003361d99d05090df20701fa93a69207f3150",
+    "round_030.json": "d20344428022eab55539ed19b993c88669cde745bccf3a3d9b3050a65a7b4815",
+    "round_030.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_030.sat.stdout": "932c5ef6a8f94d412d88e1a91aee02c3af6f6e3b85632a9887b505fb291546be",
+    "round_031.cnf": "a39d44c90edfcf038a9efe24aed80298a5da485d7c2875154d441a07a2bb5a76",
+    "round_031.json": "4158d398c7863288396ac145657c1d78b287eaa17e0e0d294bded3b245f2f3ff",
+    "round_031.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_031.sat.stdout": "2b053b8b34df2543f730927ff1de1dabb8a93fd1cf3f6ddb3e6a9989e03c6271",
+    "round_032.cnf": "22baf9dfce281b3cccc0b0aa2c38e40cab040ed165749f7eb559a73094baf480",
+    "round_032.json": "0b3f11510789e0be156e08058dca414b624d1b762a0aa2e357d9e3312e00497b",
+    "round_032.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_032.sat.stdout": "ea36390c1329eb004026e4c9a1fd21f588b23f17ea09dad1b5c2ec97c4f9f45a",
+    "round_033.cnf": "be2bc581afd54ab6750969c4e01ea61423f1ce53f38efe5bea5ec4faa9ef2b69",
+    "round_033.json": "42f334e6ae86b62bb7e394ca499b780a3f46c54bfff41e90a2d731467cc79598",
+    "round_033.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_033.sat.stdout": "f4a2d4e64dfe804f16ef21ee110d3a571d1a54775af8f63bae3f589de19e7ff0",
+    "round_034.cnf": "26b78d89502d3e188d6856f3e710f6ed920322d56692146f5d6c80de9a563818",
+    "round_034.json": "ea7049f87183a0f352c7514c79e121231ea70687b00590fa7f9f7aa066d02256",
+    "round_034.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_034.sat.stdout": "0dce2e403f5860af768394265020edec286a6bf312f97eeda1f26649fada53a0",
+    "round_035.cnf": "69a2aef8ee720e6eb993b077a71d05cdd74b0190713612856ce19c2c0eae927d",
+    "round_035.json": "0a505a96ff62e1e5fcd2dce4c0e544d1e8c7321dc87a68773c8221073edc2f35",
+    "round_035.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_035.sat.stdout": "18399862ef289824446e07d27b44dd35b147f13c5fdb8f048bae4d27092e599b",
+    "round_036.cnf": "bf4b1961f974f84c86e985832b406218e5e6c9555f72c6b0e960d708574ccb49",
+    "round_036.json": "684d21fc40339f9bdf0cb3fd5c1994d94014f3c6c5329ecb2b158ec4f6ea227a",
+    "round_036.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_036.sat.stdout": "caea0a06b7a33b2bb27c5b030d694ebae3364f682283b25f0b7d436e1bcdadde",
+    "round_037.cnf": "b54bf94af3bde40b5516705864e59d7c717d0e8195c1776a216c4ab4741c0887",
+    "round_037.json": "967b732c8e5e51889017456369e588392916362002f1c225ee74e693d34344c7",
+    "round_037.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_037.sat.stdout": "27f7fb5378720cc33aa207ecea63901c8491060d4cc12a79d6f6c06d374335ae",
+    "round_038.cnf": "7a0ad635d0a33d2e392d209a9b2b184473df001c63eef39acd3ee09913db9624",
+    "round_038.json": "d3ee86a166583a618f28fe1a2a29f2700c615268207001f9a28f713860e8b54d",
+    "round_038.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_038.sat.stdout": "2723c3c101d733c6bdf3b8892bbc2b7247c5c3e3b2f77e119de05d0f7e5aa03a",
+    "round_039.cnf": "71e2e573e691d8f9064fe940ce9bcbb78f1d7c3dca5b8b9252946f6aa0fab22f",
+    "round_039.json": "8833da2257ba2423ee27d0e37d90d5ab0c0512b5ec873f0b2ac57f8ecc48c8f4",
+    "round_039.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_039.sat.stdout": "713fa187c53567e64fef759b40beef85218274c3063b5fef4b35cdfa13081a82",
+    "round_040.cnf": "13aa2748d7b09747fc2533b74e6cf6e16c83029cb9b0ada975c8da76112b9a5c",
+    "round_040.json": "984a50d7e1f2e5d14566657e224471f2ce69e0795c8fa0029df3a8ff25934e7d",
+    "round_040.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_040.sat.stdout": "28b0bdfed8c25d08b8bf63fc5e63c1ceb580200d8022faafc9e3674319b7f556",
+    "round_041.cnf": "403db96c5be93ead820beb33b434a2c4df26cb382a7dcb57d20c9bf3cb4c88e5",
+    "round_041.json": "36fbe3474e739d3afbc4284842ffff013221ec3b79c16585a78f929917b0ec2b",
+    "round_041.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_041.sat.stdout": "f8060ee3ac05e136f1cc54f89b255ab2de493cb3e00d83b666d4a7778f46c4d9",
+    "round_042.cnf": "aadeffeb33a107754ad746fc7523fb116aa01d8b9a8bcf691356692ded9503a4",
+    "round_042.json": "98a54d6ce60a3e7b193ebb887f618d80277eb8bca5bd593759455af3d5ee5c66",
+    "round_042.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_042.sat.stdout": "00927e10ab8236f28448e3e31bdbb36e3d800eab3617679e7eaf719e84f19698",
+    "round_043.cnf": "d47bebfbc5fef0241f7932448e81049260244ec0208b70088a8ea2f8a07344bf",
+    "round_043.json": "e9dfe536970e3f6db0f268f7456bcda381dd2f0cc0b87e75b3acc86ba92d85e2",
+    "round_043.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_043.sat.stdout": "1a2734617b8c63b30cc601467c1a55df77bdd22092e1bc782f97f69c821c9638",
+    "round_044.cnf": "f58c387657cdfe66d96dcf5d304f6bcd534f15398b1e87cfcdc041fd10e1e0ff",
+    "round_044.json": "3f4b1d08363d9a928b106ee435d1aee5bce423b2d2a05b7805675ce208177d1f",
+    "round_044.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_044.sat.stdout": "f08aab8a7346f3f29f2df6a0d289a462b78a39fed0d992fea23de384818905a5",
+    "round_045.cnf": "591b46d0d30695173854472d221422b02380729ab4d0b9f21da91dbaac548d6e",
+    "round_045.json": "96fe200ada38467db3943ea224ffc3af2177f3cace8fea3605b486d49f100495",
+    "round_045.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_045.sat.stdout": "5a2d574c960a0500e601363b7639763c0ec5566060f29a6e705828055c2f15e0",
+    "round_046.cnf": "03c67cfe85c0e9b1e419cba5ff61f2f041ef349812bd87c03a5da46d559d385d",
+    "round_046.json": "374b59c3832af3d8e2695f496a5067d9767413c3d64d3964d86b3ff21583ea05",
+    "round_046.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_046.sat.stdout": "aeaf7b95cc768796cfa2a91a289b74f8a7d80014636f2694c5db864aab8d55bc",
+    "round_047.cnf": "e33829f3168ac6a23b324a3863a6f0638a90957698232e6527fa589e5426b638",
+    "round_047.json": "a8c7107f5bcbd15272e3f1c6acfae91afa4cd5df527c197aa95ea7c144e56067",
+    "round_047.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_047.sat.stdout": "9e153e006b98073c5502e1ab9867e2e20fbcba6fe1532183f1a709c31a53106c",
+    "round_048.cnf": "5a9d73b4f6eec86d12f6a97e273c8fb4286853a1c90b5d17c6562f42bf4c588b",
+    "round_048.json": "15bb3d8412234b734d0d1c4e4007bffdd911c37cee857e181d6313b811cdebf6",
+    "round_048.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_048.sat.stdout": "07b62a25791c526d00a9f600c58f901ec621860fcb0c9c82fff0ecf710bf706e",
+    "round_049.cnf": "b418f2bf4bbf1a5d7615d8e8dfcfa7467bf7182ee37558313ff67a74837f2166",
+    "round_049.json": "0297b5c7737b7ab08d9e775fd22e7280cf8bd46aef6fede6fb7b16989ffc423e",
+    "round_049.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_049.sat.stdout": "f4632b1a747356109989cbb8081641c9284fc6b154c247fbde9ea14531b0f716",
+    "round_050.cnf": "55c6f3512f9489a67f860411fa150be563a8658dae0755c6cf14c96d7fb328c4",
+    "round_050.json": "45c3255b29c6a5557686b61f22ff3eb61798cc7eb2391eb154bc898915ff4adf",
+    "round_050.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_050.sat.stdout": "f200fb5769f3d590bcc2d87c3169c20ea98bdf1b524d4d9be749292662b2d77e",
+    "round_051.cnf": "e56a4725b646646cb89f1c11e17da6210f11f202d7b7af0bf137f454d1cb6f57",
+    "round_051.json": "a4a4c8a8e4354f62c8e65eedda2fc8df6998c8b452ef6f1e330ad1777dd81d5b",
+    "round_051.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_051.sat.stdout": "ca3031f14ad04c24ed1ad0829939cab92ae48c4db0576209fd593a10e6a5d76c",
+    "round_052.cnf": "04f5fd289517f3f72a4668fbb5d6f63e45c13e525db523b4dfc459a3f06a9236",
+    "round_052.json": "7ffbc6b074c4f44f72173a64b3d3339bcd182a3564344e50089ebcd2625ff625",
+    "round_052.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_052.sat.stdout": "ea606ee9ff3c11dc57d1e2689588f6eb80df08e7a0546a730a8357b10d34b691",
+    "round_053.cnf": "5e03beccf07d114073385f85b51e365bf377ddb3a8db32ecbb75a644b221cf1e",
+    "round_053.json": "61c2fa93bbc5fa5ab0670cd5b165750f2c2628070ccd10dc3c30ac7b5cd78efc",
+    "round_053.sat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_053.sat.stdout": "37bd65b1046a3885c6e87d3702bb476ab7d6f51b7fee73ef76a004ad140e97c4",
+    "round_054.cnf": "1a75b7025fa268f4668a10a0bce5db27965b422d64715e467220de2ada1f00df",
+    "round_054.json": "bc116293262ecbf3e645280f52724ee86cd878faaa5ae8e292228878d2b7598b",
+    "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "supervisor.json": "0aba869da017df2664e7ad5c2157750f552b28b3365dbdae19cdf2a5ac357116",
+    "terminal.json": "e26c42f4c24da4a226d9af00a1d7d05d4c6144e2dfe8a3269038afd582ff05ca"
+  },
+  "compact_counterexample_certificates": [],
+  "compact_counterexample_verified": false,
+  "control": {
+    "LP_calls": 0,
+    "base_clauses_per_assignment": 9370,
+    "complete_base_graph_assignments_checked": 2,
+    "control_cover_gate_claimed": false,
+    "direct_rational_control_certificates": 1,
+    "old_fixture_suites_replayed": 0,
+    "solver_calls": 0
+  },
+  "counts_from_saved_rounds": {
+    "completed_pairs": 54,
+    "cuts_completed": 54,
+    "lp_calls_started": 108,
+    "sat_calls_started": 54
+  },
+  "global_exclusion_verified": false,
+  "independently_checked": {
+    "SAT_models": 54,
+    "auxiliary_definition_assignment_total": 70080,
+    "auxiliary_definition_assignments": {
+      "R_assignments": 23040,
+      "T_assignments": 30720,
+      "q_assignments": 2880,
+      "t_assignments": 13440
+    },
+    "complete_cnfs": 54,
+    "complete_saved_graphs": 54,
+    "equal_primal_dual_pairs": 54,
+    "feasible_duals": 54,
+    "feasible_primals": 54,
+    "half_integral_patterns_per_graph": 3900,
+    "new_solver_or_optimizer_calls": 0,
+    "packing_owner_sets_per_graph": 210,
+    "sound_dual_cuts": 54
+  },
+  "partial_files": [],
+  "predecessor_acceptor_sha256": "46c9a510f46229439b0ec9bf667012a5658b47554ecc0d340933f4800193438f",
+  "predecessor_imported_or_executed": false,
+  "progress_round_lag_at_atomic_checkpoint": false,
+  "python_version": "3.13.2",
+  "resource": {
+    "artifact_byte_cap_exceeded": true,
+    "artifact_bytes_before_terminal": 33694856,
+    "byte_cap_fired": true,
+    "deadline_fired": false,
+    "lifecycle_deadline_overshoot_seconds": 0,
+    "supervisor_error": null,
+    "supervisor_status": "ARTIFACT_CAP",
+    "worker_lifecycle_seconds": 15.873852499993518,
+    "worker_return_code": -15
+  },
+  "rounds": [
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            3,
+            4,
+            5,
+            6,
+            9
+          ],
+          [
+            0,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            4,
+            5,
+            6,
+            9
+          ],
+          [
+            2,
+            4,
+            5,
+            6,
+            9
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            8
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          4,
+          5,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "2/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "4/5",
+          "1",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 0,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            1,
+            4,
+            5,
+            9
+          ],
+          [
+            2,
+            3,
+            5,
+            7,
+            8
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            1,
+            3,
+            7,
+            8
+          ],
+          [
+            2,
+            3,
+            7,
+            8,
+            9
+          ],
+          [
+            0
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            7,
+            8
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          5,
+          2,
+          1,
+          1,
+          1,
+          1,
+          4,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1",
+          "2/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "4/5",
+          "1/5",
+          "1/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 1,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            2,
+            4,
+            5,
+            7
+          ],
+          [
+            0,
+            4,
+            5,
+            7,
+            8
+          ],
+          [
+            3,
+            4,
+            5,
+            7,
+            8
+          ],
+          [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            9
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          4,
+          1,
+          1,
+          5
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "1/5",
+          "2/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "4/5",
+          "1/5",
+          "1/5",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 2,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            7,
+            8
+          ],
+          [
+            2,
+            5,
+            7,
+            9
+          ],
+          [
+            0,
+            4,
+            5,
+            7,
+            9
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ],
+          [
+            0,
+            5,
+            6,
+            7,
+            9
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            0,
+            1,
+            5,
+            7,
+            9
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            3
+          ],
+          [
+            0,
+            8
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          2,
+          5,
+          1,
+          1,
+          1,
+          1,
+          4,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "1/5",
+          "2/5",
+          "1",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "4/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 3,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            3,
+            4,
+            5,
+            7,
+            8
+          ],
+          [
+            2,
+            4,
+            5,
+            7,
+            8
+          ],
+          [
+            0,
+            4,
+            5,
+            7
+          ],
+          [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            9
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          4,
+          1,
+          1,
+          5
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "2/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "4/5",
+          "1/5",
+          "1/5",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 4,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "24/7",
+      "graph_arc_count": 30,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            1,
+            2,
+            3,
+            6,
+            8
+          ],
+          [
+            2,
+            3,
+            4,
+            6,
+            8
+          ],
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            4,
+            5,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 7,
+        "expanded_order": 24,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 7,
+        "mass": "24/7",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          4,
+          3,
+          1,
+          1,
+          3,
+          3,
+          1,
+          4,
+          1,
+          3
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "4/7",
+          "3/7",
+          "1/7",
+          "1/7",
+          "3/7",
+          "3/7",
+          "1/7",
+          "4/7",
+          "1/7",
+          "3/7"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 5,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            1,
+            4,
+            7,
+            8,
+            9
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            0,
+            1,
+            4,
+            7,
+            8
+          ],
+          [
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            1,
+            2,
+            7,
+            8
+          ],
+          [
+            0,
+            2,
+            5,
+            9
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            4,
+            5,
+            7,
+            8
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          2,
+          4,
+          1,
+          1,
+          5,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "1/5",
+          "2/5",
+          "4/5",
+          "1/5",
+          "1/5",
+          "1",
+          "1/5",
+          "1/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 6,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            7,
+            8
+          ],
+          [
+            0,
+            4,
+            5,
+            7,
+            9
+          ],
+          [
+            0,
+            1,
+            4,
+            5,
+            7
+          ],
+          [
+            1,
+            2,
+            6,
+            9
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            0,
+            2,
+            4,
+            7
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            3
+          ],
+          [
+            0,
+            4,
+            5,
+            6,
+            7
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          2,
+          5,
+          1,
+          1,
+          1,
+          1,
+          4,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "1/5",
+          "2/5",
+          "1",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "4/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 7,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            1,
+            2,
+            6,
+            7,
+            9
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            8
+          ],
+          [
+            1,
+            2,
+            5,
+            6,
+            7
+          ],
+          [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            0,
+            4,
+            5,
+            9
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          4,
+          2,
+          1,
+          1,
+          1,
+          5,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "1/5",
+          "1/5",
+          "4/5",
+          "2/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 8,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          [
+            2,
+            4,
+            5,
+            7,
+            8
+          ],
+          [
+            0,
+            4,
+            5,
+            7,
+            8
+          ],
+          [
+            0,
+            1,
+            2,
+            9
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            3
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            1,
+            4,
+            7,
+            8
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          2,
+          1,
+          5,
+          1,
+          1,
+          4,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "2/5",
+          "1/5",
+          "1",
+          "1/5",
+          "1/5",
+          "4/5",
+          "1/5",
+          "1/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 9,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "24/7",
+      "graph_arc_count": 30,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            2,
+            8
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            1,
+            4,
+            5,
+            6,
+            9
+          ],
+          [
+            0,
+            2,
+            9
+          ],
+          [
+            0,
+            1,
+            4,
+            6,
+            9
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            0,
+            2,
+            6
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 7,
+        "expanded_order": 24,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 7,
+        "mass": "24/7",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          3,
+          1,
+          3,
+          4,
+          1,
+          3,
+          1,
+          3,
+          4,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "3/7",
+          "1/7",
+          "3/7",
+          "4/7",
+          "1/7",
+          "3/7",
+          "1/7",
+          "3/7",
+          "4/7",
+          "1/7"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 10,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            4,
+            6,
+            9
+          ],
+          [
+            2
+          ],
+          [
+            0,
+            1,
+            5,
+            7,
+            8
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            0,
+            5,
+            7,
+            8,
+            9
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            0,
+            4,
+            5,
+            7,
+            8
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          5,
+          4,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "1/5",
+          "1",
+          "4/5",
+          "1/5",
+          "1/5",
+          "2/5",
+          "1/5",
+          "1/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 11,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            5,
+            7
+          ],
+          [
+            2,
+            3,
+            6,
+            9
+          ],
+          [
+            0,
+            3,
+            4,
+            5,
+            8
+          ],
+          [
+            0,
+            4,
+            6,
+            8
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            0,
+            4,
+            5,
+            8,
+            9
+          ],
+          [
+            1
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            0,
+            2,
+            4,
+            5,
+            8
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          5,
+          1,
+          1,
+          1,
+          1,
+          2,
+          4,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "1",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "2/5",
+          "4/5",
+          "1/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 12,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            3,
+            4,
+            6,
+            8,
+            9
+          ],
+          [
+            0,
+            3,
+            6,
+            8,
+            9
+          ],
+          [
+            0,
+            1,
+            4,
+            7
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            2
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            1,
+            3,
+            6,
+            8,
+            9
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          5,
+          1,
+          1,
+          4,
+          1,
+          2,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "1/5",
+          "1",
+          "1/5",
+          "1/5",
+          "4/5",
+          "1/5",
+          "2/5",
+          "1/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 13,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            1,
+            4,
+            5,
+            6,
+            8
+          ],
+          [
+            2,
+            4,
+            6,
+            8
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            8
+          ],
+          [
+            0,
+            4,
+            5,
+            6,
+            8
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            9
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          4,
+          1,
+          5
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "1/5",
+          "2/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "4/5",
+          "1/5",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 14,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            1,
+            2,
+            3,
+            5,
+            9
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            1,
+            3,
+            5,
+            8,
+            9
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            0,
+            1,
+            5,
+            9
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            0,
+            2,
+            4,
+            8
+          ],
+          [
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            5,
+            9
+          ],
+          [
+            1,
+            7
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          5,
+          4,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "2/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1",
+          "4/5",
+          "1/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 15,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "57/16",
+      "graph_arc_count": 33,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            3,
+            4,
+            5,
+            7,
+            8
+          ],
+          [
+            2,
+            4,
+            5,
+            7,
+            8
+          ],
+          [
+            0,
+            4,
+            5,
+            7,
+            8
+          ],
+          [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            9
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 16,
+        "expanded_order": 57,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 16,
+        "mass": "57/16",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          13,
+          3,
+          3,
+          16
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "3/16",
+          "3/16",
+          "13/16",
+          "3/16",
+          "3/16",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 16,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            0,
+            2,
+            4,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            5,
+            6,
+            8,
+            9
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            2,
+            5,
+            6,
+            8
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          5,
+          2,
+          4,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "1",
+          "2/5",
+          "4/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 17,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            5,
+            6
+          ],
+          [
+            3,
+            4,
+            7,
+            8
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            2,
+            6,
+            8,
+            9
+          ],
+          [
+            0,
+            2,
+            6,
+            7
+          ],
+          [
+            1
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            0,
+            2,
+            3,
+            6,
+            9
+          ],
+          [
+            0,
+            2,
+            4,
+            6,
+            9
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          5,
+          1,
+          1,
+          1,
+          4,
+          1,
+          2,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "1",
+          "1/5",
+          "1/5",
+          "1/5",
+          "4/5",
+          "1/5",
+          "2/5",
+          "1/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 18,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            9
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            3,
+            6,
+            7
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            2,
+            3,
+            5,
+            6,
+            8
+          ],
+          [
+            1,
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            1,
+            4,
+            7,
+            8
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          4,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          5
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "4/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "2/5",
+          "1/5",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 19,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            2,
+            4,
+            6,
+            7,
+            8
+          ],
+          [
+            0,
+            3,
+            6,
+            9
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            0,
+            2,
+            4,
+            7,
+            8
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            4,
+            7,
+            8,
+            9
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            7,
+            8
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          5,
+          1,
+          1,
+          1,
+          4,
+          1,
+          1,
+          1,
+          2
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "1",
+          "1/5",
+          "1/5",
+          "1/5",
+          "4/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "2/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 20,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            1,
+            4,
+            7,
+            8
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            2,
+            5,
+            6,
+            7
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            2,
+            3,
+            5,
+            6,
+            8
+          ],
+          [
+            1,
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            0
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          5,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          4
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "2/5",
+          "1/5",
+          "4/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 21,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "24/7",
+      "graph_arc_count": 30,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            3,
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            0,
+            3,
+            5,
+            7,
+            8
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            4,
+            6,
+            7
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            4,
+            6,
+            8
+          ],
+          [
+            3,
+            4,
+            6
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 7,
+        "expanded_order": 24,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 7,
+        "mass": "24/7",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          3,
+          4,
+          3,
+          1,
+          3,
+          1,
+          3,
+          1,
+          1,
+          4
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "3/7",
+          "4/7",
+          "3/7",
+          "1/7",
+          "3/7",
+          "1/7",
+          "3/7",
+          "1/7",
+          "1/7",
+          "4/7"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 22,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "24/7",
+      "graph_arc_count": 30,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            1,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            5,
+            6,
+            7
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            4,
+            5,
+            7
+          ],
+          [
+            1,
+            5,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            0,
+            1,
+            3,
+            4,
+            6
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 7,
+        "expanded_order": 24,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 7,
+        "mass": "24/7",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          3,
+          1,
+          3,
+          1,
+          1,
+          3,
+          1,
+          3,
+          4,
+          4
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "3/7",
+          "1/7",
+          "3/7",
+          "1/7",
+          "1/7",
+          "3/7",
+          "1/7",
+          "3/7",
+          "4/7",
+          "4/7"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 23,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            0,
+            1,
+            2,
+            8
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            0,
+            4,
+            5,
+            7
+          ],
+          [
+            3
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          2,
+          1,
+          1,
+          5,
+          1,
+          1,
+          1,
+          1,
+          1,
+          4
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "2/5",
+          "1/5",
+          "1/5",
+          "1",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "4/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 24,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "7/2",
+      "graph_arc_count": 24,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            6,
+            8,
+            9
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 4,
+        "expanded_order": 14,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 4,
+        "mass": "7/2",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          3,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "3/4",
+          "1/4",
+          "1/4",
+          "3/4",
+          "1/4",
+          "1/4"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 25,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            4,
+            5,
+            7,
+            9
+          ],
+          [
+            0,
+            6,
+            7,
+            8
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            4,
+            5,
+            8,
+            9
+          ],
+          [
+            2,
+            4,
+            5,
+            6,
+            9
+          ],
+          [
+            0,
+            2,
+            4,
+            5,
+            9
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          5,
+          1,
+          4,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "1",
+          "1/5",
+          "4/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "2/5",
+          "1/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 26,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            5,
+            9
+          ],
+          [
+            0,
+            2,
+            5,
+            6,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            1,
+            2,
+            5,
+            6
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            1,
+            3,
+            4,
+            8
+          ],
+          [
+            0,
+            2,
+            4,
+            5,
+            6
+          ],
+          [
+            7
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          5,
+          1,
+          4
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "1/5",
+          "1/5",
+          "2/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1",
+          "1/5",
+          "4/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 27,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            3,
+            4,
+            5,
+            8,
+            9
+          ],
+          [
+            6
+          ],
+          [
+            0,
+            3,
+            5,
+            8,
+            9
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            5,
+            7,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            0,
+            2,
+            4,
+            7
+          ],
+          [
+            2,
+            3,
+            5,
+            8,
+            9
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            8
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          4,
+          1,
+          1,
+          1,
+          1,
+          5,
+          2,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "4/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1",
+          "2/5",
+          "1/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 28,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            1,
+            4,
+            5,
+            6,
+            8
+          ],
+          [
+            2,
+            4,
+            5,
+            6,
+            8
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            8
+          ],
+          [
+            0,
+            5,
+            6,
+            8
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            9
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          4,
+          1,
+          5
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "2/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "4/5",
+          "1/5",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 29,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "57/16",
+      "graph_arc_count": 33,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            1,
+            4,
+            6,
+            7,
+            8
+          ],
+          [
+            2,
+            4,
+            6,
+            7,
+            8
+          ],
+          [
+            3,
+            4,
+            6,
+            7,
+            8
+          ],
+          [
+            0,
+            4,
+            6,
+            7,
+            8
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            9
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 16,
+        "expanded_order": 57,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 16,
+        "mass": "57/16",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          4,
+          4,
+          4,
+          4,
+          3,
+          13,
+          3,
+          3,
+          3,
+          16
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "3/16",
+          "13/16",
+          "3/16",
+          "3/16",
+          "3/16",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 30,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "57/16",
+      "graph_arc_count": 33,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            1,
+            2,
+            3,
+            8
+          ],
+          [
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            0
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 16,
+        "expanded_order": 57,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 16,
+        "mass": "57/16",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          16,
+          4,
+          4,
+          4,
+          3,
+          3,
+          3,
+          3,
+          4,
+          13
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1",
+          "1/4",
+          "1/4",
+          "1/4",
+          "3/16",
+          "3/16",
+          "3/16",
+          "3/16",
+          "1/4",
+          "13/16"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 31,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "57/16",
+      "graph_arc_count": 33,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            0,
+            1,
+            2,
+            8
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            0,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            3
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 16,
+        "expanded_order": 57,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 16,
+        "mass": "57/16",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          4,
+          4,
+          4,
+          16,
+          3,
+          3,
+          3,
+          3,
+          4,
+          13
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/4",
+          "1/4",
+          "1/4",
+          "1",
+          "3/16",
+          "3/16",
+          "3/16",
+          "3/16",
+          "1/4",
+          "13/16"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 32,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            1,
+            8
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            0,
+            1,
+            3,
+            5,
+            7
+          ],
+          [
+            0,
+            1,
+            5,
+            6,
+            7
+          ],
+          [
+            2,
+            3,
+            6,
+            9
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            0,
+            1,
+            5,
+            9
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            5,
+            7
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          5,
+          1,
+          1,
+          1,
+          4,
+          2
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1",
+          "1/5",
+          "1/5",
+          "1/5",
+          "4/5",
+          "2/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 33,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            5,
+            6,
+            9
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            0,
+            2,
+            7,
+            8,
+            9
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            2,
+            3,
+            7,
+            8
+          ],
+          [
+            2,
+            5,
+            7,
+            8
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            2,
+            6,
+            7,
+            8
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          5,
+          1,
+          1,
+          4,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "1",
+          "1/5",
+          "1/5",
+          "4/5",
+          "2/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 34,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            1,
+            2,
+            3,
+            9
+          ],
+          [
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7,
+            9
+          ],
+          [
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            0
+          ],
+          [
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          5,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          4,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1",
+          "1/5",
+          "1/5",
+          "2/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "4/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 35,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            2
+          ],
+          [
+            3,
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            3,
+            4,
+            9
+          ],
+          [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            1,
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            4,
+            6,
+            7,
+            8
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          4,
+          1,
+          5,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "4/5",
+          "1/5",
+          "1",
+          "1/5",
+          "2/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 36,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            2,
+            4,
+            6,
+            8
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            8
+          ],
+          [
+            1,
+            4,
+            5,
+            6,
+            8
+          ],
+          [
+            0,
+            4,
+            5,
+            6,
+            8
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            9
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          4,
+          1,
+          5
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "1/5",
+          "2/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "4/5",
+          "1/5",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 37,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "24/7",
+      "graph_arc_count": 30,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            2,
+            3,
+            4,
+            7,
+            9
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            5,
+            6,
+            7
+          ],
+          [
+            3,
+            5,
+            6
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            2,
+            5,
+            6
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            6,
+            7
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 7,
+        "expanded_order": 24,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 7,
+        "mass": "24/7",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          4,
+          3,
+          1,
+          1,
+          1,
+          3,
+          3,
+          1,
+          4,
+          3
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "4/7",
+          "3/7",
+          "1/7",
+          "1/7",
+          "1/7",
+          "3/7",
+          "3/7",
+          "1/7",
+          "4/7",
+          "3/7"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 38,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "24/7",
+      "graph_arc_count": 30,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            3,
+            9
+          ],
+          [
+            0,
+            6,
+            9
+          ],
+          [
+            0,
+            1,
+            9
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            0,
+            1,
+            2,
+            6,
+            8
+          ],
+          [
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          [
+            0,
+            8,
+            9
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            0,
+            2,
+            9
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 7,
+        "expanded_order": 24,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 7,
+        "mass": "24/7",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          3,
+          1,
+          1,
+          4,
+          3,
+          4,
+          1,
+          3,
+          1,
+          3
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "3/7",
+          "1/7",
+          "1/7",
+          "4/7",
+          "3/7",
+          "4/7",
+          "1/7",
+          "3/7",
+          "1/7",
+          "3/7"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 39,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "24/7",
+      "graph_arc_count": 30,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            1,
+            2,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            1,
+            7,
+            9
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            0,
+            2,
+            5,
+            7,
+            9
+          ],
+          [
+            0,
+            1,
+            7
+          ],
+          [
+            0,
+            2,
+            4,
+            5,
+            9
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            1,
+            5,
+            7
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 7,
+        "expanded_order": 24,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 7,
+        "mass": "24/7",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          3,
+          1,
+          4,
+          3,
+          1,
+          4,
+          3,
+          3,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/7",
+          "3/7",
+          "1/7",
+          "4/7",
+          "3/7",
+          "1/7",
+          "4/7",
+          "3/7",
+          "3/7",
+          "1/7"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 40,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "7/2",
+      "graph_arc_count": 24,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            4,
+            5,
+            7,
+            8
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 4,
+        "expanded_order": 14,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 4,
+        "mass": "7/2",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          3
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "3/4",
+          "1/4",
+          "1/4",
+          "3/4"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 41,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "24/7",
+      "graph_arc_count": 30,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            5,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            8,
+            9
+          ],
+          [
+            0,
+            4,
+            9
+          ],
+          [
+            0,
+            4,
+            8
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            2,
+            3,
+            8,
+            9
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            4
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 7,
+        "expanded_order": 24,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 7,
+        "mass": "24/7",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          3,
+          3,
+          1,
+          1,
+          3,
+          4,
+          3,
+          4,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "3/7",
+          "3/7",
+          "1/7",
+          "1/7",
+          "3/7",
+          "4/7",
+          "3/7",
+          "4/7",
+          "1/7",
+          "1/7"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 42,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            1,
+            3,
+            4,
+            8,
+            9
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            1,
+            3,
+            5,
+            8,
+            9
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            1,
+            2,
+            3,
+            8,
+            9
+          ],
+          [
+            0,
+            1,
+            8,
+            9
+          ],
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          [
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          5,
+          4,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "2/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1",
+          "4/5",
+          "1/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 43,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            3,
+            5,
+            7,
+            8,
+            9
+          ],
+          [
+            2,
+            3,
+            7,
+            8,
+            9
+          ],
+          [
+            0,
+            3,
+            7,
+            8,
+            9
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            3,
+            7,
+            9
+          ],
+          [
+            4
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          2,
+          1,
+          1,
+          5,
+          1,
+          4,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "2/5",
+          "1/5",
+          "1/5",
+          "1",
+          "1/5",
+          "4/5",
+          "1/5",
+          "1/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 44,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            2,
+            3,
+            4,
+            5,
+            9
+          ],
+          [
+            0,
+            5,
+            7,
+            8
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            4,
+            7,
+            9
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            8,
+            9
+          ],
+          [
+            0,
+            2,
+            3,
+            4,
+            9
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          5,
+          1,
+          1,
+          1,
+          1,
+          4,
+          2,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "1",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "4/5",
+          "2/5",
+          "1/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 45,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            1,
+            4,
+            5,
+            6,
+            9
+          ],
+          [
+            2,
+            4,
+            5,
+            6,
+            9
+          ],
+          [
+            3,
+            4,
+            5,
+            9
+          ],
+          [
+            0,
+            4,
+            5,
+            6,
+            9
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            8
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          4,
+          5,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "1/5",
+          "1/5",
+          "2/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "4/5",
+          "1",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 46,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            2,
+            7
+          ],
+          [
+            0,
+            3,
+            6,
+            7,
+            8
+          ],
+          [
+            5
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            7,
+            8
+          ],
+          [
+            1,
+            4,
+            6,
+            9
+          ],
+          [
+            0,
+            3,
+            7,
+            8,
+            9
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            3,
+            4,
+            7,
+            8
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          2,
+          4,
+          1,
+          1,
+          5,
+          1,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "2/5",
+          "4/5",
+          "1/5",
+          "1/5",
+          "1",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 47,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            9
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            1,
+            4,
+            5,
+            7,
+            8
+          ],
+          [
+            2,
+            5,
+            7,
+            8
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            3,
+            5,
+            7,
+            8
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          4,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          5
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "4/5",
+          "1/5",
+          "2/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 48,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "24/7",
+      "graph_arc_count": 30,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            3,
+            4,
+            7
+          ],
+          [
+            0,
+            4,
+            7
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            2,
+            4,
+            7
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            8
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 7,
+        "expanded_order": 24,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 7,
+        "mass": "24/7",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          3,
+          4,
+          3,
+          3,
+          3,
+          4
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/7",
+          "1/7",
+          "1/7",
+          "1/7",
+          "3/7",
+          "4/7",
+          "3/7",
+          "3/7",
+          "3/7",
+          "4/7"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 49,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            3,
+            4,
+            6,
+            7
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            9
+          ],
+          [
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            1,
+            4,
+            6,
+            7,
+            8
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            4,
+            6,
+            7
+          ],
+          [
+            0,
+            3,
+            5,
+            8
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          4,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          5
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "1/5",
+          "4/5",
+          "2/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 50,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "57/16",
+      "graph_arc_count": 33,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            2,
+            5,
+            6,
+            8,
+            9
+          ],
+          [
+            0,
+            2,
+            3,
+            4
+          ],
+          [
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          [
+            0,
+            5,
+            6,
+            8,
+            9
+          ],
+          [
+            3,
+            5,
+            6,
+            8,
+            9
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            1
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 16,
+        "expanded_order": 57,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 16,
+        "mass": "57/16",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          4,
+          16,
+          4,
+          4,
+          4,
+          3,
+          3,
+          13,
+          3,
+          3
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/4",
+          "1",
+          "1/4",
+          "1/4",
+          "1/4",
+          "3/16",
+          "3/16",
+          "13/16",
+          "3/16",
+          "3/16"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 51,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            3,
+            4,
+            5,
+            7,
+            9
+          ],
+          [
+            0,
+            2,
+            3,
+            6
+          ],
+          [
+            4,
+            5,
+            6,
+            7,
+            9
+          ],
+          [
+            2,
+            4,
+            5,
+            7,
+            9
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            0,
+            4,
+            5,
+            9
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            1
+          ],
+          [
+            5,
+            8
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          2,
+          5,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          4,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "2/5",
+          "1",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "1/5",
+          "4/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 52,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "full_cover_counterexample": false,
+        "full_cover_gain": false,
+        "support_counterexample": false,
+        "support_cover_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "full_cover_optimum": "18/5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 4,
+      "matching_pair_checked": true,
+      "positive_support": {
+        "adjacency": [
+          [
+            1,
+            5,
+            7,
+            8,
+            9
+          ],
+          [
+            2,
+            5,
+            7,
+            8,
+            9
+          ],
+          [
+            3,
+            5,
+            7,
+            8
+          ],
+          [
+            0,
+            5,
+            7,
+            8,
+            9
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            4
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 4,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 5,
+        "expanded_order": 18,
+        "girth": 4,
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 5,
+        "mass": "18/5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          2,
+          5,
+          1,
+          4,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1/5",
+          "1/5",
+          "1/5",
+          "2/5",
+          "1",
+          "1/5",
+          "4/5",
+          "1/5",
+          "1/5",
+          "1/5"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 53,
+      "solver_status": "SATISFIABLE",
+      "worker_stage": "cut_complete"
+    },
+    {
+      "cut_checked": false,
+      "dual_certificate_checked": false,
+      "graph_checked": false,
+      "incomplete_scope": "CNF publication incomplete; any unbound bytes are not a formula certificate",
+      "matching_pair_checked": false,
+      "primal_certificate_checked": false,
+      "round": 54,
+      "worker_stage": "cnf_writing"
+    }
+  ],
+  "schema": "ch77-cover-half-acceptance-v1",
+  "scope": "Only stored exact evidence checked. UNSAT without proof and all unfinished work remain unverified. Cuts preserve the strict full-cover gate; opportunistic support checks do not broaden exhaustion scope.",
+  "solver_UNSAT_proof_checked": false,
+  "source_bindings": {
+    "baseline_commit": "a01b41383c6f6ae0966d66bcea6fe1d74153f6b1",
+    "parameters": {
+      "artifact_byte_cap": 33554432,
+      "half_integral_dual": true,
+      "max_rounds": 64,
+      "n": 10,
+      "packing_owner_count": 4,
+      "threshold": "10/3",
+      "worker_wall_seconds": 60
+    },
+    "schema": "ch77-cover-half-freeze-v1",
+    "sources": [
+      {
+        "bytes": 20283,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half.py",
+        "sha256": "4f9ed68429bfd12f95c7b022069245a07101c663b584ba6f08b7f7fdba7b195b"
+      },
+      {
+        "bytes": 9323,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_run.py",
+        "sha256": "5c9b440428018d04213b069576fa28c88c0528a0f93b2605c4041c1915de19d9"
+      },
+      {
+        "bytes": 10740,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half.md",
+        "sha256": "4f5b068145a39a41457740b36d1d01623b36abc391e5d1041bdf41e688a6eacb"
+      },
+      {
+        "bytes": 52134,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_accept.py",
+        "sha256": "05eb08bca9caf551731aaae4107b27f4c0a3e8f4389560d9d43c9466ad1e5916"
+      },
+      {
+        "bytes": 6370,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_accept.md",
+        "sha256": "cf270055c27bb49b166ebc33420df52c982cc693970de2f6aa9dd2a37826d5f2"
+      },
+      {
+        "bytes": 18012,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing.py",
+        "sha256": "85aa8bf9e601a675470654a3cb4e0a37b663ab1e38f4af7db7fdcf0c7762dd26"
+      },
+      {
+        "bytes": 45310,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_accept.py",
+        "sha256": "46c9a510f46229439b0ec9bf667012a5658b47554ecc0d340933f4800193438f"
+      },
+      {
+        "bytes": 12179,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_result.md",
+        "sha256": "104c9b5f6040f3ca8034016b21e33d73dec2e644942953f3af428b5af6b241f5"
+      },
+      {
+        "bytes": 18558,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_global_run.py",
+        "sha256": "62048d210052421fc7136374909a6eb663e293464424b6e9221894e425eaec6d"
+      }
+    ],
+    "tools": [
+      {
+        "bytes": 1358,
+        "path": "/usr/local/bin/sage",
+        "sha256": "9efabd3eb4d5955d119ce0d8b2c5e96d098479f126d46ccb2d3740413a9db1dc"
+      },
+      {
+        "bytes": 5032304,
+        "path": "/var/tmp/sage-10.9-current/local/bin/python3",
+        "sha256": "8613b82ac3d429b4ee02d03200da80a1a863b903b71cd54e9bbe65ae6bff3f78"
+      },
+      {
+        "bytes": 1250184,
+        "path": "/opt/homebrew/bin/cadical",
+        "sha256": "601c9fa8ba5d09fd81bb00c89b3e54832f138bccc3422bd8652e8cda4d74d1fa"
+      }
+    ]
+  },
+  "status": "CHECKED_SAVED_EVIDENCE",
+  "worker_reported_result": null
+}

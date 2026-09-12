@@ -1,0 +1,108 @@
+{
+  "schema": "ch77-cover-half-supervisor-v1",
+  "started_monotonic": 359101.902769208,
+  "deadline_monotonic": 359161.902769208,
+  "frozen": {
+    "baseline_commit": "a01b41383c6f6ae0966d66bcea6fe1d74153f6b1",
+    "parameters": {
+      "artifact_byte_cap": 33554432,
+      "half_integral_dual": true,
+      "max_rounds": 64,
+      "n": 10,
+      "packing_owner_count": 4,
+      "threshold": "10/3",
+      "worker_wall_seconds": 60
+    },
+    "schema": "ch77-cover-half-freeze-v1",
+    "sources": [
+      {
+        "bytes": 20283,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half.py",
+        "sha256": "4f9ed68429bfd12f95c7b022069245a07101c663b584ba6f08b7f7fdba7b195b"
+      },
+      {
+        "bytes": 9323,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_run.py",
+        "sha256": "5c9b440428018d04213b069576fa28c88c0528a0f93b2605c4041c1915de19d9"
+      },
+      {
+        "bytes": 10740,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half.md",
+        "sha256": "4f5b068145a39a41457740b36d1d01623b36abc391e5d1041bdf41e688a6eacb"
+      },
+      {
+        "bytes": 52134,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_accept.py",
+        "sha256": "05eb08bca9caf551731aaae4107b27f4c0a3e8f4389560d9d43c9466ad1e5916"
+      },
+      {
+        "bytes": 6370,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_accept.md",
+        "sha256": "cf270055c27bb49b166ebc33420df52c982cc693970de2f6aa9dd2a37826d5f2"
+      },
+      {
+        "bytes": 18012,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing.py",
+        "sha256": "85aa8bf9e601a675470654a3cb4e0a37b663ab1e38f4af7db7fdcf0c7762dd26"
+      },
+      {
+        "bytes": 45310,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_accept.py",
+        "sha256": "46c9a510f46229439b0ec9bf667012a5658b47554ecc0d340933f4800193438f"
+      },
+      {
+        "bytes": 12179,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_result.md",
+        "sha256": "104c9b5f6040f3ca8034016b21e33d73dec2e644942953f3af428b5af6b241f5"
+      },
+      {
+        "bytes": 18558,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_global_run.py",
+        "sha256": "62048d210052421fc7136374909a6eb663e293464424b6e9221894e425eaec6d"
+      }
+    ],
+    "tools": [
+      {
+        "bytes": 1358,
+        "path": "/usr/local/bin/sage",
+        "sha256": "9efabd3eb4d5955d119ce0d8b2c5e96d098479f126d46ccb2d3740413a9db1dc"
+      },
+      {
+        "bytes": 5032304,
+        "path": "/var/tmp/sage-10.9-current/local/bin/python3",
+        "sha256": "8613b82ac3d429b4ee02d03200da80a1a863b903b71cd54e9bbe65ae6bff3f78"
+      },
+      {
+        "bytes": 1250184,
+        "path": "/opt/homebrew/bin/cadical",
+        "sha256": "601c9fa8ba5d09fd81bb00c89b3e54832f138bccc3422bd8652e8cda4d74d1fa"
+      }
+    ]
+  },
+  "argv": [
+    "/usr/local/bin/sage",
+    "-python",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half.py",
+    "--artifact-dir",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact",
+    "--supervisor-start-monotonic",
+    "359101.902769208",
+    "--protocol",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half.md",
+    "--bindings",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/bindings.json"
+  ],
+  "environment_overrides": {
+    "DOT_SAGE": "/private/tmp/ch77-kernel-sage",
+    "UV_CACHE_DIR": "/private/tmp/ch77-uv-cache",
+    "PYTHONPYCACHEPREFIX": "/private/tmp/ch77-pycache",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "python_version": "3.13.2",
+  "executable": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
+  "executable_sha256": "b6019173e99ba481ce8a2852ffbf19cdaa9b7352d7e40c92bbd408d47da11b2b",
+  "restarts": 0,
+  "wall_scope": "Source validation, Sage startup, control, graph and LP work, worker writes",
+  "byte_scope": "All files in the artifact directory, sampled while the worker lives"
+}
