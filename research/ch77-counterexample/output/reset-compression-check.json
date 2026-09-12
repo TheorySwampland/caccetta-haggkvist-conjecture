@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-09-12",
+  "previous_commit": "fd693eeee7a2bf3a204f57a9fa2121c7e4d42581",
+  "status": "complete_analytic_followup_no_counterexample",
+  "counterexample": false,
+  "goal_status": "active",
+  "previous_goal_turn_classification": "progress",
+  "scope": "Deterministic tag-retaining quotients of the complete seven-action graph; arbitrary ordinary vertex-and-arc subgraphs of the full-target reset family; separately limited weighted cover bounds.",
+  "congruence": {
+    "tags": 12,
+    "modulus": 13,
+    "action_increments": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "complete_classification": "Equality of the tag and of all age coordinates outside a fixed forgotten subset J",
+    "proof": "Isolate a coordinate difference; transport it to arbitrary states; use primality of13; compose coordinate changes",
+    "single_coordinate_deletion_girth": 11,
+    "every_nontrivial_quotient_contains_simple_eleven_cycle": true,
+    "girth_twelve_requires_identity": true,
+    "loopless_iff_at_least_two_ages_retained": true,
+    "exact_quotient_order_for_s_positive": "s*13^(s-1)+(12-s)*13^s",
+    "zero_retained_age_order": 12,
+    "exact_girth_for_s_at_least_two": "s when every positive cyclic gap between retained tags is≤6; otherwise s+1",
+    "tag_identifying_quotients_classified": false,
+    "proper_support_congruences_classified": false
+  },
+  "support": {
+    "full_target_tags_allowed": 12,
+    "arbitrary_vertex_and_arc_deletion": true,
+    "tag_deletion_bound": "11*n>=156*(r-1) for r>=2",
+    "minimum_order_at_degree_seven": 86,
+    "shared_target_separation_path_lengths": [
+      1,
+      10
+    ],
+    "arbitrary_cycle_disjoint_neighborhood_maximum_length": 21,
+    "fixed_actual_girth_cover_bound": {
+      "range": [
+        12,
+        23
+      ],
+      "conclusion": "tau>=g"
+    },
+    "shortest_cycle_refinement": {
+      "girth22": "Both11-edge halves would omit the common destination tag, contradicting22 modulo13",
+      "girth23": "The12-edge half has non-target last resets at positions2,...,12; first step either leaves target unreset or creates a simple12-cycle",
+      "requires_shortest_cycle_for_girth23": true,
+      "arbitrary_23_cycle_disjointness_claimed": false
+    },
+    "all_ordinary_subgraphs_satisfy_CH": true,
+    "higher_girth_weighted_supports_excluded": false,
+    "remaining_fixed_weighted_necessary_conditions": {
+      "actual_girth_at_least": 24,
+      "least_denominator_at_least": 13
+    },
+    "new_weighted_search_selected": false
+  },
+  "general_family": {
+    "integer_parameters": "d>=3; p>=d",
+    "prime_modulus_required": false,
+    "ambient_order": "d*p^(d-1)",
+    "ambient_outdegree": "d",
+    "ambient_girth": "d",
+    "tag_deletion_bound": "(d-1)*n>=d*p*(r-1)",
+    "weighted_actual_girth_range": "d<=g<=2*d-3",
+    "weighted_bound": "tau>=g",
+    "ordinary_subgraph_CH": "A counterexample with r<=d-1 contradicts Shen and separation; r=d forces the whole strongly connected ambient graph",
+    "general_weighted_girth_extension_beyond_2d_minus3_claimed": false
+  },
+  "no_wrap": {
+    "hypotheses": "Nonempty finite graph; feasible outgoing cover; every cycle visits all12 vertex-tag classes",
+    "conclusion": "Each tag class has cover mass>=1, so total mass>=12",
+    "applies_to_edge_labels_alone": false
+  },
+  "external_theorem": {
+    "author": "Jian Shen",
+    "title": "On the girth of digraphs",
+    "journal": "Discrete Mathematics211(2000),167–181",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0012365X99003234",
+    "doi": "10.1016/S0012-365X(99)00323-4",
+    "statement": "g(D)<=max(ceil(n/r),2*r-2)",
+    "statement_checked_in_indexed_primary_publisher_abstract": true,
+    "direct_page_access": "403",
+    "full_proof_revalidated": false
+  },
+  "verification": {
+    "root_independent_formula_review": true,
+    "congruence_child_review": true,
+    "support_and_generalization_adversarial_review": true,
+    "fixed22_23_refinement_adversarial_and_subordinate_review": true,
+    "nonempty_graph_correction_applied": true,
+    "graph_generations": 0,
+    "solver_invocations": 0,
+    "parameter_enumerations": 0,
+    "review_method": "Symbolic proofs; no new graph or solver instance materialized",
+    "final_canonical_and_binding_review": "Independent mathematical and canonical review accepted.21sourcebindings and11historical records checked before final wording clarifications; final refreshed bindings checked by root.",
+    "final_wording_corrections": [
+      "Shortest-cycle minimality is needed at length23, not at length22.",
+      "Least common denominator belongs to the qualifying rational cover vector."
+    ]
+  },
+  "direction": {
+    "ordinary_reset_support_search_retired": true,
+    "tag_retaining_deterministic_compression_at_girth12_retired": true,
+    "automatic_neighboring_parameter_renewal": false,
+    "full_counterexample_objective_unchanged": true
+  },
+  "historical_audit_names": [
+    "direction-check.json",
+    "core-direction-check.json",
+    "spectrum-direction-check.json",
+    "realization-direction-check.json",
+    "majority-direction-check.json",
+    "affine-cayley-check.json",
+    "tiling-direction-check.json",
+    "rectangle-direction-check.json",
+    "global-return-check.json",
+    "geometry-direction-check.json",
+    "irregular-direction-check.json"
+  ],
+  "historical_mathematical_and_execution_fields_unchanged": true,
+  "source_sha256": {
+    "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
+    "../README.md": "ce02c181a0c09079ab4f454347458ef10a8afcfb8f1b586be6955212277a7e95",
+    "direction.md": "b8be83d6894a44fd6794748d5cb1b7f31c1910ef01ca00cb234bdddc17fe8846",
+    "../output/report.md": "8b16bbb97ff3b597fb8b7b3a21ec939ba5cd967e7acd314c782b5647debe784d",
+    "log.md": "bfa8202e2c7f0daee3c129b11f837b72db66c3c6428d3260cb24a29ee94c5f4d",
+    "direction_reset_congruence.md": "e955bf84a6446d32c9e46911f5edbd18f355b8c00f853e20f45a8e7aa61a5301",
+    "direction_reset_support.md": "ab5d7d4040bb410f2bee17a25ff55d3d07930b9156eae3393f2016acfd41b585",
+    "direction_reset_age.md": "db7c74d5ca67820974305dc5cd5fa959005595c9e12dbacd7693f7a155d1e33e",
+    "denominator.md": "cbf15c551b5898646fd4f841bd499c6db4ce05da3e930b9b4bf3c206d6b73285",
+    "structure.md": "eee5014c9616a7f41d775b3d46c6b569f804e1cebb78d75e1993da9bfdaadfa7",
+    "../output/direction-check.json": "524ea6d46b33dbc480721c9a2a72aaafbb031712faed9daa5c5745794fccb8b8",
+    "../output/core-direction-check.json": "bbb379a9a52775cb2d352bac915163f278ffb22bc8b3e2709dc8a8d9ef484113",
+    "../output/spectrum-direction-check.json": "2e1e6ad0d1b180b3eb748917887318c0d9d4f5331aa724576524a66f9bd0ec18",
+    "../output/realization-direction-check.json": "5521c9ebac8f34fd11b69677dceda896974a7de60d86c6d9468b940a293632b9",
+    "../output/majority-direction-check.json": "8877f0b59b590cd8e5663e550bf6ebcb3726face9fa1c336875b31d25eb2e95b",
+    "../output/affine-cayley-check.json": "eaff1edf7cb44062c3aeb47f6c785be854461d4e63af2cb2a74949e306589e24",
+    "../output/tiling-direction-check.json": "fd20fe8bde5e3e6f696e6b8bc612db5184d17b75eb1761d9c631bcd896c2efd0",
+    "../output/rectangle-direction-check.json": "9e710dbd79be224bc4c3ec1b52dfcb92c81fc38a15e8989476c714a177c3143c",
+    "../output/global-return-check.json": "4edf2a898534b10f685e49919d6de4e3565f1a6c8a039909aaab64f4cefe1fa5",
+    "../output/geometry-direction-check.json": "589607e7f8472d779254df1f97fc4d3fd0516a180a25aabd5527d74910651919",
+    "../output/irregular-direction-check.json": "ec8a246732ee895bbfece8d1e9848810c298568460c8eece12c54a4282c8f54f"
+  }
+}
