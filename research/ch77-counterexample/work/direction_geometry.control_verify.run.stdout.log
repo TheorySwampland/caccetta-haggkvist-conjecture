@@ -1,0 +1,35 @@
+{
+  "algorithms_agree": true,
+  "arc_count": 850,
+  "bfs_girth": 4,
+  "bfs_shortest_cycle": [
+    0,
+    5,
+    3,
+    37,
+    0
+  ],
+  "boolean_matrix_girth": 4,
+  "canonical_adjacency_sha256": "045f1ee95f5d08eea41faac3156c630ddf87800bd387c85bfc8b7653898e7dca",
+  "ch77_parameters_match": false,
+  "ch_threshold": 9,
+  "digon_count": 0,
+  "digons": [],
+  "input_file": "work/direction_geometry.control.graph.json",
+  "is_ch77_counterexample": false,
+  "is_counterexample": false,
+  "mode": "general_ch",
+  "n": 85,
+  "no_cycle_at_or_below_ch_threshold": false,
+  "outdegree": {
+    "exactly_r": true,
+    "maximum": 10,
+    "minimum": 10
+  },
+  "positive_degree_cycle_exists": true,
+  "r": 10,
+  "raw_file_sha256": "cf408d474c92bba0ecba04cbae864d13591238bfdcf85589605d601dc2a1da73",
+  "schema_version": 1,
+  "valid_graph": true,
+  "verdict": "not_counterexample"
+}

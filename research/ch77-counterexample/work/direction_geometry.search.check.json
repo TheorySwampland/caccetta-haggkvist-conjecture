@@ -1,0 +1,93 @@
+{
+  "analysis_matches": true,
+  "bfs_directed_girth": 4,
+  "boolean_power_directed_girth": 4,
+  "candidate_code_matches_checker": true,
+  "candidate_code_sha256": "7ce9636099b0b9da1f8dd08131e7d0bf5ff06df052c5c9cf00792140fce43eba",
+  "candidate_sha256": "aeab904fd6eb472912f6142d46ea9b4bdee4230fc8820614707415aa4d0edf9d",
+  "geometry_validation": {
+    "all_geometric_triangles_on_one_line": true,
+    "collinear_pair_count": 850,
+    "collinearity_valency": 20,
+    "flag_count": 425,
+    "geometric_triangle_count": 850,
+    "line_count": 85,
+    "line_per_point": 5,
+    "noncollinear_point_count_per_point": 64,
+    "point_count": 85,
+    "point_per_line": 5,
+    "unique_line_for_every_collinear_pair": true,
+    "valid": true
+  },
+  "independent_arc_reconstruction": "ordered point pairs and incidence rank comparison",
+  "independent_geometry_reconstruction": "common perpendiculars using a fixed field multiplication table",
+  "is_counterexample": false,
+  "pair_cycle_score": [
+    10,
+    0,
+    0
+  ],
+  "perfect_incidence_coloring": true,
+  "provenance": {
+    "code_sha256": "7ce9636099b0b9da1f8dd08131e7d0bf5ff06df052c5c9cf00792140fce43eba",
+    "model_sha256": "0d1b0a2e192cb19ece8d4dd960c6c0df04ed1e5924933a8d9e510405b79eb69f",
+    "python_version": "3.13.2"
+  },
+  "schema": "direction_geometry.check.v1",
+  "shortest_cycle_classification": {
+    "arc": [
+      {
+        "line": 1,
+        "source": 0,
+        "source_incidence_color": 0,
+        "target": 21,
+        "target_incidence_color": 2
+      },
+      {
+        "line": 6,
+        "source": 21,
+        "source_incidence_color": 0,
+        "target": 25,
+        "target_incidence_color": 2
+      },
+      {
+        "line": 25,
+        "source": 25,
+        "source_incidence_color": 0,
+        "target": 6,
+        "target_incidence_color": 2
+      },
+      {
+        "line": 0,
+        "source": 6,
+        "source_incidence_color": 1,
+        "target": 0,
+        "target_incidence_color": 4
+      }
+    ],
+    "category": "three_or_more_incidence_colors",
+    "distinct_incidence_color_count": 4,
+    "distinct_incidence_colors": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "distinct_line_count": 4
+  },
+  "shortest_directed_cycle": [
+    0,
+    21,
+    25,
+    6,
+    0
+  ],
+  "trace_replay": {
+    "accepted_move_count": 2296,
+    "clock_replayed": false,
+    "proposal_count": 9032,
+    "strict_best_iteration": 9032,
+    "valid": true
+  },
+  "valid": true
+}

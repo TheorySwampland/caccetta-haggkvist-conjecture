@@ -1,0 +1,49 @@
+{
+  "elapsed_seconds": 0.03725516702979803,
+  "graphs": {
+    "direction_geometry.control.graph.json": {
+      "both_directed_degrees": 10,
+      "commutator_norm_squared": 43104,
+      "directed_four_cycle_count": 2631,
+      "four_cycle_count_independently_enumerated": true,
+      "host_degree": 20,
+      "identity_left": 168384,
+      "identity_right": 168384,
+      "input_sha256": "cf408d474c92bba0ecba04cbae864d13591238bfdcf85589605d601dc2a1da73",
+      "n": 85,
+      "positive_constant": 52700,
+      "tr_A3": 0,
+      "tr_A4": 10524,
+      "tr_B2K2": -22100,
+      "tr_B4": 185300,
+      "tr_BK2": -1700,
+      "tr_K2": -1700,
+      "tr_K4": 72580
+    },
+    "direction_geometry.search.graph.json": {
+      "both_directed_degrees": 10,
+      "commutator_norm_squared": 43360,
+      "directed_four_cycle_count": 2630,
+      "four_cycle_count_independently_enumerated": true,
+      "host_degree": 20,
+      "identity_left": 168320,
+      "identity_right": 168320,
+      "input_sha256": "aaed02d0d549da4580233f86a2691d2367c868ad7c1bf3b8d6072a6ad3d213e9",
+      "n": 85,
+      "positive_constant": 52700,
+      "tr_A3": 0,
+      "tr_A4": 10520,
+      "tr_B2K2": -22100,
+      "tr_B4": 185300,
+      "tr_BK2": -1700,
+      "tr_K2": -1700,
+      "tr_K4": 72260
+    }
+  },
+  "schema_version": 1,
+  "scope": "Post-test exact arithmetic on two saved graphs; universal theorem requires the separate symbolic proof; no new graph or search.",
+  "source_sha256": {
+    "direction_geometry_trace.py": "f522c6273db4b5164f00e607e944a6de0048096121f6701c2c7f2f8b83b1910d"
+  },
+  "status": "verified"
+}

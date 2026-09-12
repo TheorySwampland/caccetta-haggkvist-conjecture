@@ -1,0 +1,13 @@
+{
+  "analysis": "work/direction_geometry.control.analysis.json",
+  "candidate": "work/direction_geometry.control.candidate.json",
+  "directed_girth": 4,
+  "graph": "work/direction_geometry.control.graph.json",
+  "is_counterexample": false,
+  "pair_cycle_gate_passed": false,
+  "pair_cycle_score": [
+    4,
+    -172,
+    -8
+  ]
+}

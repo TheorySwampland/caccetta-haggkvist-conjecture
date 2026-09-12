@@ -1,0 +1,33 @@
+{
+  "command": [
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
+    "work/verify.py",
+    "work/direction_geometry.search.graph.json",
+    "--output",
+    "work/direction_geometry.search.verify.json"
+  ],
+  "cwd": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample",
+  "elapsed_seconds": 0.03729275002842769,
+  "external_timeout": false,
+  "external_timeout_seconds": 15,
+  "finished_at_utc": "2026-09-12T09:52:30.532827+00:00",
+  "model_sha256": "0d1b0a2e192cb19ece8d4dd960c6c0df04ed1e5924933a8d9e510405b79eb69f",
+  "phase": "candidate_verify",
+  "python_version": "3.13.2 (main, Mar 17 2025, 21:26:38) [Clang 20.1.0 ]",
+  "returncode": 0,
+  "schema_version": 1,
+  "source_sha256": {
+    "pyproject.toml": "804006b15b700d48f7221cce456bd7ab32b58d80010197284a4b11ee278edc25",
+    "uv.lock": "b23a102483d97adfa068129f2e45cecd690f33af4b90a4ab2aecdbbf2ffbbef3",
+    "work/direction_geometry.py": "7ce9636099b0b9da1f8dd08131e7d0bf5ff06df052c5c9cf00792140fce43eba",
+    "work/direction_geometry_independent.py": "1c9ca82bc13eb05581e72ad1fe0ef4b4d3622ba7cc7ecc984bf40f7ef8f731a8",
+    "work/direction_geometry_protocol.md": "297a1ff7592c4f1facad3e973a223554b6e67ab7e79f3e64269f142b39652017",
+    "work/direction_geometry_run.py": "490733a21f23971c8063a1d42890fca4b911fa090503ac0687f2ae84844ec572",
+    "work/verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  },
+  "sources_unchanged": true,
+  "started_at_utc": "2026-09-12T09:52:30.495038+00:00",
+  "status": "completed",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "96eb9349203d027a7d69cc472786db5ae440e68e9edffbbefa2b80dd9bc510b4"
+}

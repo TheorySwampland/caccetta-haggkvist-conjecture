@@ -179,20 +179,20 @@
     "direction_rectangle_theory.md": "fa5d0f8ba34b975d32b84124387226c6e56d0c2dc97450068e958a69b9c7d432",
     "direction_priority_return.md": "a8c6fce836debe21ba48c032ffb9390c5f8bf83f67972e1bf64b74f32520a6ca",
     "direction_stochastic_factor.md": "8f095091c94d4fc02b7acdbfcda9b65ae5eab62f141f671e8e09e99e27de7dfc",
-    "direction.md": "ae1e947d59e9741c62a52200f73bdf7a91ab0276ee4c6a7676c3385a19d1a384",
-    "log.md": "503ec3d5ca4a9cf7a1f223b11bc0d61a3a95821fadda80dfe81d0f02ddd87c15",
+    "direction.md": "fd4617821e1987694f1693ca947a4c472315197845461ca60c3e835415761c5c",
+    "log.md": "27a5a2257db1f2e43e610651721f65b41e9d2a18d1ee5ef12b26a2e82b5ade43",
     "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
-    "../README.md": "1f95e3c9932e1153a8e2410b9fc0f63f6ba4d0cd47ae3c71b1898d7c2e7fdb6d",
-    "../output/report.md": "c1c34f5e123a0cd269d67226c9f7f5b3d697041e79fcde1e5a4ae46dbab00e5e",
+    "../README.md": "62644d6f2b81c9f567ee6ed7cea4717950568bed2ced79eb73c167c6e693b535",
+    "../output/report.md": "834932a6f7099811eebb235c5ceb5dc25d7441ac97286a4f5a27ea31deb833dd",
     "../pyproject.toml": "804006b15b700d48f7221cce456bd7ab32b58d80010197284a4b11ee278edc25",
     "../uv.lock": "b23a102483d97adfa068129f2e45cecd690f33af4b90a4ab2aecdbbf2ffbbef3",
-    "../output/direction-check.json": "4626a34b77a09b1ad5802a2408e9f924aa79a735316eef05194ba6fc1e459783",
-    "../output/core-direction-check.json": "0f7150969cb46d8effc977d0266d94f07a6e6df95597199e21444034ca8f936d",
-    "../output/spectrum-direction-check.json": "172c9cc15b942ab7b1665ef880f40abe05e3ba4dfa2b19193de9cc8840d3da82",
-    "../output/realization-direction-check.json": "c3dd570e89121d0bdce9136d23075f49c4e78fe3842ce4312d3b3a51e0f35e13",
-    "../output/majority-direction-check.json": "951710c0c178ce335e4c4372b9deb35efb8cdaaabb02c9094b406e5454f777eb",
-    "../output/affine-cayley-check.json": "1580070fa8a39ba50e44b0c762d846f928ef6523350fa478366e88480fc1d1ba",
-    "../output/tiling-direction-check.json": "6653ce71e7c1e8247533af3548b311be64ffcc08a43872ab47d744bc897d4e3d"
+    "../output/direction-check.json": "a0604210b5bdf30f597943daaf2179ed2862b86ff28b03b0d370d946aa1415c1",
+    "../output/core-direction-check.json": "7f21c167a0142b16ad1e68f068afb9ca41377ea46f00488cafeb96db434a2f4d",
+    "../output/spectrum-direction-check.json": "cc267fb95f8450e05dfffe676dc5a7ef5147c623f6478968dad54ba73d7838bf",
+    "../output/realization-direction-check.json": "431ed14b9d14ff595a7688593a1676aeff82a97e733d726c76811d83cb81ce91",
+    "../output/majority-direction-check.json": "ce3c4723de1266dd98ecc5fd4c0a76afecd339b3f5e8575ae67d19341f5c853c",
+    "../output/affine-cayley-check.json": "44cca58cd99424f4a49ad73514dd30a4ba654675fc4400bcaef82e4df1f96550",
+    "../output/tiling-direction-check.json": "1570e051dde1084c2a05bb69d88643b2f991ae7ced98f0256c2644b12f7c1d13"
   },
   "integrity": {
     "fixed_inputs": 8,
@@ -240,5 +240,11 @@
       "../output/tiling-direction-check.json": "b380d282a1acfaa17ca083fda2428748e77371c4351d025afa7cbd601afd6828"
     },
     "scope": "Only current documentation and downstream audit bindings are refreshed. Historical mathematical results, execution records, review attributions and original integrity counts remain unchanged; the global return proofs belong to the separate continuation audit."
+  },
+  "geometry_documentation_continuation": {
+    "recorded_on": "2026-09-12",
+    "previous_commit": "efbd6ac",
+    "scope": "Canonical current-allocation, result, log and dependent audit bindings refreshed after the geometry diagnostic. Every historical mathematical, execution, review and integrity field is unchanged.",
+    "historical_fields_unchanged": true
   }
 }

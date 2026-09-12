@@ -1,0 +1,18 @@
+{
+  "geometry_validation": {
+    "all_geometric_triangles_on_one_line": true,
+    "collinear_pair_count": 850,
+    "collinearity_valency": 20,
+    "flag_count": 425,
+    "geometric_triangle_count": 850,
+    "line_count": 85,
+    "line_per_point": 5,
+    "noncollinear_point_count_per_point": 64,
+    "point_count": 85,
+    "point_per_line": 5,
+    "unique_line_for_every_collinear_pair": true,
+    "valid": true
+  },
+  "model": "work/direction_geometry.model.json",
+  "model_sha256": "0d1b0a2e192cb19ece8d4dd960c6c0df04ed1e5924933a8d9e510405b79eb69f"
+}

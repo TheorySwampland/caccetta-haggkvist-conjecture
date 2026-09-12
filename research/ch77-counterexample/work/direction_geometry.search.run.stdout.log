@@ -1,0 +1,43 @@
+{
+  "analysis": "work/direction_geometry.search.analysis.json",
+  "candidate": "work/direction_geometry.search.candidate.json",
+  "directed_girth": 4,
+  "graph": "work/direction_geometry.search.graph.json",
+  "is_counterexample": false,
+  "pair_cycle_gate_passed": true,
+  "pair_cycle_score": [
+    10,
+    0,
+    0
+  ],
+  "search": {
+    "accepted_move_count": 2296,
+    "accepted_move_format": "[proposal_iteration, lower_color, upper_color, smallest_point_of_selected_current_cycle]",
+    "final_walk_score": [
+      10,
+      0,
+      0
+    ],
+    "initial_score": [
+      4,
+      -172,
+      -8
+    ],
+    "is_unsat_result": false,
+    "pair_cycle_gate_passed": true,
+    "proposed_move_count": 9032,
+    "search_elapsed_seconds": 0.6547628330299631,
+    "search_overrun_seconds": 0.0,
+    "stop_reason": "pair_cycle_gate_reached",
+    "strict_best_iteration": 9032,
+    "strict_best_matchings_sha256": "9639705a9c65c1469c26731e3a79280319ac0272c38d5b19e6d451fbd5b20977",
+    "strict_best_score": [
+      10,
+      0,
+      0
+    ],
+    "trace_file": "work/direction_geometry.search.trace.json",
+    "trace_sha256": "3c6a701c44b49ef69b00be5bb7d7a2c3b62c8dbdd94e39ceb3d59bc868b5e1db"
+  },
+  "trace": "work/direction_geometry.search.trace.json"
+}

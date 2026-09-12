@@ -1146,12 +1146,12 @@
     "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
     "weighted_verify.py": "cba6b5fe2a9a733a97a71b89ac7d341699037b5cfc5d83f0695f6505747eebb7",
     "verify_weighted.py": "38f530ae4194b466f9d1d84492dfefdac666d485142407cf6077bec3280fad92",
-    "direction.md": "ae1e947d59e9741c62a52200f73bdf7a91ab0276ee4c6a7676c3385a19d1a384",
-    "../README.md": "1f95e3c9932e1153a8e2410b9fc0f63f6ba4d0cd47ae3c71b1898d7c2e7fdb6d",
+    "direction.md": "fd4617821e1987694f1693ca947a4c472315197845461ca60c3e835415761c5c",
+    "../README.md": "62644d6f2b81c9f567ee6ed7cea4717950568bed2ced79eb73c167c6e693b535",
     "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
-    "../output/report.md": "c1c34f5e123a0cd269d67226c9f7f5b3d697041e79fcde1e5a4ae46dbab00e5e",
-    "../output/core-direction-check.json": "0f7150969cb46d8effc977d0266d94f07a6e6df95597199e21444034ca8f936d",
-    "../output/direction-check.json": "4626a34b77a09b1ad5802a2408e9f924aa79a735316eef05194ba6fc1e459783"
+    "../output/report.md": "834932a6f7099811eebb235c5ceb5dc25d7441ac97286a4f5a27ea31deb833dd",
+    "../output/core-direction-check.json": "7f21c167a0142b16ad1e68f068afb9ca41377ea46f00488cafeb96db434a2f4d",
+    "../output/direction-check.json": "a0604210b5bdf30f597943daaf2179ed2862b86ff28b03b0d370d946aa1415c1"
   },
   "realization_documentation_continuation": {
     "previous_document_bindings": {
@@ -1243,5 +1243,11 @@
       "../output/direction-check.json": "689ce7251260e3ea0ba1a34cae5bfaf559b0c4a5f11df369e14b8903a934fcda"
     },
     "scope": "Only current documentation and downstream audit bindings are refreshed. Historical mathematical results, execution records, review attributions and original integrity counts remain unchanged; the global return proofs belong to the separate continuation audit."
+  },
+  "geometry_documentation_continuation": {
+    "recorded_on": "2026-09-12",
+    "previous_commit": "efbd6ac",
+    "scope": "Canonical current-allocation, result, log and dependent audit bindings refreshed after the geometry diagnostic. Every historical mathematical, execution, review and integrity field is unchanged.",
+    "historical_fields_unchanged": true
   }
 }

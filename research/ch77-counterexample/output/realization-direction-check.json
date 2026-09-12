@@ -834,13 +834,13 @@
     "direction_uniform.json": "b883ed19e691d89661df89968c7680e60c5153ce4ba9ec7cc14e24b262c24d6a",
     "direction_uniform.md": "898dd62285b25e46e5301856b19ced39b015c23e73d95ced852009f07e7c9147",
     "direction_uniform.py": "719fcd68dc82c2fa2a4ea91d80051119bf32decaa2eb833ac0d675a6f04bf219",
-    "direction.md": "ae1e947d59e9741c62a52200f73bdf7a91ab0276ee4c6a7676c3385a19d1a384",
+    "direction.md": "fd4617821e1987694f1693ca947a4c472315197845461ca60c3e835415761c5c",
     "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
-    "../README.md": "1f95e3c9932e1153a8e2410b9fc0f63f6ba4d0cd47ae3c71b1898d7c2e7fdb6d",
-    "../output/report.md": "c1c34f5e123a0cd269d67226c9f7f5b3d697041e79fcde1e5a4ae46dbab00e5e",
-    "../output/core-direction-check.json": "0f7150969cb46d8effc977d0266d94f07a6e6df95597199e21444034ca8f936d",
-    "../output/direction-check.json": "4626a34b77a09b1ad5802a2408e9f924aa79a735316eef05194ba6fc1e459783",
-    "../output/spectrum-direction-check.json": "172c9cc15b942ab7b1665ef880f40abe05e3ba4dfa2b19193de9cc8840d3da82"
+    "../README.md": "62644d6f2b81c9f567ee6ed7cea4717950568bed2ced79eb73c167c6e693b535",
+    "../output/report.md": "834932a6f7099811eebb235c5ceb5dc25d7441ac97286a4f5a27ea31deb833dd",
+    "../output/core-direction-check.json": "7f21c167a0142b16ad1e68f068afb9ca41377ea46f00488cafeb96db434a2f4d",
+    "../output/direction-check.json": "a0604210b5bdf30f597943daaf2179ed2862b86ff28b03b0d370d946aa1415c1",
+    "../output/spectrum-direction-check.json": "cc267fb95f8450e05dfffe676dc5a7ef5147c623f6478968dad54ba73d7838bf"
   },
   "correction": [
     "Independent trace parser preprocessing initially used zero-based record ordinals; corrected to the saved one-based convention before the sole independent checker call. No formula or proof bytes changed.",
@@ -949,5 +949,11 @@
       "../output/spectrum-direction-check.json": "6b4612daf7a1b2f57bee92ca6f850592812320d994022ac61c1c935bef71290e"
     },
     "scope": "Only current documentation and downstream audit bindings are refreshed. Historical mathematical results, execution records, review attributions and original integrity counts remain unchanged; the global return proofs belong to the separate continuation audit."
+  },
+  "geometry_documentation_continuation": {
+    "recorded_on": "2026-09-12",
+    "previous_commit": "efbd6ac",
+    "scope": "Canonical current-allocation, result, log and dependent audit bindings refreshed after the geometry diagnostic. Every historical mathematical, execution, review and integrity field is unchanged.",
+    "historical_fields_unchanged": true
   }
 }
