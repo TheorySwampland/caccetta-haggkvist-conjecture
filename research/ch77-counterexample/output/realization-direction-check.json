@@ -834,13 +834,13 @@
     "direction_uniform.json": "b883ed19e691d89661df89968c7680e60c5153ce4ba9ec7cc14e24b262c24d6a",
     "direction_uniform.md": "898dd62285b25e46e5301856b19ced39b015c23e73d95ced852009f07e7c9147",
     "direction_uniform.py": "719fcd68dc82c2fa2a4ea91d80051119bf32decaa2eb833ac0d675a6f04bf219",
-    "direction.md": "9f77c5e00d0dd1a3aa32886f871d37bc8caf7c49cd9770b0924dae5897f6a2bb",
+    "direction.md": "5cbe77c506ff8753b1b0962af88ea4dec7f2e8a7ec83853862649c76c274df77",
     "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
-    "../README.md": "fc69d2fafada61913840a901c4b2ef4ff872cea6f79f36e4335dce2573f0e714",
-    "../output/report.md": "6ae113a8d1fbea74f8271aa00ee3059d96fb69cf0c92ce1826f81e9a5d7b307d",
-    "../output/core-direction-check.json": "080fb2ef116383095aa652eee7c5b0b52fe25eb973fa7d63c69a69d3a717a92b",
-    "../output/direction-check.json": "599a587dc1c73d2aeddff79b438ae3f458754deb30e085ab369138f09071e199",
-    "../output/spectrum-direction-check.json": "f1a3c243f5517ce7434e947c0078b2423fa994dfd8df9efa49715075b078d359"
+    "../README.md": "9278821cdb3a6fff476fa88d1c386fcf4f12a917b8009102d19afb4d13bc2191",
+    "../output/report.md": "4057ca50b1b36bfe159b82a02eb8f57b3d488da3efaf08ea888972261a6f08c9",
+    "../output/core-direction-check.json": "62ccd582faf3b785441d13d8c27c3e70569be0b5590b126bae8a3ed8d8f6ada3",
+    "../output/direction-check.json": "bd83ccf6dccaf0942cc250780fc0b3c8156d1eb955f7015a7e4f2004956a78f5",
+    "../output/spectrum-direction-check.json": "31d308aff8131cb1939870b706540588b2ef26d1c365477da28ebc7d1db51b74"
   },
   "correction": [
     "Independent trace parser preprocessing initially used zero-based record ordinals; corrected to the saved one-based convention before the sole independent checker call. No formula or proof bytes changed.",
@@ -878,5 +878,19 @@
     "historical_mathematical_results_unchanged": true,
     "new_continuation_audit": "majority-direction-check.json",
     "scope": "The fixed majority proposal, pretest degree bound, scope correction and completed single diagnostic belong to the separate continuation audit. Prior review attributions cover their historical findings only."
+  },
+  "affine_cayley_documentation_continuation": {
+    "previous_document_bindings": {
+      "direction.md": "9f77c5e00d0dd1a3aa32886f871d37bc8caf7c49cd9770b0924dae5897f6a2bb",
+      "../README.md": "fc69d2fafada61913840a901c4b2ef4ff872cea6f79f36e4335dce2573f0e714",
+      "../output/report.md": "6ae113a8d1fbea74f8271aa00ee3059d96fb69cf0c92ce1826f81e9a5d7b307d",
+      "../output/core-direction-check.json": "080fb2ef116383095aa652eee7c5b0b52fe25eb973fa7d63c69a69d3a717a92b",
+      "../output/direction-check.json": "599a587dc1c73d2aeddff79b438ae3f458754deb30e085ab369138f09071e199",
+      "../output/spectrum-direction-check.json": "f1a3c243f5517ce7434e947c0078b2423fa994dfd8df9efa49715075b078d359"
+    },
+    "binding_only_refresh": true,
+    "historical_mathematical_results_unchanged": true,
+    "new_continuation_audit": "affine-cayley-check.json",
+    "scope": "The new affine quarantine exclusion and Cayley induced-support theorem and controls belong to the separate continuation audit. Earlier mathematical results, execution records and review attributions are unchanged."
   }
 }

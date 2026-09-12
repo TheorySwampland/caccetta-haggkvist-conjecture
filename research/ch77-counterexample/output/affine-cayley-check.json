@@ -1,0 +1,252 @@
+{
+  "status": "independently_verified",
+  "scope": "An analytically rejected affine short-period quarantine proposal and a separate universal induced-Cayley embedding/optimal-support analysis. Fixed controls corroborate their proofs; no target graph search or mother-conjecture counterexample.",
+  "starting_commit": "e0c46fd",
+  "full_ENTRY_reread": true,
+  "previous_goal_turn_classification": "progress",
+  "root_source_review": {
+    "affine_full_proof_and_code": true,
+    "cayley_full_proof_and_code": true,
+    "both_saved_reports_replayed": true,
+    "new_lp_calls": 0
+  },
+  "independent_review": {
+    "affine": "Affine_review checked the complete cycle, degree-loss, interpolation/saturated Cauchy-Davenport and parameter-exclusion proofs. A separate child derivation corroborated the additive lemma and r=1 boundary. Saved-data replay independently checked all 89 fixed-point witnesses, multiplicities totaling 4096 words, sumset intervals and order11; both source bindings passed. No defect, graph generation, LP or new parameter.",
+    "cayley": "Root derived the abelian embedding and Weighted_transfer independently validated it; Cayley_review checked the complete note and code, rational-cover equivalence, full-positive versus thinning scope, and character-zero equivalence. Separate Floyd-Warshall checks reproduced all six graph girths; exact rational certificates, group-coordinate adjacency, embedded labels, induced restrictions, all row masses and all four source bindings passed. The versioned primary Corollary6 and derivation on PDFp5 were independently read.",
+    "final_canonical": "Cayley_review verified the support-domain clarification and both corrected Cayley synopsis assumptions, and accepted README/report/direction scope. Affine_review verified the uniform-cover and multiplier-order qualifications, all affine canonical statements and audit attribution, and all seventeen final source bindings. Root reviewed the complete combined audit. No remaining defect."
+  },
+  "affine": {
+    "parameters": "Prime p, integer g>=3, nonempty S⊆Fp of size r, a∈Fp× excluding1.",
+    "vertex_rule": "Remove B, the union of fixed-point sets of all transition words of lengths1..g-1 for T_s(x)=a*x+s. Retain every transition arc whose endpoints both survive.",
+    "cycle_certificate": "Every surviving directed cycle has length at least g; exact attainment is not claimed.",
+    "actual_loss": "For nonempty V=Fp\\B, lambda=max_{x∈V}|(a*x+S)∩B| and minimum outdegree d=r-lambda.",
+    "best_constant_cover_mass": "(p-|B|)/(r-lambda) when d>0; an upper bound on ordinary tau, not an equality claim.",
+    "counterexample_sufficient_uniform_criterion": "p-|B| <= (g-1)(r-lambda), with positive d.",
+    "matched_ambient_criterion": "At p=(g-1)r+1, (g-1)*lambda <= |B|-1.",
+    "multiplier_order_case": "If ord(a)<g, every individual map raised to ord(a) is the identity, so B=Fp for every p. The a=1 translation case is outside this rule.",
+    "additive_bound": "If ord(a)>=g, |B| >= min(p,(g-1)(r-1)+1).",
+    "additive_theorem": "Cauchy-Davenport; complete two-variable Lagrange coefficient proof and saturation reduction are in the note, without an external theorem dependency.",
+    "near_reference_exclusion": "If p <= (g-1)r+1, the survivor is empty or has at most g-1 vertices and is acyclic. Every nonempty induced support has a sink and no feasible ordinary cover.",
+    "larger_p_with_sufficient_multiplier_order_excluded": false,
+    "other_deletion_rules_excluded": false,
+    "arbitrary_affine_induced_support_excluded": false,
+    "proposal_and_rejection_developed_before_computation": true,
+    "earlier_preregistration_claimed": false,
+    "fixed_example": {
+      "parameters": {
+        "g": 12,
+        "p": 89,
+        "r": 8,
+        "a": 2,
+        "S": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "translation_sumset": [
+        {
+          "length": 1,
+          "integer_translation_count": 8,
+          "integer_interval": [
+            0,
+            7
+          ],
+          "residue_count": 8
+        },
+        {
+          "length": 2,
+          "integer_translation_count": 22,
+          "integer_interval": [
+            0,
+            21
+          ],
+          "residue_count": 22
+        },
+        {
+          "length": 3,
+          "integer_translation_count": 50,
+          "integer_interval": [
+            0,
+            49
+          ],
+          "residue_count": 50
+        },
+        {
+          "length": 4,
+          "integer_translation_count": 106,
+          "integer_interval": [
+            0,
+            105
+          ],
+          "residue_count": 89
+        }
+      ],
+      "fourfold_word_count": 4096,
+      "fourfold_inverse": 83,
+      "fixed_point_count": 89,
+      "multiplier_order": 11,
+      "retained_vertices": 0,
+      "nonempty_viable_support": false,
+      "ordinary_cover_value_claimed": null,
+      "counterexample": false
+    },
+    "finite_control_seconds": 0.001808,
+    "finite_control_time_target_seconds": 5,
+    "graph_generated": false,
+    "lp_or_target_solver_calls": 0
+  },
+  "cayley": {
+    "embedding_hypothesis": "Integer h>=3; finite simple loopless D on k vertices has at least one arc and no directed cycle shorter than h. Acyclic D is allowed.",
+    "embedding_rule": "In H={z∈(Z_h)^k: sum(z)=0}, take p_i=e_i-e_0 and connection set {e_j-e_i: i→j in D}.",
+    "ambient_order": "h^(k-1)",
+    "ambient_girth": "exactly h",
+    "induced_copy_exact": true,
+    "proof": "Ordered differences are distinct for h>=3. A positive relation shorter than h is integer-balanced and contains a directed cycle in D. Every generator has additive order h.",
+    "novelty_claim": false,
+    "arbitrary_induced_support_universal": true,
+    "induced_support_CH_assertion_equivalent_to_full_fractional_CH": "For every nonempty induced support with no empty outgoing row, tau exceeds its actual girth minus one. Use h=g(D) for universality and rational independent-fiber expansion for the ordinary-cover equivalence.",
+    "encoding_is_constructive_reduction_in_search_cost": false,
+    "all_unknown_adjacency_encoded_in_generators": true,
+    "ambient_cover": "For positive d and all incoming/outgoing degrees equal to d, tau=n/d; every optimum satisfies all rows Ax=1.",
+    "character_criterion": "In a finite abelian Cayley graph, a nontrivial character sum over the connection set vanishes iff a nonuniform optimum exists iff an optimum with proper positive support exists. This does not imply favorable support girth.",
+    "complete_full_positive_blowup_excluded_at_ambient_girth": true,
+    "arbitrary_subsequent_thinning_excluded": false,
+    "arbitrary_induced_weighted_support_excluded": false,
+    "coset_transfer_scope": "A single left coset aK in a right Cayley graph induces Cay(K,B∩K); when its outgoing degree is positive, apply the transitive theorem directly to that induced graph.",
+    "primary_source": {
+      "author": "Yahya Ould Hamidoune",
+      "title": "On the size of spheres of relations with a transitive group of automorphisms",
+      "version": "arXiv:math/0603504v1",
+      "url": "https://arxiv.org/pdf/math/0603504v1",
+      "accessed": "2026-09-12",
+      "location": "Corollary 6, PDF page 5",
+      "statement_used": "A finite loopless vertex-transitive digraph of order n, positive outdegree d and girth g satisfies n >= 1+d(g-1).",
+      "read_scope": "Statement and displayed derivation from the preceding growth corollary; earlier connectivity results not independently reproved."
+    },
+    "primary_source_underlying_connectivity_reproved": false,
+    "new_local_primary_pdf_files": 0,
+    "controls": [
+      {
+        "name": "directed_cycle_4_embedded_at_exponent_4",
+        "ambient_n": 64,
+        "ambient_girth": 4,
+        "ambient_exact_tau": "16",
+        "retained_n": 4,
+        "retained_girth": 4,
+        "supplied_retained_mass": "4",
+        "retained_exact_tau": "4",
+        "ambient_rows_feasible_for_supplied_retained_weights": false,
+        "constant_convolution_equals_one": false,
+        "retained_reaches_actual_girth_threshold": false,
+        "ambient_canonical_adjacency_sha256": "87bc4601979257399e9867104b8ce48f8a3611d3fcad3e05e9b9c680721d0e43",
+        "retained_canonical_adjacency_sha256": "d69c932be41f9b1a46b73e76c35b8d29116370b767ef779ee89dab762c1b61c2",
+        "counterexample": false
+      },
+      {
+        "name": "directed_cycle_5_embedded_at_exponent_4",
+        "ambient_n": 256,
+        "ambient_girth": 4,
+        "ambient_exact_tau": "256/5",
+        "retained_n": 5,
+        "retained_girth": 5,
+        "supplied_retained_mass": "5",
+        "retained_exact_tau": "5",
+        "ambient_rows_feasible_for_supplied_retained_weights": false,
+        "constant_convolution_equals_one": false,
+        "retained_reaches_actual_girth_threshold": false,
+        "ambient_canonical_adjacency_sha256": "de3121da670206044bdc7bf8aabae05196c68b9d65a69d8f404fdc4325df7492",
+        "retained_canonical_adjacency_sha256": "6b60989d758fab5dbbfc128fd2263e21d60172619201f622c72d7d8dd49ceda7",
+        "counterexample": false
+      },
+      {
+        "name": "cyclic_order_12_steps_1_4_optimal_support",
+        "ambient_n": 12,
+        "ambient_girth": 3,
+        "ambient_exact_tau": "6",
+        "retained_n": 6,
+        "retained_girth": 6,
+        "supplied_retained_mass": "6",
+        "retained_exact_tau": "6",
+        "ambient_rows_feasible_for_supplied_retained_weights": true,
+        "constant_convolution_equals_one": true,
+        "retained_reaches_actual_girth_threshold": false,
+        "ambient_canonical_adjacency_sha256": "f8f2b49c032c3f743fab67c77c5c7097b0009d113605d95a1da78f0ad719d827",
+        "retained_canonical_adjacency_sha256": "e12edec67663e1ee2f806239a4a28194cb4e2b0d8994b13016106005a4f3b592",
+        "counterexample": false
+      }
+    ],
+    "fixed_control_seconds": 0.022466,
+    "fixed_control_time_target_seconds": 5,
+    "lp_or_target_solver_calls": 0
+  },
+  "correction": [
+    "Initial proposal discussion distinguished actual maximum outgoing loss lambda from the total deleted count |B|; the final theorem uses lambda only over surviving vertices and treats uniform mass as an upper bound on ordinary tau.",
+    "Independent review made the nonempty/no-empty-row domain of the universal induced-support cover assertion explicit; only the note digest was refreshed in the saved fixed-control record. All mathematical data and original runtime are unchanged.",
+    "Independent canonical review restored at least one arc, finite/simple/loopless assumptions in the embedding synopsis, and made equal positive incoming/outgoing degree explicit in the optimal-row equation synopsis.",
+    "Final affine canonical review restricted the displayed threshold criterion to the supplied uniform cover, and qualified unexcluded larger fields by multiplier order at least g; low-order multipliers are excluded at every field size."
+  ],
+  "direction": {
+    "full_mother_counterexample_objective_active": true,
+    "CH77_initial_preference_not_only_scope": true,
+    "automatic_circulant_local_variants_paused": true,
+    "automatic_small_weight_catalogue_extensions_paused": true,
+    "automatic_old_solver_restarts_paused": true,
+    "affine_neighboring_field_or_rule_selected": false,
+    "cayley_neighboring_group_or_support_search_selected": false,
+    "first_test_need_not_be_competitive": true,
+    "first_test_requires_falsifiable_return_and_cover_mechanism": true,
+    "cheap_exclusion_or_universal_encoding_alone_is_not_renewal_evidence": true,
+    "benchmark_improvement": false
+  },
+  "computation": {
+    "new_target_solver_calls": 0,
+    "new_lp_calls": 0,
+    "new_graph_candidate_searches": 0,
+    "old_solver_restarts": 0,
+    "fixed_affine_word_count": 4096,
+    "fixed_cayley_control_count": 3,
+    "complete_control_graph_checks": 6,
+    "finite_control_time_targets_are_not_external_watchdogs": true
+  },
+  "counterexample": false,
+  "source_sha256": {
+    "direction_affine_quarantine.md": "bb45f01d7b59ea06ce43c03160567d571e5c6d7ba5e6f0dd2d1e4f5653d06299",
+    "direction_affine_quarantine.py": "66c8bc46192ec1cbf0ab261677fe52b7f658670dfca5b424a16abec77dd6f3ab",
+    "direction_affine_quarantine.json": "c66c56e57ad361a7724ba2fc936b4cced77ecbaa2663bb7bf71580bb3c188976",
+    "direction_cayley_support.md": "2c5cb5a30d56dd9a3a8d0a851006cc55bb441e80a82828bf213b582bcded497b",
+    "direction_cayley_support.py": "b875fe927e30d85a3fb7776e1b38dddb39660491af45284d3b7ea781c62dd5e1",
+    "direction_cayley_support.json": "cbcab14a38a7b23ed0aaaccd74cde646b379cae1fe726978b585bcaedf133eca",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+    "structure.md": "eee5014c9616a7f41d775b3d46c6b569f804e1cebb78d75e1993da9bfdaadfa7",
+    "direction.md": "5cbe77c506ff8753b1b0962af88ea4dec7f2e8a7ec83853862649c76c274df77",
+    "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
+    "../README.md": "9278821cdb3a6fff476fa88d1c386fcf4f12a917b8009102d19afb4d13bc2191",
+    "../output/report.md": "4057ca50b1b36bfe159b82a02eb8f57b3d488da3efaf08ea888972261a6f08c9",
+    "../output/core-direction-check.json": "62ccd582faf3b785441d13d8c27c3e70569be0b5590b126bae8a3ed8d8f6ada3",
+    "../output/direction-check.json": "bd83ccf6dccaf0942cc250780fc0b3c8156d1eb955f7015a7e4f2004956a78f5",
+    "../output/spectrum-direction-check.json": "31d308aff8131cb1939870b706540588b2ef26d1c365477da28ebc7d1db51b74",
+    "../output/realization-direction-check.json": "0e7e7973cdeaaf91ac17b3851abf56b14cf5d5ae776a58e7f0131f1c03e94056",
+    "../output/majority-direction-check.json": "3a7d2155ccc8889f03796cdc6820ba7f444a5260d1891db2b73ee1f02634e81b"
+  },
+  "integrity": {
+    "fixed_inputs": 8,
+    "output_audits": 6,
+    "output_source_bindings": 169,
+    "embedded_source_bindings": 6,
+    "owned_files": 16,
+    "text_files": 16,
+    "json_files": 8,
+    "python_syntax_files": 2,
+    "local_markdown_links": 830,
+    "historical_mathematical_and_execution_fields_unchanged": true,
+    "whitespace_passed": true,
+    "owned_path_scope_exact": true,
+    "new_local_pdf_files": 0
+  }
+}

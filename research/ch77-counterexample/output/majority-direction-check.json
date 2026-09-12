@@ -535,14 +535,14 @@
     "weighted_verify.py": "cba6b5fe2a9a733a97a71b89ac7d341699037b5cfc5d83f0695f6505747eebb7",
     "fractional_search.py": "911945e8975858936a5175aa077250384fb68e664d5f5f1e0757c56587ce3c38",
     "weighted_probe.py": "ccab1ea63c7dddda9d64760579e617ce487edcb0b9bb540428245a62ecfb92db",
-    "direction.md": "9f77c5e00d0dd1a3aa32886f871d37bc8caf7c49cd9770b0924dae5897f6a2bb",
+    "direction.md": "5cbe77c506ff8753b1b0962af88ea4dec7f2e8a7ec83853862649c76c274df77",
     "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
-    "../README.md": "fc69d2fafada61913840a901c4b2ef4ff872cea6f79f36e4335dce2573f0e714",
-    "../output/report.md": "6ae113a8d1fbea74f8271aa00ee3059d96fb69cf0c92ce1826f81e9a5d7b307d",
-    "../output/core-direction-check.json": "080fb2ef116383095aa652eee7c5b0b52fe25eb973fa7d63c69a69d3a717a92b",
-    "../output/direction-check.json": "599a587dc1c73d2aeddff79b438ae3f458754deb30e085ab369138f09071e199",
-    "../output/spectrum-direction-check.json": "f1a3c243f5517ce7434e947c0078b2423fa994dfd8df9efa49715075b078d359",
-    "../output/realization-direction-check.json": "59557da7b0980c04df6e111eb76419a8f416d79c47c7d62ad2084cf40918f065"
+    "../README.md": "9278821cdb3a6fff476fa88d1c386fcf4f12a917b8009102d19afb4d13bc2191",
+    "../output/report.md": "4057ca50b1b36bfe159b82a02eb8f57b3d488da3efaf08ea888972261a6f08c9",
+    "../output/core-direction-check.json": "62ccd582faf3b785441d13d8c27c3e70569be0b5590b126bae8a3ed8d8f6ada3",
+    "../output/direction-check.json": "bd83ccf6dccaf0942cc250780fc0b3c8156d1eb955f7015a7e4f2004956a78f5",
+    "../output/spectrum-direction-check.json": "31d308aff8131cb1939870b706540588b2ef26d1c365477da28ebc7d1db51b74",
+    "../output/realization-direction-check.json": "0e7e7973cdeaaf91ac17b3851abf56b14cf5d5ae776a58e7f0131f1c03e94056"
   },
   "integrity": {
     "fixed_inputs": 8,
@@ -559,5 +559,20 @@
     "run_and_log_hashes_match": true,
     "whitespace_passed": true,
     "owned_path_scope_exact": true
+  },
+  "affine_cayley_documentation_continuation": {
+    "previous_document_bindings": {
+      "direction.md": "9f77c5e00d0dd1a3aa32886f871d37bc8caf7c49cd9770b0924dae5897f6a2bb",
+      "../README.md": "fc69d2fafada61913840a901c4b2ef4ff872cea6f79f36e4335dce2573f0e714",
+      "../output/report.md": "6ae113a8d1fbea74f8271aa00ee3059d96fb69cf0c92ce1826f81e9a5d7b307d",
+      "../output/core-direction-check.json": "080fb2ef116383095aa652eee7c5b0b52fe25eb973fa7d63c69a69d3a717a92b",
+      "../output/direction-check.json": "599a587dc1c73d2aeddff79b438ae3f458754deb30e085ab369138f09071e199",
+      "../output/spectrum-direction-check.json": "f1a3c243f5517ce7434e947c0078b2423fa994dfd8df9efa49715075b078d359",
+      "../output/realization-direction-check.json": "59557da7b0980c04df6e111eb76419a8f416d79c47c7d62ad2084cf40918f065"
+    },
+    "binding_only_refresh": true,
+    "historical_mathematical_results_unchanged": true,
+    "new_continuation_audit": "affine-cayley-check.json",
+    "scope": "The new affine quarantine exclusion and Cayley induced-support theorem and controls belong to the separate continuation audit. Earlier mathematical results, execution records and review attributions are unchanged."
   }
 }
