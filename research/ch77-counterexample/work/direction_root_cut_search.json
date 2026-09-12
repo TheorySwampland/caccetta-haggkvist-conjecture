@@ -1,0 +1,80 @@
+{
+  "experiment": "All-root cycle-hitting-cut encoding of unrestricted CH n21 degree7 girth4 target",
+  "mode": "target",
+  "domain": {
+    "n": 21,
+    "exact_outdegree": 7,
+    "minimum_girth": 4,
+    "all_root_cut_cap": 6,
+    "loops": false,
+    "arc_domain": "All nonloop arcs free",
+    "indegree_constraint": null,
+    "cyclic_or_hamiltonian_constraint": null,
+    "parent_constraint": null,
+    "sole_symmetry": "S[0]={1,...,6}; pad a smaller cut and use one simultaneous relabeling fixing root0",
+    "root_cut_necessity_for_target": "Seven internally vertex-disjoint rooted cycles of length>=4 would use at least 1+7*3=22 vertices; rooted vertex Menger supplies a cut of at most6 for each root on21 vertices",
+    "root_cut_encoding": "Disjoint S,R; v->outsideS entersR; R has no arc to v or to vertices outside S union R"
+  },
+  "python_version": "3.13.2",
+  "python_sat_version": "1.9.dev15",
+  "solver": "CaDiCaL195 (CaDiCaL 1.9.5 backend)",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "script_sha256": "abbb8b0dda447951daa9dc80fb6ff645a409cf048aa90310c1bb7fec0f44a575",
+  "formula": {
+    "variables": 6846,
+    "clauses": 23470,
+    "clause_category": {
+      "digon": 210,
+      "triangle": 2660,
+      "exact_outdegree": 7644,
+      "root_cut_partition_and_closure": 9240,
+      "cut_cardinality": 3696,
+      "root_zero_cut_symmetry": 20,
+      "fixed_control_arc": 0
+    },
+    "arc_variables": 420,
+    "cut_variables": 420,
+    "reach_variables": 420,
+    "dimacs_bytes": 399738,
+    "dimacs_sha256": "bacc824c6871c5e82e19155f2c4c7a38ff484067c57094a56acf2c62e4786966",
+    "cardinality_encoding": "PySAT sequential counter",
+    "reconstruct": "Run --mode target --prepare-only with recorded Python and PySAT versions"
+  },
+  "limit": {
+    "solver_calls": 1,
+    "solver_wall_seconds": 300,
+    "worker_processes": 1,
+    "proof_soft_limit_bytes": 268435456,
+    "proof_hard_limit_bytes": 536870912,
+    "proof_checker_wall_seconds": 30
+  },
+  "expected_control_status": null,
+  "unsat_proof_checked": false,
+  "solver_calls_started": 1,
+  "status": "UNKNOWN",
+  "started_utc": "2026-09-12T12:19:01.885490+00:00",
+  "solver_ready": {
+    "event": "ready",
+    "variables": 6846
+  },
+  "reason": "raw proof reached256 MiB; worker killed without another solver call",
+  "parent_observed_solve_wall_seconds": 66.13664358301321,
+  "worker_returncode": -9,
+  "worker_stderr": "",
+  "resource": {
+    "worker_user_cpu_seconds": 65.59064,
+    "worker_system_cpu_seconds": 0.50016,
+    "worker_maximum_resident_set_size_native": 273825792,
+    "maximum_resident_set_size_unit": "bytes on macOS, kibibytes on Linux"
+  },
+  "raw_drat": {
+    "path": "/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/ch-root-cut-proof-u0vh4l0d/target.drat",
+    "bytes": 271375142,
+    "sha256": "50f8f6d218cddc530be24f7e1f54cf5863e15fb2df445ae9516f7bb16edb0cc5",
+    "format": "binary DRAT emitted by CaDiCaL195; partial and unflushed if interrupted",
+    "complete_unsat_proof": false,
+    "retained": false
+  },
+  "interpretation": "No satisfiability conclusion; no graph or parameter range is excluded",
+  "finished_utc": "2026-09-12T12:20:08.207700+00:00"
+}

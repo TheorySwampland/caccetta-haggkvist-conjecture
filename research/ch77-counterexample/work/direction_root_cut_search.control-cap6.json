@@ -1,0 +1,103 @@
+{
+  "experiment": "All-root cycle-hitting-cut encoding of unrestricted CH n21 degree7 girth4 target",
+  "mode": "control-cap6",
+  "domain": {
+    "n": 22,
+    "exact_outdegree": 7,
+    "minimum_girth": 4,
+    "all_root_cut_cap": 6,
+    "loops": false,
+    "arc_domain": "Every arc fixed to C22 with steps 1 through 7",
+    "indegree_constraint": null,
+    "cyclic_or_hamiltonian_constraint": null,
+    "parent_constraint": null,
+    "sole_symmetry": "S[0]={1,...,6}; pad a smaller cut and use one simultaneous relabeling fixing root0",
+    "root_cut_necessity_for_target": "Seven internally vertex-disjoint rooted cycles of length>=4 would use at least 1+7*3=22 vertices; rooted vertex Menger supplies a cut of at most6 for each root on21 vertices",
+    "root_cut_encoding": "Disjoint S,R; v->outsideS entersR; R has no arc to v or to vertices outside S union R"
+  },
+  "python_version": "3.13.2",
+  "python_sat_version": "1.9.dev15",
+  "solver": "CaDiCaL195 (CaDiCaL 1.9.5 backend)",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "script_sha256": "abbb8b0dda447951daa9dc80fb6ff645a409cf048aa90310c1bb7fec0f44a575",
+  "formula": {
+    "variables": 7678,
+    "clauses": 27202,
+    "clause_category": {
+      "digon": 231,
+      "triangle": 3080,
+      "exact_outdegree": 8624,
+      "root_cut_partition_and_closure": 10626,
+      "cut_cardinality": 4158,
+      "root_zero_cut_symmetry": 21,
+      "fixed_control_arc": 462
+    },
+    "arc_variables": 462,
+    "cut_variables": 462,
+    "reach_variables": 462,
+    "dimacs_bytes": 464360,
+    "dimacs_sha256": "09044f936b4c5924f2d69e98e89a4be07781e62a592b7ad88a89f0a85834ca7a",
+    "cardinality_encoding": "PySAT sequential counter",
+    "reconstruct": "Run --mode control-cap6 --prepare-only with recorded Python and PySAT versions"
+  },
+  "limit": {
+    "solver_calls": 1,
+    "solver_wall_seconds": 10,
+    "worker_processes": 1,
+    "proof_soft_limit_bytes": 268435456,
+    "proof_hard_limit_bytes": 536870912,
+    "proof_checker_wall_seconds": 30
+  },
+  "expected_control_status": "UNSAT",
+  "unsat_proof_checked": true,
+  "solver_calls_started": 1,
+  "status": "UNSAT",
+  "started_utc": "2026-09-12T12:18:33.876388+00:00",
+  "solver_ready": {
+    "event": "ready",
+    "variables": 7678
+  },
+  "solve_wall_seconds": 0.00021058396669104695,
+  "solve_cpu_seconds": 0.0002020000000000008,
+  "solver_statistics": {
+    "restarts": 0,
+    "conflicts": 1,
+    "decisions": 0,
+    "propagations": 3522
+  },
+  "parent_observed_solve_wall_seconds": 0.006567583011928946,
+  "worker_returncode": 0,
+  "worker_stderr": "",
+  "resource": {
+    "worker_user_cpu_seconds": 0.041433,
+    "worker_system_cpu_seconds": 0.007174999999999999,
+    "worker_maximum_resident_set_size_native": 39682048,
+    "maximum_resident_set_size_unit": "bytes on macOS, kibibytes on Linux"
+  },
+  "raw_drat": {
+    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_root_cut_search.control-cap6.drat",
+    "bytes": 12288,
+    "sha256": "a725cb0e1fab61e59873e3332906522949d58b2d04af6a78261e1f5cc42ffe8b",
+    "format": "binary DRAT emitted by CaDiCaL195; partial and unflushed if interrupted",
+    "complete_unsat_proof": true,
+    "retained": true
+  },
+  "proof_verification": {
+    "checked": true,
+    "checker": {
+      "path": "/Users/Reiko/.local/bin/drat-trim",
+      "bytes": 70120,
+      "sha256": "f58f63b0f76945d4c4c9ff6e87afaf870f579e67c0f7cca589492df8fc7ebd47"
+    },
+    "returncode": 0,
+    "wall_seconds": 0.04869287501787767,
+    "log": {
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_root_cut_search.control-cap6.proof.log",
+      "bytes": 13230,
+      "sha256": "1ca4a80d01e890fea5e31acd68ebc85f51b197cf4ee6f83b40f4daf7c62ecd37"
+    }
+  },
+  "interpretation": "Independently DRAT-checked UNSAT for the recorded formula",
+  "control_passed": true,
+  "finished_utc": "2026-09-12T12:18:33.976989+00:00"
+}

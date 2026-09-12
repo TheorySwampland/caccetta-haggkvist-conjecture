@@ -1,0 +1,916 @@
+{
+  "experiment": "All-root cycle-hitting-cut encoding of unrestricted CH n21 degree7 girth4 target",
+  "mode": "control-cap7",
+  "domain": {
+    "n": 22,
+    "exact_outdegree": 7,
+    "minimum_girth": 4,
+    "all_root_cut_cap": 7,
+    "loops": false,
+    "arc_domain": "Every arc fixed to C22 with steps 1 through 7",
+    "indegree_constraint": null,
+    "cyclic_or_hamiltonian_constraint": null,
+    "parent_constraint": null,
+    "sole_symmetry": "S[0]={1,...,7}; pad a smaller cut and use one simultaneous relabeling fixing root0",
+    "root_cut_necessity_for_target": "Seven internally vertex-disjoint rooted cycles of length>=4 would use at least 1+7*3=22 vertices; rooted vertex Menger supplies a cut of at most6 for each root on21 vertices",
+    "root_cut_encoding": "Disjoint S,R; v->outsideS entersR; R has no arc to v or to vertices outside S union R"
+  },
+  "python_version": "3.13.2",
+  "python_sat_version": "1.9.dev15",
+  "solver": "CaDiCaL195 (CaDiCaL 1.9.5 backend)",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "script_sha256": "abbb8b0dda447951daa9dc80fb6ff645a409cf048aa90310c1bb7fec0f44a575",
+  "formula": {
+    "variables": 7854,
+    "clauses": 27510,
+    "clause_category": {
+      "digon": 231,
+      "triangle": 3080,
+      "exact_outdegree": 8624,
+      "root_cut_partition_and_closure": 10626,
+      "cut_cardinality": 4466,
+      "root_zero_cut_symmetry": 21,
+      "fixed_control_arc": 462
+    },
+    "arc_variables": 462,
+    "cut_variables": 462,
+    "reach_variables": 462,
+    "dimacs_bytes": 469375,
+    "dimacs_sha256": "a10c6c00e7208cf63baca48927c117c7a6a66435591ec383be04c589455aaea1",
+    "cardinality_encoding": "PySAT sequential counter",
+    "reconstruct": "Run --mode control-cap7 --prepare-only with recorded Python and PySAT versions"
+  },
+  "limit": {
+    "solver_calls": 1,
+    "solver_wall_seconds": 10,
+    "worker_processes": 1,
+    "proof_soft_limit_bytes": 268435456,
+    "proof_hard_limit_bytes": 536870912,
+    "proof_checker_wall_seconds": 30
+  },
+  "expected_control_status": "SAT",
+  "unsat_proof_checked": false,
+  "solver_calls_started": 1,
+  "status": "SAT",
+  "started_utc": "2026-09-12T12:18:27.958586+00:00",
+  "solver_ready": {
+    "event": "ready",
+    "variables": 7854
+  },
+  "solve_wall_seconds": 0.000831791025120765,
+  "solve_cpu_seconds": 0.0008270000000000013,
+  "solver_statistics": {
+    "restarts": 2,
+    "conflicts": 7,
+    "decisions": 1428,
+    "propagations": 7861
+  },
+  "verification": {
+    "all_cnf_clauses_satisfied": true,
+    "adjacency": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      [
+        0,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      [
+        0,
+        1,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      [
+        0,
+        1,
+        2,
+        18,
+        19,
+        20,
+        21
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        19,
+        20,
+        21
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        20,
+        21
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        21
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    ],
+    "adjacency_sha256": "eddd51d936d044e8ff12ab6e38865659abd762e1bc3a7313f0ed910126b90af9",
+    "outdegree": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+    ],
+    "indegree": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+    ],
+    "girth_bfs": 4,
+    "girth_integer_matrix": 4,
+    "all_root_cut_certificates": [
+      {
+        "root": 0,
+        "cut": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "model_R": [],
+        "actual_reachable_after_cut": []
+      },
+      {
+        "root": 1,
+        "cut": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "model_R": [],
+        "actual_reachable_after_cut": []
+      },
+      {
+        "root": 2,
+        "cut": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "model_R": [],
+        "actual_reachable_after_cut": []
+      },
+      {
+        "root": 3,
+        "cut": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "model_R": [],
+        "actual_reachable_after_cut": []
+      },
+      {
+        "root": 4,
+        "cut": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "model_R": [],
+        "actual_reachable_after_cut": []
+      },
+      {
+        "root": 5,
+        "cut": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "model_R": [],
+        "actual_reachable_after_cut": []
+      },
+      {
+        "root": 6,
+        "cut": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "model_R": [],
+        "actual_reachable_after_cut": []
+      },
+      {
+        "root": 7,
+        "cut": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "model_R": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "actual_reachable_after_cut": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "root": 8,
+        "cut": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "model_R": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "actual_reachable_after_cut": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "root": 9,
+        "cut": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "model_R": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "actual_reachable_after_cut": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "root": 10,
+        "cut": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "model_R": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "actual_reachable_after_cut": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "root": 11,
+        "cut": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "model_R": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "actual_reachable_after_cut": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "root": 12,
+        "cut": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "model_R": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "actual_reachable_after_cut": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "root": 13,
+        "cut": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "model_R": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "actual_reachable_after_cut": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "root": 14,
+        "cut": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "model_R": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "actual_reachable_after_cut": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "root": 15,
+        "cut": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "model_R": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "actual_reachable_after_cut": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "root": 16,
+        "cut": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "model_R": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "actual_reachable_after_cut": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "root": 17,
+        "cut": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "model_R": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "actual_reachable_after_cut": [
+          18,
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "root": 18,
+        "cut": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "model_R": [
+          19,
+          20,
+          21
+        ],
+        "actual_reachable_after_cut": [
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "root": 19,
+        "cut": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "model_R": [
+          20,
+          21
+        ],
+        "actual_reachable_after_cut": [
+          20,
+          21
+        ]
+      },
+      {
+        "root": 20,
+        "cut": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "model_R": [
+          21
+        ],
+        "actual_reachable_after_cut": [
+          21
+        ]
+      },
+      {
+        "root": 21,
+        "cut": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "model_R": [],
+        "actual_reachable_after_cut": []
+      }
+    ],
+    "independent_rooted_vertex_maxflow": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+    ],
+    "all_cut_certificates_independently_verified": true,
+    "full_solver_model_sha256": "925dccacec835206526a6014562b0d0f65cac1fcac2338d57ee6e08cc2802768"
+  },
+  "parent_observed_solve_wall_seconds": 0.020567458996083587,
+  "worker_returncode": 0,
+  "worker_stderr": "",
+  "resource": {
+    "worker_user_cpu_seconds": 0.043014,
+    "worker_system_cpu_seconds": 0.007543999999999999,
+    "worker_maximum_resident_set_size_native": 40566784,
+    "maximum_resident_set_size_unit": "bytes on macOS, kibibytes on Linux"
+  },
+  "raw_drat": {
+    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_root_cut_search.control-cap7.drat",
+    "bytes": 20480,
+    "sha256": "80592ab461c9924d3102b4238da1ba8bd4815ea8b6a31da6c3c710cae98e3f34",
+    "format": "binary DRAT emitted by CaDiCaL195; partial and unflushed if interrupted",
+    "complete_unsat_proof": false,
+    "retained": true
+  },
+  "interpretation": "Fixed C22 cap7 encoding control passed; this graph is not a CH counterexample",
+  "control_passed": true,
+  "finished_utc": "2026-09-12T12:18:28.025515+00:00"
+}
