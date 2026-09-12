@@ -1,0 +1,2 @@
+{"event": "ready", "pid": 22441, "monotonic": 343170.761761958, "wall_seconds": 60}
+{"status": "EXCHANGE_LOCAL_MINIMUM", "accepted_moves": 60, "complete_iterations": 61, "persistence_wall_seconds": 0.0031919159810058773, "output": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_return_exchange_finish.json", "output_sha256": "9d314d37e28b17da7da6623e936d62b3d1c6b4a363a3bf1ad41b4e4537198dea"}

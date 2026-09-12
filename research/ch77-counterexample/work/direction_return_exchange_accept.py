@@ -1,0 +1,613 @@
+"""Independent exact acceptance of the fixed balanced-exchange diagnostic.
+
+No generator import or solver. Matrix powers multiply on the right; signed
+trace changes use formal inversion and convolution. Only complete archived
+states and complete scans can support mathematical acceptance.
+"""
+
+from __future__ import annotations
+
+import argparse
+from collections import Counter
+from datetime import datetime, timezone
+import hashlib
+import importlib.util
+from itertools import combinations, product
+import json
+from math import isfinite
+from pathlib import Path
+import platform
+import random
+import signal
+import time
+
+
+HERE = Path(__file__).resolve().parent
+N, R, K, SEED, MAX_MOVES = 77, 7, 11, 20260913, 512
+ACCEPTANCE_SECONDS = 120
+VERIFIER_SHA256 = "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+THEORY_SHA256 = "6101891ab1395abe2a349adf32d366d45bbd5a606d41df69957633c3f4ab1591"
+GENERATOR_SHA256 = "330cf2ea36f072b458dcdb1569dad4d90b977f47e6bf2c6feb7d8cc45116fd50"
+PROTOCOL_SHA256 = "37d06c1afc9c87d0f15c2369e1e5b8ec7514830919131e35172b4b14d296e65b"
+
+
+def check(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def canonical_line(value):
+    return json.dumps(value, sort_keys=True, separators=(",", ":")).encode() + b"\n"
+
+
+def adjacency_digest(rows):
+    return hashlib.sha256(json.dumps(rows, separators=(",", ":")).encode()).hexdigest()
+
+
+def integer_powers(rows):
+    """Return I,A,...,A^11 by multiplying every existing row by A."""
+    n = len(rows)
+    powers = [[[int(i == j) for j in range(n)] for i in range(n)]]
+    for _ in range(K):
+        following = []
+        for old in powers[-1]:
+            new = [0] * n
+            for u, value in enumerate(old):
+                if value:
+                    for v in rows[u]:
+                        new[v] += value
+            following.append(new)
+        powers.append(following)
+    return powers
+
+
+def traces(powers):
+    return [sum(matrix[u][u] for u in range(len(matrix))) for matrix in powers[2:]]
+
+
+def inverse_trace_change(f):
+    """Coefficients of z F'(z) times the independent inverse of 1-F(z)."""
+    check(len(f) == K and all(type(v) is int for v in f), "signed coefficient domain")
+    support = [(i, value) for i, value in enumerate(f, 1) if value]
+    if not support:
+        return [0] * K
+    inverse = [1] + [0] * K
+    for k in range(1, K + 1):
+        inverse[k] = sum(value * inverse[k - i] for i, value in support if i <= k)
+    return [sum(i * value * inverse[k - i] for i, value in support if i <= k)
+            for k in range(1, K + 1)]
+
+
+def pools(rows, x, y):
+    plus = [u for u, row in enumerate(rows) if u != y and x in row and y not in row]
+    minus = [u for u, row in enumerate(rows) if u != x and y in row and x not in row]
+    return plus, minus
+
+
+def profile(powers, x, y, u):
+    return tuple(matrix[y][u] - matrix[x][u] for matrix in powers[:K])
+
+
+def make_candidate(powers, x, y, plus, minus):
+    plus, minus = sorted(plus), sorted(minus)
+    f = [sum(matrix[y][u] - matrix[x][u] for u in plus)
+         - sum(matrix[y][u] - matrix[x][u] for u in minus) for matrix in powers[:K]]
+    change = inverse_trace_change(f)
+    check(f[0] == change[0] == 0, "legal exchange must preserve absence of loops")
+    return {"x": x, "y": y, "m": len(plus), "P": plus, "M": minus,
+            "f": f, "delta": change[1:]}
+
+
+def pair_candidates(rows, powers, x, y):
+    plus, minus = pools(rows, x, y)
+    all_profiles = {u: profile(powers, x, y, u) for u in plus + minus}
+    plus.sort(key=lambda u: (all_profiles[u], u))
+    # Negate only the profile. Label ties are still ascending.
+    minus.sort(key=lambda u: (tuple(-v for v in all_profiles[u]), u))
+    f = [0] * K
+    for size in range(min(len(plus), len(minus)) + 1):
+        if size:
+            added, subtracted = all_profiles[plus[size - 1]], all_profiles[minus[size - 1]]
+            f = [a + b - c for a, b, c in zip(f, added, subtracted)]
+        change = inverse_trace_change(f)
+        check(f[0] == change[0] == 0, "exchange candidate has nonzero first trace change")
+        yield {"x": x, "y": y, "m": size, "P": sorted(plus[:size]), "M": sorted(minus[:size]),
+               "f": f[:], "delta": change[1:]}
+
+
+def candidate_key(candidate):
+    return (tuple(candidate["f"]), candidate["x"], candidate["y"], candidate["m"],
+            tuple(candidate["P"]), tuple(candidate["M"]))
+
+
+def complete_scan(rows, powers):
+    checksum = hashlib.sha256()
+    count = improving = pair_count = 0
+    best = None
+    zero = (0,) * K
+    for x, y in combinations(range(len(rows)), 2):
+        pair_count += 1
+        for candidate in pair_candidates(rows, powers, x, y):
+            checksum.update(canonical_line(candidate))
+            count += 1
+            improving += tuple(candidate["f"]) < zero
+            if best is None or candidate_key(candidate) < candidate_key(best):
+                best = candidate
+    return {"pair_count": pair_count, "candidate_count": count,
+            "candidate_sha256": checksum.hexdigest(), "best": best,
+            "strict_improving_move_count": improving}
+
+
+def apply_exchange(rows, candidate):
+    x, y = candidate["x"], candidate["y"]
+    plus, minus = candidate["P"], candidate["M"]
+    allowed_plus, allowed_minus = pools(rows, x, y)
+    check(0 <= x < y < len(rows), "exchange target pair")
+    check(plus == sorted(set(plus)) and minus == sorted(set(minus)), "exchange owner lists")
+    check(len(plus) == len(minus) == candidate["m"], "unbalanced exchange")
+    check(set(plus) <= set(allowed_plus) and set(minus) <= set(allowed_minus), "illegal exchange source")
+    new = [set(row) for row in rows]
+    for u in plus:
+        new[u].remove(x)
+        new[u].add(y)
+    for u in minus:
+        new[u].remove(y)
+        new[u].add(x)
+    result = [sorted(row) for row in new]
+    check([len(row) for row in result] == [len(row) for row in rows], "outdegree changed")
+    check(Counter(v for row in result for v in row) == Counter(v for row in rows for v in row),
+          "indegree changed")
+    return result
+
+
+def exhaustive_suite(graphs):
+    """Check every literal balanced subset choice against full matrix powers."""
+    checksum = hashlib.sha256()
+    graph_count = pair_count = choices = optima = maximum = 0
+    for graph_index, rows in enumerate(graphs):
+        graph_count += 1
+        powers = integer_powers(rows)
+        old_traces = traces(powers)
+        for x, y in combinations(range(len(rows)), 2):
+            pair_count += 1
+            plus, minus = pools(rows, x, y)
+            representatives = list(pair_candidates(rows, powers, x, y))
+            for size in range(min(len(plus), len(minus)) + 1):
+                maximum = max(maximum, size)
+                brute_best = None
+                for p in combinations(plus, size):
+                    for m in combinations(minus, size):
+                        candidate = make_candidate(powers, x, y, p, m)
+                        changed = apply_exchange(rows, candidate)
+                        changed_powers = integer_powers(changed)
+                        new_traces = traces(changed_powers)
+                        check(sum(changed_powers[1][u][u] - powers[1][u][u] for u in range(len(rows))) == 0,
+                              "first trace differs from zero signed coefficient")
+                        check([b - a for a, b in zip(old_traces, new_traces)] == candidate["delta"],
+                              "signed trace identity failed direct finite control")
+                        record = {"graph_index": graph_index, **candidate, "direct_traces": new_traces}
+                        checksum.update(canonical_line(record))
+                        key = (tuple(new_traces), tuple(p), tuple(m))
+                        brute_best = key if brute_best is None or key < brute_best else brute_best
+                        choices += 1
+                representative = representatives[size]
+                predicted = [a + b for a, b in zip(old_traces, representative["delta"])]
+                check((tuple(predicted), tuple(representative["P"]), tuple(representative["M"])) == brute_best,
+                      "fixed-size signed sorting or ascending-label tie rule failed")
+                optima += 1
+    return {"graph_count": graph_count, "pair_count": pair_count, "subset_choice_count": choices,
+            "fixed_m_optima_checked": optima, "recurrence_length_comparisons": choices * K,
+            "case_sha256": checksum.hexdigest(), "maximum_m": maximum}
+
+
+def finite_controls(verifier):
+    def four_graphs():
+        for degree in (1, 2):
+            row_choices = [list(combinations([v for v in range(4) if v != u], degree)) for u in range(4)]
+            for selected in product(*row_choices):
+                yield list(map(list, selected))
+    four = exhaustive_suite(four_graphs())
+    check((four["graph_count"], four["pair_count"], four["subset_choice_count"],
+           four["fixed_m_optima_checked"], four["recurrence_length_comparisons"], four["maximum_m"])
+          == (162, 972, 1188, 1188, 13068, 1), "complete four-vertex domain count")
+    rows = [[1, 4], [2, 4], [3, 5], [0, 5], [0, 1], [2, 3]]
+    six = exhaustive_suite([rows])
+    check(six["maximum_m"] == 2, "six-vertex control must exercise two owners per side")
+    graph = verifier.verify_graph_data({"n": 6, "r": 2, "adjacency": rows})
+    check(graph["algorithms_agree"], "six-vertex independent girth")
+    six.update(adjacency=rows, traces=traces(integer_powers(rows)), girth=graph["bfs_girth"])
+    rows = [[(u + 1) % 12] for u in range(12)]
+    powers = integer_powers(rows)
+    scan = complete_scan(rows, powers)
+    check(traces(powers) == [0] * (K - 1) and scan["strict_improving_move_count"] == 0,
+          "twelve-cycle zero-cost control")
+    graph = verifier.verify_graph_data({"n": 12, "r": 1, "adjacency": rows})
+    check(graph["algorithms_agree"] and graph["bfs_girth"] == 12, "twelve-cycle independent girth")
+    twelve = {key: scan[key] for key in ("pair_count", "candidate_count", "candidate_sha256",
+                                        "strict_improving_move_count")}
+    twelve.update(adjacency=rows, traces=traces(powers), girth=12)
+    return {"four_vertex": four, "six_vertex": six, "twelve_cycle": twelve}
+
+
+def iterative_matching(root_order, priorities):
+    """Replay depth-first Kuhn paths using explicit stacks, never recursion."""
+    n = len(root_order)
+    matched_head = [-1] * n
+    for root in root_order:
+        visited = set()
+        # Each frame owns an iterator and the edge used by its parent frame.
+        stack = [(root, iter(priorities[root]), None)]
+        augmented = False
+        while stack:
+            owner, iterator, parent_head = stack[-1]
+            head = next(iterator, None)
+            if head is None:
+                stack.pop()
+                continue
+            if head in visited:
+                continue
+            visited.add(head)
+            previous_owner = matched_head[head]
+            if previous_owner < 0:
+                matched_head[head] = owner
+                for index in range(len(stack) - 1, 0, -1):
+                    matched_head[stack[index][2]] = stack[index - 1][0]
+                augmented = True
+                break
+            stack.append((previous_owner, iter(priorities[previous_owner]), head))
+        check(augmented, "archived regular bipartite round lacks augmenting path")
+    result = [-1] * n
+    for head, owner in enumerate(matched_head):
+        check(owner >= 0 and result[owner] == -1, "matching is not a permutation")
+        result[owner] = head
+    return result
+
+
+def load_verifier():
+    path = HERE / "verify.py"
+    check(digest(path) == VERIFIER_SHA256, "strict verifier changed")
+    spec = importlib.util.spec_from_file_location("return_exchange_strict_verifier", path)
+    verifier = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(verifier)
+    return verifier
+
+
+def bounded_integer(value, low, high, name):
+    check(type(value) is int and low <= value <= high, f"invalid {name}")
+
+
+def duration(value, name):
+    check(type(value) in (int, float) and isfinite(value) and value >= 0, f"invalid {name}")
+
+
+def read_json(path):
+    def unique(pairs):
+        result = {}
+        for key, value in pairs:
+            check(key not in result, f"duplicate JSON key: {key}")
+            result[key] = value
+        return result
+
+    def reject_constant(value):
+        raise ValueError(f"nonfinite JSON constant: {value}")
+
+    return json.loads(path.read_bytes(), object_pairs_hook=unique, parse_constant=reject_constant)
+
+
+def check_construction(construction):
+    check(type(construction) is dict and construction["seed"] == SEED, "construction metadata")
+    rounds = construction["rounds"]
+    check(type(rounds) is list and len(rounds) <= R, "matching round limit")
+    rng = random.Random(SEED)
+    rows = [[] for _ in range(N)]
+    for number, saved in enumerate(rounds, 1):
+        order = list(range(N))
+        rng.shuffle(order)
+        priorities = []
+        for u in range(N):
+            heads = [v for v in range(N) if v != u and v not in rows[u]]
+            rng.shuffle(heads)
+            priorities.append(heads)
+        check(saved["round"] == number and type(saved["round"]) is int, "matching chronology")
+        check(saved["root_order"] == order and saved["priorities"] == priorities, "random shuffle stream changed")
+        matching = iterative_matching(order, priorities)
+        check(saved["matching"] == matching, "independent augmenting-path replay differs")
+        rows = [sorted(row + [matching[u]]) for u, row in enumerate(rows)]
+        check(all(len(row) == number and len(set(row)) == number and u not in row
+                  for u, row in enumerate(rows)), "matching union rows")
+        check(Counter(v for row in rows for v in row) == Counter({v: number for v in range(N)}),
+              "matching union incoming degrees")
+        check(saved["adjacency_sha256"] == adjacency_digest(rows), "matching prefix adjacency hash")
+    status, pending = construction["status"], construction["pending"]
+    check(status in {"NOT_STARTED", "INCOMPLETE", "COMPLETE"}, "construction status")
+    if status == "COMPLETE":
+        check(len(rounds) == R and pending is None, "incomplete construction called complete")
+        check(construction["final_adjacency_sha256"] == adjacency_digest(rows), "initial graph hash")
+    else:
+        check(len(rounds) < R and construction["final_adjacency_sha256"] is None, "partial construction final hash")
+        if status == "NOT_STARTED":
+            check(not rounds and pending is None, "not-started construction has progress")
+        if pending is not None:
+            check(set(pending) == {"round", "phase", "roots_completed"}, "construction partial schema")
+            check(pending["round"] == len(rounds) + 1, "pending matching round")
+            check(pending["phase"] in {"priorities", "matching"}, "pending matching phase")
+            bounded_integer(pending["roots_completed"], 0, N, "completed matching roots")
+            if pending["phase"] == "priorities":
+                check(pending["roots_completed"] == 0, "priority phase already matched roots")
+    return rows
+
+
+def check_partial_controls(record):
+    check(record["status"] == "INCOMPLETE" and set(record) == {"status", "progress"}, "partial control schema")
+    progress = record["progress"]
+    check(set(progress) == {"suite", "completed_graphs", "completed_pairs", "completed_subset_choices",
+                            "completed_fixed_m_optima"}, "partial control progress schema")
+    suite = progress["suite"]
+    limits = {"not_started": (0, 0, 0, 0), "four_vertex": (162, 972, 1188, 1188),
+              "six_vertex": (1, 15, 90, 45), "twelve_cycle": (0, 66, 132, 132)}
+    check(suite in limits, "unknown partial control suite")
+    for key, limit in zip(("completed_graphs", "completed_pairs", "completed_subset_choices",
+                           "completed_fixed_m_optima"), limits[suite]):
+        bounded_integer(progress[key], 0, limit, f"partial control {key}")
+    check(progress["completed_fixed_m_optima"] <= progress["completed_subset_choices"], "control counts out of order")
+    if suite == "twelve_cycle":
+        check(progress["completed_fixed_m_optima"] == progress["completed_subset_choices"], "C12 candidate progress mismatch")
+    return {"status": "PARTIAL_METADATA_ONLY", "progress": progress,
+            "scope": "Suite-local ranges only; unfinished checks and absent control values are not reconstructed or certified."}
+
+
+def check_pending(pending, rows, iteration_count):
+    if pending is None:
+        return
+    check(set(pending) == {"iteration", "phase", "pairs_completed", "candidates_completed"}, "pending target schema")
+    if rows is None:
+        check(pending == {"iteration": None, "phase": "initial_powers", "pairs_completed": 0,
+                          "candidates_completed": 0}, "pending initial powers")
+        return
+    check(type(pending["iteration"]) is int and pending["iteration"] == iteration_count + 1, "pending iteration chronology")
+    check(pending["phase"] in {"pair_scan", "checking_proposed_state"}, "pending target phase")
+    prefix = [0]
+    for x, y in combinations(range(N), 2):
+        plus, minus = pools(rows, x, y)
+        prefix.append(prefix[-1] + 1 + min(len(plus), len(minus)))
+    bounded_integer(pending["pairs_completed"], 0, len(prefix) - 1, "partial completed pairs")
+    pairs = pending["pairs_completed"]
+    bounded_integer(pending["candidates_completed"], prefix[pairs], prefix[min(pairs + 1, len(prefix) - 1)],
+                    "partial completed candidates")
+    if pending["phase"] == "checking_proposed_state":
+        check(pairs == len(prefix) - 1 and pending["candidates_completed"] == prefix[-1], "proposed-state phase lacks full scan")
+
+
+def check_frozen(saved):
+    check(saved["schema"] == "ch77-return-exchange-v1", "record schema")
+    frozen = saved["frozen"]
+    for key, filename in (("source_sha256", "direction_return_exchange_run.py"),
+                          ("protocol_sha256", "direction_return_exchange_run.md"),
+                          ("theory_sha256", "direction_return_exchange.md")):
+        check(frozen[key] == digest(HERE / filename), f"bound {key} changed")
+    check(frozen["theory_sha256"] == THEORY_SHA256, "reviewed signed-exchange theory changed")
+    check(frozen["source_sha256"] == GENERATOR_SHA256 and frozen["protocol_sha256"] == PROTOCOL_SHA256,
+          "reviewed generator or protocol changed")
+    for key, value in {"n": N, "r": R, "K": K, "seed": SEED, "max_accepted_moves": MAX_MOVES,
+                       "wall_seconds": 60, "solver_calls": 0, "restarts": 0, "old_graph_inputs": 0}.items():
+        check(type(frozen[key]) is int and frozen[key] == value, f"frozen {key}")
+    check(frozen["trace_lengths"] == list(range(2, K + 1)) and frozen["f_lengths"] == list(range(1, K + 1)),
+          "frozen trace/coefficient lengths")
+    check(frozen["python_version"] == "3.13.2", "generator interpreter version")
+    check(type(frozen["platform"]) is str and frozen["platform"], "missing runtime platform")
+    executable = Path(frozen["python_executable"])
+    runtime_hash = frozen["python_executable_sha256"]
+    check(type(runtime_hash) is str and len(runtime_hash) == 64 and all(c in "0123456789abcdef" for c in runtime_hash),
+          "runtime hash declaration")
+    runtime_available = executable.is_file()
+    if runtime_available:
+        check(digest(executable) == runtime_hash, "available archived runtime executable changed")
+    return {"source_sha256": frozen["source_sha256"], "protocol_sha256": frozen["protocol_sha256"],
+            "theory_sha256": frozen["theory_sha256"], "runtime_source_sha256": runtime_hash,
+            "runtime_source_available": runtime_available, "runtime_hash_locally_verified": runtime_available}
+
+
+def accept(path):
+    saved = read_json(path)
+    bindings = check_frozen(saved)
+    status = saved["status"]
+    check(status in {"CH77_CANDIDATE", "EXCHANGE_LOCAL_MINIMUM", "MOVE_LIMIT", "UNKNOWN_LIMIT"}, "unfinished/error record")
+    check(saved["error"] is None and saved["general_optimality_claim"] is False, "error or unscoped optimality claim")
+    check(type(saved["alarm_fired"]) is bool, "alarm flag")
+    duration(saved["computation_wall_seconds"], "generator computation wall")
+    check(saved["computation_wall_seconds"] <= 62, "generator exceeded finite wall envelope")
+    if saved["alarm_fired"]:
+        check(saved["computation_wall_seconds"] >= 59, "premature alarm metadata")
+    if status == "UNKNOWN_LIMIT":
+        check(saved["alarm_fired"], "UNKNOWN without declared alarm")
+    started = datetime.fromisoformat(saved["started_utc"])
+    alarm_started = datetime.fromisoformat(saved["alarm_started_utc"])
+    finished = datetime.fromisoformat(saved["finished_computation_utc"])
+    check(started.tzinfo is not None and alarm_started.tzinfo is not None and finished.tzinfo is not None,
+          "UTC timestamps must include timezone")
+    check(started <= alarm_started <= finished, "generator timestamp chronology")
+    check(abs((finished - alarm_started).total_seconds() - saved["computation_wall_seconds"]) < 1,
+          "generator elapsed timestamp mismatch")
+    duration(saved["alarm_started_monotonic"], "alarm start monotonic")
+    resource = saved["resource"]
+    for key in ("user_cpu_seconds", "system_cpu_seconds", "maximum_rss_native"):
+        duration(resource[key], f"resource {key}")
+    check(resource["rss_unit"] in {"bytes", "KiB"}, "RSS unit")
+    verifier = load_verifier()
+    controls = saved["controls"]
+    if controls["status"] == "PASSED":
+        duration(controls["wall_seconds"], "semantic controls wall")
+        check(controls["wall_seconds"] <= saved["computation_wall_seconds"], "controls outlast computation")
+        independent_controls = finite_controls(verifier)
+        check(set(controls) == {"status", "wall_seconds", *independent_controls}, "completed control schema")
+        for name, expected in independent_controls.items():
+            check(controls[name] == expected, f"independent {name} control differs")
+        independent_controls = {"status": "RECONSTRUCTED", **independent_controls}
+    else:
+        check(status == "UNKNOWN_LIMIT", "unfinished controls with terminal target")
+        independent_controls = check_partial_controls(controls)
+    construction = saved["construction"]
+    initial_rows = check_construction(construction)
+    if controls["status"] != "PASSED":
+        check(construction["status"] == "NOT_STARTED", "construction preceded completed controls")
+    target = saved["target"]
+    check(target["status"] == status, "top-level/target status mismatch")
+    states, iterations = target["states"], target["iterations"]
+    check(type(states) is list and type(iterations) is list, "target history lists")
+    bounded_integer(target["accepted_moves"], 0, MAX_MOVES, "accepted moves")
+    bounded_integer(target["complete_iteration_count"], 0, MAX_MOVES, "complete iteration count")
+    check(target["complete_iteration_count"] == len(iterations), "complete iteration count mismatch")
+    check(len(states) <= MAX_MOVES + 1, "state limit")
+    if not states:
+        check(not iterations and target["accepted_moves"] == 0 and status == "UNKNOWN_LIMIT", "empty target history")
+        check_pending(target["pending"], None, 0)
+        if target["pending"] is not None:
+            check(construction["status"] == "COMPLETE", "initial powers preceded complete construction")
+        return {"status": "ACCEPTED", "research_verdict": "UNKNOWN", "generator_record_sha256": digest(path),
+                "generator_bindings": bindings, "generator_imported": False, "states_checked": 0,
+                "complete_scans_checked": 0, "matching_rounds_checked": len(construction["rounds"]),
+                "construction_pending_metadata": construction["pending"],
+                "semantic_control": independent_controls, "target_status": status,
+                "pending_metadata": target["pending"], "target_exclusion_certified": False,
+                "exchange_local_minimum_certified": False,
+                "scope": "Only complete matching rounds and completed controls; no complete target graph was archived."}
+    check(controls["status"] == "PASSED" and construction["status"] == "COMPLETE", "target lacks completed prerequisites")
+    check(states[0]["adjacency"] == initial_rows, "target start differs from seven reconstructed matchings")
+    graph_records = []
+    scan_records = []
+    cardinalities = Counter()
+    changed_row_counts = Counter()
+    previous_rows = previous_traces = previous_powers = None
+    last_powers = None
+    distinct = set()
+    for index, state in enumerate(states):
+        check(type(state["state_index"]) is int and state["state_index"] == index, "state chronology")
+        check(state["accepted_from_iteration"] == (index if index else None), "state acceptance chronology")
+        rows = state["adjacency"]
+        graph = verifier.verify_graph_data({"n": N, "r": R, "adjacency": rows}, ch77=True)
+        check(graph["algorithms_agree"] and graph["positive_degree_cycle_exists"], "independent graph girth disagreement")
+        check(all(row == sorted(row) for row in rows), "unsorted archived adjacency")
+        indegrees = [sum(v in row for row in rows) for v in range(N)]
+        check(indegrees == [R] * N == state["indegree"] == state["outdegree"], "full incoming/outgoing degree certificate")
+        check(state["arc_count"] == N * R and state["adjacency_sha256"] == adjacency_digest(rows), "state arc/hash metadata")
+        powers = integer_powers(rows)
+        actual_traces = traces(powers)
+        check(state["traces"] == actual_traces and all(type(value) is int for value in state["traces"]), "full integer trace mismatch")
+        check(state["girth"] == graph["bfs_girth"], "state actual girth")
+        first = next((length for length, value in enumerate(actual_traces, 2) if value), None)
+        check(first == (state["girth"] if state["girth"] <= K else None), "trace zero-prefix/girth mismatch")
+        check(state["adjacency_sha256"] not in distinct, "repeated graph under strict descent")
+        distinct.add(state["adjacency_sha256"])
+        if index:
+            check(index - 1 < len(iterations), "state has no committed transition")
+            iteration = iterations[index - 1]
+            scan = complete_scan(previous_rows, previous_powers)
+            check_iteration(iteration, index, index - 1, scan)
+            best = scan["best"]
+            check(iteration["decision"] == "ACCEPTED" and iteration["chosen"] == best,
+                  "selected exchange differs from complete independent optimum")
+            check(tuple(best["f"]) < (0,) * K and tuple(best["delta"]) < (0,) * (K - 1), "non-strict selected move")
+            check(iteration["output_state_index"] == index and rows == apply_exchange(previous_rows, best),
+                  "literal simultaneous adjacency update differs")
+            changed_rows = sum(old != new for old, new in zip(previous_rows, rows))
+            check(changed_rows == 2 * best["m"], "actual changed-row count differs from balanced cardinality")
+            cardinalities[best["m"]] += 1
+            changed_row_counts[changed_rows] += 1
+            check(actual_traces == [a + b for a, b in zip(previous_traces, best["delta"])]
+                  and tuple(actual_traces) < tuple(previous_traces), "selected full-graph trace decrease")
+            duration(iteration["iteration_wall_seconds"], "complete iteration wall")
+            scan_records.append({key: scan[key] for key in ("pair_count", "candidate_count", "candidate_sha256")})
+        graph_records.append(graph)
+        previous_rows, previous_traces, previous_powers = rows, actual_traces, powers
+        last_powers = powers
+    moves = len(states) - 1
+    check(target["accepted_moves"] == moves, "accepted move/state count")
+    local_minimum = status == "EXCHANGE_LOCAL_MINIMUM"
+    if local_minimum:
+        check(len(iterations) == moves + 1 and moves < MAX_MOVES, "terminal full-scan count")
+        iteration = iterations[-1]
+        scan = complete_scan(previous_rows, last_powers)
+        check_iteration(iteration, moves + 1, moves, scan)
+        check(iteration["decision"] == status and iteration["chosen"] is None and iteration["output_state_index"] == moves,
+              "local-minimum terminal iteration")
+        check(tuple(scan["best"]["f"]) == (0,) * K and scan["strict_improving_move_count"] == 0,
+              "false balanced-exchange local minimum")
+        duration(iteration["iteration_wall_seconds"], "terminal scan wall")
+        scan_records.append({key: scan[key] for key in ("pair_count", "candidate_count", "candidate_sha256")})
+    else:
+        check(len(iterations) == moves, "unexplained complete iteration")
+    if status == "MOVE_LIMIT":
+        check(moves == MAX_MOVES, "wrong move-limit outcome")
+    elif status == "UNKNOWN_LIMIT":
+        check(moves < MAX_MOVES, "UNKNOWN after move limit")
+    if status == "CH77_CANDIDATE":
+        check(graph_records[-1]["is_ch77_counterexample"] and not any(previous_traces), "candidate fails strict CH77 verifier")
+    else:
+        check(not graph_records[-1]["is_ch77_counterexample"] and any(previous_traces), "unreported verified candidate")
+    if status != "UNKNOWN_LIMIT":
+        check(target["pending"] is None, "normal terminal record has pending work")
+    check_pending(target["pending"], previous_rows, len(iterations))
+    check(sum(iteration["iteration_wall_seconds"] for iteration in iterations) <= saved["computation_wall_seconds"],
+          "complete scan durations exceed computation")
+    return {"status": "ACCEPTED", "research_verdict": "COUNTEREXAMPLE" if status == "CH77_CANDIDATE" else "UNKNOWN",
+            "generator_record_sha256": digest(path), "generator_bindings": bindings, "generator_imported": False,
+            "semantic_control": independent_controls, "matching_rounds_checked": len(construction["rounds"]),
+            "construction_replay": "Pinned random stream and independent explicit-stack augmenting paths",
+            "states_checked": len(states), "distinct_labeled_graphs": len(distinct), "accepted_moves": moves,
+            "complete_scans_checked": len(iterations), "candidate_representatives_checked": sum(s["candidate_count"] for s in scan_records),
+            "selected_cardinality_histogram": dict(sorted(cardinalities.items())),
+            "actual_changed_row_histogram": dict(sorted(changed_row_counts.items())),
+            "scan_records": scan_records, "graphs": graph_records,
+            "girth_histogram": dict(sorted(Counter(graph["bfs_girth"] for graph in graph_records).items())),
+            "target_status": status, "exchange_local_minimum_certified": local_minimum,
+            "target_exclusion_certified": False, "pending_metadata": target["pending"],
+            "pending_scope": "Exact domain counts and phase chronology only; no partial candidate values or proposed adjacency are archived.",
+            "full_graph_exact_cover": "77/7 = 11 by checked uniform incoming/outgoing degrees",
+            "scope": "Every archived complete graph, matching round and committed candidate scan; canonical fixed-size representatives cover legal subsets by the reviewed signed sorting theorem. No global optimum or all-graph exclusion."}
+
+
+def check_iteration(iteration, number, input_index, scan):
+    check(type(iteration["iteration"]) is int and iteration["iteration"] == number
+          and iteration["input_state_index"] == input_index, "complete scan chronology")
+    for key in ("pair_count", "candidate_count", "candidate_sha256"):
+        check(iteration[key] == scan[key], f"complete scan {key} mismatch")
+    check(scan["pair_count"] == N * (N - 1) // 2, "incomplete pair domain")
+
+
+def timeout(signum, frame):
+    raise TimeoutError("120-second independent acceptance limit")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("record", nargs="?", type=Path, default=HERE / "direction_return_exchange_run.json")
+    parser.add_argument("--output", type=Path, default=HERE / "direction_return_exchange_accept.json")
+    args = parser.parse_args()
+    check(not args.output.exists(), "refusing to overwrite acceptance output")
+    check(platform.python_version() == "3.13.2", "requires pinned Python 3.13.2")
+    started = time.monotonic()
+    started_utc = datetime.now(timezone.utc).isoformat()
+    old_handler = signal.signal(signal.SIGALRM, timeout)
+    signal.setitimer(signal.ITIMER_REAL, ACCEPTANCE_SECONDS)
+    try:
+        result = accept(args.record)
+        result.update(source_sha256=digest(Path(__file__).resolve()), python=platform.python_version(),
+                      strict_verifier_sha256=VERIFIER_SHA256, solver_calls=0, optimizer_calls=0,
+                      started_utc=started_utc, finished_utc=datetime.now(timezone.utc).isoformat(),
+                      elapsed_seconds=time.monotonic() - started, limit_seconds=ACCEPTANCE_SECONDS)
+        with args.output.open("x") as stream:
+            json.dump(result, stream, indent=2, sort_keys=True)
+            stream.write("\n")
+    finally:
+        signal.setitimer(signal.ITIMER_REAL, 0)
+        signal.signal(signal.SIGALRM, old_handler)
+    print(json.dumps({key: result[key] for key in ("status", "target_status", "states_checked", "complete_scans_checked",
+                                                  "exchange_local_minimum_certified", "elapsed_seconds")}))
+
+
+if __name__ == "__main__":
+    main()

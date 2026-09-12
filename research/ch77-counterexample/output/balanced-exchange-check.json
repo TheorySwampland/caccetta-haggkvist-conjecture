@@ -1,0 +1,809 @@
+{
+  "coalition": {
+    "common_parent_guarantee": "Every set of at most eleven child arcs occurs together in a parent; parental absence of cycles through eleven is inherited.",
+    "degree_bound": "A common parental maximum outdegree d0 <= 10 is inherited; total-order parents need not meet that bounded-degree premise.",
+    "dissent_rule": "Missing parent indices lie in one star of the pair-index graph.",
+    "graph_class_separation_proved": false,
+    "graph_or_solver_execution": false,
+    "independent_competitive_parent_family_supplied": false,
+    "label_count": 13,
+    "literature_novelty_claim": false,
+    "nakamura_number": 12,
+    "parent_indices": 78,
+    "retained_fraction": "Uniform-parent expected child-arc fraction at least 11/13; equality for full-star patterns. Under the full-star setup, obtaining the fraction 11/13 for every fixed parent requires balanced center frequencies.",
+    "source": "direction_coalition.md",
+    "source_connection": {
+      "accessed_on": "2026-09-13",
+      "authors": [
+        "Josep Freixas",
+        "Sascha Kurz"
+      ],
+      "revised_on": "2018-11-29",
+      "scope": "Definition and bibliographic connection; the concrete operator and proofs are derived in the note.",
+      "title": "Bounds for the Nakamura number",
+      "url": "https://arxiv.org/abs/1711.06611v3",
+      "version": "arXiv:1711.06611v3"
+    },
+    "status": "reviewed_exact_operator_missing_independent_parent_input",
+    "weighted_threshold_separation": "Whole Boolean rule on these fixed parent coordinates is not any single weighted threshold."
+  },
+  "combined": {
+    "actual_changed_row_histogram": {
+      "10": 4,
+      "2": 188,
+      "4": 21,
+      "6": 14,
+      "8": 4
+    },
+    "checkpoint_shared": true,
+    "committed_complete_scans": 232,
+    "distinct_labeled_graphs": 232,
+    "exchange_local_minimum_certified": true,
+    "final_girth": 4,
+    "full_graph_exact_cover": "11",
+    "girth_histogram": {
+      "2": 8,
+      "3": 15,
+      "4": 209
+    },
+    "initial_girth": 2,
+    "isomorphism_classes_computed": false,
+    "maximum_observed_changed_rows": 10,
+    "moves_changing_more_than_two_rows": 43,
+    "optimized_representatives": 4930546,
+    "ordinary_two_edge_switch_stationarity_certified": true,
+    "representative_scope": "One canonical exact optimum per destination-pair/cardinality, not the count of all raw subset exchanges. Partial first-run scan values are excluded.",
+    "selected_cardinality_histogram": {
+      "1": 188,
+      "2": 21,
+      "3": 14,
+      "4": 4,
+      "5": 4
+    },
+    "stored_graph_occurrences": 233,
+    "strict_moves": 231,
+    "unrestricted_row_stationarity_certified": false
+  },
+  "counterexample": false,
+  "direction": {
+    "assessment": "Fresh full adjacency and a degree invariant prevent acyclic exterior loss but still reach a restricted minimum containing a four-cycle. Changing more rows does not strengthen this neighborhood stationary set.",
+    "comparison_scope": "No controlled performance comparison with the older different input, and no proof that regularity caused the obstruction.",
+    "continuation_evidence": {
+      "first_run_states": [
+        163,
+        164,
+        169
+      ],
+      "fourth_traces": [
+        40,
+        36,
+        32
+      ],
+      "reason": "Late four-cycle removal resumed after intervening fifth-trace improvements; the timed cutoff was not stationarity."
+    },
+    "decision": "The selected trajectory and its one justified continuation end here. No third run, seed change, automatic local endpoint repair or neighboring exchange-domain scan is selected.",
+    "domain": "Complete mother-conjecture counterexample remains the goal; CH77 preferred, other parameters and global-method and independent-construction lanes available.",
+    "historical_unknown_status_changed": false,
+    "new_followup_search_selected": false,
+    "next_question": "Seek a concrete short-return interaction or independently motivated graph input. The coalition operator lacks competitive parents and does not by itself select computation."
+  },
+  "entry_reread_in_full": true,
+  "execution": {
+    "all_process_handles_terminal": true,
+    "continuation_initial_construction_reexecuted": false,
+    "continuation_selected_after_first_acceptance": true,
+    "continuation_semantic_controls_reexecuted": false,
+    "dependencies": "standard library",
+    "descent_process_invocations": 2,
+    "fresh_seed_restarts": 0,
+    "generator_semantic_control_suites": 1,
+    "independent_matching_replays": 1,
+    "independent_semantic_control_reconstructions": 1,
+    "initial_matching_constructions": 1,
+    "lp_calls": 0,
+    "original_trajectory_replay": 0,
+    "other_read_only_analysis": "Saved-artifact counts, traces, provenance and textual/source reviews; no additional target generation.",
+    "partial_scan_scope": "The interrupted first scan retains phase/count chronology only. The continuation recomputes that scan from the exact accepted endpoint; discarded partial candidate values are not certified.",
+    "post_execution_source_corrections": 0,
+    "python": "3.13.2",
+    "repeated_acceptance_invocations": 0,
+    "runtime_executable": {
+      "hash_locally_verified_by_both_acceptances": true,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
+      "scope": "External runtime binding, not a Git source path.",
+      "sha256": "b6019173e99ba481ce8a2852ffbf19cdaa9b7352d7e40c92bbd408d47da11b2b"
+    },
+    "sat_or_external_optimizer_calls": 0,
+    "separate_build_or_import_only_invocations": 0,
+    "separate_component_verification_invocations": 0,
+    "sequential_continuations": 1,
+    "terminal_structure_extractions_within_acceptance": 1,
+    "tie_moves": 0,
+    "time_scope": "Each generation has one sixty-second computation alarm; finite final JSON persistence is outside it and separately timed. Each independent acceptor has its own pre-execution 120-second limit.",
+    "trajectory_acceptor_invocations": 2
+  },
+  "goal_status": "active",
+  "historical_record": {
+    "baseline_commit": "06efa2def40b195c21660c8313638545ada190d8",
+    "old_audits_modified": false,
+    "old_execution_fields_modified": false,
+    "older_audits_checked": 68
+  },
+  "initial_construction": {
+    "adjacency_sha256": "1fe44e527bcf39785b2c64c508dafbd8f9e2c324729270b4cde8be9775f45e3b",
+    "builder": "Seven complement matchings; roots shuffled then root-label-ordered priority shuffles; recursive Kuhn",
+    "completeness_proof": "At each round the unused loopless bipartite domain is regular, so Hall guarantees a perfect matching.",
+    "independently_replayed": true,
+    "matching_rounds": 7,
+    "priority_and_matching_journals_archived": true,
+    "seed": 20260913,
+    "source": "direction_return_exchange_run.py",
+    "uniform_sampling_claim": false
+  },
+  "method": {
+    "all_graph_exclusion": false,
+    "balanced_indegree_restriction": true,
+    "coefficients": "Signed full-matrix response coefficients, not root-deleted first-return counts.",
+    "connectivity_filter": false,
+    "isomorphism_filter": false,
+    "move": "Exchange equal-cardinality sets of exclusive owners for two destination columns; signed rank-one update, exact profile sorting per size, all 2926 pairs compared.",
+    "n": 77,
+    "objective": "Lexicographic exact integer trace vector; later coordinates may increase when an earlier one decreases.",
+    "old_graph_input": false,
+    "r": 7,
+    "regularity_scope": "Diagnostic invariant, not a without-loss reduction of CH77.",
+    "selection": "Lexicographic f, then x,y,m,P,M; labels ascending within equal profiles on both sides; only strict improvement.",
+    "stationarity_limitation": "Block stationarity equals ordinary two-edge-switch stationarity. Every unrestricted outgoing-row minimum is stationary for these blocks; the converse is not established for this endpoint.",
+    "supplied_circulant": false,
+    "symmetry_constraint": false,
+    "theoretical_maximum_changed_rows": 14,
+    "theory": "direction_return_exchange.md",
+    "trace_lengths": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "new_extremal_benchmark": false,
+  "previous_commit": "06efa2def40b195c21660c8313638545ada190d8",
+  "previous_goal_turn": "progress: unrestricted exact-row descent and independently verified known cyclic core",
+  "recorded_on": "2026-09-13",
+  "review": "Independent exact exchange proof and limitations, root full source/protocol reads, separately implemented acceptances and static reviews, conditional strongness proof reviewed by two analysts, independent coalition proof review, final reporting review. Reporting was clarified to distinguish uncertified unrestricted-row stationarity from a proved failure of that property; frozen executable bytes unchanged.",
+  "run": {
+    "finish": {
+      "acceptance": {
+        "accepted_moves": 60,
+        "accepted_predecessor": {
+          "acceptance_sha256": "2d918ed7ffa2d302b3ebc76cea7c36618aed7cee692a003b99b0b261e0f1e43a",
+          "controls_reexecuted": false,
+          "matching_reconstructed": false,
+          "result_sha256": "9a85c153f540be51a00098406361af333059b6180f2ee720a2a7b80d541500b0",
+          "source_sha256": "354a091e669323b8d32f0fae961792490105dc143543ee14419c1dc1db49e33b",
+          "status": "ACCEPTED_PREDECESSOR"
+        },
+        "actual_changed_row_histogram": {
+          "2": 59,
+          "4": 1
+        },
+        "candidate_representatives_checked": 1296372,
+        "complete_scans_checked": 61,
+        "construction_reexecuted": false,
+        "cumulative_accepted_moves": 231,
+        "distinct_labeled_graphs": 61,
+        "elapsed_seconds": 24.768525541003328,
+        "exchange_local_minimum_certified": true,
+        "finished_utc": "2026-09-12T17:38:20.625589+00:00",
+        "full_graph_exact_cover": "77/7 = 11 by checked uniform incoming/outgoing degrees",
+        "generator_bindings": {
+          "engine_protocol_sha256": "37d06c1afc9c87d0f15c2369e1e5b8ec7514830919131e35172b4b14d296e65b",
+          "engine_sha256": "330cf2ea36f072b458dcdb1569dad4d90b977f47e6bf2c6feb7d8cc45116fd50",
+          "protocol_sha256": "ba12979dc88e2bd29d116c150e59f0d33dcb43fb825e52df6b5e45b555d18d39",
+          "runtime_hash_locally_verified": true,
+          "runtime_source_available": true,
+          "runtime_source_sha256": "b6019173e99ba481ce8a2852ffbf19cdaa9b7352d7e40c92bbd408d47da11b2b",
+          "source_sha256": "f6cb3c0eaccb56a6879da4440b2aed0c64fb59b002f84c6fdea51fd097f42006",
+          "theory_sha256": "6101891ab1395abe2a349adf32d366d45bbd5a606d41df69957633c3f4ab1591"
+        },
+        "generator_imported": false,
+        "generator_record_sha256": "9d314d37e28b17da7da6623e936d62b3d1c6b4a363a3bf1ad41b4e4537198dea",
+        "girth_histogram": {
+          "4": 61
+        },
+        "independent_mathematical_routines_reused_from_sha256": "354a091e669323b8d32f0fae961792490105dc143543ee14419c1dc1db49e33b",
+        "limit_seconds": 120,
+        "matching_rounds_checked": 0,
+        "optimizer_calls": 0,
+        "pending_metadata": null,
+        "pending_scope": "Exact domain counts and phase chronology only; no partial candidate values or proposed adjacency are archived.",
+        "python": "3.13.2",
+        "record": "direction_return_exchange_finish_accept.json",
+        "research_verdict": "UNKNOWN",
+        "scope": "Every archived complete continuation graph and committed candidate scan; the bound original acceptance supplies earlier control and matching verification without repetition. Canonical fixed-size representatives cover legal subsets by the reviewed signed sorting theorem. No global optimum or all-graph exclusion.",
+        "selected_cardinality_histogram": {
+          "1": 59,
+          "2": 1
+        },
+        "semantic_controls_reexecuted": false,
+        "solver_calls": 0,
+        "source": "direction_return_exchange_finish_accept.py",
+        "source_sha256": "cae6a48369715821fb9d92529efe83ca32821dd73b496b71cf49cb12b97f82a6",
+        "started_utc": "2026-09-12T17:37:55.856944+00:00",
+        "states_checked": 61,
+        "status": "ACCEPTED",
+        "strict_verifier_sha256": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+        "target_exclusion_certified": false,
+        "target_status": "EXCHANGE_LOCAL_MINIMUM"
+      },
+      "accepted_moves": 60,
+      "alarm_fired": false,
+      "candidate_representatives": 1296372,
+      "complete_scans": 61,
+      "computation_wall_seconds": 23.320674457994755,
+      "error": null,
+      "final_adjacency_sha256": "0c042256de7404e00249bd320256d03f50434751a002dcc6cb4cc99e83c7d7aa",
+      "final_scan": {
+        "candidate_count": 21252,
+        "candidate_sha256": "aab1ad170c69f2889d82fd946e87a38b856a0dc8237d47778ba844d95134ac89",
+        "pair_count": 2926
+      },
+      "final_trace": [
+        0,
+        0,
+        4,
+        11075,
+        124032,
+        955843,
+        6497004,
+        42365826,
+        280869675,
+        1928373436
+      ],
+      "finished_computation_utc": "2026-09-12T17:35:09.962595+00:00",
+      "first_changed_trace_coordinate_histogram": {
+        "4": 7,
+        "5": 53
+      },
+      "initial_adjacency_sha256": "e14795dc34c38e40205fdf033fe6b63fbbf88049ee21e6be16bf64ec27e78f60",
+      "initial_trace": [
+        0,
+        0,
+        32,
+        13510,
+        133482,
+        954436,
+        6274208,
+        40802049,
+        276011220,
+        1933309576
+      ],
+      "limit_seconds": 60,
+      "move_limit": 341,
+      "pending": null,
+      "persistence_wall_seconds": 0.0031919159810058773,
+      "process_exit_code": 0,
+      "process_handle_polled_terminal": true,
+      "protocol": "direction_return_exchange_finish.md",
+      "record": "direction_return_exchange_finish.json",
+      "resource": {
+        "maximum_rss_native": 42057728,
+        "rss_unit": "bytes",
+        "system_cpu_seconds": 0.095041,
+        "user_cpu_seconds": 23.04272
+      },
+      "source": "direction_return_exchange_finish.py",
+      "started_utc": "2026-09-12T17:34:46.641240+00:00",
+      "state_occurrences": 61,
+      "status": "EXCHANGE_LOCAL_MINIMUM"
+    },
+    "run": {
+      "acceptance": {
+        "accepted_moves": 171,
+        "actual_changed_row_histogram": {
+          "10": 4,
+          "2": 129,
+          "4": 20,
+          "6": 14,
+          "8": 4
+        },
+        "candidate_representatives_checked": 3634174,
+        "complete_scans_checked": 171,
+        "construction_replay": "Pinned random stream and independent explicit-stack augmenting paths",
+        "distinct_labeled_graphs": 172,
+        "elapsed_seconds": 65.97162116703112,
+        "exchange_local_minimum_certified": false,
+        "finished_utc": "2026-09-12T17:26:58.878801+00:00",
+        "full_graph_exact_cover": "77/7 = 11 by checked uniform incoming/outgoing degrees",
+        "generator_bindings": {
+          "protocol_sha256": "37d06c1afc9c87d0f15c2369e1e5b8ec7514830919131e35172b4b14d296e65b",
+          "runtime_hash_locally_verified": true,
+          "runtime_source_available": true,
+          "runtime_source_sha256": "b6019173e99ba481ce8a2852ffbf19cdaa9b7352d7e40c92bbd408d47da11b2b",
+          "source_sha256": "330cf2ea36f072b458dcdb1569dad4d90b977f47e6bf2c6feb7d8cc45116fd50",
+          "theory_sha256": "6101891ab1395abe2a349adf32d366d45bbd5a606d41df69957633c3f4ab1591"
+        },
+        "generator_imported": false,
+        "generator_record_sha256": "9a85c153f540be51a00098406361af333059b6180f2ee720a2a7b80d541500b0",
+        "girth_histogram": {
+          "2": 8,
+          "3": 15,
+          "4": 149
+        },
+        "limit_seconds": 120,
+        "matching_rounds_checked": 7,
+        "optimizer_calls": 0,
+        "pending_metadata": {
+          "candidates_completed": 13329,
+          "iteration": 172,
+          "pairs_completed": 1832,
+          "phase": "pair_scan"
+        },
+        "pending_scope": "Exact domain counts and phase chronology only; no partial candidate values or proposed adjacency are archived.",
+        "python": "3.13.2",
+        "record": "direction_return_exchange_accept.json",
+        "research_verdict": "UNKNOWN",
+        "scope": "Every archived complete graph, matching round and committed candidate scan; canonical fixed-size representatives cover legal subsets by the reviewed signed sorting theorem. No global optimum or all-graph exclusion.",
+        "selected_cardinality_histogram": {
+          "1": 129,
+          "2": 20,
+          "3": 14,
+          "4": 4,
+          "5": 4
+        },
+        "semantic_control": {
+          "four_vertex": {
+            "case_sha256": "7d2f2487377afaca9300e13114bf63c85bb038cc204972d5487b8e7135e96f97",
+            "fixed_m_optima_checked": 1188,
+            "graph_count": 162,
+            "maximum_m": 1,
+            "pair_count": 972,
+            "recurrence_length_comparisons": 13068,
+            "subset_choice_count": 1188
+          },
+          "six_vertex": {
+            "adjacency": [
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "case_sha256": "1db7eec57a1a07120bc3c4dd25a1b18bfe459dd8a2c8bc9978d2e226d2f4d9dc",
+            "fixed_m_optima_checked": 31,
+            "girth": 2,
+            "graph_count": 1,
+            "maximum_m": 2,
+            "pair_count": 15,
+            "recurrence_length_comparisons": 528,
+            "subset_choice_count": 48,
+            "traces": [
+              8,
+              6,
+              20,
+              30,
+              68,
+              126,
+              260,
+              510,
+              1028,
+              2046
+            ]
+          },
+          "status": "RECONSTRUCTED",
+          "twelve_cycle": {
+            "adjacency": [
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                11
+              ],
+              [
+                0
+              ]
+            ],
+            "candidate_count": 120,
+            "candidate_sha256": "43b0835fcf1d8eb9fa482dca8f638ea9c391e21d334ea9cd173dff2495ecbc94",
+            "girth": 12,
+            "pair_count": 66,
+            "strict_improving_move_count": 0,
+            "traces": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "solver_calls": 0,
+        "source": "direction_return_exchange_accept.py",
+        "source_sha256": "354a091e669323b8d32f0fae961792490105dc143543ee14419c1dc1db49e33b",
+        "started_utc": "2026-09-12T17:25:52.906817+00:00",
+        "states_checked": 172,
+        "status": "ACCEPTED",
+        "strict_verifier_sha256": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+        "target_exclusion_certified": false,
+        "target_status": "UNKNOWN_LIMIT"
+      },
+      "accepted_moves": 171,
+      "alarm_fired": true,
+      "candidate_representatives": 3634174,
+      "complete_scans": 171,
+      "computation_wall_seconds": 60.00829808303388,
+      "error": null,
+      "final_adjacency_sha256": "e14795dc34c38e40205fdf033fe6b63fbbf88049ee21e6be16bf64ec27e78f60",
+      "final_scan": {
+        "candidate_count": 21252,
+        "candidate_sha256": "5e2c68230e3e9250754d1d580c0ce306f51353b563defa84a01569abc7223d05",
+        "pair_count": 2926
+      },
+      "final_trace": [
+        0,
+        0,
+        32,
+        13510,
+        133482,
+        954436,
+        6274208,
+        40802049,
+        276011220,
+        1933309576
+      ],
+      "finished_computation_utc": "2026-09-12T17:24:05.102031+00:00",
+      "first_changed_trace_coordinate_histogram": {
+        "2": 8,
+        "3": 15,
+        "4": 135,
+        "5": 13
+      },
+      "initial_adjacency_sha256": "1fe44e527bcf39785b2c64c508dafbd8f9e2c324729270b4cde8be9775f45e3b",
+      "initial_trace": [
+        48,
+        333,
+        2388,
+        16910,
+        117567,
+        824159,
+        5759628,
+        40351023,
+        282523948,
+        1977337549
+      ],
+      "limit_seconds": 60,
+      "move_limit": 512,
+      "pending": {
+        "candidates_completed": 13329,
+        "iteration": 172,
+        "pairs_completed": 1832,
+        "phase": "pair_scan"
+      },
+      "persistence_wall_seconds": 0.010955083998851478,
+      "process_exit_code": 0,
+      "process_handle_polled_terminal": true,
+      "protocol": "direction_return_exchange_run.md",
+      "record": "direction_return_exchange_run.json",
+      "resource": {
+        "maximum_rss_native": 35520512,
+        "rss_unit": "bytes",
+        "system_cpu_seconds": 0.164876,
+        "user_cpu_seconds": 59.871774
+      },
+      "source": "direction_return_exchange_run.py",
+      "started_utc": "2026-09-12T17:23:05.092967+00:00",
+      "state_occurrences": 172,
+      "status": "UNKNOWN_LIMIT"
+    }
+  },
+  "schema_version": 1,
+  "source_resolution": {
+    "kind": "record_commit",
+    "path_base": "research/ch77-counterexample/work",
+    "record_path": "research/ch77-counterexample/output/balanced-exchange-check.json",
+    "rule": "Resolve top-level source_sha256 against the unique Git commit introducing this immutable audit path, using git log --diff-filter=A from repository root. Before its first commit only, use worktree bytes. Missing or ambiguous history after commit is unresolved, never a live-tree fallback. Corrections require a new audit path."
+  },
+  "source_sha256": {
+    "../.python-version": "f8237a9fc32a95b709a7ebe37ce43ffe209e90001405f777fc6075d93bce1eb8",
+    "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
+    "../README.md": "63ff72c12787efae404ff2d626912682d188d387b0f959ad1dfecb4e889254b6",
+    "../input/statement.md": "028b34f17e3f5a910a84aa485ab1f208d5edf5883ed46f42105ce23f09251d9c",
+    "../output/report.md": "f1386af75fa33c3e97dad91e52b062241674e8b6dec5ee9ada6e254efd838817",
+    "../output/return-descent-check.json": "e8f2c61766be19e884cdbf3d67c296651e85486da86d6bd101d5c846ded413ff",
+    "direction.md": "76e56d7250d3441be376719c87d408c146f6d9366699b35420fda9c90348d7c2",
+    "direction_amalgamation.md": "7070c1bec888f7f4dfc48605334d298678d0cecfa41d2dee259f2a9f4d28f1d8",
+    "direction_coalition.md": "9ca62063a1227cc247d4fee971d00718617b0180cbcac28a3a3a71016bd8f194",
+    "direction_convex_generation.md": "94aff37fdd8ae7b3f69c0180c424949f5e776778f666c2a08182523d1b052fdb",
+    "direction_dag_suppression.md": "146316a3b61796f8e9dc45f21a3cfba926f438aa0873ce4313191d83ee7dbb83",
+    "direction_duality.md": "2c244d9ca5f9ebfc4f4e8091839e1af65cd7b66001e57f88f6511a92208760d1",
+    "direction_majority.md": "267a7e72f5e756b2aff92037b1ece60c6a9451fda88a41723939e68974395b67",
+    "direction_majority_bound.md": "73f4faf83aee985cc7d3017263a44b5962e891123e18675db5ece15e977e53b2",
+    "direction_rectangle_theory.md": "fa5d0f8ba34b975d32b84124387226c6e56d0c2dc97450068e958a69b9c7d432",
+    "direction_return_exchange.md": "6101891ab1395abe2a349adf32d366d45bbd5a606d41df69957633c3f4ab1591",
+    "direction_return_exchange_accept.json": "2d918ed7ffa2d302b3ebc76cea7c36618aed7cee692a003b99b0b261e0f1e43a",
+    "direction_return_exchange_accept.py": "354a091e669323b8d32f0fae961792490105dc143543ee14419c1dc1db49e33b",
+    "direction_return_exchange_finish.json": "9d314d37e28b17da7da6623e936d62b3d1c6b4a363a3bf1ad41b4e4537198dea",
+    "direction_return_exchange_finish.md": "ba12979dc88e2bd29d116c150e59f0d33dcb43fb825e52df6b5e45b555d18d39",
+    "direction_return_exchange_finish.py": "f6cb3c0eaccb56a6879da4440b2aed0c64fb59b002f84c6fdea51fd097f42006",
+    "direction_return_exchange_finish.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "direction_return_exchange_finish.stdout.log": "dfdc48133d53639fad7163969eee1b86f05a24281f641033e100283f8bde2ab2",
+    "direction_return_exchange_finish_accept.json": "026b8eecab84b61c2c3e8fe3cddb392e43d499a7cd26471d7aaf09f75528d75f",
+    "direction_return_exchange_finish_accept.py": "cae6a48369715821fb9d92529efe83ca32821dd73b496b71cf49cb12b97f82a6",
+    "direction_return_exchange_result.md": "32da574bdcc69e4cce26be318b1d826fe4a47021c26c906f2fc4f99a98ffb7b9",
+    "direction_return_exchange_run.json": "9a85c153f540be51a00098406361af333059b6180f2ee720a2a7b80d541500b0",
+    "direction_return_exchange_run.md": "37d06c1afc9c87d0f15c2369e1e5b8ec7514830919131e35172b4b14d296e65b",
+    "direction_return_exchange_run.py": "330cf2ea36f072b458dcdb1569dad4d90b977f47e6bf2c6feb7d8cc45116fd50",
+    "direction_return_exchange_run.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "direction_return_exchange_run.stdout.log": "911cb55b805130f61b012290748c403c9f9a1de2fa704cbd9dc0ba6106d9c843",
+    "direction_return_result.md": "da16ebbb1e12dad2d5795e1f4d471d5431bc5ccbaecfdd1e3d779aed8457dbc6",
+    "direction_return_row.md": "1d29df51ffb26b691dd7257afa356856d167cf09aa60c664a7f5a4b1733851b7",
+    "direction_state_calibration.md": "d6b9d09828d2a44cd618c747b0e413d8aabb34eb0e38b92d23943731b929efae",
+    "log.md": "c9b9d878b38a7da1b845dfb8f7b03d5040f582062020471e66247a5517b70780",
+    "regular_heuristic.md": "d933331b8c3639edcfb6a47b85cb726a77ea3451fd59ceda1dc799efde96fdc1",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  },
+  "status": "complete_fixed_balanced_exchange_trajectory_with_one_justified_continuation_and_independent_acceptance",
+  "strongness_theorem": {
+    "added_after_original_theory_execution": true,
+    "argument": "Cross-switch an edge of a globally shortest g-cycle with any edge in a different component of girth g2 >= g. A shortest old cycle disappears; every new cross-component simple cycle has length at least g+g2 > g.",
+    "conclusion": "The graph is strongly connected.",
+    "frozen_executed_theory_modified": false,
+    "hypothesis": "Finite loopless simple balanced digraph, positive outdegree at every vertex, positive trace cost through length eleven, and balanced-exchange stationarity.",
+    "independent_analytic_reviews": 2,
+    "proof": "direction_return_exchange_result.md",
+    "scope": "Zero cost and zero-outdegree isolated vertices are outside the conclusion. Strongness alone does not certify stationarity or large girth."
+  },
+  "target_exclusion_certified": false,
+  "target_research_verdict": "UNKNOWN",
+  "terminal_structure": {
+    "adjacency_sha256": "0c042256de7404e00249bd320256d03f50434751a002dcc6cb4cc99e83c7d7aa",
+    "all_components_have_no_external_edges": true,
+    "arc_count": 539,
+    "component_sizes": [
+      77
+    ],
+    "components_in_original_labels": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ]
+    ],
+    "cycle_count_reason": "At actual girth every closed walk is a simple cycle, counted once at each of its girth roots.",
+    "exact_in_outdegree": 7,
+    "extraction_within_continuation_acceptance": true,
+    "full_graph_exact_cover": "11",
+    "girth": 4,
+    "n": 77,
+    "non_vertex_transitivity_certified": true,
+    "record": "direction_return_exchange_finish_accept.json",
+    "rooted_closed_walk_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rooted_count_histogram": {
+      "0": 73,
+      "1": 4
+    },
+    "rooted_count_length": 4,
+    "scope": "Only the final archived graph. Unequal rooted counts certify nontransitivity; equal counts provide no isomorphism or transitivity classification.",
+    "separate_extraction_invocation": false,
+    "shortest_directed_cycles": 1,
+    "source": "direction_return_exchange_finish_accept.py",
+    "strongly_connected": true,
+    "uniform_primal_and_dual_coordinate": "1/7",
+    "unique_shortest_cycle_witness": [
+      12,
+      55,
+      59,
+      58,
+      12
+    ],
+    "vertex_transitivity_status": "DISPROVED_BY_ROOTED_COUNTS"
+  }
+}
