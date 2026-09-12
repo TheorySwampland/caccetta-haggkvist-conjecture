@@ -1,0 +1,404 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-09-12",
+  "previous_commit": "9fe7dc4973769d6fa2b010b768f0ecb3f3aa3b38",
+  "status": "complete_fixed_closure_diagnostic_and_reflection_calibration_no_retained_gain",
+  "goal_status": "active",
+  "counterexample": false,
+  "new_extremal_benchmark": false,
+  "entry_reread_in_full": true,
+  "direction": "Two independent global operations: free-parent two-step destination sharing, and incidence reflection preserving closed-walk counts. Retain distinct induced-girth-cover tradeoffs; no automatic local circulant renewal.",
+  "cycle_branch": {
+    "note": "direction_cycle_branch.md",
+    "hypothesis": "A directed cycle has full singleton successor rows except at most one owner; all outgoing rows are nonempty.",
+    "conclusion": "Full outgoing cover is at least actual girth; independent-set suppression preserves the hypothesis, including compressed loops.",
+    "frozen_parent": "new_fractional_result.json record 1; cycles of lengths 12 and 13 preclude a directed-cycle homomorphism of nontrivial period.",
+    "scope": "Does not classify arbitrary induced graphs or select a neighboring variant.",
+    "new_enumeration_calls": 0,
+    "review": "Two independent mathematical reviews and root full-note read."
+  },
+  "square": {
+    "protocol": "direction_square.md",
+    "result_note": "direction_square_result.md",
+    "operator": "Literal Boolean H=A OR A^2; generic construction retains loops; g(H)=ceil(g(A)/2).",
+    "domain": {
+      "n": 22,
+      "parent_exact_outdegree": 3,
+      "child_minimum_outdegree": 7,
+      "parent_arcs": "all offdiagonal arcs free",
+      "two_path": "T[u,w,v] iff A[u,w] and A[w,v], all distinct",
+      "child": "H=(A OR A^2) offdiagonal, exact iff",
+      "child_forbidden_cycles": [
+        2,
+        3
+      ],
+      "equivalent_parent_minimum_girth": 7,
+      "parent_loops": false,
+      "child_loops": false,
+      "indegree_constraint": null,
+      "connectivity_constraint": null,
+      "seed": null,
+      "anchor": null,
+      "symmetry_normalization": null
+    },
+    "matched_control": {
+      "parent_order": 22,
+      "parent_degree": 3,
+      "parent_girth": 8,
+      "child_degree": 6,
+      "child_girth": 4,
+      "child_exact_cover": "11/3"
+    },
+    "prospective_gain": {
+      "child_minimum_degree": 7,
+      "child_uniform_cover_upper_bound": "22/7",
+      "matched_cover_saving_lower_bound": "11/21",
+      "achieved": false
+    },
+    "runtime": {
+      "python": "3.13.2",
+      "python_sat": "1.9.dev15",
+      "solver": "CaDiCaL195 (CaDiCaL 1.9.5)",
+      "worker_processes_per_call": 1,
+      "proof_logging": false,
+      "solver_calls_total": 3,
+      "target_calls": 1,
+      "control_calls": 2,
+      "target_restart": false,
+      "target_correction": false,
+      "parameter_growth": false,
+      "optimizer_calls": 0
+    },
+    "call": {
+      "target": {
+        "status": "UNKNOWN",
+        "source_sha256": "2d5ce3b190ddfd97d2623f9cd69377291f78abf230beea7dc91e1ae771795f32",
+        "formula": {
+          "variables": 14696,
+          "clauses": 50105,
+          "clause_category": {
+            "parent_exact_outdegree": 4752,
+            "two_path_biconditional": 27720,
+            "square_biconditional": 10164,
+            "child_digon": 231,
+            "child_triangle": 3080,
+            "child_minimum_outdegree": 4158,
+            "fixed_control_parent_arc": 0
+          },
+          "parent_arc_variables": 462,
+          "child_arc_variables": 462,
+          "two_path_variables": 9240,
+          "variable_label_rule": "A IDs1..462 in lex(u,v), H463..924 in lex(u,v), T925..10164 in lex(u,w,v); all indexed vertices distinct where required; auxiliary IDs follow",
+          "dimacs_bytes": 739980,
+          "dimacs_sha256": "9aae1c3ade60a973d9a21087541641f5bb17e7a6f9c4445e42ff9c9c9a99befd",
+          "cardinality_encoding": "PySAT sequential counter",
+          "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_square.cnf",
+          "reconstruct": "Run the same source/environment with --mode target --prepare-only"
+        },
+        "limit": {
+          "solver_calls": 1,
+          "solver_wall_seconds": 120,
+          "worker_processes": 1,
+          "startup_wall_seconds": 20,
+          "deadline_origin": "worker monotonic marker immediately before the only solve call",
+          "automatic_restart": false
+        },
+        "started_utc": "2026-09-12T14:09:21.812073+00:00",
+        "finished_utc": "2026-09-12T14:11:21.873769+00:00",
+        "parent_observed_worker_wall_seconds": 120.005140458,
+        "worker_returncode": -9,
+        "resource": {
+          "worker_user_cpu_seconds": 117.142924,
+          "worker_system_cpu_seconds": 0.7629170000000001,
+          "worker_maximum_resident_set_size_native": 236896256,
+          "maximum_resident_set_size_unit": "bytes on macOS, kibibytes on Linux"
+        }
+      },
+      "control6": {
+        "status": "SAT",
+        "source_sha256": "2d5ce3b190ddfd97d2623f9cd69377291f78abf230beea7dc91e1ae771795f32",
+        "formula": {
+          "variables": 14520,
+          "clauses": 50171,
+          "clause_category": {
+            "parent_exact_outdegree": 4752,
+            "two_path_biconditional": 27720,
+            "square_biconditional": 10164,
+            "child_digon": 231,
+            "child_triangle": 3080,
+            "child_minimum_outdegree": 3762,
+            "fixed_control_parent_arc": 462
+          },
+          "parent_arc_variables": 462,
+          "child_arc_variables": 462,
+          "two_path_variables": 9240,
+          "variable_label_rule": "A IDs1..462 in lex(u,v), H463..924 in lex(u,v), T925..10164 in lex(u,w,v); all indexed vertices distinct where required; auxiliary IDs follow",
+          "dimacs_bytes": 736594,
+          "dimacs_sha256": "41feb473d98c0615e6b372919cf22b2ee59f57b2280c34ed4aaef2f8b7ea83e9",
+          "cardinality_encoding": "PySAT sequential counter",
+          "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_square.control6.cnf",
+          "reconstruct": "Run the same source/environment with --mode control6 --prepare-only"
+        },
+        "limit": {
+          "solver_calls": 1,
+          "solver_wall_seconds": 5,
+          "worker_processes": 1,
+          "startup_wall_seconds": 20,
+          "deadline_origin": "worker monotonic marker immediately before the only solve call",
+          "automatic_restart": false
+        },
+        "started_utc": "2026-09-12T14:07:33.755430+00:00",
+        "finished_utc": "2026-09-12T14:07:33.836567+00:00",
+        "parent_observed_worker_wall_seconds": 0.011133084,
+        "worker_returncode": 0,
+        "resource": {
+          "worker_user_cpu_seconds": 0.054488999999999996,
+          "worker_system_cpu_seconds": 0.008721,
+          "worker_maximum_resident_set_size_native": 47366144,
+          "maximum_resident_set_size_unit": "bytes on macOS, kibibytes on Linux"
+        }
+      },
+      "control7": {
+        "status": "UNSAT",
+        "source_sha256": "2d5ce3b190ddfd97d2623f9cd69377291f78abf230beea7dc91e1ae771795f32",
+        "formula": {
+          "variables": 14696,
+          "clauses": 50567,
+          "clause_category": {
+            "parent_exact_outdegree": 4752,
+            "two_path_biconditional": 27720,
+            "square_biconditional": 10164,
+            "child_digon": 231,
+            "child_triangle": 3080,
+            "child_minimum_outdegree": 4158,
+            "fixed_control_parent_arc": 462
+          },
+          "parent_arc_variables": 462,
+          "child_arc_variables": 462,
+          "two_path_variables": 9240,
+          "variable_label_rule": "A IDs1..462 in lex(u,v), H463..924 in lex(u,v), T925..10164 in lex(u,w,v); all indexed vertices distinct where required; auxiliary IDs follow",
+          "dimacs_bytes": 743040,
+          "dimacs_sha256": "a883b2ee6996ee199c5973bc152ebbdfe7caa6f25b70bb3c101a6f2ffd15ecd3",
+          "cardinality_encoding": "PySAT sequential counter",
+          "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_square.control7.cnf",
+          "reconstruct": "Run the same source/environment with --mode control7 --prepare-only"
+        },
+        "limit": {
+          "solver_calls": 1,
+          "solver_wall_seconds": 5,
+          "worker_processes": 1,
+          "startup_wall_seconds": 20,
+          "deadline_origin": "worker monotonic marker immediately before the only solve call",
+          "automatic_restart": false
+        },
+        "started_utc": "2026-09-12T14:08:56.623023+00:00",
+        "finished_utc": "2026-09-12T14:08:56.685574+00:00",
+        "parent_observed_worker_wall_seconds": 0.007627084,
+        "worker_returncode": 0,
+        "resource": {
+          "worker_user_cpu_seconds": 0.052131,
+          "worker_system_cpu_seconds": 0.007845999999999999,
+          "worker_maximum_resident_set_size_native": 46743552,
+          "maximum_resident_set_size_unit": "bytes on macOS, kibibytes on Linux"
+        }
+      }
+    },
+    "target_graph_found": false,
+    "target_exclusion": false,
+    "acceptance": {
+      "record": "direction_square_accept.json",
+      "status": "ACCEPTED",
+      "elapsed_seconds": 0.2546714579802938,
+      "python": "3.13.2",
+      "limit_seconds": 60,
+      "executions": 1,
+      "formula": {
+        "control6": {
+          "clauses": 50171,
+          "noncardinality_clauses_reconstructed": 41195,
+          "variables": 14520
+        },
+        "control7": {
+          "clauses": 50567,
+          "noncardinality_clauses_reconstructed": 41195,
+          "variables": 14696
+        },
+        "target": {
+          "clauses": 50105,
+          "noncardinality_clauses_reconstructed": 41195,
+          "variables": 14696
+        }
+      },
+      "target_equals_control7_without_fixed_parent_units": true,
+      "cardinality_scope": "Saved bytes and reviewed source bound; general sequential-counter regeneration not performed",
+      "control6_clauses_satisfied": 50171,
+      "control6_two_path_assignments_checked": 9240,
+      "control6_exact_cover": "11/3",
+      "control7_input_unit_refutation": {
+        "conflict_clause": [
+          476,
+          -12631,
+          12632
+        ],
+        "conflict_clause_index_zero_based": 46128,
+        "conflict_count": 1,
+        "derived_unit_count": 12966,
+        "initial_unit_clauses": 462,
+        "scope": "Input-unit refutation of fixed control7 only; no target exclusion"
+      },
+      "unit_trace_saved_and_independently_replayed": true,
+      "closure_calibration": {
+        "loopless_four_vertex_graphs": 4096,
+        "odd_even_cycle": [
+          {
+            "child_girth": 4,
+            "parent_girth": 7,
+            "parent_order": 7
+          },
+          {
+            "child_girth": 4,
+            "parent_girth": 8,
+            "parent_order": 8
+          }
+        ],
+        "parent_girth_histogram": {
+          "2": 3367,
+          "3": 180,
+          "4": 6,
+          "None": 543
+        },
+        "square_loop_cases_retained": 3367
+      },
+      "target": {
+        "interpretation": "UNKNOWN: no verified target graph and no UNSAT conclusion",
+        "mathematical_exclusion_claimed": false,
+        "observed_worker_wall_seconds": 120.005140458,
+        "reason": "120-second wall limit; worker killed; no restart or domain growth",
+        "saved_status": "UNKNOWN",
+        "solver_calls_started": 1,
+        "worker_returncode": -9
+      },
+      "new_solver_calls": 0,
+      "optimizer_calls": 0,
+      "review": "Root full-source read before execution; acceptor imports neither generator nor solver."
+    }
+  },
+  "reflection": {
+    "note": "direction_switch.md",
+    "result": "direction_switch.json",
+    "primary_reference": {
+      "title": "Godsil-McKay switching and isomorphism",
+      "author": [
+        "Aida Abiad",
+        "Andries E. Brouwer",
+        "Willem H. Haemers"
+      ],
+      "version": "arXiv:1406.4170v1",
+      "submitted_on": "2014-06-16",
+      "accessed_on": "2026-09-12",
+      "url": "https://arxiv.org/abs/1406.4170v1",
+      "scope": "Undirected spectral background; directed and covering calculations derived in unit, no novelty claim."
+    },
+    "operator": "A prime = S A S for an independent even block and 0/half/all incidences. Similarity preserves actual girth and every closed-walk count.",
+    "fixed_pair": {
+      "order": 16,
+      "part_size": [
+        12,
+        4
+      ],
+      "converse_special_case": true,
+      "girth_both": 4,
+      "full_exact_cover": [
+        "9/2",
+        "25/6"
+      ],
+      "full_cover_saving": "1/3",
+      "selected_support_order": [
+        6,
+        8
+      ],
+      "matched_expansion_degree": 6,
+      "matched_expansion_order": [
+        27,
+        25
+      ],
+      "matched_integer_slack": [
+        9,
+        7
+      ],
+      "entire_viable_induced_envelope_girth": 4,
+      "entire_viable_induced_envelope_minimum_cover": "4",
+      "retained_tradeoff_improved": false
+    },
+    "execution": {
+      "calls": 1,
+      "elapsed_seconds": 0.006669166032224894,
+      "cap_seconds": 60,
+      "cap_type": "Soft assertion at matrix multiplication and graph inspection boundaries; not an external deadline.",
+      "command": "uv run python work/direction_switch.py",
+      "cwd": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample",
+      "interpreter_version": null,
+      "interpreter_provenance": "Not observed or saved at execution; no inference from project pin.",
+      "checker_sha256": "16708aa7b1869ee7887a0d07c8060b11ac6a0feeed73a8eb2300ba4f4544523d",
+      "optimizer_calls": 0,
+      "parent_enumeration_calls": 0,
+      "target_search_calls": 0,
+      "result_overwritten_or_rerun": false
+    },
+    "review": "Independent mathematical/certificate review before fixed run; root full-source and note review; separate read-only review after run.",
+    "post_run_note_change": "Strengthened fixed induced-envelope scope and clarified provenance; saved result binds unchanged checker, not the evolving note.",
+    "general_scope": "Bipartite-tournament envelope conclusion applies to fixed pair and expansions; general reflected bipartite parents of higher girth are not excluded."
+  },
+  "strict_gain": {
+    "note": "direction_switch_gain.md",
+    "status": "reviewed_sufficient_condition_without_qualifying_parent",
+    "hypothesis": "Valid reflection A prime=SAS, A invertible, x=A^-1 1>0, y=A^-T 1>=0, Sx>0, (Sy)_i<0.",
+    "construction": "d=(A prime)^-1 e_i; epsilon=half min over negative d_j of (Sx)_j/(-d_j); Sx+epsilon d is a strictly positive feasible cover with mass tau(A)+epsilon(Sy)_i<tau(A).",
+    "dimension_screen": "Invertibility requires reflected independent block size at most its complement size.",
+    "girth_preserved": true,
+    "new_weight_optimality_claimed": false,
+    "qualifying_parent_found": false,
+    "fixed_calibration_meets_hypothesis": false,
+    "new_search_calls": 0,
+    "review": "Independent mathematical review and root derivation; dimension screen independently suggested and checked."
+  },
+  "portfolio_review": "Independent read-only review confirms no improved retained frontier; controls and review volume measure reliability, not construction progress.",
+  "historical_record": {
+    "old_audit_count_checked": 63,
+    "old_audits_modified": false,
+    "old_execution_fields_modified": false,
+    "previous_commit_binds_prior_record": true
+  },
+  "source_resolution": {
+    "kind": "record_commit",
+    "record_path": "research/ch77-counterexample/output/square-switch-check.json",
+    "path_base": "research/ch77-counterexample/work",
+    "rule": "Resolve top-level source_sha256 against the unique Git commit introducing this immutable audit path, using git log --diff-filter=A from repository root. Before its first commit only, use worktree bytes. Missing or ambiguous history after commit is unresolved, never a live-tree fallback. Corrections require a new audit path."
+  },
+  "source_sha256": {
+    "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
+    "../README.md": "f4c5e9d337882b15ee9e1683646dce64c3a9255e0ea2934d27273f1a58971988",
+    "../output/report.md": "d811c2a873fa4ad8f8ad3c639b21555457afc783e7afa2bb7575a2d3179e6069",
+    "../.python-version": "f8237a9fc32a95b709a7ebe37ce43ffe209e90001405f777fc6075d93bce1eb8",
+    "direction.md": "abee6975a25815c6347588c0a507a882149aa28c1c534e8d3ed6e8e9d4554789",
+    "log.md": "3aa8ccc8cc98f9bf6621799c1d6a1359414c8eee5a4edd2efce6845b4f97d8f2",
+    "direction_cycle_branch.md": "c2e40182ba2edaeb89042048bb79a9d800d87ac9f5dc8e0f1f27966d56c6f1df",
+    "new_fractional_result.json": "b931ab03a4246640ae95a88f959c3a44994141058d0aa005c6bb916fa3895e31",
+    "direction_square.md": "0974c60d5e2e36f857e6635a6f5a92ca4b9b105685246cb3ce20eb94cea3a78b",
+    "direction_square.py": "2d5ce3b190ddfd97d2623f9cd69377291f78abf230beea7dc91e1ae771795f32",
+    "direction_square.cnf": "9aae1c3ade60a973d9a21087541641f5bb17e7a6f9c4445e42ff9c9c9a99befd",
+    "direction_square.json": "0022a1db583ff5296c56bb36ec1ca78d75082ca462957e88c1d4ca4b95394b60",
+    "direction_square.control6.cnf": "41feb473d98c0615e6b372919cf22b2ee59f57b2280c34ed4aaef2f8b7ea83e9",
+    "direction_square.control6.json": "7386b29b404f7dab330b409a60d774e23fd38f519b5db2dcfc2ddfedcdf9c6a8",
+    "direction_square.control6.model.json": "71dd90d874eb0a71c513b1daf0a0043bfa155038bb74d2963f9a871c7facf95f",
+    "direction_square.control7.cnf": "a883b2ee6996ee199c5973bc152ebbdfe7caa6f25b70bb3c101a6f2ffd15ecd3",
+    "direction_square.control7.json": "a3e005ff72bbf794ce5093061bd3cba7ae8927f1d8233fe0f9f8e52b5d53270c",
+    "direction_square_accept.py": "58227520410f4a7244a216704a990ec398bf2c4787c461b5ae888fb1cdf81ec8",
+    "direction_square_accept.json": "4a5b2120652faff867500a901c10ae8f5a1549a43ca01e5174749f55e88f54da",
+    "direction_square_result.md": "e5cffcf041aff5dc9329ac32d9413bf106fc0a58d405d02856b1a10ef74787ac",
+    "direction_switch.md": "f62cee1447c48f96e539f4c40a1ed1cff860e9af4274e538924e29d2c826f400",
+    "direction_switch.py": "16708aa7b1869ee7887a0d07c8060b11ac6a0feeed73a8eb2300ba4f4544523d",
+    "direction_switch.json": "8d7822d2947296713fb0661607635c791539ce81c1987e76a62fa6d01d4a0b77",
+    "direction_switch_gain.md": "81d6f370553f14937736cc404d24461fcdcee6b1593d1445e3cb2425f364360c"
+  }
+}

@@ -1,0 +1,1210 @@
+{
+  "experiment": "One free-parent exact off-diagonal square-closure construction",
+  "mode": "control6",
+  "domain": {
+    "n": 22,
+    "parent_exact_outdegree": 3,
+    "child_minimum_outdegree": 6,
+    "parent_arcs": "all arcs fixed to C22 steps1,2,3",
+    "two_path": "T[u,w,v] iff A[u,w] and A[w,v], all distinct",
+    "child": "H=(A OR A^2) offdiagonal, exact iff",
+    "child_forbidden_cycles": [
+      2,
+      3
+    ],
+    "equivalent_parent_minimum_girth": 7,
+    "parent_loops": false,
+    "child_loops": false,
+    "indegree_constraint": null,
+    "connectivity_constraint": null,
+    "seed": null,
+    "anchor": null,
+    "symmetry_normalization": null
+  },
+  "source_sha256": "2d5ce3b190ddfd97d2623f9cd69377291f78abf230beea7dc91e1ae771795f32",
+  "python_version": "3.13.2",
+  "python_sat_version": "1.9.dev15",
+  "solver": "CaDiCaL195 (CaDiCaL1.9.5 backend)",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "proof_logging_enabled": false,
+  "unsat_proof_checked": false,
+  "formula": {
+    "variables": 14520,
+    "clauses": 50171,
+    "clause_category": {
+      "parent_exact_outdegree": 4752,
+      "two_path_biconditional": 27720,
+      "square_biconditional": 10164,
+      "child_digon": 231,
+      "child_triangle": 3080,
+      "child_minimum_outdegree": 3762,
+      "fixed_control_parent_arc": 462
+    },
+    "parent_arc_variables": 462,
+    "child_arc_variables": 462,
+    "two_path_variables": 9240,
+    "variable_label_rule": "A IDs1..462 in lex(u,v), H463..924 in lex(u,v), T925..10164 in lex(u,w,v); all indexed vertices distinct where required; auxiliary IDs follow",
+    "dimacs_bytes": 736594,
+    "dimacs_sha256": "41feb473d98c0615e6b372919cf22b2ee59f57b2280c34ed4aaef2f8b7ea83e9",
+    "cardinality_encoding": "PySAT sequential counter",
+    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_square.control6.cnf",
+    "reconstruct": "Run the same source/environment with --mode control6 --prepare-only"
+  },
+  "limit": {
+    "solver_calls": 1,
+    "solver_wall_seconds": 5,
+    "worker_processes": 1,
+    "startup_wall_seconds": 20,
+    "deadline_origin": "worker monotonic marker immediately before the only solve call",
+    "automatic_restart": false
+  },
+  "expected_control_status": "SAT",
+  "solver_calls_started": 1,
+  "fixed_control_direct_check": {
+    "parent": {
+      "adjacency": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          8,
+          9,
+          10
+        ],
+        [
+          9,
+          10,
+          11
+        ],
+        [
+          10,
+          11,
+          12
+        ],
+        [
+          11,
+          12,
+          13
+        ],
+        [
+          12,
+          13,
+          14
+        ],
+        [
+          13,
+          14,
+          15
+        ],
+        [
+          14,
+          15,
+          16
+        ],
+        [
+          15,
+          16,
+          17
+        ],
+        [
+          16,
+          17,
+          18
+        ],
+        [
+          17,
+          18,
+          19
+        ],
+        [
+          18,
+          19,
+          20
+        ],
+        [
+          19,
+          20,
+          21
+        ],
+        [
+          0,
+          20,
+          21
+        ],
+        [
+          0,
+          1,
+          21
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "adjacency_sha256": "5761856c22f09248dbd1627920388741ff416ae7c5c34c7aa4804f55868409a2",
+      "n": 22,
+      "arc_count": 66,
+      "outdegree": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "indegree": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "minimum_outdegree": 3,
+      "maximum_outdegree": 3,
+      "girth_bfs": 8,
+      "girth_boolean_matrix": 8
+    },
+    "child": {
+      "adjacency": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        [
+          0,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        [
+          0,
+          1,
+          18,
+          19,
+          20,
+          21
+        ],
+        [
+          0,
+          1,
+          2,
+          19,
+          20,
+          21
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          20,
+          21
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          21
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "adjacency_sha256": "a8265f9391338470b516251c432328ae3294a1b964e30c87a76d236a2a398644",
+      "n": 22,
+      "arc_count": 132,
+      "outdegree": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "indegree": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "minimum_outdegree": 6,
+      "maximum_outdegree": 6,
+      "girth_bfs": 4,
+      "girth_boolean_matrix": 4
+    },
+    "meets_child_degree_bound": true,
+    "interpretation": "All fixed A arcs determine every T and H; H is exactly C22 steps1..6, so the6/7 degree test is respectively true/false"
+  },
+  "status": "SAT",
+  "started_utc": "2026-09-12T14:07:33.755430+00:00",
+  "solver_ready": {
+    "event": "ready",
+    "variables": 14520,
+    "ready_monotonic_ns": 330737988790041
+  },
+  "solve_wall_seconds": 0.00016187498113140464,
+  "solve_cpu_seconds": 0.00015799999999999842,
+  "solver_statistics": {
+    "restarts": 0,
+    "conflicts": 0,
+    "decisions": 0,
+    "propagations": 14520
+  },
+  "full_model": {
+    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_square.control6.model.json",
+    "sha256": "71dd90d874eb0a71c513b1daf0a0043bfa155038bb74d2963f9a871c7facf95f",
+    "bytes": 88007
+  },
+  "parent_adjacency": [
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      2,
+      3,
+      4
+    ],
+    [
+      3,
+      4,
+      5
+    ],
+    [
+      4,
+      5,
+      6
+    ],
+    [
+      5,
+      6,
+      7
+    ],
+    [
+      6,
+      7,
+      8
+    ],
+    [
+      7,
+      8,
+      9
+    ],
+    [
+      8,
+      9,
+      10
+    ],
+    [
+      9,
+      10,
+      11
+    ],
+    [
+      10,
+      11,
+      12
+    ],
+    [
+      11,
+      12,
+      13
+    ],
+    [
+      12,
+      13,
+      14
+    ],
+    [
+      13,
+      14,
+      15
+    ],
+    [
+      14,
+      15,
+      16
+    ],
+    [
+      15,
+      16,
+      17
+    ],
+    [
+      16,
+      17,
+      18
+    ],
+    [
+      17,
+      18,
+      19
+    ],
+    [
+      18,
+      19,
+      20
+    ],
+    [
+      19,
+      20,
+      21
+    ],
+    [
+      0,
+      20,
+      21
+    ],
+    [
+      0,
+      1,
+      21
+    ],
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "child_adjacency": [
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    [
+      0,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    [
+      0,
+      1,
+      18,
+      19,
+      20,
+      21
+    ],
+    [
+      0,
+      1,
+      2,
+      19,
+      20,
+      21
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      20,
+      21
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      21
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  ],
+  "parent_observed_worker_wall_seconds": 0.011133084,
+  "verification": {
+    "all_cnf_clauses_checked": 50171,
+    "all_cnf_clauses_satisfied": true,
+    "all_two_path_biconditionals_checked": 9240,
+    "exact_offdiagonal_square_checked": true,
+    "parent": {
+      "adjacency": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          8,
+          9,
+          10
+        ],
+        [
+          9,
+          10,
+          11
+        ],
+        [
+          10,
+          11,
+          12
+        ],
+        [
+          11,
+          12,
+          13
+        ],
+        [
+          12,
+          13,
+          14
+        ],
+        [
+          13,
+          14,
+          15
+        ],
+        [
+          14,
+          15,
+          16
+        ],
+        [
+          15,
+          16,
+          17
+        ],
+        [
+          16,
+          17,
+          18
+        ],
+        [
+          17,
+          18,
+          19
+        ],
+        [
+          18,
+          19,
+          20
+        ],
+        [
+          19,
+          20,
+          21
+        ],
+        [
+          0,
+          20,
+          21
+        ],
+        [
+          0,
+          1,
+          21
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "adjacency_sha256": "5761856c22f09248dbd1627920388741ff416ae7c5c34c7aa4804f55868409a2",
+      "n": 22,
+      "arc_count": 66,
+      "outdegree": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "indegree": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "minimum_outdegree": 3,
+      "maximum_outdegree": 3,
+      "girth_bfs": 8,
+      "girth_boolean_matrix": 8
+    },
+    "child": {
+      "adjacency": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        [
+          0,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        [
+          0,
+          1,
+          18,
+          19,
+          20,
+          21
+        ],
+        [
+          0,
+          1,
+          2,
+          19,
+          20,
+          21
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          20,
+          21
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          21
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "adjacency_sha256": "a8265f9391338470b516251c432328ae3294a1b964e30c87a76d236a2a398644",
+      "n": 22,
+      "arc_count": 132,
+      "outdegree": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "indegree": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "minimum_outdegree": 6,
+      "maximum_outdegree": 6,
+      "girth_bfs": 4,
+      "girth_boolean_matrix": 4
+    },
+    "parent_girth_at_least7_checked": true,
+    "exact_square_girth_identity_checked": true,
+    "parent_ch_counterexample": false,
+    "child_ch_counterexample": false,
+    "child_uniform_feasible_cover_upper_bound": "22/6",
+    "cover_scope": "A feasible uniform upper bound only; no optimality or benchmark improvement inferred"
+  },
+  "verification_wall_seconds": 0.01177254196954891,
+  "worker_returncode": 0,
+  "worker_stderr": "",
+  "resource": {
+    "worker_user_cpu_seconds": 0.054488999999999996,
+    "worker_system_cpu_seconds": 0.008721,
+    "worker_maximum_resident_set_size_native": 47366144,
+    "maximum_resident_set_size_unit": "bytes on macOS, kibibytes on Linux"
+  },
+  "interpretation": "Fixed C22 square control SAT and independently verified",
+  "control_passed": true,
+  "finished_utc": "2026-09-12T14:07:33.836567+00:00"
+}

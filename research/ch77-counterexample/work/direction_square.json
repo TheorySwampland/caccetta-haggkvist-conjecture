@@ -1,0 +1,82 @@
+{
+  "experiment": "One free-parent exact off-diagonal square-closure construction",
+  "mode": "target",
+  "domain": {
+    "n": 22,
+    "parent_exact_outdegree": 3,
+    "child_minimum_outdegree": 7,
+    "parent_arcs": "all offdiagonal arcs free",
+    "two_path": "T[u,w,v] iff A[u,w] and A[w,v], all distinct",
+    "child": "H=(A OR A^2) offdiagonal, exact iff",
+    "child_forbidden_cycles": [
+      2,
+      3
+    ],
+    "equivalent_parent_minimum_girth": 7,
+    "parent_loops": false,
+    "child_loops": false,
+    "indegree_constraint": null,
+    "connectivity_constraint": null,
+    "seed": null,
+    "anchor": null,
+    "symmetry_normalization": null
+  },
+  "source_sha256": "2d5ce3b190ddfd97d2623f9cd69377291f78abf230beea7dc91e1ae771795f32",
+  "python_version": "3.13.2",
+  "python_sat_version": "1.9.dev15",
+  "solver": "CaDiCaL195 (CaDiCaL1.9.5 backend)",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "proof_logging_enabled": false,
+  "unsat_proof_checked": false,
+  "formula": {
+    "variables": 14696,
+    "clauses": 50105,
+    "clause_category": {
+      "parent_exact_outdegree": 4752,
+      "two_path_biconditional": 27720,
+      "square_biconditional": 10164,
+      "child_digon": 231,
+      "child_triangle": 3080,
+      "child_minimum_outdegree": 4158,
+      "fixed_control_parent_arc": 0
+    },
+    "parent_arc_variables": 462,
+    "child_arc_variables": 462,
+    "two_path_variables": 9240,
+    "variable_label_rule": "A IDs1..462 in lex(u,v), H463..924 in lex(u,v), T925..10164 in lex(u,w,v); all indexed vertices distinct where required; auxiliary IDs follow",
+    "dimacs_bytes": 739980,
+    "dimacs_sha256": "9aae1c3ade60a973d9a21087541641f5bb17e7a6f9c4445e42ff9c9c9a99befd",
+    "cardinality_encoding": "PySAT sequential counter",
+    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_square.cnf",
+    "reconstruct": "Run the same source/environment with --mode target --prepare-only"
+  },
+  "limit": {
+    "solver_calls": 1,
+    "solver_wall_seconds": 120,
+    "worker_processes": 1,
+    "startup_wall_seconds": 20,
+    "deadline_origin": "worker monotonic marker immediately before the only solve call",
+    "automatic_restart": false
+  },
+  "expected_control_status": null,
+  "solver_calls_started": 1,
+  "status": "UNKNOWN",
+  "started_utc": "2026-09-12T14:09:21.812073+00:00",
+  "solver_ready": {
+    "event": "ready",
+    "variables": 14696,
+    "ready_monotonic_ns": 330846043042583
+  },
+  "reason": "120-second wall limit; worker killed; no restart or domain growth",
+  "parent_observed_worker_wall_seconds": 120.005140458,
+  "worker_returncode": -9,
+  "worker_stderr": "",
+  "resource": {
+    "worker_user_cpu_seconds": 117.142924,
+    "worker_system_cpu_seconds": 0.7629170000000001,
+    "worker_maximum_resident_set_size_native": 236896256,
+    "maximum_resident_set_size_unit": "bytes on macOS, kibibytes on Linux"
+  },
+  "interpretation": "No verified SAT/UNSAT conclusion; no graph exclusion, restart, or parameter growth",
+  "finished_utc": "2026-09-12T14:11:21.873769+00:00"
+}

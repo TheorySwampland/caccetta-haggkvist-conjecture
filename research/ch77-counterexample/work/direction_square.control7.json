@@ -1,0 +1,498 @@
+{
+  "experiment": "One free-parent exact off-diagonal square-closure construction",
+  "mode": "control7",
+  "domain": {
+    "n": 22,
+    "parent_exact_outdegree": 3,
+    "child_minimum_outdegree": 7,
+    "parent_arcs": "all arcs fixed to C22 steps1,2,3",
+    "two_path": "T[u,w,v] iff A[u,w] and A[w,v], all distinct",
+    "child": "H=(A OR A^2) offdiagonal, exact iff",
+    "child_forbidden_cycles": [
+      2,
+      3
+    ],
+    "equivalent_parent_minimum_girth": 7,
+    "parent_loops": false,
+    "child_loops": false,
+    "indegree_constraint": null,
+    "connectivity_constraint": null,
+    "seed": null,
+    "anchor": null,
+    "symmetry_normalization": null
+  },
+  "source_sha256": "2d5ce3b190ddfd97d2623f9cd69377291f78abf230beea7dc91e1ae771795f32",
+  "python_version": "3.13.2",
+  "python_sat_version": "1.9.dev15",
+  "solver": "CaDiCaL195 (CaDiCaL1.9.5 backend)",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "proof_logging_enabled": false,
+  "unsat_proof_checked": false,
+  "formula": {
+    "variables": 14696,
+    "clauses": 50567,
+    "clause_category": {
+      "parent_exact_outdegree": 4752,
+      "two_path_biconditional": 27720,
+      "square_biconditional": 10164,
+      "child_digon": 231,
+      "child_triangle": 3080,
+      "child_minimum_outdegree": 4158,
+      "fixed_control_parent_arc": 462
+    },
+    "parent_arc_variables": 462,
+    "child_arc_variables": 462,
+    "two_path_variables": 9240,
+    "variable_label_rule": "A IDs1..462 in lex(u,v), H463..924 in lex(u,v), T925..10164 in lex(u,w,v); all indexed vertices distinct where required; auxiliary IDs follow",
+    "dimacs_bytes": 743040,
+    "dimacs_sha256": "a883b2ee6996ee199c5973bc152ebbdfe7caa6f25b70bb3c101a6f2ffd15ecd3",
+    "cardinality_encoding": "PySAT sequential counter",
+    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_square.control7.cnf",
+    "reconstruct": "Run the same source/environment with --mode control7 --prepare-only"
+  },
+  "limit": {
+    "solver_calls": 1,
+    "solver_wall_seconds": 5,
+    "worker_processes": 1,
+    "startup_wall_seconds": 20,
+    "deadline_origin": "worker monotonic marker immediately before the only solve call",
+    "automatic_restart": false
+  },
+  "expected_control_status": "UNSAT",
+  "solver_calls_started": 1,
+  "fixed_control_direct_check": {
+    "parent": {
+      "adjacency": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          8,
+          9,
+          10
+        ],
+        [
+          9,
+          10,
+          11
+        ],
+        [
+          10,
+          11,
+          12
+        ],
+        [
+          11,
+          12,
+          13
+        ],
+        [
+          12,
+          13,
+          14
+        ],
+        [
+          13,
+          14,
+          15
+        ],
+        [
+          14,
+          15,
+          16
+        ],
+        [
+          15,
+          16,
+          17
+        ],
+        [
+          16,
+          17,
+          18
+        ],
+        [
+          17,
+          18,
+          19
+        ],
+        [
+          18,
+          19,
+          20
+        ],
+        [
+          19,
+          20,
+          21
+        ],
+        [
+          0,
+          20,
+          21
+        ],
+        [
+          0,
+          1,
+          21
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "adjacency_sha256": "5761856c22f09248dbd1627920388741ff416ae7c5c34c7aa4804f55868409a2",
+      "n": 22,
+      "arc_count": 66,
+      "outdegree": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "indegree": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "minimum_outdegree": 3,
+      "maximum_outdegree": 3,
+      "girth_bfs": 8,
+      "girth_boolean_matrix": 8
+    },
+    "child": {
+      "adjacency": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        [
+          0,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        [
+          0,
+          1,
+          18,
+          19,
+          20,
+          21
+        ],
+        [
+          0,
+          1,
+          2,
+          19,
+          20,
+          21
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          20,
+          21
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          21
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "adjacency_sha256": "a8265f9391338470b516251c432328ae3294a1b964e30c87a76d236a2a398644",
+      "n": 22,
+      "arc_count": 132,
+      "outdegree": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "indegree": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "minimum_outdegree": 6,
+      "maximum_outdegree": 6,
+      "girth_bfs": 4,
+      "girth_boolean_matrix": 4
+    },
+    "meets_child_degree_bound": false,
+    "interpretation": "All fixed A arcs determine every T and H; H is exactly C22 steps1..6, so the6/7 degree test is respectively true/false"
+  },
+  "status": "UNSAT",
+  "started_utc": "2026-09-12T14:08:56.623023+00:00",
+  "solver_ready": {
+    "event": "ready",
+    "variables": 14696,
+    "ready_monotonic_ns": 330820852817416
+  },
+  "solve_wall_seconds": 1.816696021705866e-05,
+  "solve_cpu_seconds": 1.5000000000001124e-05,
+  "solver_statistics": {
+    "restarts": 0,
+    "conflicts": 1,
+    "decisions": 0,
+    "propagations": 3953
+  },
+  "parent_observed_worker_wall_seconds": 0.007627084,
+  "worker_returncode": 0,
+  "worker_stderr": "",
+  "resource": {
+    "worker_user_cpu_seconds": 0.052131,
+    "worker_system_cpu_seconds": 0.007845999999999999,
+    "worker_maximum_resident_set_size_native": 46743552,
+    "maximum_resident_set_size_unit": "bytes on macOS, kibibytes on Linux"
+  },
+  "interpretation": "Solver-reported UNSAT only; proof logging disabled and no independently checked mathematical exclusion claimed",
+  "control_passed": true,
+  "finished_utc": "2026-09-12T14:08:56.685574+00:00"
+}
