@@ -176,7 +176,7 @@
   },
   "counterexample": false,
   "source_sha256": {
-    "direction.md": "8503e19afdabb6141dd62df0894af24ad6ec63be461696f24ed21b5602225014",
+    "direction.md": "9f77c5e00d0dd1a3aa32886f871d37bc8caf7c49cd9770b0924dae5897f6a2bb",
     "direction_composition.md": "5794fc36867c1bc45027a369375dbff20fcc14a30cfcf3ae6a47e0b90658fa5c",
     "direction_core.json": "c3abf29982f4b57d1b7f15dfe7917559341a9b60078e1d2d68705603d3a3dbcb",
     "direction_core.md": "b4ba24bc577cfb8a30a25cf36bd2ff27ce9e46c307c73a631c273b5c7d28312e",
@@ -215,5 +215,14 @@
     "historical_mathematical_results_unchanged": true,
     "new_continuation_audit": "realization-direction-check.json",
     "scope": "The new realization certificate, analytic reduction, triangle-complex pair and transitive-pattern direction belong to the separate continuation audit. Prior review attributions cover their historical findings only."
+  },
+  "majority_documentation_continuation": {
+    "previous_document_bindings": {
+      "direction.md": "8503e19afdabb6141dd62df0894af24ad6ec63be461696f24ed21b5602225014"
+    },
+    "binding_only_refresh": true,
+    "historical_mathematical_results_unchanged": true,
+    "new_continuation_audit": "majority-direction-check.json",
+    "scope": "The fixed majority proposal, pretest degree bound, scope correction and completed single diagnostic belong to the separate continuation audit. Prior review attributions cover their historical findings only."
   }
 }

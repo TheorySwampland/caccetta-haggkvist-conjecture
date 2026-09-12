@@ -1,0 +1,25 @@
+{
+  "status": "complete",
+  "command": [
+    "uv",
+    "run",
+    "/usr/local/bin/sage",
+    "-python",
+    "work/direction_majority.py",
+    "--run"
+  ],
+  "external_seconds_limit": 60,
+  "automatic_restart": false,
+  "source_sha256": {
+    "direction_majority_run.py": "b80e01182302bf717a7a59e77bcda9f3eab26e95ed14404652557be659efba0e",
+    "direction_majority.py": "7ce1ab2c7d28f5b1af6c88e5b32b0d3733bdaec10d304cac1e84f3fa87bfaad8",
+    "direction_construction_proposal.md": "df30b6c6c155d9c1ce1b03982b4b497230e220bdf1d70f8bc08a63a8dcc44c4e"
+  },
+  "process_pid": 69077,
+  "external_timeout": false,
+  "returncode": 0,
+  "wall_seconds": 7.270721,
+  "log_sha256": "b869efec646d81023b234b48daaa3eb2ede383a791e8eae926c1340d91cf442e",
+  "counterexample": false,
+  "model_record_sha256": "be8b39ac7592ea8a3acea9b5b6946ce14029d5b92ae63e88b09cbf3b6744bb36"
+}
