@@ -22,6 +22,8 @@ The subsequent [positive-core construction](work/direction_positive_cut_lex.md) 
 
 This is a successful intermediate construction, not a counterexample or new extremal benchmark: its cover is \(3+591/1387\), and its integer slack is 591. The same operations give unique positive examples approaching three from above while preserving that slack; their repetition cannot cross the threshold. A prescribed 16-vertex induced control has lower cover \(16/5\), but rooted cut value exactly one everywhere. Both objects are retained. Further work must address the actual covering gap; positivity, uniqueness and strict rooted cuts are available diagnostics rather than sufficient discovery criteria.
 
+The latest [suppression diagnostic](work/direction_suppression_result.md) tested simultaneous deletion and shortcutting of independent vertex sets on a complete irregular graph of girth twelve. All 1,390 sets were evaluated; the seven selected graphs have cover equal to their girths, six through twelve. One correction of the selection rule found an explicit surviving row-packing obstruction for every set, so no LP was needed. This tests a global operation while retaining a zero-weight exterior, but gives no improved gap. The finite full-row conclusion does not classify arbitrary induced graphs or select another parent automatically.
+
 Earlier structural work remains scoped. The [Hall projection](work/direction_attachment_hall.md) explains the fixed shared-attachment limitation; the [phase-product diagnostic](work/direction_phase_product.md) loses its apparent saving under fair component selection. Neither result selects a neighboring attachment, clock or product search.
 
 ## Research record
@@ -31,7 +33,8 @@ Earlier structural work remains scoped. The [Hall projection](work/direction_att
 | [Direction](work/direction.md) | Current allocation, renewal policy and historical construction checkpoints |
 | [Assessment](output/report.md) | Reviewed results, exclusions, unresolved search outcomes and limitations |
 | [Log](work/log.md) | Coordination, source checks, corrections and batch history |
-| [Latest batch record](output/positive-cut-check.json) | Complete positive-core construction, uniqueness, root cuts and retained comparison |
+| [Latest batch record](output/suppression-check.json) | Global shortcut diagnostic, packing correction and independent acceptance |
+| [Positive-core record](output/positive-cut-check.json) | Complete positive-core construction, uniqueness, root cuts and retained comparison |
 | [All-root diagnostic record](output/root-cut-check.json) | Unrestricted target, operational correction and fusion acceptance |
 | [Portfolio reset record](output/portfolio-reset-check.json) | Direction reassessment, selection calibration and convex diagnostic |
 | [Weighted formulation](work/weighted.md) | Exact covering certificates and finite expansion to ordinary digraphs |

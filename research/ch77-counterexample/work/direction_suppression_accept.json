@@ -1,0 +1,3034 @@
+{
+  "status": "ACCEPTED",
+  "finite_scope": "Independent fixed suppression acceptance; standard library, no optimizer.\n\nFinite scope: frozen bank record1 only; the completed original and corrected\nindependent-set domain only; all recorded shortcut packing witnesses; the\nseven original heuristic winners and their literal positive-support cycles.\nAn independent include/exclude enumeration verifies coverage and original\ntie breaks. It does not select a new target or solve a packing maximum.\nTwo prescribed cycle calibrations check the exact girth formula and retained\nloops. No generator imports, LP calls, support search, or new parent trials.\n\nThe checker refuses an existing result and has one60-second wall deadline.\nIncomplete inputs or an interrupted acceptance do not receive a full-domain\nconclusion. The conclusion concerns full shortcut row systems, not arbitrary\ninduced graphs whose girth could increase.\n\nExecute only after root review, from the unit:\n  uv run --python 3.13.2 python work/direction_suppression_accept.py\n",
+  "python": "3.13.2",
+  "implementation": "CPython",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "source_sha256": "da6a41e5a8457baa0868fb5016a8794c909997cbd54e67d6b75349cb40ad6675",
+  "command": "uv run --python 3.13.2 python work/direction_suppression_accept.py",
+  "cwd": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample",
+  "limit_seconds": 60,
+  "optimizer_calls": 0,
+  "generator_imports": 0,
+  "acceptance_runs": 1,
+  "independent_set_checks_completed": 1390,
+  "started_utc": "2026-09-12T13:43:24.220679+00:00",
+  "input_sha256": {
+    "new_fractional_result.json": "b931ab03a4246640ae95a88f959c3a44994141058d0aa005c6bb916fa3895e31",
+    "direction_suppression.json": "9a9eeaa55d726fe265133621516f4485a8aad57b263ec34fa8ee6151ce5494e4",
+    "direction_suppression_correction.json": "fd358a05ccdaf79b618864e3f72fc77e0645217a237a4d44fc75310b091659a1"
+  },
+  "original_source_binding": {
+    "direction_suppression.md": "9cacef167395c53807e28767980888d34d06754723de157e63213ffb5789244b",
+    "direction_suppression.py": "f209bb1b9764f34d3be1af21897410e4f4afca25800c2771243e1dd396f7a7db",
+    "new_fractional_result.json": "b931ab03a4246640ae95a88f959c3a44994141058d0aa005c6bb916fa3895e31"
+  },
+  "correction_source_binding": {
+    "direction_suppression.json": "9a9eeaa55d726fe265133621516f4485a8aad57b263ec34fa8ee6151ce5494e4",
+    "direction_suppression.py": "f209bb1b9764f34d3be1af21897410e4f4afca25800c2771243e1dd396f7a7db",
+    "direction_suppression_correction.md": "470f58bc255382126a1fba690250e5ad3c9427730ed72a054247e6448ce53438",
+    "direction_suppression_correction.py": "7300daf7fa2a159a59c5fbd3f21dbea05d855425ed0d187a2e41cbebba0d245e"
+  },
+  "parent": {
+    "graph": {
+      "n": 24,
+      "arc_count": 114,
+      "outdegree": [
+        10,
+        11,
+        12,
+        13,
+        13,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "indegree": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        3,
+        13,
+        13,
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5
+      ],
+      "girth": 12,
+      "strongly_connected": true,
+      "adjacency_sha256": "a28b8a0e7d50bdfbd962cd4e0ebbd6c681bc30c9cd4883f7376c2dadcd87ab25"
+    },
+    "certificate": {
+      "primal": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "dual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "optimum": "12",
+      "checked_with": "fractions.Fraction; Ax>=1,A^Ty<=1,equal objectives"
+    }
+  },
+  "calibration": [
+    {
+      "parent_cycle_length": 12,
+      "deleted": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "labels": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "adjacency": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          0
+        ]
+      ],
+      "girth": 6,
+      "exact_cycle_formula_checked": true,
+      "certificate": {
+        "primal": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "dual": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "optimum": "6",
+        "checked_with": "fractions.Fraction; Ax>=1,A^Ty<=1,equal objectives"
+      }
+    },
+    {
+      "parent_cycle_length": 2,
+      "deleted": [
+        0
+      ],
+      "labels": [
+        1
+      ],
+      "adjacency": [
+        [
+          0
+        ]
+      ],
+      "girth": 1,
+      "exact_cycle_formula_checked": true,
+      "certificate": {
+        "primal": [
+          "1"
+        ],
+        "dual": [
+          "1"
+        ],
+        "optimum": "1",
+        "checked_with": "fractions.Fraction; Ax>=1,A^Ty<=1,equal objectives"
+      }
+    }
+  ],
+  "selected_exact_certificate": [
+    {
+      "deleted": [],
+      "labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "adjacency": [
+        [
+          1,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        [
+          2,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        [
+          3,
+          12,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        [
+          4,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        [
+          5,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        [
+          6,
+          14,
+          15
+        ],
+        [
+          7,
+          14,
+          15,
+          16
+        ],
+        [
+          8,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          9,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        [
+          10,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        [
+          11,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        [
+          0,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        [
+          13
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          15
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ],
+        [
+          18
+        ],
+        [
+          19
+        ],
+        [
+          20
+        ],
+        [
+          21
+        ],
+        [
+          22
+        ],
+        [
+          23
+        ],
+        [
+          12
+        ]
+      ],
+      "graph": {
+        "n": 24,
+        "arc_count": 114,
+        "outdegree": [
+          10,
+          11,
+          12,
+          13,
+          13,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "indegree": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          4,
+          3,
+          13,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5
+        ],
+        "girth": 12,
+        "strongly_connected": true,
+        "adjacency_sha256": "a28b8a0e7d50bdfbd962cd4e0ebbd6c681bc30c9cd4883f7376c2dadcd87ab25"
+      },
+      "certificate": {
+        "primal": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "dual": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "optimum": "12",
+        "checked_with": "fractions.Fraction; Ax>=1,A^Ty<=1,equal objectives"
+      },
+      "exact_gap": "1",
+      "old_packing_owner": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "positive_support_cycle": {
+        "labels": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "adjacency": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ],
+          [
+            10
+          ],
+          [
+            11
+          ],
+          [
+            0
+          ]
+        ],
+        "cycle": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "graph": {
+          "n": 12,
+          "arc_count": 12,
+          "outdegree": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "indegree": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "girth": 12,
+          "strongly_connected": true,
+          "adjacency_sha256": "b767bc6da5315584b4ce26e523e0e2dc5ace58333c42ac8d90048a64c0a3197e"
+        },
+        "certificate": {
+          "primal": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "dual": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "optimum": "12",
+          "checked_with": "fractions.Fraction; Ax>=1,A^Ty<=1,equal objectives"
+        },
+        "scope": "Literal inherited positive support only; no induced-support optimization or broader exclusion"
+      }
+    },
+    {
+      "deleted": [
+        12
+      ],
+      "labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "adjacency": [
+        [
+          1,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        [
+          2,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        [
+          3,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        [
+          4,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        [
+          5,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        [
+          6,
+          13,
+          14
+        ],
+        [
+          7,
+          13,
+          14,
+          15
+        ],
+        [
+          8,
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          10,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        [
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        [
+          0,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          14
+        ],
+        [
+          15
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ],
+        [
+          18
+        ],
+        [
+          19
+        ],
+        [
+          20
+        ],
+        [
+          21
+        ],
+        [
+          22
+        ],
+        [
+          12
+        ]
+      ],
+      "graph": {
+        "n": 23,
+        "arc_count": 111,
+        "outdegree": [
+          10,
+          11,
+          12,
+          12,
+          12,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "indegree": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          4,
+          13,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5
+        ],
+        "girth": 11,
+        "strongly_connected": true,
+        "adjacency_sha256": "dce515b85a303669a059c5506a79b8bf8030f77102d613e8ab13b92ac1be758e"
+      },
+      "certificate": {
+        "primal": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "dual": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "optimum": "11",
+        "checked_with": "fractions.Fraction; Ax>=1,A^Ty<=1,equal objectives"
+      },
+      "exact_gap": "1",
+      "old_packing_owner": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "positive_support_cycle": {
+        "labels": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "adjacency": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ],
+          [
+            10
+          ],
+          [
+            0
+          ]
+        ],
+        "cycle": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "graph": {
+          "n": 11,
+          "arc_count": 11,
+          "outdegree": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "indegree": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "girth": 11,
+          "strongly_connected": true,
+          "adjacency_sha256": "b973063d53651fc0b1c283575b5de24f41f3b5e6bf23ece6c4574eca47d6bb9d"
+        },
+        "certificate": {
+          "primal": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "dual": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "optimum": "11",
+          "checked_with": "fractions.Fraction; Ax>=1,A^Ty<=1,equal objectives"
+        },
+        "scope": "Literal inherited positive support only; no induced-support optimization or broader exclusion"
+      }
+    },
+    {
+      "deleted": [
+        13,
+        23
+      ],
+      "labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "adjacency": [
+        [
+          1,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        [
+          2,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        [
+          3,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        [
+          4,
+          5,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        [
+          5,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        [
+          6,
+          13,
+          14
+        ],
+        [
+          7,
+          13,
+          14,
+          15
+        ],
+        [
+          8,
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          10,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        [
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        [
+          0,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          14
+        ],
+        [
+          15
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ],
+        [
+          18
+        ],
+        [
+          19
+        ],
+        [
+          20
+        ],
+        [
+          21
+        ],
+        [
+          12
+        ]
+      ],
+      "graph": {
+        "n": 22,
+        "arc_count": 108,
+        "outdegree": [
+          10,
+          11,
+          11,
+          12,
+          11,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "indegree": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          5,
+          13,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6
+        ],
+        "girth": 10,
+        "strongly_connected": true,
+        "adjacency_sha256": "83e0f392eb6fb280487d3ba7668f9d1fc3fb27fdf6bf8a2b98a14b1715d2bb2c"
+      },
+      "certificate": {
+        "primal": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "dual": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "optimum": "10",
+        "checked_with": "fractions.Fraction; Ax>=1,A^Ty<=1,equal objectives"
+      },
+      "exact_gap": "1",
+      "old_packing_owner": [
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "positive_support_cycle": {
+        "labels": [
+          12,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "adjacency": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ],
+          [
+            0
+          ]
+        ],
+        "cycle": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "graph": {
+          "n": 10,
+          "arc_count": 10,
+          "outdegree": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "indegree": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "girth": 10,
+          "strongly_connected": true,
+          "adjacency_sha256": "7f4194c10297799cafa07bdf10e318fd436d34a493ecbdd390ad2362a71c60c8"
+        },
+        "certificate": {
+          "primal": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "dual": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "optimum": "10",
+          "checked_with": "fractions.Fraction; Ax>=1,A^Ty<=1,equal objectives"
+        },
+        "scope": "Literal inherited positive support only; no induced-support optimization or broader exclusion"
+      }
+    },
+    {
+      "deleted": [
+        13,
+        21,
+        23
+      ],
+      "labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22
+      ],
+      "adjacency": [
+        [
+          1,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        [
+          2,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        [
+          3,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        [
+          4,
+          5,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        [
+          5,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        [
+          6,
+          13,
+          14
+        ],
+        [
+          7,
+          13,
+          14,
+          15
+        ],
+        [
+          8,
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          10,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        [
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        [
+          0,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          14
+        ],
+        [
+          15
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ],
+        [
+          18
+        ],
+        [
+          19
+        ],
+        [
+          20
+        ],
+        [
+          12
+        ]
+      ],
+      "graph": {
+        "n": 21,
+        "arc_count": 102,
+        "outdegree": [
+          9,
+          10,
+          10,
+          11,
+          10,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "indegree": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          5,
+          13,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7
+        ],
+        "girth": 9,
+        "strongly_connected": true,
+        "adjacency_sha256": "0f31ed74d83b31d9d0c740cfd654c0d2abf66a80e00b24969b817d1b33a89735"
+      },
+      "certificate": {
+        "primal": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "dual": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "optimum": "9",
+        "checked_with": "fractions.Fraction; Ax>=1,A^Ty<=1,equal objectives"
+      },
+      "exact_gap": "1",
+      "old_packing_owner": [
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22
+      ],
+      "positive_support_cycle": {
+        "labels": [
+          12,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22
+        ],
+        "adjacency": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            0
+          ]
+        ],
+        "cycle": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "graph": {
+          "n": 9,
+          "arc_count": 9,
+          "outdegree": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "indegree": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "girth": 9,
+          "strongly_connected": true,
+          "adjacency_sha256": "4f9483adb2d0eb6b4aaa7ac1a1939cbe827a72735847d9696e40805590b35381"
+        },
+        "certificate": {
+          "primal": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "dual": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "optimum": "9",
+          "checked_with": "fractions.Fraction; Ax>=1,A^Ty<=1,equal objectives"
+        },
+        "scope": "Literal inherited positive support only; no induced-support optimization or broader exclusion"
+      }
+    },
+    {
+      "deleted": [
+        13,
+        19,
+        21,
+        23
+      ],
+      "labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        22
+      ],
+      "adjacency": [
+        [
+          1,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        [
+          2,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        [
+          3,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        [
+          4,
+          5,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        [
+          5,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        [
+          6,
+          13,
+          14
+        ],
+        [
+          7,
+          13,
+          14,
+          15
+        ],
+        [
+          8,
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          10,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        [
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        [
+          0,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          14
+        ],
+        [
+          15
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ],
+        [
+          18
+        ],
+        [
+          19
+        ],
+        [
+          12
+        ]
+      ],
+      "graph": {
+        "n": 20,
+        "arc_count": 94,
+        "outdegree": [
+          8,
+          9,
+          9,
+          10,
+          9,
+          3,
+          4,
+          5,
+          6,
+          7,
+          7,
+          8,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "indegree": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          5,
+          13,
+          13,
+          12,
+          11,
+          10,
+          9,
+          7
+        ],
+        "girth": 8,
+        "strongly_connected": true,
+        "adjacency_sha256": "ed2f300dddd64ce8eaf2fef159eab2c71e422028f23b1e2853ca5644393b5abd"
+      },
+      "certificate": {
+        "primal": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "dual": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "optimum": "8",
+        "checked_with": "fractions.Fraction; Ax>=1,A^Ty<=1,equal objectives"
+      },
+      "exact_gap": "1",
+      "old_packing_owner": [
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        22
+      ],
+      "positive_support_cycle": {
+        "labels": [
+          12,
+          14,
+          15,
+          16,
+          17,
+          18,
+          20,
+          22
+        ],
+        "adjacency": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            0
+          ]
+        ],
+        "cycle": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "graph": {
+          "n": 8,
+          "arc_count": 8,
+          "outdegree": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "indegree": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "girth": 8,
+          "strongly_connected": true,
+          "adjacency_sha256": "50bf22d5bdda7563da89b739da3f38405116ae8e0a3fb03c620e8784c8254ae7"
+        },
+        "certificate": {
+          "primal": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "dual": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "optimum": "8",
+          "checked_with": "fractions.Fraction; Ax>=1,A^Ty<=1,equal objectives"
+        },
+        "scope": "Literal inherited positive support only; no induced-support optimization or broader exclusion"
+      }
+    },
+    {
+      "deleted": [
+        13,
+        17,
+        19,
+        21,
+        23
+      ],
+      "labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        18,
+        20,
+        22
+      ],
+      "adjacency": [
+        [
+          1,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        [
+          2,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        [
+          3,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        [
+          4,
+          5,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        [
+          5,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        [
+          6,
+          13,
+          14
+        ],
+        [
+          7,
+          13,
+          14,
+          15
+        ],
+        [
+          8,
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          9,
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          10,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          11,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          0,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          14
+        ],
+        [
+          15
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ],
+        [
+          18
+        ],
+        [
+          12
+        ]
+      ],
+      "graph": {
+        "n": 19,
+        "arc_count": 84,
+        "outdegree": [
+          7,
+          8,
+          8,
+          9,
+          8,
+          3,
+          4,
+          5,
+          5,
+          6,
+          6,
+          7,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "indegree": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          5,
+          13,
+          13,
+          12,
+          11,
+          9,
+          7
+        ],
+        "girth": 7,
+        "strongly_connected": true,
+        "adjacency_sha256": "b3a7e0fae1ff2cf5ee07bb0a4a0a12a0439f5aa970311b2175c42f514afa23a7"
+      },
+      "certificate": {
+        "primal": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "dual": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "optimum": "7",
+        "checked_with": "fractions.Fraction; Ax>=1,A^Ty<=1,equal objectives"
+      },
+      "exact_gap": "1",
+      "old_packing_owner": [
+        12,
+        14,
+        15,
+        16,
+        18,
+        20,
+        22
+      ],
+      "positive_support_cycle": {
+        "labels": [
+          12,
+          14,
+          15,
+          16,
+          18,
+          20,
+          22
+        ],
+        "adjacency": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            0
+          ]
+        ],
+        "cycle": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "graph": {
+          "n": 7,
+          "arc_count": 7,
+          "outdegree": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "indegree": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "girth": 7,
+          "strongly_connected": true,
+          "adjacency_sha256": "3ccfdf57e3facdd026c77071250b3d04d1545b35f23fb7905578ec1b4960d997"
+        },
+        "certificate": {
+          "primal": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "dual": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "optimum": "7",
+          "checked_with": "fractions.Fraction; Ax>=1,A^Ty<=1,equal objectives"
+        },
+        "scope": "Literal inherited positive support only; no induced-support optimization or broader exclusion"
+      }
+    },
+    {
+      "deleted": [
+        13,
+        15,
+        17,
+        19,
+        21,
+        23
+      ],
+      "labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+      ],
+      "adjacency": [
+        [
+          1,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          2,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          3,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          4,
+          5,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          5,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          6,
+          13,
+          14
+        ],
+        [
+          7,
+          13,
+          14
+        ],
+        [
+          8,
+          13,
+          14,
+          15
+        ],
+        [
+          9,
+          13,
+          14,
+          15
+        ],
+        [
+          10,
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          11,
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          0,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          14
+        ],
+        [
+          15
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ],
+        [
+          12
+        ]
+      ],
+      "graph": {
+        "n": 18,
+        "arc_count": 72,
+        "outdegree": [
+          6,
+          7,
+          7,
+          8,
+          7,
+          3,
+          3,
+          4,
+          4,
+          5,
+          5,
+          6,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "indegree": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          5,
+          13,
+          13,
+          11,
+          9,
+          7
+        ],
+        "girth": 6,
+        "strongly_connected": true,
+        "adjacency_sha256": "5f2d0c0a32d25a075025ff79495f9cb40cc1a5166053da6ddbda6db8141a2057"
+      },
+      "certificate": {
+        "primal": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "dual": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "optimum": "6",
+        "checked_with": "fractions.Fraction; Ax>=1,A^Ty<=1,equal objectives"
+      },
+      "exact_gap": "1",
+      "old_packing_owner": [
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+      ],
+      "positive_support_cycle": {
+        "labels": [
+          12,
+          14,
+          16,
+          18,
+          20,
+          22
+        ],
+        "adjacency": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            0
+          ]
+        ],
+        "cycle": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "graph": {
+          "n": 6,
+          "arc_count": 6,
+          "outdegree": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "indegree": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "girth": 6,
+          "strongly_connected": true,
+          "adjacency_sha256": "e12edec67663e1ee2f806239a4a28194cb4e2b0d8994b13016106005a4f3b592"
+        },
+        "certificate": {
+          "primal": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "dual": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "optimum": "6",
+          "checked_with": "fractions.Fraction; Ax>=1,A^Ty<=1,equal objectives"
+        },
+        "scope": "Literal inherited positive support only; no induced-support optimization or broader exclusion"
+      }
+    }
+  ],
+  "independent_set_domain_complete": true,
+  "independent_set_count": 1390,
+  "girth_histogram": {
+    "6": 14,
+    "7": 216,
+    "8": 525,
+    "9": 448,
+    "10": 162,
+    "11": 24,
+    "12": 1
+  },
+  "original_tie_break_winners_verified": true,
+  "correction_blocking_packing_checks": 1390,
+  "correction_eligible_count": 0,
+  "all_shortcuts_strongly_connected": true,
+  "minimum_full_row_gap_lower_bound": "1",
+  "correction_scope": "Every independent-set suppression of frozen parent record1 has ordinary full-row cover at least its actual girth. This does not exclude arbitrary induced graphs with higher girth, other row systems, or other parents",
+  "inputs_unchanged": true,
+  "interpretation": "All recorded independent suppressions of the one frozen parent have full-row cover>=actual girth; the original seven winners and their literal inherited support cycles have exact gap1. No optimizer was used, and no broader induced-graph or parent exclusion is claimed",
+  "elapsed_seconds": 0.5209628749871626,
+  "cpu_seconds": 0.52019,
+  "maximum_resident_set_size_native": 32260096,
+  "maximum_resident_set_size_unit": "bytes on macOS, kibibytes on Linux",
+  "finished_utc": "2026-09-12T13:43:24.742224+00:00"
+}

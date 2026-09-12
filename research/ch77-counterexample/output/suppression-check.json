@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-09-12",
+  "previous_commit": "49c975169ab73f1c30e811df2161539f5a6e0a85",
+  "status": "complete_fixed_diagnostic_and_one_correction_no_gap_gain",
+  "goal_status": "active",
+  "counterexample": false,
+  "new_extremal_benchmark": false,
+  "entry_reread_in_full": true,
+  "direction": "Global independent-set shortcutting of a full irregular high-girth parent; retain exterior vertices of zero optimal weight; no local circulant repair or positive-optimum restriction.",
+  "analytic_result": {
+    "note": "direction_transitive_bus.md",
+    "class": "T transitive, U and V independent, arbitrary allowed T->U->V->T arcs, no empty row, triangle-free",
+    "conclusion": "actual girth4 and cover>=4, including every viable induced subgraph",
+    "control": "seven vertices, strictly positive optimal primal of mass4, disjoint-row dual of mass4",
+    "search_calls": 0,
+    "review": "independent analytic review and root full-note review"
+  },
+  "suppression": {
+    "parent_record": 1,
+    "parent_order": 24,
+    "parent_arcs": 114,
+    "parent_girth": 12,
+    "parent_cover": "12",
+    "parent_strong": true,
+    "first_scan": {
+      "status": "COMPLETE",
+      "completed_independent_set_count": 1390,
+      "girth_histogram": {
+        "6": 14,
+        "7": 216,
+        "8": 525,
+        "9": 448,
+        "10": 162,
+        "11": 24,
+        "12": 1
+      },
+      "elapsed_seconds": 0.21288395900046453,
+      "python": "3.13.2",
+      "limit": {
+        "seconds": 60,
+        "subset": 20000
+      }
+    },
+    "correction": {
+      "status": "COMPLETE",
+      "completed_independent_set_count": 1390,
+      "histogram": [
+        {
+          "count": 14,
+          "eligible": false,
+          "girth": 6
+        },
+        {
+          "count": 216,
+          "eligible": false,
+          "girth": 7
+        },
+        {
+          "count": 525,
+          "eligible": false,
+          "girth": 8
+        },
+        {
+          "count": 448,
+          "eligible": false,
+          "girth": 9
+        },
+        {
+          "count": 162,
+          "eligible": false,
+          "girth": 10
+        },
+        {
+          "count": 24,
+          "eligible": false,
+          "girth": 11
+        },
+        {
+          "count": 1,
+          "eligible": false,
+          "girth": 12
+        }
+      ],
+      "elapsed_seconds": 0.21420445799594745,
+      "python": "3.13.2",
+      "limit": {
+        "seconds": 60,
+        "subset": 20000
+      }
+    },
+    "construction_scan_count": 2,
+    "distinct_independent_sets": 1390,
+    "retained_selected_graphs": 7,
+    "nonempty_selected_suppressions": 6,
+    "selected_exact_cover_equals_girth": true,
+    "selected_supports": "literal cycles with cover=girth and gap1",
+    "correction_eligible": 0,
+    "full_domain_certificate": "For every independent S of this fixed parent, an explicit family of g(H) disjoint nonempty outgoing rows certifies full-cover optimum at least g(H).",
+    "scope_limit": "No exclusion of arbitrary induced higher-girth graphs, other row-demand systems, or other parents. Passing a weaker packing filter would not itself establish gain.",
+    "optimizer_calls": 0,
+    "graph_search_solver_calls": 0,
+    "new_parent_or_budget_extension": false,
+    "unused_lp_draft": "written, statically reviewed, never executed and discarded after exact certificates made it unnecessary"
+  },
+  "independent_acceptance": {
+    "status": "ACCEPTED",
+    "elapsed_seconds": 0.5209628749871626,
+    "cpu_seconds": 0.52019,
+    "python": "3.13.2",
+    "source_sha256": "da6a41e5a8457baa0868fb5016a8794c909997cbd54e67d6b75349cb40ad6675",
+    "input_sha256": {
+      "new_fractional_result.json": "b931ab03a4246640ae95a88f959c3a44994141058d0aa005c6bb916fa3895e31",
+      "direction_suppression.json": "9a9eeaa55d726fe265133621516f4485a8aad57b263ec34fa8ee6151ce5494e4",
+      "direction_suppression_correction.json": "fd358a05ccdaf79b618864e3f72fc77e0645217a237a4d44fc75310b091659a1"
+    },
+    "limit_seconds": 60,
+    "acceptance_runs": 1,
+    "independent_set_count": 1390,
+    "correction_blocking_packing_checks": 1390,
+    "original_tie_break_winners_verified": true,
+    "maximum_resident_set_size_native": 32260096,
+    "maximum_resident_set_size_unit": "bytes on macOS, kibibytes on Linux"
+  },
+  "review": {
+    "suppression_math": "Root derivation and independent proof/scope review",
+    "original_source": "Static review before execution; SIGALRM accounting race fixed before launch",
+    "correction": "Independent mathematical review before one same-domain correction",
+    "acceptance_source": "Root full-source read and separate static review before one execution"
+  },
+  "historical_record": {
+    "old_audits_modified": false,
+    "old_execution_fields_modified": false,
+    "previous_commit_binds_prior_record": true
+  },
+  "source_resolution": {
+    "kind": "record_commit",
+    "record_path": "research/ch77-counterexample/output/suppression-check.json",
+    "path_base": "research/ch77-counterexample/work",
+    "rule": "Resolve top-level source_sha256 against the unique Git commit introducing this immutable audit path, using git log --diff-filter=A from repository root. Before its first commit only, use worktree bytes. Missing or ambiguous history after commit is unresolved, never a live-tree fallback. Corrections require a new audit path."
+  },
+  "source_sha256": {
+    "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
+    "../README.md": "18ab5044ca2efec004a260331a8592a584db8b0aa9a3051e1be3277c05d7f0f1",
+    "../output/report.md": "cbfca748cd631c11bd53cad6952f490623f06372d77754134eff62822a3682dc",
+    "../.python-version": "f8237a9fc32a95b709a7ebe37ce43ffe209e90001405f777fc6075d93bce1eb8",
+    "direction.md": "425a06e8e4a97269326976682de6614a01f39e65007133695770f8b2d74ad508",
+    "log.md": "f1ae49886aa553ce5e1192543ee57ce5f3ce8e56dd235bff10787c79405a0797",
+    "direction_transitive_bus.md": "7fec47de5d68e2bc602296adcac06500b00d2ebec6289fb9e4926f8fc3bce438",
+    "new_fractional_result.json": "b931ab03a4246640ae95a88f959c3a44994141058d0aa005c6bb916fa3895e31",
+    "direction_suppression.md": "9cacef167395c53807e28767980888d34d06754723de157e63213ffb5789244b",
+    "direction_suppression.py": "f209bb1b9764f34d3be1af21897410e4f4afca25800c2771243e1dd396f7a7db",
+    "direction_suppression.json": "9a9eeaa55d726fe265133621516f4485a8aad57b263ec34fa8ee6151ce5494e4",
+    "direction_suppression_correction.md": "470f58bc255382126a1fba690250e5ad3c9427730ed72a054247e6448ce53438",
+    "direction_suppression_correction.py": "7300daf7fa2a159a59c5fbd3f21dbea05d855425ed0d187a2e41cbebba0d245e",
+    "direction_suppression_correction.json": "fd358a05ccdaf79b618864e3f72fc77e0645217a237a4d44fc75310b091659a1",
+    "direction_suppression_accept.py": "da6a41e5a8457baa0868fb5016a8794c909997cbd54e67d6b75349cb40ad6675",
+    "direction_suppression_accept.json": "088ff79d8afceea4f7d39fd0c89929aa4b3e8c83a5b233bd22ff43b5c8437fa4",
+    "direction_suppression_result.md": "8938e5e26bbe53cefd369cff7b2eec0b907653272844eddd848a099cd80a81fb"
+  }
+}
