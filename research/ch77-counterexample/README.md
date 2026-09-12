@@ -16,7 +16,11 @@ The [convex generation operator](work/direction_convex_generation.md) combines c
 
 The next [global construction test](work/direction_root_cut.md) selected a necessary counterexample property: a small cycle-hitting set at every root, with all adjacency and all root partitions chosen together. The unrestricted order-21, degree-seven, girth-four target remains UNKNOWN. One proof-logging call stopped at its storage cap after 66.14 seconds; one explicitly recorded correction without proof logging reached its 300-second limit. Both fixed controls passed, and neither target call establishes an exclusion.
 
-The separate [fusion diagnostic](work/direction_cut_fusion.md) accepted seven contractions from 100 to 93 vertices while preserving girth four, minimum outdegree three and a cut of at most two vertices at every root. All retained exact covering optima remained four on the original four-cycle. Thirteen rejected contractions created three internally disjoint cycles at the merged root. The [independent acceptance](work/direction_root_cut_accept.json) reconstructs every retained graph and every proposal; the fixed chain is complete. The next constructive question is how to combine covering mass below four with cuts of mass below one at every vertex of a positive optimal core of girth at least four, without fixing a parent topology.
+The separate [fusion diagnostic](work/direction_cut_fusion.md) accepted seven contractions from 100 to 93 vertices while preserving girth four and small rooted cuts, but every returned exact optimum remained four on the original four-cycle. The fixed chain is complete.
+
+The subsequent [positive-core construction](work/direction_positive_cut_lex.md) now achieves the proposed intermediate conjunction. Its final graph has 4,752 vertices, exact incoming and outgoing degree 1,387, girth four, and a unique strictly positive primal and dual optimum of value \(4752/1387<4\). Every root has a certified hitting set of weight at most \(1386/1387<1\). The [invertible expansion proof](work/direction_positive_cut_unique.md) and two different rooted four-cycle counts also establish that the graph is not vertex-transitive, hence not circulant.
+
+This is a successful intermediate construction, not a counterexample or new extremal benchmark: its cover is \(3+591/1387\), and its integer slack is 591. The same operations give unique positive examples approaching three from above while preserving that slack; their repetition cannot cross the threshold. A prescribed 16-vertex induced control has lower cover \(16/5\), but rooted cut value exactly one everywhere. Both objects are retained. Further work must address the actual covering gap; positivity, uniqueness and strict rooted cuts are available diagnostics rather than sufficient discovery criteria.
 
 Earlier structural work remains scoped. The [Hall projection](work/direction_attachment_hall.md) explains the fixed shared-attachment limitation; the [phase-product diagnostic](work/direction_phase_product.md) loses its apparent saving under fair component selection. Neither result selects a neighboring attachment, clock or product search.
 
@@ -27,7 +31,8 @@ Earlier structural work remains scoped. The [Hall projection](work/direction_att
 | [Direction](work/direction.md) | Current allocation, renewal policy and historical construction checkpoints |
 | [Assessment](output/report.md) | Reviewed results, exclusions, unresolved search outcomes and limitations |
 | [Log](work/log.md) | Coordination, source checks, corrections and batch history |
-| [Latest batch record](output/root-cut-check.json) | All-root target, operational correction, fusion and independent acceptance |
+| [Latest batch record](output/positive-cut-check.json) | Complete positive-core construction, uniqueness, root cuts and retained comparison |
+| [All-root diagnostic record](output/root-cut-check.json) | Unrestricted target, operational correction and fusion acceptance |
 | [Portfolio reset record](output/portfolio-reset-check.json) | Direction reassessment, selection calibration and convex diagnostic |
 | [Weighted formulation](work/weighted.md) | Exact covering certificates and finite expansion to ordinary digraphs |
 | [Verification basis](work/verification-note.md) | Independent acceptance of literal graph data |

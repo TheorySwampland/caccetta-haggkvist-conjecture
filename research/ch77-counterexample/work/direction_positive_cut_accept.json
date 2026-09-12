@@ -1,0 +1,1045 @@
+{
+  "finite_acceptance_scope": "One fixed independent acceptance, with a 60-second wall deadline.\n\nFinite scope, declared before execution: reconstruct exactly H3(4), the\nprescribed 300-pair J, D594, G2376 and B4752 from the published rules; compare\nthe compact JSON literals/hashes; check all degrees, short cycles, explicit\nfour-cycles, strong connectivity, every stored-by-rule rooted cut, and exact\nuniform primal/dual arithmetic. Extract ONLY the prescribed induced C4[C4]\non 16 labels and its 16 explicit five-cycle packings. Count rooted four-cycles\nONLY at B labels 200 and 400. No SAT/LP, optimizer, parameter scan, graph\nsearch, isomorphism search, generator import, or giant adjacency JSON.\n\nRun once from the unit:\n  uv run --python 3.13.2 python work/direction_positive_cut_accept.py\n--prepare-only records the finite scope and input hashes without constructing\nor checking graphs. An existing result prohibits another acceptance run.\n",
+  "status": "ACCEPTED",
+  "python_version": "3.13.2",
+  "python_implementation": "CPython",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "command": "uv run --python 3.13.2 python work/direction_positive_cut_accept.py",
+  "cwd": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample",
+  "source_sha256": "de0e8020ee6d6b344c9b40964cfd3066042094a1e5acd00483a711806d563004",
+  "compact_input": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_positive_cut_lex.json",
+  "compact_input_sha256": "d50fff7f069cffb312ba4d16e0a98c87a727da878374e9704fe9f07335cb1aea",
+  "generator_source_sha256": "461988afe7d208be6fc1315ce0cdbf87f4a34f50b599ccd56bccb853796af49a",
+  "generator_imported": false,
+  "reference_generation_python_version": "3.14.6",
+  "limit_seconds": 60,
+  "limit_kind": "SIGALRM wall-clock deadline",
+  "solver_calls": 0,
+  "optimizer_calls": 0,
+  "fixed_acceptance_runs": 1,
+  "started_utc": "2026-09-12T13:06:33.793664+00:00",
+  "attachment": {
+    "n": 100,
+    "degree": 3,
+    "arc_count": 300,
+    "girth": 4,
+    "strongly_connected": true,
+    "four_cycle": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "adjacency_sha256": "790dacb36b841aa87874d601903530a488237092818c51b3809387d9266a0602",
+    "cut_matrix_sha256": "566651110ce2541ca9a61035b1ba2f41dde94ba9e74a689de4c30cd147754348",
+    "minimum_indegree": 1,
+    "maximum_indegree": 25,
+    "maximum_certified_cut_cardinality": 2,
+    "cut_cardinality_histogram": {
+      "1": 76,
+      "2": 24
+    },
+    "all_root_cut_checks": 100,
+    "short_cycle_check": "Every edge u->v checked against outgoing(v) intersect incoming(u); loops and digons checked separately",
+    "cut_check": "Independent traversal of every D-S_root detects any positive-length return to that root"
+  },
+  "supplement": {
+    "ordered_pairs": 300,
+    "matches_literal_json": true,
+    "row_and_column_margins_equal_H_indegree": true
+  },
+  "verification": {
+    "regular_parent": {
+      "n": 594,
+      "degree": 100,
+      "arc_count": 59400,
+      "girth": 4,
+      "strongly_connected": true,
+      "four_cycle": [
+        100,
+        101,
+        102,
+        103
+      ],
+      "adjacency_sha256": "21951d1288a02a2b3dc56131c4258902665043f609e76df4bc6630a3292018b0",
+      "cut_matrix_sha256": "b07ff91e4dd5a4ca115b81abf520d75c3f96dda41322250ead53d36603a71273",
+      "minimum_indegree": 100,
+      "maximum_indegree": 100,
+      "maximum_certified_cut_cardinality": 99,
+      "cut_cardinality_histogram": {
+        "97": 194,
+        "98": 304,
+        "99": 96
+      },
+      "all_root_cut_checks": 594,
+      "short_cycle_check": "Every edge u->v checked against outgoing(v) intersect incoming(u); loops and digons checked separately",
+      "cut_check": "Independent traversal of every D-S_root detects any positive-length return to that root",
+      "uniform_primal": "1/100",
+      "uniform_dual": "1/100",
+      "exact_cover": "297/50",
+      "positive_optimum": true,
+      "maximum_certified_cut_mass": "99/100",
+      "cover_gap": "147/50",
+      "integer_slack": 294,
+      "ch_counterexample": false,
+      "ch_threshold_ceiling": 6,
+      "reference_fields_match": true,
+      "unique_optimum": false,
+      "false_twin_witness": [
+        200,
+        201
+      ],
+      "nonunique_certificate": "Equal rows and columns allow opposite\u00b11/(2r) perturbations of the two uniform primal and dual coordinates"
+    },
+    "positive_core": {
+      "n": 2376,
+      "degree": 694,
+      "arc_count": 1648944,
+      "girth": 4,
+      "strongly_connected": true,
+      "four_cycle": [
+        0,
+        594,
+        1188,
+        1782
+      ],
+      "adjacency_sha256": "c003d8e64395db70f66381e7ccabb1855d080beeac13fa3c4568839d292cf569",
+      "cut_matrix_sha256": "fc7c665bc9c9e712230d6299c1fe654640c72b3d32d11a7c92354ef74db975eb",
+      "minimum_indegree": 694,
+      "maximum_indegree": 694,
+      "maximum_certified_cut_cardinality": 693,
+      "cut_cardinality_histogram": {
+        "691": 776,
+        "692": 1216,
+        "693": 384
+      },
+      "all_root_cut_checks": 2376,
+      "short_cycle_check": "Every edge u->v checked against outgoing(v) intersect incoming(u); loops and digons checked separately",
+      "cut_check": "Independent traversal of every D-S_root detects any positive-length return to that root",
+      "uniform_primal": "1/694",
+      "uniform_dual": "1/694",
+      "exact_cover": "1188/347",
+      "positive_optimum": true,
+      "maximum_certified_cut_mass": "693/694",
+      "cover_gap": "147/347",
+      "integer_slack": 294,
+      "ch_counterexample": false,
+      "ch_threshold_ceiling": 4,
+      "reference_fields_match": true,
+      "unique_optimum": false,
+      "false_twin_witness": [
+        200,
+        201
+      ],
+      "nonunique_certificate": "Equal rows and columns allow opposite\u00b11/(2r) perturbations of the two uniform primal and dual coordinates"
+    },
+    "unique_positive_core": {
+      "n": 4752,
+      "degree": 1387,
+      "arc_count": 6591024,
+      "girth": 4,
+      "strongly_connected": true,
+      "four_cycle": [
+        200,
+        1389,
+        2576,
+        3765
+      ],
+      "adjacency_sha256": "d9feaad0d7960b03d10ffc7ac4b0a6dbae669f25f496447573fdf9e620839da1",
+      "cut_matrix_sha256": "0216e17cc97e324622f0b3015ed139db92ace5da7c96f8146cf09273df6d09c7",
+      "minimum_indegree": 1387,
+      "maximum_indegree": 1387,
+      "maximum_certified_cut_cardinality": 1386,
+      "cut_cardinality_histogram": {
+        "1382": 1552,
+        "1384": 2432,
+        "1386": 768
+      },
+      "all_root_cut_checks": 4752,
+      "short_cycle_check": "Every edge u->v checked against outgoing(v) intersect incoming(u); loops and digons checked separately",
+      "cut_check": "Independent traversal of every D-S_root detects any positive-length return to that root",
+      "uniform_primal": "1/1387",
+      "uniform_dual": "1/1387",
+      "exact_cover": "4752/1387",
+      "positive_optimum": true,
+      "maximum_certified_cut_mass": "1386/1387",
+      "cover_gap": "591/1387",
+      "integer_slack": 591,
+      "ch_counterexample": false,
+      "ch_threshold_ceiling": 4,
+      "reference_fields_match": true,
+      "unique_optimum": true,
+      "uniqueness_certificate": "Checked supported permutation P and exact two-clone deletion rule. Mod2, adding the two clone kernel equations gives P(a+b)=0, hence a=b; then P a=0. Thus B is invertible, and the strictly positive uniform dual/primal force unique opposite optima"
+    }
+  },
+  "induced_control": {
+    "name": "Prescribed induced C4[C4], a known architecture and not an extremal benchmark",
+    "ambient_labels": [
+      200,
+      202,
+      204,
+      206,
+      1389,
+      1391,
+      1393,
+      1395,
+      2576,
+      2578,
+      2580,
+      2582,
+      3765,
+      3767,
+      3769,
+      3771
+    ],
+    "adjacency": [
+      [
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        0,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        4,
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        9,
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        10,
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        8,
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        14
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        15
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        12
+      ]
+    ],
+    "adjacency_sha256": "defa6f36765e1f27d75cd9160338148208df37e0cb736974ffb6c15cdd3f1244",
+    "n": 16,
+    "degree": 5,
+    "girth": 4,
+    "strongly_connected": true,
+    "uniform_primal": "1/5",
+    "uniform_dual": "1/5",
+    "exact_cover": "16/5",
+    "all_root_packing": [
+      {
+        "root": 0,
+        "cycles": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            4,
+            8,
+            12
+          ],
+          [
+            0,
+            5,
+            9,
+            13
+          ],
+          [
+            0,
+            6,
+            10,
+            14
+          ],
+          [
+            0,
+            7,
+            11,
+            15
+          ]
+        ],
+        "outneighbor_cut": [
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "integer_rooted_packing": 5,
+        "uniform_weighted_lambda": "1"
+      },
+      {
+        "root": 1,
+        "cycles": [
+          [
+            1,
+            2,
+            3,
+            0
+          ],
+          [
+            1,
+            4,
+            8,
+            12
+          ],
+          [
+            1,
+            5,
+            9,
+            13
+          ],
+          [
+            1,
+            6,
+            10,
+            14
+          ],
+          [
+            1,
+            7,
+            11,
+            15
+          ]
+        ],
+        "outneighbor_cut": [
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "integer_rooted_packing": 5,
+        "uniform_weighted_lambda": "1"
+      },
+      {
+        "root": 2,
+        "cycles": [
+          [
+            2,
+            3,
+            0,
+            1
+          ],
+          [
+            2,
+            4,
+            8,
+            12
+          ],
+          [
+            2,
+            5,
+            9,
+            13
+          ],
+          [
+            2,
+            6,
+            10,
+            14
+          ],
+          [
+            2,
+            7,
+            11,
+            15
+          ]
+        ],
+        "outneighbor_cut": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "integer_rooted_packing": 5,
+        "uniform_weighted_lambda": "1"
+      },
+      {
+        "root": 3,
+        "cycles": [
+          [
+            3,
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            8,
+            12
+          ],
+          [
+            3,
+            5,
+            9,
+            13
+          ],
+          [
+            3,
+            6,
+            10,
+            14
+          ],
+          [
+            3,
+            7,
+            11,
+            15
+          ]
+        ],
+        "outneighbor_cut": [
+          0,
+          4,
+          5,
+          6,
+          7
+        ],
+        "integer_rooted_packing": 5,
+        "uniform_weighted_lambda": "1"
+      },
+      {
+        "root": 4,
+        "cycles": [
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            8,
+            12,
+            0
+          ],
+          [
+            4,
+            9,
+            13,
+            1
+          ],
+          [
+            4,
+            10,
+            14,
+            2
+          ],
+          [
+            4,
+            11,
+            15,
+            3
+          ]
+        ],
+        "outneighbor_cut": [
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "integer_rooted_packing": 5,
+        "uniform_weighted_lambda": "1"
+      },
+      {
+        "root": 5,
+        "cycles": [
+          [
+            5,
+            6,
+            7,
+            4
+          ],
+          [
+            5,
+            8,
+            12,
+            0
+          ],
+          [
+            5,
+            9,
+            13,
+            1
+          ],
+          [
+            5,
+            10,
+            14,
+            2
+          ],
+          [
+            5,
+            11,
+            15,
+            3
+          ]
+        ],
+        "outneighbor_cut": [
+          6,
+          8,
+          9,
+          10,
+          11
+        ],
+        "integer_rooted_packing": 5,
+        "uniform_weighted_lambda": "1"
+      },
+      {
+        "root": 6,
+        "cycles": [
+          [
+            6,
+            7,
+            4,
+            5
+          ],
+          [
+            6,
+            8,
+            12,
+            0
+          ],
+          [
+            6,
+            9,
+            13,
+            1
+          ],
+          [
+            6,
+            10,
+            14,
+            2
+          ],
+          [
+            6,
+            11,
+            15,
+            3
+          ]
+        ],
+        "outneighbor_cut": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "integer_rooted_packing": 5,
+        "uniform_weighted_lambda": "1"
+      },
+      {
+        "root": 7,
+        "cycles": [
+          [
+            7,
+            4,
+            5,
+            6
+          ],
+          [
+            7,
+            8,
+            12,
+            0
+          ],
+          [
+            7,
+            9,
+            13,
+            1
+          ],
+          [
+            7,
+            10,
+            14,
+            2
+          ],
+          [
+            7,
+            11,
+            15,
+            3
+          ]
+        ],
+        "outneighbor_cut": [
+          4,
+          8,
+          9,
+          10,
+          11
+        ],
+        "integer_rooted_packing": 5,
+        "uniform_weighted_lambda": "1"
+      },
+      {
+        "root": 8,
+        "cycles": [
+          [
+            8,
+            9,
+            10,
+            11
+          ],
+          [
+            8,
+            12,
+            0,
+            4
+          ],
+          [
+            8,
+            13,
+            1,
+            5
+          ],
+          [
+            8,
+            14,
+            2,
+            6
+          ],
+          [
+            8,
+            15,
+            3,
+            7
+          ]
+        ],
+        "outneighbor_cut": [
+          9,
+          12,
+          13,
+          14,
+          15
+        ],
+        "integer_rooted_packing": 5,
+        "uniform_weighted_lambda": "1"
+      },
+      {
+        "root": 9,
+        "cycles": [
+          [
+            9,
+            10,
+            11,
+            8
+          ],
+          [
+            9,
+            12,
+            0,
+            4
+          ],
+          [
+            9,
+            13,
+            1,
+            5
+          ],
+          [
+            9,
+            14,
+            2,
+            6
+          ],
+          [
+            9,
+            15,
+            3,
+            7
+          ]
+        ],
+        "outneighbor_cut": [
+          10,
+          12,
+          13,
+          14,
+          15
+        ],
+        "integer_rooted_packing": 5,
+        "uniform_weighted_lambda": "1"
+      },
+      {
+        "root": 10,
+        "cycles": [
+          [
+            10,
+            11,
+            8,
+            9
+          ],
+          [
+            10,
+            12,
+            0,
+            4
+          ],
+          [
+            10,
+            13,
+            1,
+            5
+          ],
+          [
+            10,
+            14,
+            2,
+            6
+          ],
+          [
+            10,
+            15,
+            3,
+            7
+          ]
+        ],
+        "outneighbor_cut": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "integer_rooted_packing": 5,
+        "uniform_weighted_lambda": "1"
+      },
+      {
+        "root": 11,
+        "cycles": [
+          [
+            11,
+            8,
+            9,
+            10
+          ],
+          [
+            11,
+            12,
+            0,
+            4
+          ],
+          [
+            11,
+            13,
+            1,
+            5
+          ],
+          [
+            11,
+            14,
+            2,
+            6
+          ],
+          [
+            11,
+            15,
+            3,
+            7
+          ]
+        ],
+        "outneighbor_cut": [
+          8,
+          12,
+          13,
+          14,
+          15
+        ],
+        "integer_rooted_packing": 5,
+        "uniform_weighted_lambda": "1"
+      },
+      {
+        "root": 12,
+        "cycles": [
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            12,
+            0,
+            4,
+            8
+          ],
+          [
+            12,
+            1,
+            5,
+            9
+          ],
+          [
+            12,
+            2,
+            6,
+            10
+          ],
+          [
+            12,
+            3,
+            7,
+            11
+          ]
+        ],
+        "outneighbor_cut": [
+          0,
+          1,
+          2,
+          3,
+          13
+        ],
+        "integer_rooted_packing": 5,
+        "uniform_weighted_lambda": "1"
+      },
+      {
+        "root": 13,
+        "cycles": [
+          [
+            13,
+            14,
+            15,
+            12
+          ],
+          [
+            13,
+            0,
+            4,
+            8
+          ],
+          [
+            13,
+            1,
+            5,
+            9
+          ],
+          [
+            13,
+            2,
+            6,
+            10
+          ],
+          [
+            13,
+            3,
+            7,
+            11
+          ]
+        ],
+        "outneighbor_cut": [
+          0,
+          1,
+          2,
+          3,
+          14
+        ],
+        "integer_rooted_packing": 5,
+        "uniform_weighted_lambda": "1"
+      },
+      {
+        "root": 14,
+        "cycles": [
+          [
+            14,
+            15,
+            12,
+            13
+          ],
+          [
+            14,
+            0,
+            4,
+            8
+          ],
+          [
+            14,
+            1,
+            5,
+            9
+          ],
+          [
+            14,
+            2,
+            6,
+            10
+          ],
+          [
+            14,
+            3,
+            7,
+            11
+          ]
+        ],
+        "outneighbor_cut": [
+          0,
+          1,
+          2,
+          3,
+          15
+        ],
+        "integer_rooted_packing": 5,
+        "uniform_weighted_lambda": "1"
+      },
+      {
+        "root": 15,
+        "cycles": [
+          [
+            15,
+            12,
+            13,
+            14
+          ],
+          [
+            15,
+            0,
+            4,
+            8
+          ],
+          [
+            15,
+            1,
+            5,
+            9
+          ],
+          [
+            15,
+            2,
+            6,
+            10
+          ],
+          [
+            15,
+            3,
+            7,
+            11
+          ]
+        ],
+        "outneighbor_cut": [
+          0,
+          1,
+          2,
+          3,
+          12
+        ],
+        "integer_rooted_packing": 5,
+        "uniform_weighted_lambda": "1"
+      }
+    ],
+    "ambient_cover_minus_induced_cover": "1568/6935",
+    "scope": "The induced graph uses fresh1/5 optimal weights; ambient1/1387 weights restricted to it are infeasible"
+  },
+  "two_root_four_cycle_count": {
+    "method": "Dot product of independently accumulated forward and backward length-two path multiplicities",
+    "girth_four_makes_closed_four_walks_simple": true,
+    "prescribed_root_200": 1671038429,
+    "prescribed_root_400": 1671038421,
+    "common_external_K": 1671038421,
+    "K_formula": "(1187**4+1187)/1188",
+    "difference": 8,
+    "non_vertex_transitive": true,
+    "non_circulant": true,
+    "reason": "Unequal rooted cycle counts obstruct vertex transitivity; circulant translations are vertex transitive"
+  },
+  "source_input_unchanged": true,
+  "interpretation": "Independent fixed acceptance passed; all constructions have actual girth4 and cover above3, so none is a CH counterexample. The final graph is non-vertex-transitive and contains the prescribed16-vertex C4[C4] control with fresh optimal cover16/5",
+  "elapsed_seconds": 11.986451790959109,
+  "cpu_seconds": 11.984295,
+  "maximum_resident_set_size_native": 40894464,
+  "maximum_resident_set_size_unit": "bytes on macOS, kibibytes on Linux",
+  "finished_utc": "2026-09-12T13:06:45.780543+00:00"
+}

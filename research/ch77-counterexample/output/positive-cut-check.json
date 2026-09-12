@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-09-12",
+  "previous_commit": "50f1a0741f85a4feab4419f8ef245967eb8e1601",
+  "status": "completed_explicit_construction_and_independent_acceptance",
+  "goal_status": "active",
+  "counterexample": false,
+  "new_extremal_benchmark": false,
+  "entry_reread_in_full": true,
+  "previous_goal_turn_classification": "progress",
+  "intermediate_question": {
+    "statement": "A digraph of actual girth four with a strictly positive optimal outgoing cover of mass below four and a cycle-hitting set of weight strictly below one at every root.",
+    "answered": true,
+    "additional_property": "The final adjacency is invertible; primal and dual optima are uniquely positive and uniform; full graph is non-vertex-transitive and hence noncirculant.",
+    "does_not_redefine_full_goal": true,
+    "counterexample_threshold_at_actual_girth_four": "cover at most three"
+  },
+  "construction": {
+    "literal_base": "H3(4),100 vertices, outdegree3, girth4, rooted cuts at most2",
+    "supplement": "One explicit symmetric300-edge bipartite deletion pattern with row/column degrees matching H indegrees; no matching search or unproved existence assumption.",
+    "indegree_class_size_degree": [
+      [
+        4,
+        25
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        20,
+        2
+      ],
+      [
+        60,
+        1
+      ]
+    ],
+    "complete_graph": {
+      "regular_parent": {
+        "n": 594,
+        "degree": 100,
+        "arc_count": 59400,
+        "girth": 4,
+        "strongly_connected": true,
+        "four_cycle": [
+          100,
+          101,
+          102,
+          103
+        ],
+        "uniform_primal": "1/100",
+        "uniform_dual": "1/100",
+        "exact_cover": "297/50",
+        "positive_optimum": true,
+        "unique_optimum": false,
+        "maximum_certified_cut_cardinality": 99,
+        "maximum_certified_cut_mass": "99/100",
+        "cut_cardinality_histogram": {
+          "97": 194,
+          "98": 304,
+          "99": 96
+        },
+        "all_root_cut_checks": 594,
+        "cover_gap": "147/50",
+        "integer_slack": 294,
+        "adjacency_sha256": "21951d1288a02a2b3dc56131c4258902665043f609e76df4bc6630a3292018b0"
+      },
+      "positive_core": {
+        "n": 2376,
+        "degree": 694,
+        "arc_count": 1648944,
+        "girth": 4,
+        "strongly_connected": true,
+        "four_cycle": [
+          0,
+          594,
+          1188,
+          1782
+        ],
+        "uniform_primal": "1/694",
+        "uniform_dual": "1/694",
+        "exact_cover": "1188/347",
+        "positive_optimum": true,
+        "unique_optimum": false,
+        "maximum_certified_cut_cardinality": 693,
+        "maximum_certified_cut_mass": "693/694",
+        "cut_cardinality_histogram": {
+          "691": 776,
+          "692": 1216,
+          "693": 384
+        },
+        "all_root_cut_checks": 2376,
+        "cover_gap": "147/347",
+        "integer_slack": 294,
+        "adjacency_sha256": "c003d8e64395db70f66381e7ccabb1855d080beeac13fa3c4568839d292cf569"
+      },
+      "unique_positive_core": {
+        "n": 4752,
+        "degree": 1387,
+        "arc_count": 6591024,
+        "girth": 4,
+        "strongly_connected": true,
+        "four_cycle": [
+          0,
+          1189,
+          2376,
+          3565
+        ],
+        "uniform_primal": "1/1387",
+        "uniform_dual": "1/1387",
+        "exact_cover": "4752/1387",
+        "positive_optimum": true,
+        "unique_optimum": true,
+        "maximum_certified_cut_cardinality": 1386,
+        "maximum_certified_cut_mass": "1386/1387",
+        "cut_cardinality_histogram": {
+          "1382": 1552,
+          "1384": 2432,
+          "1386": 768
+        },
+        "all_root_cut_checks": 4752,
+        "cover_gap": "591/1387",
+        "integer_slack": 591,
+        "adjacency_sha256": "d9feaad0d7960b03d10ffc7ac4b0a6dbae669f25f496447573fdf9e620839da1"
+      }
+    },
+    "exact_adjacency_data": "Compact literal H rows/cuts and all300 J pairs, with complete module/outer/clone rules in direction_positive_cut_lex.json; expanded adjacency row hashes independently matched.",
+    "generation": {
+      "fixed_domain": "Literal H3(4), one explicit 300-edge complement, one two-module regularization, one outer C4 product, and one fixed two-clone permutation deletion. No parameter search or optimizer.",
+      "command": "uv run python research/ch77-counterexample/work/direction_positive_cut_lex.py",
+      "cwd": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture",
+      "python_version": "3.14.6",
+      "python_implementation": "CPython",
+      "source_sha256": "461988afe7d208be6fc1315ce0cdbf87f4a34f50b599ccd56bccb853796af49a",
+      "compute_limit_seconds": 60,
+      "limit_kind": "SIGALRM wall-clock deadline",
+      "elapsed_seconds": 9.252709958003834
+    },
+    "generation_runs": 1,
+    "generator_source_unchanged_after_generation": true,
+    "optimizer_calls": 0,
+    "solver_calls": 0,
+    "parameter_scan": false
+  },
+  "independent_acceptance": {
+    "status": "ACCEPTED",
+    "command": "uv run --python 3.13.2 python work/direction_positive_cut_accept.py",
+    "cwd": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample",
+    "python_version": "3.13.2",
+    "source_sha256": "de0e8020ee6d6b344c9b40964cfd3066042094a1e5acd00483a711806d563004",
+    "compact_input_sha256": "d50fff7f069cffb312ba4d16e0a98c87a727da878374e9704fe9f07335cb1aea",
+    "generator_source_sha256": "461988afe7d208be6fc1315ce0cdbf87f4a34f50b599ccd56bccb853796af49a",
+    "generator_imported": false,
+    "limit_seconds": 60,
+    "limit_kind": "SIGALRM wall-clock deadline",
+    "fixed_acceptance_runs": 1,
+    "solver_calls": 0,
+    "optimizer_calls": 0,
+    "elapsed_seconds": 11.986451790959109,
+    "cpu_seconds": 11.984295,
+    "maximum_resident_set_size_native": 40894464,
+    "maximum_resident_set_size_unit": "bytes on macOS, kibibytes on Linux",
+    "source_input_unchanged": true,
+    "all_three_adjacency_hashes_match": true,
+    "all_three_full_graph_root_cut_checks": 7722,
+    "attachment_root_cut_checks": 100,
+    "scope": "Independent reconstruction without generator import; exact in/outdegrees, short-cycle tests plus explicit four-cycles, strong connectivity, every prescribed root cut, uniform rational primal/dual arithmetic, fixed16-vertex induced comparison and two prescribed root four-cycle counts.",
+    "root_source_review": "Root read the complete acceptance implementation; child static review preceded its run and a final independent provenance/certificate audit followed. No extra root replay was run.",
+    "replay_recipe": "direction_positive_cut_lex.md#independent-replay; verifies fixed results without overwriting original execution metadata"
+  },
+  "unique_optimality": {
+    "operator": "B=A tensor J_t-P tensor I_t, with P an arc-supported permutation and t>=2.",
+    "invertibility": "Fiber-constant block tA-P has determinant congruent to det(-P)=\u00b11 modulo t; fiber-zero-sum block is invertible.",
+    "certificate": "Positive uniform primal and dual vectors are tight. Invertibility plus positive complementary slackness makes both optima unique.",
+    "lifted_cut_bound": "t(r-1)/(tr-1)<1",
+    "fixed_t": 2,
+    "fixed_permutation": "P(j,v)=(j+1 mod4,v)",
+    "nonunique_parent_and_product": "Equal T-rows/columns provide nonzero zero-sum perturbations of their uniform optima; independently checked twin labels200,201.",
+    "minimality_scope": "Full-row support minimality/unique optimum is distinct from minimum order among graphs or induced graphs.",
+    "no_general_strong_connectivity_preservation_claim": true
+  },
+  "structural_distinction": {
+    "method": "Dot product of independently accumulated forward and backward length-two path multiplicities",
+    "girth_four_makes_closed_four_walks_simple": true,
+    "prescribed_root_200": 1671038429,
+    "prescribed_root_400": 1671038421,
+    "common_external_K": 1671038421,
+    "K_formula": "(1187**4+1187)/1188",
+    "difference": 8,
+    "non_vertex_transitive": true,
+    "non_circulant": true,
+    "reason": "Unequal rooted cycle counts obstruct vertex transitivity; circulant translations are vertex transitive"
+  },
+  "induced_comparison": {
+    "ambient_labels": [
+      200,
+      202,
+      204,
+      206,
+      1389,
+      1391,
+      1393,
+      1395,
+      2576,
+      2578,
+      2580,
+      2582,
+      3765,
+      3767,
+      3769,
+      3771
+    ],
+    "graph": "C4[C4], the previously used nested four-cycle control architecture",
+    "n": 16,
+    "degree": 5,
+    "girth": 4,
+    "exact_cover": "16/5",
+    "unique_optimal_cover": true,
+    "integer_slack": 1,
+    "rooted_packing_at_each_root": 5,
+    "weighted_root_cut_value_at_each_root": "1",
+    "explicit_cycle_certificates": 80,
+    "adjacency_sha256": "defa6f36765e1f27d75cd9160338148208df37e0cb736974ffb6c15cdd3f1244",
+    "full_cover_minus_induced_cover": "1568/6935",
+    "new_benchmark": false,
+    "scope": "Fresh1/5 weights cover only induced rows. Restricting ambient1/1387 weights is infeasible; a better induced cover does not contradict unique full-row optimum. The induced graph loses the strict all-root cut property."
+  },
+  "analytic_family": {
+    "parameter": "k>=1 outerC4 operations followed by one t=2 matching deletion",
+    "N": "1188*4^k",
+    "R": "396*4^k-197",
+    "girth": 4,
+    "cover": "3+591/R",
+    "integer_slack": 591,
+    "all_root_cut_upper_bound": "1-1/R",
+    "primal_and_dual_unique_positive": true,
+    "consequence": "No fixed positive cover gap above three follows from positivity, uniqueness and strict rooted cuts alone.",
+    "qualification": "The certified cut margin1/R tends to zero; no conclusion for a prescribed degree-independent positive cut margin.",
+    "additional_graphs_generated": 0,
+    "iteration_or_parameter_scan_selected": false
+  },
+  "limitation": {
+    "fixed_final_cover_gap": "591/1387",
+    "fixed_final_integer_slack": 591,
+    "fixed_final_ch_ceiling": 4,
+    "four_copy_slack_identity": "n_new-3r_new=n-3r",
+    "matching_deletion_slack_identity": "tn-3(tr-1)=t(n-3r)+3",
+    "exclusion_scope": "These identities prevent a first CH counterexample for the considered actual-girth-four operations. Generic matching deletion can increase girth; no across-girth exclusion is claimed.",
+    "no_asymmetry_claim": true,
+    "next_direction": "Seek a concrete mechanism improving the measured cover or integer gap against a matched control; do not automatically grow depth/clone count or repair the retained known control."
+  },
+  "review": {
+    "construction": "Explicit supplement, regularization, girth and cuts independently reviewed; root checked all formulas and generator source.",
+    "algebra": "Independent algebraic review of LP minimality and invertible expansion; root read complete proof and corrected fixed-girth scope.",
+    "comparison_and_noncirculancy": "Root and independent reviewers derived the fixed16 graph, rooted packings and K+8/K counts; acceptance independently computed them.",
+    "canonical_documents": "Independent review passed; asymmetry changed to noncirculancy, since clone swap remains an automorphism.",
+    "primary_source_confirmation": "Root opened Steiner arXiv2604.13700v2 Theorem4 and confirmed regular degree/packing parameters. The42-vertex order is from the previous full Mader reconstruction.",
+    "primary_url": "https://arxiv.org/html/2604.13700v2"
+  },
+  "historical_record": {
+    "old_audits_modified": false,
+    "old_execution_fields_modified": false,
+    "previous_commit_binds_prior_record": true
+  },
+  "source_resolution": {
+    "kind": "record_commit",
+    "record_path": "research/ch77-counterexample/output/positive-cut-check.json",
+    "path_base": "research/ch77-counterexample/work",
+    "rule": "Resolve top-level source_sha256 against the unique Git commit that introduced this immutable record path (git log --diff-filter=A from repository root). Before its initial commit only, use the working tree. After commit, missing or ambiguous history is unresolved provenance, never a live-tree fallback. Later corrections use a new audit path."
+  },
+  "source_sha256": {
+    "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
+    "../input/statement.md": "028b34f17e3f5a910a84aa485ab1f208d5edf5883ed46f42105ce23f09251d9c",
+    "../README.md": "d4ca0506676612ac208028caa14992f7ca9439b6a7abac5915f7e3a2271c07ca",
+    "../.python-version": "f8237a9fc32a95b709a7ebe37ce43ffe209e90001405f777fc6075d93bce1eb8",
+    "../output/report.md": "ea85d012d03f81c6b084a33005f807d2cf1d89921974cb9f09290fa217384e2e",
+    "direction.md": "b18ddf04f9e3679cdeb2d4193a3b83432259903745cf3e441e150d4a1f83f9a1",
+    "log.md": "3bab0498cde6713af11558a6cffb1992399d7df209ec4ee36e20c3ec57c895a1",
+    "direction_mader_source.md": "b2b23754ebaccce67d24c418f057c152d4225b918b7746d13ca76955da07712d",
+    "direction_thomassen_source.md": "e2a1c90111a2ad7d14f1a00695ca1d70a0f432bb8fefe5715cdc1a969bbfe74d",
+    "direction_balance_transfer.md": "3aa51701a8a017e107a020bec6d82bedb80708b231243a2dc4d317fff6ce389c",
+    "direction_core.md": "b4ba24bc577cfb8a30a25cf36bd2ff27ce9e46c307c73a631c273b5c7d28312e",
+    "direction_construction_proposal.md": "df30b6c6c155d9c1ce1b03982b4b497230e220bdf1d70f8bc08a63a8dcc44c4e",
+    "direction_positive_cut_accept.json": "5d3cbdbc2c4a30c8b34dd70c0154b04be08edb226cd094de1d11967df845c145",
+    "direction_positive_cut_accept.py": "de0e8020ee6d6b344c9b40964cfd3066042094a1e5acd00483a711806d563004",
+    "direction_positive_cut_lex.json": "d50fff7f069cffb312ba4d16e0a98c87a727da878374e9704fe9f07335cb1aea",
+    "direction_positive_cut_lex.md": "888da3cef4dc7d5ce0b4d27926d68cae9ef1e6465f0fc27eeb85cf7371daba23",
+    "direction_positive_cut_lex.py": "461988afe7d208be6fc1315ce0cdbf87f4a34f50b599ccd56bccb853796af49a",
+    "direction_positive_cut_unique.md": "4d0f4da1a41e4c375b1c657ac8b2cb5da8bf0dc3043026a7ebfb0848ef4ba7a6"
+  }
+}
