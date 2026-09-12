@@ -1,0 +1,18 @@
+{
+  "final_original_cnf": {
+    "path": "final.cnf.gz",
+    "variables": 374,
+    "clauses": 1661,
+    "raw_bytes": 21200,
+    "raw_sha256": "8131b1052cf4b7460144fca9a8d60a10aeff5035a70476f911dc826450e4fc26",
+    "gzip_bytes": 5658,
+    "gzip_sha256": "8a035e06cb951696b48e725791cbaba172425d5976e9306d16b536fedf10d41c"
+  },
+  "committed_blocks": [],
+  "models": [],
+  "residual_clause_count": 0,
+  "uncommitted_block_files": [],
+  "partial_files": [],
+  "prefix_scope": "Last fully committed original-clause prefix. A killed pending block may have been partly loaded; no later model is claimed for it.",
+  "checkpoint_sha256": "ee5539a55b68ad20838a7ed115c7a86135ccb197abda33188520dd7f577a63ee"
+}

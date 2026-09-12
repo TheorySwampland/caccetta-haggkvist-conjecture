@@ -1,0 +1,51 @@
+{
+  "mode": "control11",
+  "started_utc": "2026-09-12T16:00:48.073091+00:00",
+  "config": {
+    "n": 11,
+    "r": 1,
+    "interrupt_seconds": 2,
+    "hard_seconds": 5
+  },
+  "startup_limit_seconds": 20,
+  "raw_worker_returncode": 0,
+  "ready": {
+    "event": "ready",
+    "ready_monotonic_ns": 337532291698375,
+    "utc": "2026-09-12T16:00:48.119127+00:00",
+    "variables": 374,
+    "clauses": 1661,
+    "solver_variables": 374
+  },
+  "wrapper_status": "EXITED",
+  "resource": {
+    "child_user_cpu_seconds": 0.039701,
+    "child_system_cpu_seconds": 0.009509,
+    "cumulative_child_maximum_rss_native": 33406976,
+    "rss_scope": "RUSAGE_CHILDREN maximum across this wrapper process's children; not a per-instance peak",
+    "rss_unit": "bytes"
+  },
+  "observed_seconds_from_ready": 0.011533833,
+  "status": "SOLVER_REPORTED_UNSAT",
+  "reason": "solver_false_without_proof",
+  "artifact": {
+    "final_original_cnf": {
+      "path": "final.cnf.gz",
+      "variables": 374,
+      "clauses": 1661,
+      "raw_bytes": 21200,
+      "raw_sha256": "8131b1052cf4b7460144fca9a8d60a10aeff5035a70476f911dc826450e4fc26",
+      "gzip_bytes": 5658,
+      "gzip_sha256": "8a035e06cb951696b48e725791cbaba172425d5976e9306d16b536fedf10d41c"
+    },
+    "committed_blocks": [],
+    "models": [],
+    "residual_clause_count": 0,
+    "uncommitted_block_files": [],
+    "partial_files": [],
+    "prefix_scope": "Last fully committed original-clause prefix. A killed pending block may have been partly loaded; no later model is claimed for it.",
+    "checkpoint_sha256": "ee5539a55b68ad20838a7ed115c7a86135ccb197abda33188520dd7f577a63ee"
+  },
+  "finalization_wall_seconds": 0.003555040981154889,
+  "finished_utc": "2026-09-12T16:00:48.134408+00:00"
+}

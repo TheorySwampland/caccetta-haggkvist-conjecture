@@ -1,0 +1,62 @@
+{
+  "mode": "control12",
+  "started_utc": "2026-09-12T16:00:48.135001+00:00",
+  "config": {
+    "n": 12,
+    "r": 1,
+    "interrupt_seconds": 2,
+    "hard_seconds": 5
+  },
+  "startup_limit_seconds": 20,
+  "raw_worker_returncode": 0,
+  "ready": {
+    "event": "ready",
+    "ready_monotonic_ns": 337532359774833,
+    "utc": "2026-09-12T16:00:48.187205+00:00",
+    "variables": 1044,
+    "clauses": 6794,
+    "solver_variables": 1044
+  },
+  "wrapper_status": "EXITED",
+  "resource": {
+    "child_user_cpu_seconds": 0.049241999999999994,
+    "child_system_cpu_seconds": 0.011168,
+    "cumulative_child_maximum_rss_native": 37175296,
+    "rss_scope": "RUSAGE_CHILDREN maximum across this wrapper process's children; not a per-instance peak",
+    "rss_unit": "bytes"
+  },
+  "observed_seconds_from_ready": 0.021879875,
+  "status": "CONTROL_SAT",
+  "reason": "fixed_control_model_checked",
+  "artifact": {
+    "final_original_cnf": {
+      "path": "final.cnf.gz",
+      "variables": 1044,
+      "clauses": 6794,
+      "raw_bytes": 95344,
+      "raw_sha256": "e11e375be448c34d0a89e846da08051fe5c594ad38b1bb8597185d11836cd5fd",
+      "gzip_bytes": 26301,
+      "gzip_sha256": "48ddb7b6646e1e0558641a9483d9bea0bef54a9677907d10ff211059f3949ce0"
+    },
+    "committed_blocks": [],
+    "models": [
+      {
+        "path": "model-0001.json.gz",
+        "gzip_sha256": "da89059aa264f76e46279f13658f0857af0324afb6cd4ef9ade87cb6d8301ba5",
+        "round": 1,
+        "active_clauses": 6794,
+        "active_variables": 1044,
+        "active_block_count": 12,
+        "active_residual_clause_count": 0,
+        "separation_status": "COMPLETE"
+      }
+    ],
+    "residual_clause_count": 0,
+    "uncommitted_block_files": [],
+    "partial_files": [],
+    "prefix_scope": "Last fully committed original-clause prefix. A killed pending block may have been partly loaded; no later model is claimed for it.",
+    "checkpoint_sha256": "a43b933822cd7891a47c9d7ad21b8f6b087209320a179df15c846c2c8bbcf376"
+  },
+  "finalization_wall_seconds": 0.012442583974916488,
+  "finished_utc": "2026-09-12T16:00:48.221721+00:00"
+}

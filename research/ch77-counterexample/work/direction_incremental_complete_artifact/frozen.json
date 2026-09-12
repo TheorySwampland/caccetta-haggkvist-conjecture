@@ -1,0 +1,103 @@
+{
+  "schema": "ch77-incremental-complete-v1",
+  "frozen_utc": "2026-09-12T16:00:47.574636+00:00",
+  "source_sha256": "d0739c92f3cd2422c1ee9d87808f3ae3fed60ea9b1495cf286fc6461d235fd09",
+  "predecessor_source_sha256": "1e9eea9cd916d221b447e40a840b84247eee0ba08e5e418f80c7a2e4cd95035e",
+  "correction_diagnosis": {
+    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_incremental_order_diagnosis.json",
+    "sha256": "e4b9ff20d3a06fe9031019983b341d6a2513d1f3d914456b56f94672979947f2"
+  },
+  "sole_search_change": "Direct clauses for each reported short witness outside every selected order block",
+  "selector_changed": false,
+  "initial_cnf_changed": false,
+  "expected_initial_raw_sha256": {
+    "control11": "8131b1052cf4b7460144fca9a8d60a10aeff5035a70476f911dc826450e4fc26",
+    "control12": "e11e375be448c34d0a89e846da08051fe5c594ad38b1bb8597185d11836cd5fd",
+    "target": "752ce0c2facccd1e039d378ad2b0f84027c83b04b0e6b0cb1d88d647d07e3b13"
+  },
+  "protocol_sha256": "ad29c287e1bcba2a5f058acdc0316e52d18c7f575139b55c54d479d0660dd079",
+  "python_version": "3.13.2",
+  "python_executable": "/private/tmp/ch77-uv-cache/builds-v0/.tmpAE7i0Q/bin/python",
+  "python_sat_version": "1.9.dev15",
+  "solver_backend": "glucose42",
+  "solver_version": "Glucose 4.2.1 bundled by the pinned PySAT wheel",
+  "solver_incremental_mode": true,
+  "warm_start": false,
+  "assumptions": [],
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "modes": {
+    "control11": {
+      "n": 11,
+      "r": 1,
+      "interrupt_seconds": 2,
+      "hard_seconds": 5
+    },
+    "control12": {
+      "n": 12,
+      "r": 1,
+      "interrupt_seconds": 2,
+      "hard_seconds": 5
+    },
+    "target": {
+      "n": 77,
+      "r": 7,
+      "interrupt_seconds": 117,
+      "hard_seconds": 120
+    }
+  },
+  "max_complete_target_graphs": 32,
+  "max_blocks_per_graph": 8,
+  "max_dynamic_target_blocks": 256,
+  "startup_seconds": 20,
+  "max_residual_clauses_per_graph": 77,
+  "maximum_residual_clauses_for_31_batches": 2387,
+  "no_seed_or_fixed_target_arc": true,
+  "instances": {
+    "control11": {
+      "initial_original_cnf": {
+        "path": "initial.cnf.gz",
+        "variables": 374,
+        "clauses": 1661,
+        "raw_bytes": 21200,
+        "raw_sha256": "8131b1052cf4b7460144fca9a8d60a10aeff5035a70476f911dc826450e4fc26",
+        "gzip_bytes": 5658,
+        "gzip_sha256": "8a035e06cb951696b48e725791cbaba172425d5976e9306d16b536fedf10d41c"
+      },
+      "encoding_sha256": "930779ba7d6ec7126181db68300bfec7d78f8c3dff1ff14b776c2118072b9402"
+    },
+    "control12": {
+      "initial_original_cnf": {
+        "path": "initial.cnf.gz",
+        "variables": 1044,
+        "clauses": 6794,
+        "raw_bytes": 95344,
+        "raw_sha256": "e11e375be448c34d0a89e846da08051fe5c594ad38b1bb8597185d11836cd5fd",
+        "gzip_bytes": 26301,
+        "gzip_sha256": "48ddb7b6646e1e0558641a9483d9bea0bef54a9677907d10ff211059f3949ce0"
+      },
+      "encoding_sha256": "b8c96ca147ccea3e095ca2816460957182eec850154b8589def573fc6affb0bf"
+    },
+    "target": {
+      "initial_original_cnf": {
+        "path": "initial.cnf.gz",
+        "variables": 50512,
+        "clauses": 321552,
+        "raw_bytes": 6091254,
+        "raw_sha256": "752ce0c2facccd1e039d378ad2b0f84027c83b04b0e6b0cb1d88d647d07e3b13",
+        "gzip_bytes": 1034120,
+        "gzip_sha256": "2074b341ed599e80d3cee98130801b71fea61f9e570545c0143ec00c3f7dcaf0"
+      },
+      "encoding_sha256": "6e50d736e1e81ae42326ac64d8d53c835578da5be47ac0ffa81ce8ef1efdce63"
+    }
+  },
+  "runtime_source": [
+    {
+      "path": "/private/tmp/ch77-uv-cache/archive-v0/gFM3kMy8MdWJmZBG/lib/python3.13/site-packages/pysat/solvers.py",
+      "sha256": "253654d8efabae650a0d136ad2f2e6d30b57206b1fb70846c714197468a28f7e"
+    },
+    {
+      "path": "/private/tmp/ch77-uv-cache/archive-v0/gFM3kMy8MdWJmZBG/lib/python3.13/site-packages/pysolvers.cpython-313-darwin.so",
+      "sha256": "0ab6481b14b5d6de5820f9f0b476b54b52c9927a917bdb1cad838ad8e0e43d7e"
+    }
+  ]
+}

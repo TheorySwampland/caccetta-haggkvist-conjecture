@@ -1,0 +1,47 @@
+{
+  "schema": "ch77-incremental-order-v1",
+  "mode": "control12",
+  "status": "CONTROL_SAT",
+  "models": [
+    "model-0001.json.gz"
+  ],
+  "solve_returns": [
+    {
+      "round": 1,
+      "raw_status": true,
+      "solve_wall_seconds": 0.00020854099420830607,
+      "solve_cpu_seconds": 0.00011500000000000399,
+      "solver_accumulated_cpu_seconds": 0.00011500000000000399,
+      "solver_statistics": {
+        "restarts": 1,
+        "conflicts": 0,
+        "decisions": 2,
+        "propagations": 1045
+      },
+      "returned_monotonic_ns": 336869232158666
+    }
+  ],
+  "committed_blocks": [],
+  "active_variables": 1044,
+  "active_clauses": 6794,
+  "ready": {
+    "event": "ready",
+    "ready_monotonic_ns": 336869229535541,
+    "utc": "2026-09-12T15:49:45.077833+00:00",
+    "variables": 1044,
+    "clauses": 6794,
+    "solver_variables": 1044
+  },
+  "solver_object_count": 1,
+  "checkpoint_utc": "2026-09-12T15:49:45.085382+00:00",
+  "worker_resource": {
+    "user_cpu_seconds": 0.053958,
+    "system_cpu_seconds": 0.013306,
+    "maximum_rss_native": 37076992,
+    "rss_unit": "bytes"
+  },
+  "reason": "fixed_control_model_checked",
+  "elapsed_seconds_from_ready": 0.007556375,
+  "internal_interrupt_fired": false,
+  "finished_utc": "2026-09-12T15:49:45.085377+00:00"
+}

@@ -1,0 +1,4 @@
+{"event":"solve_start","utc":"2026-09-12T16:00:48.188732+00:00","monotonic_ns":337532361309208,"round":1,"active_variables":1044,"active_clauses":6794,"active_block_count":12,"active_residual_clause_count":0}
+{"event":"solve_return","utc":"2026-09-12T16:00:48.189023+00:00","monotonic_ns":337532361599250,"round":1,"raw_status":true,"solve_wall_seconds":0.0001319579896517098,"solve_cpu_seconds":0.0001270000000000021,"solver_accumulated_cpu_seconds":0.0001270000000000021,"solver_statistics":{"restarts":1,"conflicts":0,"decisions":2,"propagations":1045},"returned_monotonic_ns":337532361584791}
+{"event":"graph_checked","utc":"2026-09-12T16:00:48.191957+00:00","monotonic_ns":337532364532666,"round":1,"girth":12,"separation_wall_seconds":0.001206125016324222}
+{"event":"worker_finished","utc":"2026-09-12T16:00:48.192373+00:00","monotonic_ns":337532364947625,"status":"CONTROL_SAT","reason":"fixed_control_model_checked"}

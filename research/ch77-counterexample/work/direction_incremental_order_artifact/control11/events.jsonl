@@ -1,0 +1,3 @@
+{"event":"solve_start","utc":"2026-09-12T15:49:44.819308+00:00","monotonic_ns":336868971029000,"round":1,"active_variables":374,"active_clauses":1661,"active_block_count":1}
+{"event":"solve_return","utc":"2026-09-12T15:49:44.819465+00:00","monotonic_ns":336868971186458,"round":1,"raw_status":false,"solve_wall_seconds":2.3917004000395536e-05,"solve_cpu_seconds":1.9999999999999185e-05,"solver_accumulated_cpu_seconds":1.9999999999999185e-05,"solver_statistics":{"restarts":0,"conflicts":0,"decisions":0,"propagations":374},"returned_monotonic_ns":336868971175583}
+{"event":"worker_finished","utc":"2026-09-12T15:49:44.820259+00:00","monotonic_ns":336868971978916,"status":"SOLVER_REPORTED_UNSAT","reason":"solver_false_without_proof"}
