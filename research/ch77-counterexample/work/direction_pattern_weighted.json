@@ -1,0 +1,332 @@
+{
+  "verified": true,
+  "scope": "False-twin-free induced patterns survive independent-fiber expansion; the resulting weighted lower bound is only tau > 3.",
+  "pattern": {
+    "twisted_circle": {
+      "adjacency": [
+        [
+          1,
+          3
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        []
+      ],
+      "nonadjacent_pair_distinguishers": [
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "vertex": 1,
+          "direction": "outgoing"
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "vertex": 2,
+          "direction": "outgoing"
+        }
+      ],
+      "expanded_adjacency": [
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        []
+      ],
+      "fiber_parent": [
+        0,
+        0,
+        1,
+        2,
+        3
+      ],
+      "all_same_pattern_embeddings": [
+        [
+          0,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    "in_pendant": {
+      "adjacency": [
+        [
+          1,
+          2
+        ],
+        [
+          2
+        ],
+        [],
+        [
+          1
+        ]
+      ],
+      "nonadjacent_pair_distinguishers": [
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "vertex": 2,
+          "direction": "outgoing"
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "vertex": 0,
+          "direction": "incoming"
+        }
+      ],
+      "expanded_adjacency": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3
+        ],
+        [],
+        [
+          2
+        ]
+      ],
+      "fiber_parent": [
+        0,
+        0,
+        1,
+        2,
+        3
+      ],
+      "all_same_pattern_embeddings": [
+        [
+          0,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    "out_pendant": {
+      "adjacency": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [],
+        []
+      ],
+      "nonadjacent_pair_distinguishers": [
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "vertex": 1,
+          "direction": "outgoing"
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "vertex": 0,
+          "direction": "incoming"
+        }
+      ],
+      "expanded_adjacency": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [],
+        []
+      ],
+      "fiber_parent": [
+        0,
+        0,
+        1,
+        2,
+        3
+      ],
+      "all_same_pattern_embeddings": [
+        [
+          0,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
+    }
+  },
+  "pattern_free_control": {
+    "adjacency": [
+      [
+        2
+      ],
+      [
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "fiber_sizes": [
+      2,
+      1,
+      3,
+      2
+    ],
+    "fiber_parent": [
+      0,
+      0,
+      1,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "primal": [
+      "1/2",
+      "1/2",
+      "1",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/2",
+      "1/2"
+    ],
+    "dual": [
+      "1/2",
+      "1/2",
+      "1",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/2",
+      "1/2"
+    ],
+    "tau": "4",
+    "graph_verification": {
+      "schema_version": 1,
+      "valid_graph": true,
+      "mode": "general_ch",
+      "n": 8,
+      "r": 1,
+      "ch_threshold": 8,
+      "arc_count": 15,
+      "outdegree": {
+        "minimum": 1,
+        "maximum": 3,
+        "exactly_r": false
+      },
+      "digon_count": 0,
+      "digons": [],
+      "raw_file_sha256": null,
+      "canonical_adjacency_sha256": "dbbf70c8c65d9e10ba17e477452d12584b542cb8aa61ae04140827925bd0f327",
+      "bfs_girth": 4,
+      "bfs_shortest_cycle": [
+        0,
+        2,
+        3,
+        6,
+        0
+      ],
+      "boolean_matrix_girth": 4,
+      "algorithms_agree": true,
+      "positive_degree_cycle_exists": true,
+      "no_cycle_at_or_below_ch_threshold": false,
+      "ch77_parameters_match": false,
+      "is_ch77_counterexample": false,
+      "is_counterexample": false,
+      "verdict": "not_counterexample"
+    }
+  },
+  "solver_calls": 0,
+  "target_graph_search_calls": 0,
+  "source_sha256": {
+    "direction_pattern_weighted.md": "e62f004faa77fbeb975d2dd5aecda1447490c48aad7083991c51c685e4fadab9",
+    "direction_pattern_weighted.py": "a947d455cef12879e957993ec3a081566ddf68e5da5419dbf7b684b4b706d857",
+    "direction_extremal_source.pdf": "b6b48f2e48d8410ea75910504be7475537cde4e0341e88e98cc242f2a5e2220b",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  },
+  "seconds": 0.00216
+}

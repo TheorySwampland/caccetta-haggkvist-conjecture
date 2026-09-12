@@ -176,7 +176,7 @@
   },
   "counterexample": false,
   "source_sha256": {
-    "direction.md": "3ecc0f37bac6ebde470082c48c100cff83b960a48d4a1dacd175aea258c30422",
+    "direction.md": "4f151c5abf64890874ecf01727b801bbd295104313829c8168d7ee76b0a08a32",
     "direction_composition.md": "5794fc36867c1bc45027a369375dbff20fcc14a30cfcf3ae6a47e0b90658fa5c",
     "direction_core.json": "c3abf29982f4b57d1b7f15dfe7917559341a9b60078e1d2d68705603d3a3dbcb",
     "direction_core.md": "b4ba24bc577cfb8a30a25cf36bd2ff27ce9e46c307c73a631c273b5c7d28312e",
@@ -199,5 +199,12 @@
     "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
     "verify_weighted.py": "38f530ae4194b466f9d1d84492dfefdac666d485142407cf6077bec3280fad92",
     "weighted_verify.py": "cba6b5fe2a9a733a97a71b89ac7d341699037b5cfc5d83f0695f6505747eebb7"
+  },
+  "documentation_continuation": {
+    "previous_direction_sha256": "3ecc0f37bac6ebde470082c48c100cff83b960a48d4a1dacd175aea258c30422",
+    "binding_only_refresh": true,
+    "historical_mathematical_results_unchanged": true,
+    "new_continuation_audit": "spectrum-direction-check.json",
+    "scope": "New spectrum, pattern and projective-pair results belong to the separate continuation audit; historical result fields here remain unchanged."
   }
 }

@@ -134,6 +134,31 @@ The [two-weight spectrum diagnostic](direction_core_search.md) tests a finite re
 
 The [continuation audit](../output/core-direction-check.json) binds the proofs, literal graph data, finite catalogue, primary source and independent checks. None of these results supplies a mother-conjecture counterexample. They distinguish a valid first test from a justified follow-up, and mathematical completeness restrictions from optional construction assumptions.
 
+## Complete spectrum reduction and mixed return test
+
+The next [transversal screen](direction_spectrum_gate.md) applies to every row selection in each frozen two-weight domain. It computes the smallest set meeting every permitted tight row from class counts alone. A transversal of size at most three forces a forbidden cycle, excluding 121 spectra. This first screen removes only about one percent of the raw labeled row domains, despite its larger reduction in spectrum count.
+
+The [critical-four theorem](direction_spectrum_structure.md) then uses every four-vertex transversal simultaneously. Each must induce exactly a directed four-cycle. Symmetry within the two weight classes makes mixed compositions incompatible; a one-class transversal reduces to an entire class of size four. Exact return-window and owner-capacity arguments close the remaining arithmetic cases, including a five-vertex exterior graph forced to have a triangle. This excludes all 127 spectra with minimum transversal four, without a target graph enumeration or solver.
+
+A separate [unit-coordinate argument](direction_spectrum_unit.md) excludes seven further spectra. Their unique weight-one vertex has a private predecessor. Suppression leaves a uniform oriented graph; the arc-count bound leaves only a nine-vertex degree-four tournament, whose deletion at the contracted owner would be a triangle-free eight-vertex tournament. That would require an outdegree seven, a contradiction. This fixed-girth argument uses the cycle information retained through suppression; it does not import the stronger across-girth minimum-degree reduction.
+
+The [combined record](direction_spectrum_combined.json), reproduced by its [checker](direction_spectrum_combined.py), preserves the frozen intermediate stages and disjoint exclusion sets:
+
+| Stage | Remaining spectra | With \(\tau\le3\) | With \(3<\tau<10/3\) |
+| --- | ---: | ---: | ---: |
+| Original catalogue | 336 | 314 | 22 |
+| Small transversal screen | 215 | 193 | 22 |
+| Critical-four theorem | 88 | 75 | 13 |
+| Unit-coordinate theorem | 81 | 69 | 12 |
+
+The 81 remaining spectra have transversal number at least five and both weights strictly below one. Their raw row-choice products still sum to 953,592,034,907,249,293,013. This sum is not a lower bound on solver work, but the small number of spectra does not itself make full graph search inexpensive. Realizability remains unresolved. These exclusions concern the branch in which the unique optimum of a minimum-order strict-threshold core has exactly two values; one-value and more-than-two-value branches are not covered by this catalogue.
+
+The [primary pattern transcription](direction_pattern.md) and [weighted transfer](direction_pattern_weighted.md) provide a different complete restriction at the actual triangle-counterexample threshold. The three four-vertex induced patterns in Razborov's theorem have no nonadjacent false twins, so independent-fiber expansion preserves their simultaneous absence. A nonempty oriented triangle-free graph with nonempty outgoing rows avoiding all three has ordinary cover strictly greater than three. Thus every feasible cover of total at most three must retain at least one pattern on its positive support. This restriction cannot be imposed on the twelve remaining benchmark-only spectra or on a CH77 threshold-eleven representation. An exact containing graph with an alternative pattern-free optimal support demonstrates why the retained-support qualification matters.
+
+An independent constructive lane tested [two fractional-linear updates](direction_trial.md) on the fourteen states of the projective line over the field of order thirteen. Changing only the prescribed conjugation parameter raises girth from three to four at the same order, degree two and exact covering optimum seven. Both adjacencies are nonsingular and strongly connected, with unique full positive optima; nonconstant shortest-cycle incidence proves that both are non-circulant. The gain survives support and component checks. It remains three girth units below the same-order, same-degree reference, and its covering cost exceeds the supplied girth-four, order-at-most-fourteen reference by \(15/4\). Degree two is itself a proved CH case. The diagnostic therefore establishes an interaction between mixed return words, with no benchmark improvement or selected scale extension.
+
+The [independent audit](../output/spectrum-direction-check.json) binds these results and their exact controls. The next structural obstacle is compatibility between actual short cycles and the remaining complete row domains; a passed necessary gate is still not a construction. Preserve an independent constructive lane while addressing that obstacle. Neither this finite two-weight representation nor the projective update formula becomes the default family. New work must earn its place through a complete reduction or a bounded first test with a predicted return/cover effect and a matched reference. Automatic local circulant variants and solver restarts remain paused.
+
 ## Renewal criterion
 
 * A complete graph with independent acceptance and the full implication to the mother conjecture achieves the objective.
@@ -144,6 +169,6 @@ The [continuation audit](../output/core-direction-check.json) binds the proofs, 
 
 ## Literature check
 
-Primary literature also cautions against treating a single extremal family as representative. [Razborov's paper](https://arxiv.org/abs/1107.2247) describes a more elaborate extremal landscape and proves the triangle conjecture for specified forbidden-induced-subgraph classes. Its abstract was inspected during this review; no new forbidden-pattern clause is imported from it. [Hladký, Král and Norin](https://arxiv.org/abs/0908.2791) give a general minimum-outdegree triangle bound, used in the exact branch only to screen parameters, with no claim that the remaining cases are likely counterexamples.
+Primary literature also cautions against treating a single extremal family as representative. [Razborov's paper](https://arxiv.org/abs/1107.2247) describes a more elaborate extremal landscape and proves the triangle conjecture for specified forbidden-induced-subgraph classes. The initial review inspected its abstract without importing a forbidden-pattern clause. The later primary-figure and weighted-transfer checks above establish the exact simultaneous-absence implication at threshold three. [Hladký, Král and Norin](https://arxiv.org/abs/0908.2791) give a general minimum-outdegree triangle bound, used in the exact branch only to screen parameters, with no claim that the remaining cases are likely counterexamples.
 
 The [nonuniform-degree and rainbow paper](https://arxiv.org/abs/2110.11183) and [Aharoni rainbow-generalization paper](https://arxiv.org/abs/2101.04716) show adjacent set-system questions. Their statements are broader or different problems: a counterexample to a proposed rainbow strengthening would not automatically refute CH. The ownership formulation above is instead an exact adjacency construction with its own explicit acceptance implication. External papers guide perspective; the current computation relies on the locally reviewed formulas and independently checked graph data.

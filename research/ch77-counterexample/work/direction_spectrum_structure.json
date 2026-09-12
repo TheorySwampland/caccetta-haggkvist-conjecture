@@ -1,0 +1,3969 @@
+{
+  "scope": "Minimum-order unrestricted threshold core; at most ten vertices; girth >=4; nonsingular adjacency; exactly two positive tight cover values; tau <10/3; complete tight row domain with size at most n-3.",
+  "target_solver_calls": 0,
+  "target_row_assignment_enumerations": 0,
+  "input_spectrum_count": 336,
+  "critical_four_excluded": 127,
+  "exclusion_histogram": {
+    "class_larger_than_four": 12,
+    "full_high_class": 16,
+    "full_low_class": 9,
+    "mixed_composition": 90
+  },
+  "full_low_class_exclusion_histogram": {
+    "alternative_owner_entry_capacity": 3,
+    "five_normal_owner_cycle": 3,
+    "four_double_entries": 3
+  },
+  "arithmetic_cases": [
+    {
+      "b": 3,
+      "p": 1,
+      "q": 3,
+      "t": 1,
+      "D": 4,
+      "tau": "13/4"
+    },
+    {
+      "b": 5,
+      "p": 1,
+      "q": 2,
+      "t": 2,
+      "D": 5,
+      "tau": "14/5"
+    },
+    {
+      "b": 5,
+      "p": 1,
+      "q": 3,
+      "t": 2,
+      "D": 7,
+      "tau": "19/7"
+    },
+    {
+      "b": 5,
+      "p": 2,
+      "q": 3,
+      "t": 2,
+      "D": 8,
+      "tau": "23/8"
+    },
+    {
+      "b": 6,
+      "p": 1,
+      "q": 2,
+      "t": 2,
+      "D": 5,
+      "tau": "16/5"
+    },
+    {
+      "b": 6,
+      "p": 1,
+      "q": 3,
+      "t": 2,
+      "D": 7,
+      "tau": "22/7"
+    },
+    {
+      "b": 6,
+      "p": 2,
+      "q": 3,
+      "t": 2,
+      "D": 8,
+      "tau": "13/4"
+    }
+  ],
+  "records": [
+    {
+      "frozen_spectrum_index": 0,
+      "parameter": {
+        "a": 4,
+        "b": 1,
+        "p": 1,
+        "q": 2,
+        "D": 2
+      },
+      "all_four_transversal_compositions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 2,
+      "parameter": {
+        "a": 4,
+        "b": 2,
+        "p": 1,
+        "q": 2,
+        "D": 3
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 3,
+      "parameter": {
+        "a": 5,
+        "b": 1,
+        "p": 1,
+        "q": 2,
+        "D": 3
+      },
+      "all_four_transversal_compositions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 4,
+      "parameter": {
+        "a": 5,
+        "b": 1,
+        "p": 1,
+        "q": 3,
+        "D": 3
+      },
+      "all_four_transversal_compositions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 5,
+      "parameter": {
+        "a": 3,
+        "b": 4,
+        "p": 1,
+        "q": 2,
+        "D": 4
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "exclusion": "full_high_class"
+    },
+    {
+      "frozen_spectrum_index": 8,
+      "parameter": {
+        "a": 4,
+        "b": 3,
+        "p": 1,
+        "q": 2,
+        "D": 4
+      },
+      "all_four_transversal_compositions": [
+        [
+          1,
+          3
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 10,
+      "parameter": {
+        "a": 4,
+        "b": 3,
+        "p": 1,
+        "q": 3,
+        "D": 4
+      },
+      "all_four_transversal_compositions": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 12,
+      "parameter": {
+        "a": 4,
+        "b": 3,
+        "p": 2,
+        "q": 3,
+        "D": 6
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 16,
+      "parameter": {
+        "a": 5,
+        "b": 2,
+        "p": 1,
+        "q": 2,
+        "D": 4
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 18,
+      "parameter": {
+        "a": 5,
+        "b": 2,
+        "p": 1,
+        "q": 3,
+        "D": 4
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 20,
+      "parameter": {
+        "a": 5,
+        "b": 2,
+        "p": 1,
+        "q": 4,
+        "D": 4
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 22,
+      "parameter": {
+        "a": 6,
+        "b": 1,
+        "p": 1,
+        "q": 2,
+        "D": 4
+      },
+      "all_four_transversal_compositions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 24,
+      "parameter": {
+        "a": 6,
+        "b": 1,
+        "p": 1,
+        "q": 3,
+        "D": 4
+      },
+      "all_four_transversal_compositions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 25,
+      "parameter": {
+        "a": 6,
+        "b": 1,
+        "p": 1,
+        "q": 4,
+        "D": 4
+      },
+      "all_four_transversal_compositions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 28,
+      "parameter": {
+        "a": 3,
+        "b": 5,
+        "p": 1,
+        "q": 2,
+        "D": 6
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "witness_composition": [
+        0,
+        4
+      ],
+      "exclusion": "class_larger_than_four"
+    },
+    {
+      "frozen_spectrum_index": 32,
+      "parameter": {
+        "a": 4,
+        "b": 4,
+        "p": 1,
+        "q": 2,
+        "D": 5
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "exclusion": "full_high_class"
+    },
+    {
+      "frozen_spectrum_index": 33,
+      "parameter": {
+        "a": 4,
+        "b": 4,
+        "p": 1,
+        "q": 2,
+        "D": 6
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 35,
+      "parameter": {
+        "a": 4,
+        "b": 4,
+        "p": 1,
+        "q": 3,
+        "D": 6
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "exclusion": "full_high_class"
+    },
+    {
+      "frozen_spectrum_index": 36,
+      "parameter": {
+        "a": 4,
+        "b": 4,
+        "p": 1,
+        "q": 3,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 38,
+      "parameter": {
+        "a": 4,
+        "b": 4,
+        "p": 2,
+        "q": 3,
+        "D": 8
+      },
+      "all_four_transversal_compositions": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 39,
+      "parameter": {
+        "a": 4,
+        "b": 4,
+        "p": 2,
+        "q": 3,
+        "D": 9
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 43,
+      "parameter": {
+        "a": 5,
+        "b": 3,
+        "p": 1,
+        "q": 2,
+        "D": 5
+      },
+      "all_four_transversal_compositions": [
+        [
+          1,
+          3
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 49,
+      "parameter": {
+        "a": 5,
+        "b": 3,
+        "p": 2,
+        "q": 3,
+        "D": 8
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 54,
+      "parameter": {
+        "a": 6,
+        "b": 2,
+        "p": 1,
+        "q": 2,
+        "D": 5
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 57,
+      "parameter": {
+        "a": 6,
+        "b": 2,
+        "p": 1,
+        "q": 3,
+        "D": 5
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 59,
+      "parameter": {
+        "a": 6,
+        "b": 2,
+        "p": 1,
+        "q": 4,
+        "D": 5
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 61,
+      "parameter": {
+        "a": 6,
+        "b": 2,
+        "p": 1,
+        "q": 5,
+        "D": 5
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 64,
+      "parameter": {
+        "a": 7,
+        "b": 1,
+        "p": 1,
+        "q": 2,
+        "D": 5
+      },
+      "all_four_transversal_compositions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 66,
+      "parameter": {
+        "a": 7,
+        "b": 1,
+        "p": 1,
+        "q": 3,
+        "D": 5
+      },
+      "all_four_transversal_compositions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 68,
+      "parameter": {
+        "a": 7,
+        "b": 1,
+        "p": 1,
+        "q": 4,
+        "D": 5
+      },
+      "all_four_transversal_compositions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 69,
+      "parameter": {
+        "a": 7,
+        "b": 1,
+        "p": 1,
+        "q": 5,
+        "D": 5
+      },
+      "all_four_transversal_compositions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 72,
+      "parameter": {
+        "a": 3,
+        "b": 6,
+        "p": 1,
+        "q": 2,
+        "D": 8
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "witness_composition": [
+        0,
+        4
+      ],
+      "exclusion": "class_larger_than_four"
+    },
+    {
+      "frozen_spectrum_index": 74,
+      "parameter": {
+        "a": 4,
+        "b": 5,
+        "p": 1,
+        "q": 2,
+        "D": 5
+      },
+      "all_four_transversal_compositions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "outside_heads_per_cycle_owner": 2,
+      "low_class_exclusion": "four_double_entries",
+      "exclusion": "full_low_class"
+    },
+    {
+      "frozen_spectrum_index": 76,
+      "parameter": {
+        "a": 4,
+        "b": 5,
+        "p": 1,
+        "q": 2,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "witness_composition": [
+        0,
+        4
+      ],
+      "exclusion": "class_larger_than_four"
+    },
+    {
+      "frozen_spectrum_index": 77,
+      "parameter": {
+        "a": 4,
+        "b": 5,
+        "p": 1,
+        "q": 2,
+        "D": 8
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 80,
+      "parameter": {
+        "a": 4,
+        "b": 5,
+        "p": 1,
+        "q": 3,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "outside_heads_per_cycle_owner": 2,
+      "low_class_exclusion": "four_double_entries",
+      "exclusion": "full_low_class"
+    },
+    {
+      "frozen_spectrum_index": 81,
+      "parameter": {
+        "a": 4,
+        "b": 5,
+        "p": 1,
+        "q": 3,
+        "D": 9
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "witness_composition": [
+        0,
+        4
+      ],
+      "exclusion": "class_larger_than_four"
+    },
+    {
+      "frozen_spectrum_index": 82,
+      "parameter": {
+        "a": 4,
+        "b": 5,
+        "p": 1,
+        "q": 3,
+        "D": 10
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 84,
+      "parameter": {
+        "a": 4,
+        "b": 5,
+        "p": 2,
+        "q": 3,
+        "D": 8
+      },
+      "all_four_transversal_compositions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "outside_heads_per_cycle_owner": 2,
+      "low_class_exclusion": "four_double_entries",
+      "exclusion": "full_low_class"
+    },
+    {
+      "frozen_spectrum_index": 86,
+      "parameter": {
+        "a": 4,
+        "b": 5,
+        "p": 2,
+        "q": 3,
+        "D": 11
+      },
+      "all_four_transversal_compositions": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 87,
+      "parameter": {
+        "a": 4,
+        "b": 5,
+        "p": 2,
+        "q": 3,
+        "D": 12
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 92,
+      "parameter": {
+        "a": 5,
+        "b": 4,
+        "p": 1,
+        "q": 2,
+        "D": 6
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "exclusion": "full_high_class"
+    },
+    {
+      "frozen_spectrum_index": 93,
+      "parameter": {
+        "a": 5,
+        "b": 4,
+        "p": 1,
+        "q": 2,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 95,
+      "parameter": {
+        "a": 5,
+        "b": 4,
+        "p": 1,
+        "q": 3,
+        "D": 6
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "exclusion": "full_high_class"
+    },
+    {
+      "frozen_spectrum_index": 96,
+      "parameter": {
+        "a": 5,
+        "b": 4,
+        "p": 1,
+        "q": 3,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "exclusion": "full_high_class"
+    },
+    {
+      "frozen_spectrum_index": 97,
+      "parameter": {
+        "a": 5,
+        "b": 4,
+        "p": 1,
+        "q": 3,
+        "D": 8
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 100,
+      "parameter": {
+        "a": 5,
+        "b": 4,
+        "p": 1,
+        "q": 4,
+        "D": 8
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "exclusion": "full_high_class"
+    },
+    {
+      "frozen_spectrum_index": 101,
+      "parameter": {
+        "a": 5,
+        "b": 4,
+        "p": 1,
+        "q": 4,
+        "D": 9
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 104,
+      "parameter": {
+        "a": 5,
+        "b": 4,
+        "p": 2,
+        "q": 3,
+        "D": 9
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "exclusion": "full_high_class"
+    },
+    {
+      "frozen_spectrum_index": 105,
+      "parameter": {
+        "a": 5,
+        "b": 4,
+        "p": 2,
+        "q": 3,
+        "D": 10
+      },
+      "all_four_transversal_compositions": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 106,
+      "parameter": {
+        "a": 5,
+        "b": 4,
+        "p": 2,
+        "q": 3,
+        "D": 11
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 110,
+      "parameter": {
+        "a": 5,
+        "b": 4,
+        "p": 3,
+        "q": 4,
+        "D": 12
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 116,
+      "parameter": {
+        "a": 6,
+        "b": 3,
+        "p": 1,
+        "q": 2,
+        "D": 6
+      },
+      "all_four_transversal_compositions": [
+        [
+          1,
+          3
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 118,
+      "parameter": {
+        "a": 6,
+        "b": 3,
+        "p": 1,
+        "q": 3,
+        "D": 6
+      },
+      "all_four_transversal_compositions": [
+        [
+          1,
+          3
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 126,
+      "parameter": {
+        "a": 6,
+        "b": 3,
+        "p": 2,
+        "q": 3,
+        "D": 10
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 130,
+      "parameter": {
+        "a": 6,
+        "b": 3,
+        "p": 2,
+        "q": 5,
+        "D": 10
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 135,
+      "parameter": {
+        "a": 7,
+        "b": 2,
+        "p": 1,
+        "q": 2,
+        "D": 6
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 139,
+      "parameter": {
+        "a": 7,
+        "b": 2,
+        "p": 1,
+        "q": 3,
+        "D": 6
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 143,
+      "parameter": {
+        "a": 7,
+        "b": 2,
+        "p": 1,
+        "q": 4,
+        "D": 6
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 146,
+      "parameter": {
+        "a": 7,
+        "b": 2,
+        "p": 1,
+        "q": 5,
+        "D": 6
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 148,
+      "parameter": {
+        "a": 7,
+        "b": 2,
+        "p": 1,
+        "q": 6,
+        "D": 6
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 151,
+      "parameter": {
+        "a": 8,
+        "b": 1,
+        "p": 1,
+        "q": 2,
+        "D": 6
+      },
+      "all_four_transversal_compositions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 154,
+      "parameter": {
+        "a": 8,
+        "b": 1,
+        "p": 1,
+        "q": 3,
+        "D": 6
+      },
+      "all_four_transversal_compositions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 157,
+      "parameter": {
+        "a": 8,
+        "b": 1,
+        "p": 1,
+        "q": 4,
+        "D": 6
+      },
+      "all_four_transversal_compositions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 159,
+      "parameter": {
+        "a": 8,
+        "b": 1,
+        "p": 1,
+        "q": 5,
+        "D": 6
+      },
+      "all_four_transversal_compositions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 160,
+      "parameter": {
+        "a": 8,
+        "b": 1,
+        "p": 1,
+        "q": 6,
+        "D": 6
+      },
+      "all_four_transversal_compositions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 165,
+      "parameter": {
+        "a": 3,
+        "b": 7,
+        "p": 1,
+        "q": 2,
+        "D": 10
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "witness_composition": [
+        0,
+        4
+      ],
+      "exclusion": "class_larger_than_four"
+    },
+    {
+      "frozen_spectrum_index": 167,
+      "parameter": {
+        "a": 4,
+        "b": 6,
+        "p": 1,
+        "q": 2,
+        "D": 5
+      },
+      "all_four_transversal_compositions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "outside_heads_per_cycle_owner": 2,
+      "low_class_exclusion": "five_normal_owner_cycle",
+      "exclusion": "full_low_class"
+    },
+    {
+      "frozen_spectrum_index": 169,
+      "parameter": {
+        "a": 4,
+        "b": 6,
+        "p": 1,
+        "q": 2,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "outside_heads_per_cycle_owner": 3,
+      "low_class_exclusion": "alternative_owner_entry_capacity",
+      "exclusion": "full_low_class"
+    },
+    {
+      "frozen_spectrum_index": 171,
+      "parameter": {
+        "a": 4,
+        "b": 6,
+        "p": 1,
+        "q": 2,
+        "D": 9
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "witness_composition": [
+        0,
+        4
+      ],
+      "exclusion": "class_larger_than_four"
+    },
+    {
+      "frozen_spectrum_index": 172,
+      "parameter": {
+        "a": 4,
+        "b": 6,
+        "p": 1,
+        "q": 2,
+        "D": 10
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 174,
+      "parameter": {
+        "a": 4,
+        "b": 6,
+        "p": 1,
+        "q": 3,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "outside_heads_per_cycle_owner": 2,
+      "low_class_exclusion": "five_normal_owner_cycle",
+      "exclusion": "full_low_class"
+    },
+    {
+      "frozen_spectrum_index": 176,
+      "parameter": {
+        "a": 4,
+        "b": 6,
+        "p": 1,
+        "q": 3,
+        "D": 10
+      },
+      "all_four_transversal_compositions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "outside_heads_per_cycle_owner": 3,
+      "low_class_exclusion": "alternative_owner_entry_capacity",
+      "exclusion": "full_low_class"
+    },
+    {
+      "frozen_spectrum_index": 177,
+      "parameter": {
+        "a": 4,
+        "b": 6,
+        "p": 1,
+        "q": 3,
+        "D": 12
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "witness_composition": [
+        0,
+        4
+      ],
+      "exclusion": "class_larger_than_four"
+    },
+    {
+      "frozen_spectrum_index": 178,
+      "parameter": {
+        "a": 4,
+        "b": 6,
+        "p": 1,
+        "q": 3,
+        "D": 13
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 180,
+      "parameter": {
+        "a": 4,
+        "b": 6,
+        "p": 2,
+        "q": 3,
+        "D": 8
+      },
+      "all_four_transversal_compositions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "outside_heads_per_cycle_owner": 2,
+      "low_class_exclusion": "five_normal_owner_cycle",
+      "exclusion": "full_low_class"
+    },
+    {
+      "frozen_spectrum_index": 182,
+      "parameter": {
+        "a": 4,
+        "b": 6,
+        "p": 2,
+        "q": 3,
+        "D": 11
+      },
+      "all_four_transversal_compositions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "outside_heads_per_cycle_owner": 3,
+      "low_class_exclusion": "alternative_owner_entry_capacity",
+      "exclusion": "full_low_class"
+    },
+    {
+      "frozen_spectrum_index": 184,
+      "parameter": {
+        "a": 4,
+        "b": 6,
+        "p": 2,
+        "q": 3,
+        "D": 14
+      },
+      "all_four_transversal_compositions": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 185,
+      "parameter": {
+        "a": 4,
+        "b": 6,
+        "p": 2,
+        "q": 3,
+        "D": 15
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 191,
+      "parameter": {
+        "a": 5,
+        "b": 5,
+        "p": 1,
+        "q": 2,
+        "D": 8
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "witness_composition": [
+        0,
+        4
+      ],
+      "exclusion": "class_larger_than_four"
+    },
+    {
+      "frozen_spectrum_index": 192,
+      "parameter": {
+        "a": 5,
+        "b": 5,
+        "p": 1,
+        "q": 2,
+        "D": 9
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 195,
+      "parameter": {
+        "a": 5,
+        "b": 5,
+        "p": 1,
+        "q": 3,
+        "D": 9
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "witness_composition": [
+        0,
+        4
+      ],
+      "exclusion": "class_larger_than_four"
+    },
+    {
+      "frozen_spectrum_index": 196,
+      "parameter": {
+        "a": 5,
+        "b": 5,
+        "p": 1,
+        "q": 3,
+        "D": 10
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "witness_composition": [
+        0,
+        4
+      ],
+      "exclusion": "class_larger_than_four"
+    },
+    {
+      "frozen_spectrum_index": 197,
+      "parameter": {
+        "a": 5,
+        "b": 5,
+        "p": 1,
+        "q": 3,
+        "D": 11
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 201,
+      "parameter": {
+        "a": 5,
+        "b": 5,
+        "p": 1,
+        "q": 4,
+        "D": 12
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "witness_composition": [
+        0,
+        4
+      ],
+      "exclusion": "class_larger_than_four"
+    },
+    {
+      "frozen_spectrum_index": 202,
+      "parameter": {
+        "a": 5,
+        "b": 5,
+        "p": 1,
+        "q": 4,
+        "D": 13
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 207,
+      "parameter": {
+        "a": 5,
+        "b": 5,
+        "p": 2,
+        "q": 3,
+        "D": 12
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "witness_composition": [
+        0,
+        4
+      ],
+      "exclusion": "class_larger_than_four"
+    },
+    {
+      "frozen_spectrum_index": 208,
+      "parameter": {
+        "a": 5,
+        "b": 5,
+        "p": 2,
+        "q": 3,
+        "D": 13
+      },
+      "all_four_transversal_compositions": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 209,
+      "parameter": {
+        "a": 5,
+        "b": 5,
+        "p": 2,
+        "q": 3,
+        "D": 14
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 213,
+      "parameter": {
+        "a": 5,
+        "b": 5,
+        "p": 3,
+        "q": 4,
+        "D": 15
+      },
+      "all_four_transversal_compositions": [
+        [
+          1,
+          3
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 214,
+      "parameter": {
+        "a": 5,
+        "b": 5,
+        "p": 3,
+        "q": 4,
+        "D": 16
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 220,
+      "parameter": {
+        "a": 6,
+        "b": 4,
+        "p": 1,
+        "q": 2,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "exclusion": "full_high_class"
+    },
+    {
+      "frozen_spectrum_index": 221,
+      "parameter": {
+        "a": 6,
+        "b": 4,
+        "p": 1,
+        "q": 2,
+        "D": 8
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 224,
+      "parameter": {
+        "a": 6,
+        "b": 4,
+        "p": 1,
+        "q": 3,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "exclusion": "full_high_class"
+    },
+    {
+      "frozen_spectrum_index": 225,
+      "parameter": {
+        "a": 6,
+        "b": 4,
+        "p": 1,
+        "q": 3,
+        "D": 8
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "exclusion": "full_high_class"
+    },
+    {
+      "frozen_spectrum_index": 226,
+      "parameter": {
+        "a": 6,
+        "b": 4,
+        "p": 1,
+        "q": 3,
+        "D": 9
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 229,
+      "parameter": {
+        "a": 6,
+        "b": 4,
+        "p": 1,
+        "q": 4,
+        "D": 8
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "exclusion": "full_high_class"
+    },
+    {
+      "frozen_spectrum_index": 230,
+      "parameter": {
+        "a": 6,
+        "b": 4,
+        "p": 1,
+        "q": 4,
+        "D": 9
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "exclusion": "full_high_class"
+    },
+    {
+      "frozen_spectrum_index": 231,
+      "parameter": {
+        "a": 6,
+        "b": 4,
+        "p": 1,
+        "q": 4,
+        "D": 10
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 234,
+      "parameter": {
+        "a": 6,
+        "b": 4,
+        "p": 1,
+        "q": 5,
+        "D": 10
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "exclusion": "full_high_class"
+    },
+    {
+      "frozen_spectrum_index": 235,
+      "parameter": {
+        "a": 6,
+        "b": 4,
+        "p": 1,
+        "q": 5,
+        "D": 11
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 238,
+      "parameter": {
+        "a": 6,
+        "b": 4,
+        "p": 2,
+        "q": 3,
+        "D": 9
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "exclusion": "full_high_class"
+    },
+    {
+      "frozen_spectrum_index": 240,
+      "parameter": {
+        "a": 6,
+        "b": 4,
+        "p": 2,
+        "q": 3,
+        "D": 11
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ]
+      ],
+      "exclusion": "full_high_class"
+    },
+    {
+      "frozen_spectrum_index": 241,
+      "parameter": {
+        "a": 6,
+        "b": 4,
+        "p": 2,
+        "q": 3,
+        "D": 12
+      },
+      "all_four_transversal_compositions": [
+        [
+          1,
+          3
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 242,
+      "parameter": {
+        "a": 6,
+        "b": 4,
+        "p": 2,
+        "q": 3,
+        "D": 13
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 247,
+      "parameter": {
+        "a": 6,
+        "b": 4,
+        "p": 2,
+        "q": 5,
+        "D": 12
+      },
+      "all_four_transversal_compositions": [
+        [
+          1,
+          3
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 248,
+      "parameter": {
+        "a": 6,
+        "b": 4,
+        "p": 2,
+        "q": 5,
+        "D": 15
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 252,
+      "parameter": {
+        "a": 6,
+        "b": 4,
+        "p": 3,
+        "q": 4,
+        "D": 15
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 253,
+      "parameter": {
+        "a": 6,
+        "b": 4,
+        "p": 3,
+        "q": 4,
+        "D": 16
+      },
+      "all_four_transversal_compositions": [
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 257,
+      "parameter": {
+        "a": 6,
+        "b": 4,
+        "p": 3,
+        "q": 5,
+        "D": 15
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 264,
+      "parameter": {
+        "a": 7,
+        "b": 3,
+        "p": 1,
+        "q": 2,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          1,
+          3
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 269,
+      "parameter": {
+        "a": 7,
+        "b": 3,
+        "p": 1,
+        "q": 3,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          1,
+          3
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 278,
+      "parameter": {
+        "a": 7,
+        "b": 3,
+        "p": 1,
+        "q": 5,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          1,
+          3
+        ]
+      ],
+      "witness_composition": [
+        1,
+        3
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 287,
+      "parameter": {
+        "a": 7,
+        "b": 3,
+        "p": 2,
+        "q": 3,
+        "D": 12
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 292,
+      "parameter": {
+        "a": 7,
+        "b": 3,
+        "p": 2,
+        "q": 5,
+        "D": 12
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 299,
+      "parameter": {
+        "a": 8,
+        "b": 2,
+        "p": 1,
+        "q": 2,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 303,
+      "parameter": {
+        "a": 8,
+        "b": 2,
+        "p": 1,
+        "q": 3,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 308,
+      "parameter": {
+        "a": 8,
+        "b": 2,
+        "p": 1,
+        "q": 4,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 312,
+      "parameter": {
+        "a": 8,
+        "b": 2,
+        "p": 1,
+        "q": 5,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 315,
+      "parameter": {
+        "a": 8,
+        "b": 2,
+        "p": 1,
+        "q": 6,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 317,
+      "parameter": {
+        "a": 8,
+        "b": 2,
+        "p": 1,
+        "q": 7,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          2,
+          2
+        ]
+      ],
+      "witness_composition": [
+        2,
+        2
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 321,
+      "parameter": {
+        "a": 9,
+        "b": 1,
+        "p": 1,
+        "q": 2,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 325,
+      "parameter": {
+        "a": 9,
+        "b": 1,
+        "p": 1,
+        "q": 3,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 329,
+      "parameter": {
+        "a": 9,
+        "b": 1,
+        "p": 1,
+        "q": 4,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 332,
+      "parameter": {
+        "a": 9,
+        "b": 1,
+        "p": 1,
+        "q": 5,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 334,
+      "parameter": {
+        "a": 9,
+        "b": 1,
+        "p": 1,
+        "q": 6,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    },
+    {
+      "frozen_spectrum_index": 335,
+      "parameter": {
+        "a": 9,
+        "b": 1,
+        "p": 1,
+        "q": 7,
+        "D": 7
+      },
+      "all_four_transversal_compositions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "witness_composition": [
+        3,
+        1
+      ],
+      "exclusion": "mixed_composition"
+    }
+  ],
+  "earlier_transversal_at_most_three_exclusions": 121,
+  "combined_excluded_spectra": 248,
+  "remaining_spectrum_count": 88,
+  "remaining_spectrum_indices": [
+    15,
+    21,
+    23,
+    26,
+    31,
+    42,
+    48,
+    53,
+    56,
+    62,
+    63,
+    65,
+    67,
+    70,
+    75,
+    79,
+    85,
+    90,
+    91,
+    103,
+    114,
+    115,
+    124,
+    133,
+    134,
+    137,
+    138,
+    142,
+    149,
+    150,
+    152,
+    153,
+    155,
+    156,
+    158,
+    161,
+    163,
+    168,
+    170,
+    175,
+    181,
+    183,
+    188,
+    189,
+    190,
+    194,
+    199,
+    200,
+    204,
+    205,
+    206,
+    212,
+    218,
+    219,
+    223,
+    237,
+    239,
+    246,
+    251,
+    261,
+    262,
+    263,
+    267,
+    268,
+    273,
+    283,
+    285,
+    291,
+    296,
+    297,
+    298,
+    301,
+    302,
+    306,
+    307,
+    311,
+    318,
+    319,
+    320,
+    322,
+    323,
+    324,
+    326,
+    327,
+    328,
+    330,
+    331,
+    333
+  ],
+  "remaining_benchmark_only_spectra": 13,
+  "remaining_labeled_row_choice_product_sum": 960170649364587347213,
+  "return_controls": {
+    "entry_head_mask_cases": 240,
+    "two_double_patterns_checked": 16,
+    "two_double_balanced_patterns": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "four_double_patterns_checked": 256,
+    "four_double_balanced_patterns": [
+      [
+        0,
+        0,
+        2,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        3,
+        1
+      ],
+      [
+        0,
+        3,
+        1,
+        2
+      ],
+      [
+        0,
+        3,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        0,
+        3,
+        2
+      ],
+      [
+        1,
+        1,
+        3,
+        3
+      ],
+      [
+        1,
+        2,
+        0,
+        3
+      ],
+      [
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        1,
+        3,
+        0,
+        2
+      ],
+      [
+        1,
+        3,
+        1,
+        3
+      ],
+      [
+        1,
+        3,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        3,
+        1
+      ],
+      [
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        0,
+        1,
+        3
+      ],
+      [
+        2,
+        0,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        3,
+        1
+      ],
+      [
+        2,
+        1,
+        0,
+        3
+      ],
+      [
+        2,
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        3,
+        0,
+        1
+      ],
+      [
+        2,
+        3,
+        1,
+        0
+      ],
+      [
+        3,
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        0,
+        2,
+        1
+      ],
+      [
+        3,
+        1,
+        0,
+        2
+      ],
+      [
+        3,
+        1,
+        1,
+        3
+      ],
+      [
+        3,
+        1,
+        2,
+        0
+      ],
+      [
+        3,
+        1,
+        3,
+        1
+      ],
+      [
+        3,
+        2,
+        0,
+        1
+      ],
+      [
+        3,
+        2,
+        1,
+        0
+      ],
+      [
+        3,
+        3,
+        1,
+        1
+      ]
+    ],
+    "three_double_two_single_patterns_checked": 1024,
+    "three_double_two_single_balanced_patterns": [
+      {
+        "double_heads": [
+          0,
+          0,
+          2
+        ],
+        "single_entries": [
+          0,
+          1
+        ]
+      },
+      {
+        "double_heads": [
+          0,
+          0,
+          2
+        ],
+        "single_entries": [
+          1,
+          0
+        ]
+      },
+      {
+        "double_heads": [
+          0,
+          1,
+          2
+        ],
+        "single_entries": [
+          1,
+          2
+        ]
+      },
+      {
+        "double_heads": [
+          0,
+          1,
+          2
+        ],
+        "single_entries": [
+          2,
+          1
+        ]
+      },
+      {
+        "double_heads": [
+          0,
+          1,
+          3
+        ],
+        "single_entries": [
+          0,
+          1
+        ]
+      },
+      {
+        "double_heads": [
+          0,
+          1,
+          3
+        ],
+        "single_entries": [
+          1,
+          0
+        ]
+      },
+      {
+        "double_heads": [
+          0,
+          2,
+          0
+        ],
+        "single_entries": [
+          0,
+          1
+        ]
+      },
+      {
+        "double_heads": [
+          0,
+          2,
+          0
+        ],
+        "single_entries": [
+          1,
+          0
+        ]
+      },
+      {
+        "double_heads": [
+          0,
+          2,
+          1
+        ],
+        "single_entries": [
+          1,
+          2
+        ]
+      },
+      {
+        "double_heads": [
+          0,
+          2,
+          1
+        ],
+        "single_entries": [
+          2,
+          1
+        ]
+      },
+      {
+        "double_heads": [
+          0,
+          2,
+          2
+        ],
+        "single_entries": [
+          2,
+          3
+        ]
+      },
+      {
+        "double_heads": [
+          0,
+          2,
+          2
+        ],
+        "single_entries": [
+          3,
+          2
+        ]
+      },
+      {
+        "double_heads": [
+          0,
+          2,
+          3
+        ],
+        "single_entries": [
+          0,
+          3
+        ]
+      },
+      {
+        "double_heads": [
+          0,
+          2,
+          3
+        ],
+        "single_entries": [
+          3,
+          0
+        ]
+      },
+      {
+        "double_heads": [
+          0,
+          3,
+          1
+        ],
+        "single_entries": [
+          0,
+          1
+        ]
+      },
+      {
+        "double_heads": [
+          0,
+          3,
+          1
+        ],
+        "single_entries": [
+          1,
+          0
+        ]
+      },
+      {
+        "double_heads": [
+          0,
+          3,
+          2
+        ],
+        "single_entries": [
+          0,
+          3
+        ]
+      },
+      {
+        "double_heads": [
+          0,
+          3,
+          2
+        ],
+        "single_entries": [
+          3,
+          0
+        ]
+      },
+      {
+        "double_heads": [
+          1,
+          0,
+          2
+        ],
+        "single_entries": [
+          1,
+          2
+        ]
+      },
+      {
+        "double_heads": [
+          1,
+          0,
+          2
+        ],
+        "single_entries": [
+          2,
+          1
+        ]
+      },
+      {
+        "double_heads": [
+          1,
+          0,
+          3
+        ],
+        "single_entries": [
+          0,
+          1
+        ]
+      },
+      {
+        "double_heads": [
+          1,
+          0,
+          3
+        ],
+        "single_entries": [
+          1,
+          0
+        ]
+      },
+      {
+        "double_heads": [
+          1,
+          1,
+          3
+        ],
+        "single_entries": [
+          1,
+          2
+        ]
+      },
+      {
+        "double_heads": [
+          1,
+          1,
+          3
+        ],
+        "single_entries": [
+          2,
+          1
+        ]
+      },
+      {
+        "double_heads": [
+          1,
+          2,
+          0
+        ],
+        "single_entries": [
+          1,
+          2
+        ]
+      },
+      {
+        "double_heads": [
+          1,
+          2,
+          0
+        ],
+        "single_entries": [
+          2,
+          1
+        ]
+      },
+      {
+        "double_heads": [
+          1,
+          2,
+          3
+        ],
+        "single_entries": [
+          2,
+          3
+        ]
+      },
+      {
+        "double_heads": [
+          1,
+          2,
+          3
+        ],
+        "single_entries": [
+          3,
+          2
+        ]
+      },
+      {
+        "double_heads": [
+          1,
+          3,
+          0
+        ],
+        "single_entries": [
+          0,
+          1
+        ]
+      },
+      {
+        "double_heads": [
+          1,
+          3,
+          0
+        ],
+        "single_entries": [
+          1,
+          0
+        ]
+      },
+      {
+        "double_heads": [
+          1,
+          3,
+          1
+        ],
+        "single_entries": [
+          1,
+          2
+        ]
+      },
+      {
+        "double_heads": [
+          1,
+          3,
+          1
+        ],
+        "single_entries": [
+          2,
+          1
+        ]
+      },
+      {
+        "double_heads": [
+          1,
+          3,
+          2
+        ],
+        "single_entries": [
+          2,
+          3
+        ]
+      },
+      {
+        "double_heads": [
+          1,
+          3,
+          2
+        ],
+        "single_entries": [
+          3,
+          2
+        ]
+      },
+      {
+        "double_heads": [
+          1,
+          3,
+          3
+        ],
+        "single_entries": [
+          0,
+          3
+        ]
+      },
+      {
+        "double_heads": [
+          1,
+          3,
+          3
+        ],
+        "single_entries": [
+          3,
+          0
+        ]
+      },
+      {
+        "double_heads": [
+          2,
+          0,
+          0
+        ],
+        "single_entries": [
+          0,
+          1
+        ]
+      },
+      {
+        "double_heads": [
+          2,
+          0,
+          0
+        ],
+        "single_entries": [
+          1,
+          0
+        ]
+      },
+      {
+        "double_heads": [
+          2,
+          0,
+          1
+        ],
+        "single_entries": [
+          1,
+          2
+        ]
+      },
+      {
+        "double_heads": [
+          2,
+          0,
+          1
+        ],
+        "single_entries": [
+          2,
+          1
+        ]
+      },
+      {
+        "double_heads": [
+          2,
+          0,
+          2
+        ],
+        "single_entries": [
+          2,
+          3
+        ]
+      },
+      {
+        "double_heads": [
+          2,
+          0,
+          2
+        ],
+        "single_entries": [
+          3,
+          2
+        ]
+      },
+      {
+        "double_heads": [
+          2,
+          0,
+          3
+        ],
+        "single_entries": [
+          0,
+          3
+        ]
+      },
+      {
+        "double_heads": [
+          2,
+          0,
+          3
+        ],
+        "single_entries": [
+          3,
+          0
+        ]
+      },
+      {
+        "double_heads": [
+          2,
+          1,
+          0
+        ],
+        "single_entries": [
+          1,
+          2
+        ]
+      },
+      {
+        "double_heads": [
+          2,
+          1,
+          0
+        ],
+        "single_entries": [
+          2,
+          1
+        ]
+      },
+      {
+        "double_heads": [
+          2,
+          1,
+          3
+        ],
+        "single_entries": [
+          2,
+          3
+        ]
+      },
+      {
+        "double_heads": [
+          2,
+          1,
+          3
+        ],
+        "single_entries": [
+          3,
+          2
+        ]
+      },
+      {
+        "double_heads": [
+          2,
+          2,
+          0
+        ],
+        "single_entries": [
+          2,
+          3
+        ]
+      },
+      {
+        "double_heads": [
+          2,
+          2,
+          0
+        ],
+        "single_entries": [
+          3,
+          2
+        ]
+      },
+      {
+        "double_heads": [
+          2,
+          3,
+          0
+        ],
+        "single_entries": [
+          0,
+          3
+        ]
+      },
+      {
+        "double_heads": [
+          2,
+          3,
+          0
+        ],
+        "single_entries": [
+          3,
+          0
+        ]
+      },
+      {
+        "double_heads": [
+          2,
+          3,
+          1
+        ],
+        "single_entries": [
+          2,
+          3
+        ]
+      },
+      {
+        "double_heads": [
+          2,
+          3,
+          1
+        ],
+        "single_entries": [
+          3,
+          2
+        ]
+      },
+      {
+        "double_heads": [
+          3,
+          0,
+          1
+        ],
+        "single_entries": [
+          0,
+          1
+        ]
+      },
+      {
+        "double_heads": [
+          3,
+          0,
+          1
+        ],
+        "single_entries": [
+          1,
+          0
+        ]
+      },
+      {
+        "double_heads": [
+          3,
+          0,
+          2
+        ],
+        "single_entries": [
+          0,
+          3
+        ]
+      },
+      {
+        "double_heads": [
+          3,
+          0,
+          2
+        ],
+        "single_entries": [
+          3,
+          0
+        ]
+      },
+      {
+        "double_heads": [
+          3,
+          1,
+          0
+        ],
+        "single_entries": [
+          0,
+          1
+        ]
+      },
+      {
+        "double_heads": [
+          3,
+          1,
+          0
+        ],
+        "single_entries": [
+          1,
+          0
+        ]
+      },
+      {
+        "double_heads": [
+          3,
+          1,
+          1
+        ],
+        "single_entries": [
+          1,
+          2
+        ]
+      },
+      {
+        "double_heads": [
+          3,
+          1,
+          1
+        ],
+        "single_entries": [
+          2,
+          1
+        ]
+      },
+      {
+        "double_heads": [
+          3,
+          1,
+          2
+        ],
+        "single_entries": [
+          2,
+          3
+        ]
+      },
+      {
+        "double_heads": [
+          3,
+          1,
+          2
+        ],
+        "single_entries": [
+          3,
+          2
+        ]
+      },
+      {
+        "double_heads": [
+          3,
+          1,
+          3
+        ],
+        "single_entries": [
+          0,
+          3
+        ]
+      },
+      {
+        "double_heads": [
+          3,
+          1,
+          3
+        ],
+        "single_entries": [
+          3,
+          0
+        ]
+      },
+      {
+        "double_heads": [
+          3,
+          2,
+          0
+        ],
+        "single_entries": [
+          0,
+          3
+        ]
+      },
+      {
+        "double_heads": [
+          3,
+          2,
+          0
+        ],
+        "single_entries": [
+          3,
+          0
+        ]
+      },
+      {
+        "double_heads": [
+          3,
+          2,
+          1
+        ],
+        "single_entries": [
+          2,
+          3
+        ]
+      },
+      {
+        "double_heads": [
+          3,
+          2,
+          1
+        ],
+        "single_entries": [
+          3,
+          2
+        ]
+      },
+      {
+        "double_heads": [
+          3,
+          3,
+          1
+        ],
+        "single_entries": [
+          0,
+          3
+        ]
+      },
+      {
+        "double_heads": [
+          3,
+          3,
+          1
+        ],
+        "single_entries": [
+          3,
+          0
+        ]
+      }
+    ]
+  },
+  "five_vertex_control": {
+    "oriented_graphs_with_at_least_nine_arcs": 6144,
+    "histogram": {
+      "positive_outdegree=False,triangle=False": 1080,
+      "positive_outdegree=False,triangle=True": 1400,
+      "positive_outdegree=True,triangle=True": 3664
+    },
+    "positive_outdegree_triangle_free": 0
+  },
+  "source_sha256": {
+    "direction_spectrum_structure.py": "978714ba4aa152b02830de4a97e009a2185f680a9e719d01748d81caf4ab6861",
+    "direction_spectrum_structure.md": "0faafbb301321ce80516279f197cb49481aa7c18946712e950113ebb02901ef5",
+    "direction_spectrum_gate.py": "f59aed574ce65c97e7f96e32e2908177a3f88bb50f963dbef26c8ea2a99975d3",
+    "direction_spectrum_gate.md": "029970e73e49f652825d02bef2933c5c6c59d139a8dd5c77ad5710cdfcf7d101",
+    "direction_spectrum_gate.json": "ae5087d6271c7718a52d15e0aec0c8a0a9fd1cdc721e91bd2dadaf87b3e52bf7",
+    "direction_core_search.py": "18968e8d2f64d0dc3159a258c4e4409033101fa70e423b81d566c199fae984ea",
+    "direction_core_search.md": "d42225206ace0111da8d6e5d4b520c93fe63e8dad51c3e8af4737f1262330a06",
+    "direction_core_search.json": "6bde8133f6dff645d5d859a9d9499e54fe77201ce2ca83d6772d24c50acd15f6"
+  }
+}

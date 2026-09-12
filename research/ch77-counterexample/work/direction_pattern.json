@@ -1,0 +1,1731 @@
+{
+  "verified": true,
+  "source_sha256": "9f0fea7c6106ebf8a1bd57158473749e8f96b2e9e2c620a4f7bf2da06246a073",
+  "note_sha256": "4f49e1f4617c09b47ee55ea734ae5f926e8b899ded1e2dbc3521029000927daa",
+  "primary_source": {
+    "file": "direction_extremal_source.pdf",
+    "sha256": "b6b48f2e48d8410ea75910504be7475537cde4e0341e88e98cc242f2a5e2220b",
+    "url": "https://arxiv.org/pdf/1107.2247v2",
+    "figure": 1,
+    "figure_printed_page": 3,
+    "claim": "2.2",
+    "theorem": "3.1",
+    "theorem_printed_page": 7,
+    "visual_transcription": true
+  },
+  "patterns": [
+    {
+      "name": "twisted_circle",
+      "adjacency": [
+        [
+          1,
+          3
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        []
+      ],
+      "arc_count": 4,
+      "nonadjacent_pair_controls": [
+        {
+          "nonadjacent_pair": [
+            0,
+            2
+          ],
+          "distinction": {
+            "vertex": 1,
+            "direction": "outgoing",
+            "adjacency": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "nonadjacent_pair": [
+            1,
+            3
+          ],
+          "distinction": {
+            "vertex": 2,
+            "direction": "outgoing",
+            "adjacency": [
+              1,
+              0
+            ]
+          }
+        }
+      ],
+      "all_nontrivial_partition_controls": [
+        {
+          "blocks": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              3
+            ],
+            "nonarc": [
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              2
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              1,
+              2
+            ],
+            "nonarc": [
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              3
+            ],
+            "nonarc": [
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              1,
+              2
+            ],
+            "nonarc": [
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              1
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              1
+            ],
+            "nonarc": [
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              1
+            ],
+            "nonarc": [
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              2
+            ],
+            [
+              1
+            ],
+            [
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              1
+            ],
+            "nonarc": [
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              1
+            ],
+            "nonarc": [
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0
+            ],
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              1
+            ],
+            "nonarc": [
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              1
+            ],
+            "nonarc": [
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              3
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              1
+            ],
+            "nonarc": [
+              3,
+              1
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              1,
+              2
+            ],
+            "nonarc": [
+              3,
+              2
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              3
+            ],
+            "nonarc": [
+              0,
+              2
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "in_pendant",
+      "adjacency": [
+        [
+          1,
+          2
+        ],
+        [
+          2
+        ],
+        [],
+        [
+          1
+        ]
+      ],
+      "arc_count": 4,
+      "nonadjacent_pair_controls": [
+        {
+          "nonadjacent_pair": [
+            0,
+            3
+          ],
+          "distinction": {
+            "vertex": 2,
+            "direction": "outgoing",
+            "adjacency": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "nonadjacent_pair": [
+            2,
+            3
+          ],
+          "distinction": {
+            "vertex": 0,
+            "direction": "incoming",
+            "adjacency": [
+              1,
+              0
+            ]
+          }
+        }
+      ],
+      "all_nontrivial_partition_controls": [
+        {
+          "blocks": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              3,
+              1
+            ],
+            "nonarc": [
+              3,
+              0
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              2
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              2
+            ],
+            "nonarc": [
+              3,
+              2
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              2
+            ],
+            "nonarc": [
+              0,
+              3
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              3,
+              1
+            ],
+            "nonarc": [
+              3,
+              0
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              1
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              1
+            ],
+            "nonarc": [
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              1
+            ],
+            "nonarc": [
+              0,
+              3
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              2
+            ],
+            [
+              1
+            ],
+            [
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              1
+            ],
+            "nonarc": [
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              1
+            ],
+            "nonarc": [
+              3,
+              2
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0
+            ],
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              1
+            ],
+            "nonarc": [
+              0,
+              3
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              3,
+              1
+            ],
+            "nonarc": [
+              3,
+              2
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              3
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              2
+            ],
+            "nonarc": [
+              3,
+              2
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              1
+            ],
+            "nonarc": [
+              0,
+              3
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              2
+            ],
+            "nonarc": [
+              0,
+              3
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "out_pendant",
+      "adjacency": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [],
+        []
+      ],
+      "arc_count": 4,
+      "nonadjacent_pair_controls": [
+        {
+          "nonadjacent_pair": [
+            0,
+            3
+          ],
+          "distinction": {
+            "vertex": 1,
+            "direction": "outgoing",
+            "adjacency": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "nonadjacent_pair": [
+            2,
+            3
+          ],
+          "distinction": {
+            "vertex": 0,
+            "direction": "incoming",
+            "adjacency": [
+              1,
+              0
+            ]
+          }
+        }
+      ],
+      "all_nontrivial_partition_controls": [
+        {
+          "blocks": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              1,
+              3
+            ],
+            "nonarc": [
+              0,
+              3
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              2
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              2
+            ],
+            "nonarc": [
+              3,
+              2
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              2
+            ],
+            "nonarc": [
+              0,
+              3
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              1,
+              3
+            ],
+            "nonarc": [
+              0,
+              3
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              1
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              1
+            ],
+            "nonarc": [
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              1
+            ],
+            "nonarc": [
+              0,
+              3
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              2
+            ],
+            [
+              1
+            ],
+            [
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              1
+            ],
+            "nonarc": [
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              1
+            ],
+            "nonarc": [
+              3,
+              1
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0
+            ],
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              1
+            ],
+            "nonarc": [
+              0,
+              3
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              1,
+              3
+            ],
+            "nonarc": [
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0,
+              3
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              1
+            ],
+            "nonarc": [
+              3,
+              1
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              1
+            ],
+            "nonarc": [
+              0,
+              3
+            ]
+          }
+        },
+        {
+          "blocks": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "external_nonuniformity": {
+            "arc": [
+              0,
+              2
+            ],
+            "nonarc": [
+              0,
+              3
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "fixed_control": {
+    "adjacency": [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "order": 8,
+    "indegree": 2,
+    "outdegree": 2,
+    "girth": {
+      "bfs": 4,
+      "boolean": 4
+    },
+    "induced_patterns": {
+      "twisted_circle": [
+        {
+          "vertices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "pattern_to_graph_labels": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "vertices": [
+            0,
+            1,
+            2,
+            7
+          ],
+          "pattern_to_graph_labels": [
+            7,
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "vertices": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "pattern_to_graph_labels": [
+            0,
+            3,
+            6,
+            1
+          ]
+        },
+        {
+          "vertices": [
+            0,
+            1,
+            6,
+            7
+          ],
+          "pattern_to_graph_labels": [
+            6,
+            7,
+            0,
+            1
+          ]
+        },
+        {
+          "vertices": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "pattern_to_graph_labels": [
+            2,
+            5,
+            0,
+            3
+          ]
+        },
+        {
+          "vertices": [
+            0,
+            2,
+            5,
+            7
+          ],
+          "pattern_to_graph_labels": [
+            7,
+            2,
+            5,
+            0
+          ]
+        },
+        {
+          "vertices": [
+            0,
+            3,
+            5,
+            6
+          ],
+          "pattern_to_graph_labels": [
+            5,
+            0,
+            3,
+            6
+          ]
+        },
+        {
+          "vertices": [
+            0,
+            5,
+            6,
+            7
+          ],
+          "pattern_to_graph_labels": [
+            5,
+            6,
+            7,
+            0
+          ]
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "pattern_to_graph_labels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            4,
+            7
+          ],
+          "pattern_to_graph_labels": [
+            1,
+            4,
+            7,
+            2
+          ]
+        },
+        {
+          "vertices": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "pattern_to_graph_labels": [
+            3,
+            6,
+            1,
+            4
+          ]
+        },
+        {
+          "vertices": [
+            1,
+            4,
+            6,
+            7
+          ],
+          "pattern_to_graph_labels": [
+            6,
+            1,
+            4,
+            7
+          ]
+        },
+        {
+          "vertices": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "pattern_to_graph_labels": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "vertices": [
+            2,
+            4,
+            5,
+            7
+          ],
+          "pattern_to_graph_labels": [
+            4,
+            7,
+            2,
+            5
+          ]
+        },
+        {
+          "vertices": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "pattern_to_graph_labels": [
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "vertices": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "pattern_to_graph_labels": [
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "in_pendant": [],
+      "out_pendant": []
+    },
+    "positive_optimal_cover": {
+      "primal": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "dual": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "primal_row_sums": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "dual_column_sums": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "exact_tau": "4",
+      "support_original_labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "support_adjacency": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "support_girth": {
+        "bfs": 4,
+        "boolean": 4
+      },
+      "support_induced_patterns": {
+        "twisted_circle": [
+          {
+            "vertices": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "pattern_to_graph_labels": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "vertices": [
+              0,
+              1,
+              2,
+              7
+            ],
+            "pattern_to_graph_labels": [
+              7,
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "vertices": [
+              0,
+              1,
+              3,
+              6
+            ],
+            "pattern_to_graph_labels": [
+              0,
+              3,
+              6,
+              1
+            ]
+          },
+          {
+            "vertices": [
+              0,
+              1,
+              6,
+              7
+            ],
+            "pattern_to_graph_labels": [
+              6,
+              7,
+              0,
+              1
+            ]
+          },
+          {
+            "vertices": [
+              0,
+              2,
+              3,
+              5
+            ],
+            "pattern_to_graph_labels": [
+              2,
+              5,
+              0,
+              3
+            ]
+          },
+          {
+            "vertices": [
+              0,
+              2,
+              5,
+              7
+            ],
+            "pattern_to_graph_labels": [
+              7,
+              2,
+              5,
+              0
+            ]
+          },
+          {
+            "vertices": [
+              0,
+              3,
+              5,
+              6
+            ],
+            "pattern_to_graph_labels": [
+              5,
+              0,
+              3,
+              6
+            ]
+          },
+          {
+            "vertices": [
+              0,
+              5,
+              6,
+              7
+            ],
+            "pattern_to_graph_labels": [
+              5,
+              6,
+              7,
+              0
+            ]
+          },
+          {
+            "vertices": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "pattern_to_graph_labels": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "vertices": [
+              1,
+              2,
+              4,
+              7
+            ],
+            "pattern_to_graph_labels": [
+              1,
+              4,
+              7,
+              2
+            ]
+          },
+          {
+            "vertices": [
+              1,
+              3,
+              4,
+              6
+            ],
+            "pattern_to_graph_labels": [
+              3,
+              6,
+              1,
+              4
+            ]
+          },
+          {
+            "vertices": [
+              1,
+              4,
+              6,
+              7
+            ],
+            "pattern_to_graph_labels": [
+              6,
+              1,
+              4,
+              7
+            ]
+          },
+          {
+            "vertices": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "pattern_to_graph_labels": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "vertices": [
+              2,
+              4,
+              5,
+              7
+            ],
+            "pattern_to_graph_labels": [
+              4,
+              7,
+              2,
+              5
+            ]
+          },
+          {
+            "vertices": [
+              3,
+              4,
+              5,
+              6
+            ],
+            "pattern_to_graph_labels": [
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "vertices": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "pattern_to_graph_labels": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "in_pendant": [],
+        "out_pendant": []
+      }
+    },
+    "alternative_optimal_cover": {
+      "primal": [
+        "1",
+        "1",
+        "0",
+        "0",
+        "1",
+        "1",
+        "0",
+        "0"
+      ],
+      "dual": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "primal_row_sums": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "dual_column_sums": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "exact_tau": "4",
+      "support_original_labels": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "support_adjacency": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          0
+        ]
+      ],
+      "support_girth": {
+        "bfs": 4,
+        "boolean": 4
+      },
+      "support_induced_patterns": {
+        "twisted_circle": [],
+        "in_pendant": [],
+        "out_pendant": []
+      }
+    },
+    "counterexample": false
+  },
+  "nontrivial_partitions_checked": 39,
+  "nonadjacent_pairs_checked": 6,
+  "solver_calls": 0,
+  "candidate_family_scan_calls": 0,
+  "scope": "Exact primary Figure 1 patterns, finite twin/module checks, and one containing control; not a counterexample or a search target.",
+  "seconds": 0.004033
+}

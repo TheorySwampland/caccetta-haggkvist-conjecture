@@ -1,0 +1,209 @@
+{
+  "verified": true,
+  "scope": "Exactly one high coordinate of value one in a positive tight invertible girth-four core, order at most ten and tau below 10/3.",
+  "excluded": [
+    {
+      "frozen_spectrum_index": 23,
+      "a": 6,
+      "D": 3,
+      "tau": "3",
+      "transversal": 5,
+      "rejection": "oriented_arc_count",
+      "raw_labeled_row_choices": 35431220
+    },
+    {
+      "frozen_spectrum_index": 67,
+      "a": 7,
+      "D": 4,
+      "tau": "11/4",
+      "transversal": 5,
+      "rejection": "oriented_arc_count",
+      "raw_labeled_row_choices": 9395240960
+    },
+    {
+      "frozen_spectrum_index": 155,
+      "a": 8,
+      "D": 4,
+      "tau": "3",
+      "transversal": 6,
+      "rejection": "oriented_arc_count",
+      "raw_labeled_row_choices": 197477693521920
+    },
+    {
+      "frozen_spectrum_index": 158,
+      "a": 8,
+      "D": 5,
+      "tau": "13/5",
+      "transversal": 5,
+      "rejection": "oriented_arc_count",
+      "raw_labeled_row_choices": 3073048918016
+    },
+    {
+      "frozen_spectrum_index": 326,
+      "a": 9,
+      "D": 4,
+      "tau": "13/4",
+      "transversal": 7,
+      "rejection": "triangle_free_tournament_deletion",
+      "raw_labeled_row_choices": 5776911090524577906
+    },
+    {
+      "frozen_spectrum_index": 330,
+      "a": 9,
+      "D": 5,
+      "tau": "14/5",
+      "transversal": 6,
+      "rejection": "oriented_arc_count",
+      "raw_labeled_row_choices": 800284206378391182
+    },
+    {
+      "frozen_spectrum_index": 333,
+      "a": 9,
+      "D": 6,
+      "tau": "5/2",
+      "transversal": 5,
+      "rejection": "oriented_arc_count",
+      "raw_labeled_row_choices": 1218600261972996
+    }
+  ],
+  "remaining_integer_pair": [
+    [
+      9,
+      4
+    ]
+  ],
+  "excluded_raw_row_domain_sum": 6578614457338054200,
+  "positive_premise_control": {
+    "adjacency": [
+      [
+        7
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "primal": [
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2",
+      "1"
+    ],
+    "dual": [
+      "1",
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2"
+    ],
+    "tau": "9/2",
+    "determinant": -2,
+    "suppressed_adjacency": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "graph_verification": {
+      "schema_version": 1,
+      "valid_graph": true,
+      "mode": "general_ch",
+      "n": 8,
+      "r": 1,
+      "ch_threshold": 8,
+      "arc_count": 15,
+      "outdegree": {
+        "minimum": 1,
+        "maximum": 2,
+        "exactly_r": false
+      },
+      "digon_count": 0,
+      "digons": [],
+      "raw_file_sha256": null,
+      "canonical_adjacency_sha256": "5cc9ce88bd79dc360702e8b8e1f977fb5f47f8c21948467e932a4ae4295c14d2",
+      "bfs_girth": 4,
+      "bfs_shortest_cycle": [
+        1,
+        2,
+        4,
+        6,
+        1
+      ],
+      "boolean_matrix_girth": 4,
+      "algorithms_agree": true,
+      "positive_degree_cycle_exists": true,
+      "no_cycle_at_or_below_ch_threshold": false,
+      "ch77_parameters_match": false,
+      "is_ch77_counterexample": false,
+      "is_counterexample": false,
+      "verdict": "not_counterexample"
+    },
+    "meets_strict_benchmark": false
+  },
+  "solver_calls": 0,
+  "target_graph_enumerations": 0,
+  "source_sha256": {
+    "direction_spectrum_unit.py": "ef279a81b0aa7f20bb5a5cc1ade30632af57e355c4fa298ef0649537b88c3831",
+    "direction_spectrum_unit.md": "498aff06125d034627d7f85eac07ce1723fc43dc15610e29e7f657a46af2be19",
+    "direction_spectrum_gate.json": "ae5087d6271c7718a52d15e0aec0c8a0a9fd1cdc721e91bd2dadaf87b3e52bf7",
+    "direction_core_search.json": "6bde8133f6dff645d5d859a9d9499e54fe77201ce2ca83d6772d24c50acd15f6",
+    "direction_core_contraction.py": "9eccaf70cbbbadb900af23c547a5bac0d180a39ccf8e44890779760e0e6296e9",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  },
+  "seconds": 0.004175
+}

@@ -1,0 +1,3668 @@
+{
+  "candidate": {
+    "adjacency": [
+      [
+        1,
+        4
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "adjacency_determinant": 4,
+    "adjacency_sha256": "8d356ab5c04399d470fe778c719517dae9f5633ccc4e7648be56ab95122f523a",
+    "all_words_through_length_4": [
+      {
+        "discriminant": 5,
+        "fixed_states": [],
+        "matrix": [
+          [
+            0,
+            12
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "trace": 3,
+        "word": "f"
+      },
+      {
+        "discriminant": 5,
+        "fixed_states": [],
+        "matrix": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "trace": 3,
+        "word": "g"
+      },
+      {
+        "discriminant": 6,
+        "fixed_states": [],
+        "matrix": [
+          [
+            12,
+            10
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        "trace": 7,
+        "word": "ff"
+      },
+      {
+        "discriminant": 5,
+        "fixed_states": [],
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "trace": 3,
+        "word": "fg"
+      },
+      {
+        "discriminant": 5,
+        "fixed_states": [],
+        "matrix": [
+          [
+            12,
+            12
+          ],
+          [
+            5,
+            4
+          ]
+        ],
+        "trace": 3,
+        "word": "gf"
+      },
+      {
+        "discriminant": 6,
+        "fixed_states": [],
+        "matrix": [
+          [
+            5,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "trace": 7,
+        "word": "gg"
+      },
+      {
+        "discriminant": 8,
+        "fixed_states": [],
+        "matrix": [
+          [
+            10,
+            5
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "trace": 5,
+        "word": "fff"
+      },
+      {
+        "discriminant": 6,
+        "fixed_states": [],
+        "matrix": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "trace": 6,
+        "word": "ffg"
+      },
+      {
+        "discriminant": 6,
+        "fixed_states": [],
+        "matrix": [
+          [
+            12,
+            11
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "trace": 6,
+        "word": "fgf"
+      },
+      {
+        "discriminant": 6,
+        "fixed_states": [],
+        "matrix": [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "trace": 6,
+        "word": "fgg"
+      },
+      {
+        "discriminant": 6,
+        "fixed_states": [],
+        "matrix": [
+          [
+            8,
+            9
+          ],
+          [
+            1,
+            11
+          ]
+        ],
+        "trace": 6,
+        "word": "gff"
+      },
+      {
+        "discriminant": 6,
+        "fixed_states": [],
+        "matrix": [
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "trace": 6,
+        "word": "gfg"
+      },
+      {
+        "discriminant": 6,
+        "fixed_states": [],
+        "matrix": [
+          [
+            10,
+            11
+          ],
+          [
+            1,
+            9
+          ]
+        ],
+        "trace": 6,
+        "word": "ggf"
+      },
+      {
+        "discriminant": 8,
+        "fixed_states": [],
+        "matrix": [
+          [
+            0,
+            8
+          ],
+          [
+            8,
+            5
+          ]
+        ],
+        "trace": 5,
+        "word": "ggg"
+      },
+      {
+        "discriminant": 8,
+        "fixed_states": [],
+        "matrix": [
+          [
+            5,
+            5
+          ],
+          [
+            8,
+            3
+          ]
+        ],
+        "trace": 8,
+        "word": "ffff"
+      },
+      {
+        "discriminant": 0,
+        "fixed_states": [
+          8
+        ],
+        "matrix": [
+          [
+            2,
+            5
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "trace": 2,
+        "word": "fffg"
+      },
+      {
+        "discriminant": 0,
+        "fixed_states": [
+          7
+        ],
+        "matrix": [
+          [
+            11,
+            8
+          ],
+          [
+            7,
+            4
+          ]
+        ],
+        "trace": 2,
+        "word": "ffgf"
+      },
+      {
+        "discriminant": 0,
+        "fixed_states": [
+          6
+        ],
+        "matrix": [
+          [
+            4,
+            9
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "trace": 11,
+        "word": "ffgg"
+      },
+      {
+        "discriminant": 0,
+        "fixed_states": [
+          9
+        ],
+        "matrix": [
+          [
+            9,
+            6
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "trace": 2,
+        "word": "fgff"
+      },
+      {
+        "discriminant": 6,
+        "fixed_states": [],
+        "matrix": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "trace": 7,
+        "word": "fgfg"
+      },
+      {
+        "discriminant": 0,
+        "fixed_states": [
+          10
+        ],
+        "matrix": [
+          [
+            11,
+            10
+          ],
+          [
+            9,
+            0
+          ]
+        ],
+        "trace": 11,
+        "word": "fggf"
+      },
+      {
+        "discriminant": 0,
+        "fixed_states": [
+          4
+        ],
+        "matrix": [
+          [
+            8,
+            11
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "trace": 2,
+        "word": "fggg"
+      },
+      {
+        "discriminant": 0,
+        "fixed_states": [
+          1
+        ],
+        "matrix": [
+          [
+            12,
+            2
+          ],
+          [
+            11,
+            3
+          ]
+        ],
+        "trace": 2,
+        "word": "gfff"
+      },
+      {
+        "discriminant": 0,
+        "fixed_states": [
+          2
+        ],
+        "matrix": [
+          [
+            4,
+            3
+          ],
+          [
+            9,
+            7
+          ]
+        ],
+        "trace": 11,
+        "word": "gffg"
+      },
+      {
+        "discriminant": 6,
+        "fixed_states": [],
+        "matrix": [
+          [
+            9,
+            10
+          ],
+          [
+            2,
+            11
+          ]
+        ],
+        "trace": 7,
+        "word": "gfgf"
+      },
+      {
+        "discriminant": 0,
+        "fixed_states": [
+          5
+        ],
+        "matrix": [
+          [
+            10,
+            7
+          ],
+          [
+            7,
+            5
+          ]
+        ],
+        "trace": 2,
+        "word": "gfgg"
+      },
+      {
+        "discriminant": 0,
+        "fixed_states": [
+          13
+        ],
+        "matrix": [
+          [
+            12,
+            4
+          ],
+          [
+            0,
+            12
+          ]
+        ],
+        "trace": 11,
+        "word": "ggff"
+      },
+      {
+        "discriminant": 0,
+        "fixed_states": [
+          3
+        ],
+        "matrix": [
+          [
+            8,
+            5
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "trace": 2,
+        "word": "ggfg"
+      },
+      {
+        "discriminant": 0,
+        "fixed_states": [
+          11
+        ],
+        "matrix": [
+          [
+            5,
+            8
+          ],
+          [
+            11,
+            10
+          ]
+        ],
+        "trace": 2,
+        "word": "gggf"
+      },
+      {
+        "discriminant": 8,
+        "fixed_states": [],
+        "matrix": [
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            0
+          ]
+        ],
+        "trace": 8,
+        "word": "gggg"
+      }
+    ],
+    "circulant": false,
+    "cross_orbit_witness": {
+      "f_orbit_of_source": [
+        0,
+        4,
+        11,
+        12,
+        6,
+        10,
+        13
+      ],
+      "source": 13,
+      "target": 2
+    },
+    "cycles_through_length_4": [
+      [
+        1,
+        8,
+        7,
+        9,
+        1
+      ],
+      [
+        2,
+        6,
+        10,
+        13,
+        2
+      ],
+      [
+        3,
+        5,
+        4,
+        11,
+        3
+      ]
+    ],
+    "f_matrix": [
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "f_permutation": [
+      4,
+      3,
+      5,
+      2,
+      11,
+      8,
+      10,
+      9,
+      7,
+      1,
+      13,
+      12,
+      6,
+      0
+    ],
+    "g_matrix": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "g_permutation": [
+      1,
+      8,
+      6,
+      5,
+      7,
+      4,
+      0,
+      10,
+      12,
+      11,
+      9,
+      3,
+      13,
+      2
+    ],
+    "integer_slack": 8,
+    "map_cycles": {
+      "f": [
+        [
+          0,
+          4,
+          11,
+          12,
+          6,
+          10,
+          13
+        ],
+        [
+          1,
+          3,
+          2,
+          5,
+          8,
+          7,
+          9
+        ]
+      ],
+      "f_inverse_after_g": [
+        [
+          0,
+          9,
+          4,
+          8,
+          11,
+          1,
+          5
+        ],
+        [
+          2,
+          12,
+          10,
+          7,
+          6,
+          13,
+          3
+        ]
+      ],
+      "g": [
+        [
+          0,
+          1,
+          8,
+          12,
+          13,
+          2,
+          6
+        ],
+        [
+          3,
+          5,
+          4,
+          7,
+          10,
+          9,
+          11
+        ]
+      ]
+    },
+    "n": 14,
+    "n_over_r": "7",
+    "nontransitivity_reason": "Shortest-cycle incidence is not constant on the vertices.",
+    "ordinary_cover": {
+      "demand": 1,
+      "dual": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "lower_weight": 0,
+      "optimum": "7",
+      "primal": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ]
+    },
+    "positive_support": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "primitive_expansion": {
+      "least_denominator": 2,
+      "n": 14,
+      "positive_weight_values": [
+        "1/2"
+      ],
+      "r": 2,
+      "weighted_verification": {
+        "base_n": 14,
+        "base_verification": {
+          "algorithms_agree": true,
+          "arc_count": 28,
+          "bfs_girth": 4,
+          "bfs_shortest_cycle": [
+            1,
+            8,
+            7,
+            9,
+            1
+          ],
+          "boolean_matrix_girth": 4,
+          "canonical_adjacency_sha256": "8d356ab5c04399d470fe778c719517dae9f5633ccc4e7648be56ab95122f523a",
+          "ch77_parameters_match": false,
+          "ch_threshold": 14,
+          "digon_count": 0,
+          "digons": [],
+          "is_ch77_counterexample": false,
+          "is_counterexample": false,
+          "mode": "general_ch",
+          "n": 14,
+          "no_cycle_at_or_below_ch_threshold": false,
+          "outdegree": {
+            "exactly_r": false,
+            "maximum": 2,
+            "minimum": 2
+          },
+          "positive_degree_cycle_exists": true,
+          "r": 1,
+          "raw_file_sha256": null,
+          "schema_version": 1,
+          "valid_graph": true,
+          "verdict": "not_counterexample"
+        },
+        "capped_total_weight": 14,
+        "capped_weighted_outdegrees": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "capped_weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "expanded_n": 14,
+        "expanded_verification": {
+          "algorithms_agree": true,
+          "arc_count": 28,
+          "bfs_girth": 4,
+          "bfs_shortest_cycle": [
+            1,
+            8,
+            7,
+            9,
+            1
+          ],
+          "boolean_matrix_girth": 4,
+          "canonical_adjacency_sha256": "8d356ab5c04399d470fe778c719517dae9f5633ccc4e7648be56ab95122f523a",
+          "ch77_parameters_match": false,
+          "ch_threshold": 7,
+          "digon_count": 0,
+          "digons": [],
+          "is_ch77_counterexample": false,
+          "is_counterexample": false,
+          "mode": "general_ch",
+          "n": 14,
+          "no_cycle_at_or_below_ch_threshold": false,
+          "outdegree": {
+            "exactly_r": true,
+            "maximum": 2,
+            "minimum": 2
+          },
+          "positive_degree_cycle_exists": true,
+          "r": 2,
+          "raw_file_sha256": null,
+          "schema_version": 1,
+          "valid_graph": true,
+          "verdict": "not_counterexample"
+        },
+        "graph": {
+          "adjacency": [
+            [
+              1,
+              4
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              7,
+              11
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              7,
+              12
+            ],
+            [
+              1,
+              11
+            ],
+            [
+              9,
+              13
+            ],
+            [
+              3,
+              12
+            ],
+            [
+              6,
+              13
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "n": 14,
+          "r": 2
+        },
+        "graph_json_encoding": "UTF-8 json.dumps(graph, indent=2, sort_keys=True) followed by one newline",
+        "graph_json_sha256": "d3e2d354463d2af44f82160e686f3a9ae30c91a10a88bdf4220269f613f7d6c6",
+        "graph_verification": {
+          "algorithms_agree": true,
+          "arc_count": 28,
+          "bfs_girth": 4,
+          "bfs_shortest_cycle": [
+            1,
+            8,
+            7,
+            9,
+            1
+          ],
+          "boolean_matrix_girth": 4,
+          "canonical_adjacency_sha256": "8d356ab5c04399d470fe778c719517dae9f5633ccc4e7648be56ab95122f523a",
+          "ch77_parameters_match": false,
+          "ch_threshold": 7,
+          "digon_count": 0,
+          "digons": [],
+          "is_ch77_counterexample": false,
+          "is_counterexample": false,
+          "mode": "general_ch",
+          "n": 14,
+          "no_cycle_at_or_below_ch_threshold": false,
+          "outdegree": {
+            "exactly_r": true,
+            "maximum": 2,
+            "minimum": 2
+          },
+          "positive_degree_cycle_exists": true,
+          "r": 2,
+          "raw_file_sha256": "d3e2d354463d2af44f82160e686f3a9ae30c91a10a88bdf4220269f613f7d6c6",
+          "schema_version": 1,
+          "valid_graph": true,
+          "verdict": "not_counterexample"
+        },
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "is_target_counterexample": false,
+        "meets_required_girth": true,
+        "padding": {
+          "added_vertex_count": 0,
+          "reason": "already_at_target",
+          "requested": false,
+          "target_threshold": 7
+        },
+        "r": 2,
+        "required_girth": 4,
+        "satisfies_declared_model": true,
+        "schema_version": 1,
+        "target_n": 14,
+        "thinned_verification": {
+          "algorithms_agree": true,
+          "arc_count": 28,
+          "bfs_girth": 4,
+          "bfs_shortest_cycle": [
+            1,
+            8,
+            7,
+            9,
+            1
+          ],
+          "boolean_matrix_girth": 4,
+          "canonical_adjacency_sha256": "8d356ab5c04399d470fe778c719517dae9f5633ccc4e7648be56ab95122f523a",
+          "ch77_parameters_match": false,
+          "ch_threshold": 7,
+          "digon_count": 0,
+          "digons": [],
+          "is_ch77_counterexample": false,
+          "is_counterexample": false,
+          "mode": "general_ch",
+          "n": 14,
+          "no_cycle_at_or_below_ch_threshold": false,
+          "outdegree": {
+            "exactly_r": true,
+            "maximum": 2,
+            "minimum": 2
+          },
+          "positive_degree_cycle_exists": true,
+          "r": 2,
+          "raw_file_sha256": null,
+          "schema_version": 1,
+          "valid_graph": true,
+          "verdict": "not_counterexample"
+        },
+        "valid_construction": true,
+        "verdict": "not_counterexample",
+        "weighted_input_sha256": null,
+        "weighted_outdegrees": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "projective_powers_1_through_7": {
+      "f": [
+        [
+          [
+            0,
+            12
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            12,
+            10
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        [
+          [
+            10,
+            5
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        [
+          [
+            5,
+            5
+          ],
+          [
+            8,
+            3
+          ]
+        ],
+        [
+          [
+            5,
+            10
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            10,
+            12
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            12,
+            0
+          ],
+          [
+            0,
+            12
+          ]
+        ]
+      ],
+      "f_inverse_after_g": [
+        [
+          [
+            7,
+            4
+          ],
+          [
+            11,
+            12
+          ]
+        ],
+        [
+          [
+            2,
+            11
+          ],
+          [
+            1,
+            6
+          ]
+        ],
+        [
+          [
+            5,
+            10
+          ],
+          [
+            8,
+            11
+          ]
+        ],
+        [
+          [
+            2,
+            10
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        [
+          [
+            7,
+            11
+          ],
+          [
+            1,
+            11
+          ]
+        ],
+        [
+          [
+            1,
+            4
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        [
+          [
+            12,
+            0
+          ],
+          [
+            0,
+            12
+          ]
+        ]
+      ],
+      "g": [
+        [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            5,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ],
+          [
+            8,
+            5
+          ]
+        ],
+        [
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            0
+          ]
+        ],
+        [
+          [
+            11,
+            3
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        [
+          [
+            12,
+            1
+          ],
+          [
+            1,
+            11
+          ]
+        ],
+        [
+          [
+            12,
+            0
+          ],
+          [
+            0,
+            12
+          ]
+        ]
+      ]
+    },
+    "r": 2,
+    "rational_gap": "4",
+    "reachable_vertices_from_each_state": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "relative_matrix": [
+      [
+        7,
+        4
+      ],
+      [
+        11,
+        12
+      ]
+    ],
+    "sccs": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "shortest_cycle_count": 3,
+    "shortest_cycle_incidence_by_state": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "sink_scc_comparison": {
+      "girth": 4,
+      "sole_scc_is_full_support": true,
+      "tau": "7"
+    },
+    "state_labels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      "infinity"
+    ],
+    "strongly_connected": true,
+    "t": 2,
+    "unique_ordinary_optimum": true,
+    "uniqueness_reason": "The positive optimal dual forces every row tight; the adjacency determinant is nonzero.",
+    "verification": {
+      "algorithms_agree": true,
+      "arc_count": 28,
+      "bfs_girth": 4,
+      "bfs_shortest_cycle": [
+        1,
+        8,
+        7,
+        9,
+        1
+      ],
+      "boolean_matrix_girth": 4,
+      "canonical_adjacency_sha256": "8d356ab5c04399d470fe778c719517dae9f5633ccc4e7648be56ab95122f523a",
+      "ch77_parameters_match": false,
+      "ch_threshold": 7,
+      "digon_count": 0,
+      "digons": [],
+      "is_ch77_counterexample": false,
+      "is_counterexample": false,
+      "mode": "general_ch",
+      "n": 14,
+      "no_cycle_at_or_below_ch_threshold": false,
+      "outdegree": {
+        "exactly_r": true,
+        "maximum": 2,
+        "minimum": 2
+      },
+      "positive_degree_cycle_exists": true,
+      "r": 2,
+      "raw_file_sha256": null,
+      "schema_version": 1,
+      "valid_graph": true,
+      "verdict": "not_counterexample"
+    },
+    "vertex_transitive": false
+  },
+  "comparison": {
+    "benchmark_improvement": false,
+    "candidate_integer_slack": 8,
+    "candidate_rational_gap": "4",
+    "counterexample_found": false,
+    "delta_girth": 1,
+    "delta_girth_minus_delta_tau": "1",
+    "delta_tau": "0",
+    "full_support_and_sink_scc_effect_identical": true,
+    "girth_loss_to_same_order_and_degree_reference": 3,
+    "matched_return_interaction_effect": true,
+    "same_n": 14,
+    "same_r": 2,
+    "scaling_claim": false,
+    "scope_limit": "The r=2 case of CH is proved. This pair tests return-word interactions only; its gain does not authorize another parameter or higher-degree construction.",
+    "tau_excess_over_girth_four_order_14_reference": "15/4"
+  },
+  "control": {
+    "adjacency": [
+      [
+        4,
+        7
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "adjacency_determinant": 4,
+    "adjacency_sha256": "68fb508c08c73222de66e3525dce749db594ed83428a9cebb6404a19aafeb9c2",
+    "all_words_through_length_4": [
+      {
+        "discriminant": 5,
+        "fixed_states": [],
+        "matrix": [
+          [
+            0,
+            12
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "trace": 3,
+        "word": "f"
+      },
+      {
+        "discriminant": 5,
+        "fixed_states": [],
+        "matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "trace": 3,
+        "word": "g"
+      },
+      {
+        "discriminant": 6,
+        "fixed_states": [],
+        "matrix": [
+          [
+            12,
+            10
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        "trace": 7,
+        "word": "ff"
+      },
+      {
+        "discriminant": 6,
+        "fixed_states": [],
+        "matrix": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "trace": 6,
+        "word": "fg"
+      },
+      {
+        "discriminant": 6,
+        "fixed_states": [],
+        "matrix": [
+          [
+            12,
+            11
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "trace": 6,
+        "word": "gf"
+      },
+      {
+        "discriminant": 6,
+        "fixed_states": [],
+        "matrix": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "trace": 7,
+        "word": "gg"
+      },
+      {
+        "discriminant": 8,
+        "fixed_states": [],
+        "matrix": [
+          [
+            10,
+            5
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "trace": 5,
+        "word": "fff"
+      },
+      {
+        "discriminant": 0,
+        "fixed_states": [
+          8
+        ],
+        "matrix": [
+          [
+            2,
+            5
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "trace": 2,
+        "word": "ffg"
+      },
+      {
+        "discriminant": 0,
+        "fixed_states": [
+          7
+        ],
+        "matrix": [
+          [
+            11,
+            8
+          ],
+          [
+            7,
+            4
+          ]
+        ],
+        "trace": 2,
+        "word": "fgf"
+      },
+      {
+        "discriminant": 0,
+        "fixed_states": [
+          3
+        ],
+        "matrix": [
+          [
+            3,
+            7
+          ],
+          [
+            5,
+            12
+          ]
+        ],
+        "trace": 2,
+        "word": "fgg"
+      },
+      {
+        "discriminant": 0,
+        "fixed_states": [
+          9
+        ],
+        "matrix": [
+          [
+            9,
+            6
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "trace": 2,
+        "word": "gff"
+      },
+      {
+        "discriminant": 0,
+        "fixed_states": [
+          4
+        ],
+        "matrix": [
+          [
+            3,
+            5
+          ],
+          [
+            7,
+            12
+          ]
+        ],
+        "trace": 2,
+        "word": "gfg"
+      },
+      {
+        "discriminant": 0,
+        "fixed_states": [
+          2
+        ],
+        "matrix": [
+          [
+            10,
+            8
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "trace": 2,
+        "word": "ggf"
+      },
+      {
+        "discriminant": 8,
+        "fixed_states": [],
+        "matrix": [
+          [
+            5,
+            8
+          ],
+          [
+            8,
+            0
+          ]
+        ],
+        "trace": 5,
+        "word": "ggg"
+      },
+      {
+        "discriminant": 8,
+        "fixed_states": [],
+        "matrix": [
+          [
+            5,
+            5
+          ],
+          [
+            8,
+            3
+          ]
+        ],
+        "trace": 8,
+        "word": "ffff"
+      },
+      {
+        "discriminant": 9,
+        "fixed_states": [
+          0,
+          13
+        ],
+        "matrix": [
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            8
+          ]
+        ],
+        "trace": 0,
+        "word": "fffg"
+      },
+      {
+        "discriminant": 9,
+        "fixed_states": [
+          0,
+          4
+        ],
+        "matrix": [
+          [
+            8,
+            0
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "trace": 0,
+        "word": "ffgf"
+      },
+      {
+        "discriminant": 10,
+        "fixed_states": [
+          2,
+          9
+        ],
+        "matrix": [
+          [
+            7,
+            5
+          ],
+          [
+            12,
+            5
+          ]
+        ],
+        "trace": 12,
+        "word": "ffgg"
+      },
+      {
+        "discriminant": 9,
+        "fixed_states": [
+          4,
+          11
+        ],
+        "matrix": [
+          [
+            6,
+            9
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "trace": 0,
+        "word": "fgff"
+      },
+      {
+        "discriminant": 8,
+        "fixed_states": [],
+        "matrix": [
+          [
+            5,
+            12
+          ],
+          [
+            12,
+            3
+          ]
+        ],
+        "trace": 8,
+        "word": "fgfg"
+      },
+      {
+        "discriminant": 10,
+        "fixed_states": [
+          1,
+          5
+        ],
+        "matrix": [
+          [
+            8,
+            1
+          ],
+          [
+            5,
+            4
+          ]
+        ],
+        "trace": 12,
+        "word": "fggf"
+      },
+      {
+        "discriminant": 9,
+        "fixed_states": [
+          11,
+          13
+        ],
+        "matrix": [
+          [
+            8,
+            6
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "trace": 0,
+        "word": "fggg"
+      },
+      {
+        "discriminant": 9,
+        "fixed_states": [
+          11,
+          12
+        ],
+        "matrix": [
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            11
+          ]
+        ],
+        "trace": 0,
+        "word": "gfff"
+      },
+      {
+        "discriminant": 10,
+        "fixed_states": [
+          6,
+          10
+        ],
+        "matrix": [
+          [
+            7,
+            12
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "trace": 12,
+        "word": "gffg"
+      },
+      {
+        "discriminant": 8,
+        "fixed_states": [],
+        "matrix": [
+          [
+            6,
+            1
+          ],
+          [
+            11,
+            2
+          ]
+        ],
+        "trace": 8,
+        "word": "gfgf"
+      },
+      {
+        "discriminant": 9,
+        "fixed_states": [
+          7,
+          11
+        ],
+        "matrix": [
+          [
+            10,
+            4
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "trace": 0,
+        "word": "gfgg"
+      },
+      {
+        "discriminant": 10,
+        "fixed_states": [
+          3,
+          8
+        ],
+        "matrix": [
+          [
+            2,
+            8
+          ],
+          [
+            4,
+            10
+          ]
+        ],
+        "trace": 12,
+        "word": "ggff"
+      },
+      {
+        "discriminant": 9,
+        "fixed_states": [
+          0,
+          7
+        ],
+        "matrix": [
+          [
+            8,
+            0
+          ],
+          [
+            6,
+            5
+          ]
+        ],
+        "trace": 0,
+        "word": "ggfg"
+      },
+      {
+        "discriminant": 9,
+        "fixed_states": [
+          0,
+          12
+        ],
+        "matrix": [
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        "trace": 0,
+        "word": "gggf"
+      },
+      {
+        "discriminant": 8,
+        "fixed_states": [],
+        "matrix": [
+          [
+            0,
+            8
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "trace": 8,
+        "word": "gggg"
+      }
+    ],
+    "circulant": false,
+    "cross_orbit_witness": {
+      "f_orbit_of_source": [
+        0,
+        4,
+        11,
+        12,
+        6,
+        10,
+        13
+      ],
+      "source": 13,
+      "target": 1
+    },
+    "cycles_through_length_4": [
+      [
+        0,
+        4,
+        11,
+        12,
+        0
+      ],
+      [
+        0,
+        4,
+        11,
+        13,
+        0
+      ],
+      [
+        0,
+        7,
+        11,
+        12,
+        0
+      ],
+      [
+        0,
+        7,
+        11,
+        13,
+        0
+      ],
+      [
+        1,
+        3,
+        6,
+        9,
+        1
+      ],
+      [
+        2,
+        4,
+        3,
+        2
+      ],
+      [
+        2,
+        5,
+        8,
+        10,
+        2
+      ],
+      [
+        7,
+        9,
+        8,
+        7
+      ]
+    ],
+    "f_matrix": [
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "f_permutation": [
+      4,
+      3,
+      5,
+      2,
+      11,
+      8,
+      10,
+      9,
+      7,
+      1,
+      13,
+      12,
+      6,
+      0
+    ],
+    "g_matrix": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "g_permutation": [
+      7,
+      5,
+      4,
+      6,
+      3,
+      12,
+      9,
+      11,
+      10,
+      8,
+      2,
+      13,
+      0,
+      1
+    ],
+    "integer_slack": 10,
+    "map_cycles": {
+      "f": [
+        [
+          0,
+          4,
+          11,
+          12,
+          6,
+          10,
+          13
+        ],
+        [
+          1,
+          3,
+          2,
+          5,
+          8,
+          7,
+          9
+        ]
+      ],
+      "f_inverse_after_g": [
+        [
+          0,
+          8,
+          6,
+          7,
+          4,
+          1,
+          2
+        ],
+        [
+          3,
+          12,
+          13,
+          9,
+          5,
+          11,
+          10
+        ]
+      ],
+      "g": [
+        [
+          0,
+          7,
+          11,
+          13,
+          1,
+          5,
+          12
+        ],
+        [
+          2,
+          4,
+          3,
+          6,
+          9,
+          8,
+          10
+        ]
+      ]
+    },
+    "n": 14,
+    "n_over_r": "7",
+    "nontransitivity_reason": "Shortest-cycle incidence is not constant on the vertices.",
+    "ordinary_cover": {
+      "demand": 1,
+      "dual": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "lower_weight": 0,
+      "optimum": "7",
+      "primal": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ]
+    },
+    "positive_support": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "primitive_expansion": {
+      "least_denominator": 2,
+      "n": 14,
+      "positive_weight_values": [
+        "1/2"
+      ],
+      "r": 2,
+      "weighted_verification": {
+        "base_n": 14,
+        "base_verification": {
+          "algorithms_agree": true,
+          "arc_count": 28,
+          "bfs_girth": 3,
+          "bfs_shortest_cycle": [
+            2,
+            4,
+            3,
+            2
+          ],
+          "boolean_matrix_girth": 3,
+          "canonical_adjacency_sha256": "68fb508c08c73222de66e3525dce749db594ed83428a9cebb6404a19aafeb9c2",
+          "ch77_parameters_match": false,
+          "ch_threshold": 14,
+          "digon_count": 0,
+          "digons": [],
+          "is_ch77_counterexample": false,
+          "is_counterexample": false,
+          "mode": "general_ch",
+          "n": 14,
+          "no_cycle_at_or_below_ch_threshold": false,
+          "outdegree": {
+            "exactly_r": false,
+            "maximum": 2,
+            "minimum": 2
+          },
+          "positive_degree_cycle_exists": true,
+          "r": 1,
+          "raw_file_sha256": null,
+          "schema_version": 1,
+          "valid_graph": true,
+          "verdict": "not_counterexample"
+        },
+        "capped_total_weight": 14,
+        "capped_weighted_outdegrees": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "capped_weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "expanded_n": 14,
+        "expanded_verification": {
+          "algorithms_agree": true,
+          "arc_count": 28,
+          "bfs_girth": 3,
+          "bfs_shortest_cycle": [
+            2,
+            4,
+            3,
+            2
+          ],
+          "boolean_matrix_girth": 3,
+          "canonical_adjacency_sha256": "68fb508c08c73222de66e3525dce749db594ed83428a9cebb6404a19aafeb9c2",
+          "ch77_parameters_match": false,
+          "ch_threshold": 7,
+          "digon_count": 0,
+          "digons": [],
+          "is_ch77_counterexample": false,
+          "is_counterexample": false,
+          "mode": "general_ch",
+          "n": 14,
+          "no_cycle_at_or_below_ch_threshold": false,
+          "outdegree": {
+            "exactly_r": true,
+            "maximum": 2,
+            "minimum": 2
+          },
+          "positive_degree_cycle_exists": true,
+          "r": 2,
+          "raw_file_sha256": null,
+          "schema_version": 1,
+          "valid_graph": true,
+          "verdict": "not_counterexample"
+        },
+        "graph": {
+          "adjacency": [
+            [
+              4,
+              7
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              11
+            ],
+            [
+              8,
+              12
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              7,
+              10
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              13
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "n": 14,
+          "r": 2
+        },
+        "graph_json_encoding": "UTF-8 json.dumps(graph, indent=2, sort_keys=True) followed by one newline",
+        "graph_json_sha256": "8dc5c72e2ab6f2078a61b3b56b20ce6a9a309e5090a9ec54e29fe84c0b893299",
+        "graph_verification": {
+          "algorithms_agree": true,
+          "arc_count": 28,
+          "bfs_girth": 3,
+          "bfs_shortest_cycle": [
+            2,
+            4,
+            3,
+            2
+          ],
+          "boolean_matrix_girth": 3,
+          "canonical_adjacency_sha256": "68fb508c08c73222de66e3525dce749db594ed83428a9cebb6404a19aafeb9c2",
+          "ch77_parameters_match": false,
+          "ch_threshold": 7,
+          "digon_count": 0,
+          "digons": [],
+          "is_ch77_counterexample": false,
+          "is_counterexample": false,
+          "mode": "general_ch",
+          "n": 14,
+          "no_cycle_at_or_below_ch_threshold": false,
+          "outdegree": {
+            "exactly_r": true,
+            "maximum": 2,
+            "minimum": 2
+          },
+          "positive_degree_cycle_exists": true,
+          "r": 2,
+          "raw_file_sha256": "8dc5c72e2ab6f2078a61b3b56b20ce6a9a309e5090a9ec54e29fe84c0b893299",
+          "schema_version": 1,
+          "valid_graph": true,
+          "verdict": "not_counterexample"
+        },
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "is_target_counterexample": false,
+        "meets_required_girth": true,
+        "padding": {
+          "added_vertex_count": 0,
+          "reason": "already_at_target",
+          "requested": false,
+          "target_threshold": 7
+        },
+        "r": 2,
+        "required_girth": 3,
+        "satisfies_declared_model": true,
+        "schema_version": 1,
+        "target_n": 14,
+        "thinned_verification": {
+          "algorithms_agree": true,
+          "arc_count": 28,
+          "bfs_girth": 3,
+          "bfs_shortest_cycle": [
+            2,
+            4,
+            3,
+            2
+          ],
+          "boolean_matrix_girth": 3,
+          "canonical_adjacency_sha256": "68fb508c08c73222de66e3525dce749db594ed83428a9cebb6404a19aafeb9c2",
+          "ch77_parameters_match": false,
+          "ch_threshold": 7,
+          "digon_count": 0,
+          "digons": [],
+          "is_ch77_counterexample": false,
+          "is_counterexample": false,
+          "mode": "general_ch",
+          "n": 14,
+          "no_cycle_at_or_below_ch_threshold": false,
+          "outdegree": {
+            "exactly_r": true,
+            "maximum": 2,
+            "minimum": 2
+          },
+          "positive_degree_cycle_exists": true,
+          "r": 2,
+          "raw_file_sha256": null,
+          "schema_version": 1,
+          "valid_graph": true,
+          "verdict": "not_counterexample"
+        },
+        "valid_construction": true,
+        "verdict": "not_counterexample",
+        "weighted_input_sha256": null,
+        "weighted_outdegrees": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "projective_powers_1_through_7": {
+      "f": [
+        [
+          [
+            0,
+            12
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            12,
+            10
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        [
+          [
+            10,
+            5
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        [
+          [
+            5,
+            5
+          ],
+          [
+            8,
+            3
+          ]
+        ],
+        [
+          [
+            5,
+            10
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            10,
+            12
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            12,
+            0
+          ],
+          [
+            0,
+            12
+          ]
+        ]
+      ],
+      "f_inverse_after_g": [
+        [
+          [
+            4,
+            5
+          ],
+          [
+            12,
+            12
+          ]
+        ],
+        [
+          [
+            11,
+            2
+          ],
+          [
+            10,
+            9
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        [
+          [
+            11,
+            1
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        [
+          [
+            4,
+            2
+          ],
+          [
+            10,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            5
+          ],
+          [
+            12,
+            9
+          ]
+        ],
+        [
+          [
+            12,
+            0
+          ],
+          [
+            0,
+            12
+          ]
+        ]
+      ],
+      "g": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            5,
+            8
+          ],
+          [
+            8,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        [
+          [
+            8,
+            3
+          ],
+          [
+            3,
+            11
+          ]
+        ],
+        [
+          [
+            11,
+            1
+          ],
+          [
+            1,
+            12
+          ]
+        ],
+        [
+          [
+            12,
+            0
+          ],
+          [
+            0,
+            12
+          ]
+        ]
+      ]
+    },
+    "r": 2,
+    "rational_gap": "5",
+    "reachable_vertices_from_each_state": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "relative_matrix": [
+      [
+        4,
+        5
+      ],
+      [
+        12,
+        12
+      ]
+    ],
+    "sccs": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "shortest_cycle_count": 2,
+    "shortest_cycle_incidence_by_state": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sink_scc_comparison": {
+      "girth": 3,
+      "sole_scc_is_full_support": true,
+      "tau": "7"
+    },
+    "state_labels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      "infinity"
+    ],
+    "strongly_connected": true,
+    "t": 1,
+    "unique_ordinary_optimum": true,
+    "uniqueness_reason": "The positive optimal dual forces every row tight; the adjacency determinant is nonzero.",
+    "verification": {
+      "algorithms_agree": true,
+      "arc_count": 28,
+      "bfs_girth": 3,
+      "bfs_shortest_cycle": [
+        2,
+        4,
+        3,
+        2
+      ],
+      "boolean_matrix_girth": 3,
+      "canonical_adjacency_sha256": "68fb508c08c73222de66e3525dce749db594ed83428a9cebb6404a19aafeb9c2",
+      "ch77_parameters_match": false,
+      "ch_threshold": 7,
+      "digon_count": 0,
+      "digons": [],
+      "is_ch77_counterexample": false,
+      "is_counterexample": false,
+      "mode": "general_ch",
+      "n": 14,
+      "no_cycle_at_or_below_ch_threshold": false,
+      "outdegree": {
+        "exactly_r": true,
+        "maximum": 2,
+        "minimum": 2
+      },
+      "positive_degree_cycle_exists": true,
+      "r": 2,
+      "raw_file_sha256": null,
+      "schema_version": 1,
+      "valid_graph": true,
+      "verdict": "not_counterexample"
+    },
+    "vertex_transitive": false
+  },
+  "references": {
+    "girth_four_order_at_most_14_C13_1_2_3_4": {
+      "adjacency": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          7,
+          8,
+          9,
+          10
+        ],
+        [
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          9,
+          10,
+          11,
+          12
+        ],
+        [
+          10,
+          11,
+          12,
+          0
+        ],
+        [
+          11,
+          12,
+          0,
+          1
+        ],
+        [
+          12,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "adjacency_sha256": "fb0670303ad615457f545392eb25c1b9cf77e8ec898a3d18c4440511dc1a6477",
+      "integer_slack": 1,
+      "n": 13,
+      "n_over_r": "13/4",
+      "ordinary_cover": {
+        "demand": 1,
+        "dual": [
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4"
+        ],
+        "lower_weight": 0,
+        "optimum": "13/4",
+        "primal": [
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4"
+        ]
+      },
+      "r": 4,
+      "rational_gap": "1/4",
+      "verification": {
+        "algorithms_agree": true,
+        "arc_count": 52,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          1,
+          5,
+          9,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "fb0670303ad615457f545392eb25c1b9cf77e8ec898a3d18c4440511dc1a6477",
+        "ch77_parameters_match": false,
+        "ch_threshold": 4,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "general_ch",
+        "n": 13,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 4,
+          "minimum": 4
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 4,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      }
+    },
+    "historical_order_at_most_10_girth_four_tau": "10/3",
+    "same_order_and_degree_C14_1_2": {
+      "adjacency": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "adjacency_sha256": "ec7b77db4bf481dc4780bdff7fda6fc77d7301cc0a55417da4ab3891b85c9161",
+      "integer_slack": 2,
+      "n": 14,
+      "n_over_r": "7",
+      "ordinary_cover": {
+        "demand": 1,
+        "dual": [
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2"
+        ],
+        "lower_weight": 0,
+        "optimum": "7",
+        "primal": [
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2",
+          "1/2"
+        ]
+      },
+      "r": 2,
+      "rational_gap": "1",
+      "verification": {
+        "algorithms_agree": true,
+        "arc_count": 28,
+        "bfs_girth": 7,
+        "bfs_shortest_cycle": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          0
+        ],
+        "boolean_matrix_girth": 7,
+        "canonical_adjacency_sha256": "ec7b77db4bf481dc4780bdff7fda6fc77d7301cc0a55417da4ab3891b85c9161",
+        "ch77_parameters_match": false,
+        "ch_threshold": 7,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "general_ch",
+        "n": 14,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 2,
+          "minimum": 2
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 2,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      }
+    }
+  },
+  "schema_version": 1,
+  "scope": {
+    "automatic_followup": false,
+    "candidate_control_pairs": 1,
+    "dynamics_instances": [
+      1,
+      2
+    ],
+    "finite_check_budget_seconds": 5,
+    "parameter_scan": false,
+    "random_trials": 0,
+    "solver_calls": 0,
+    "stopping_rule": "Check this literal pair and the two supplied comparisons once; retain all rows, the exact optimum and every SCC. Stop regardless of outcome."
+  },
+  "source_sha256": {
+    "direction_trial.py": "f11c1628da6d9d272769b0f6beda4d2f9bfca96fdca6c0363f949d3a00b3e6c7",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+    "verify_weighted.py": "38f530ae4194b466f9d1d84492dfefdac666d485142407cf6077bec3280fad92",
+    "weighted_verify.py": "cba6b5fe2a9a733a97a71b89ac7d341699037b5cfc5d83f0695f6505747eebb7"
+  },
+  "verified": true
+}
