@@ -1,0 +1,80 @@
+{
+  "verified": true,
+  "source_sha256": "083dcd9175db3da6adfa9e1b678e1b050ffba002b9d776c4e50262a19bdc11c2",
+  "input_sha256": {
+    "direction_alternative.json": "d5d3753065dcf5970249fd09d84bbe4e97153e7215ac339f66e930b276428023",
+    "port_geometry.json": "e6714859e6285869c07b02fb4fdb9e8c8e661bbf3fc78df4d2530f6936f75104"
+  },
+  "length_three_window_pair_controls": 2296,
+  "local_geometry_controls": [
+    {
+      "q": 3,
+      "noncollinear_triple_controls": 234,
+      "doubled_block_zero_entry_controls": 702,
+      "unused_tripled_rows": 10,
+      "three_entry_owners_per_tripled_block": 4
+    },
+    {
+      "q": 4,
+      "noncollinear_triple_controls": 1120,
+      "doubled_block_zero_entry_controls": 3360,
+      "unused_tripled_rows": 18,
+      "three_entry_owners_per_tripled_block": 9
+    }
+  ],
+  "fourteen_forms": [
+    {
+      "q3": [
+        2,
+        3,
+        3
+      ],
+      "q4": [
+        0,
+        0,
+        0,
+        3,
+        3
+      ],
+      "unused_tripled_row_owners": 56,
+      "outside_unvisited_owner_capacity": 1,
+      "minimum_H_in_unvisited": 55,
+      "minimum_H_in_each_unvisited_block": 13,
+      "three_entry_owners": 26,
+      "eligible_rows_per_unvisited_block_upper_bound": 0,
+      "total_eligible_rows_upper_bound": 1,
+      "excluded": true
+    },
+    {
+      "q3": [
+        3,
+        3,
+        3
+      ],
+      "q4": [
+        0,
+        0,
+        0,
+        2,
+        3
+      ],
+      "unused_tripled_row_owners": 48,
+      "outside_unvisited_owner_capacity": 1,
+      "minimum_H_in_unvisited": 47,
+      "minimum_H_in_each_unvisited_block": 5,
+      "three_entry_owners": 21,
+      "eligible_rows_per_unvisited_block_upper_bound": 1,
+      "total_eligible_rows_upper_bound": 4,
+      "excluded": true
+    }
+  ],
+  "universal_family_girth_upper_bound": 13,
+  "unexcluded_target_girths_by_this_note": [
+    12,
+    13
+  ],
+  "ownership_trials": 0,
+  "solver_calls": 0,
+  "scope": "Both previously exhaustive girth14 visit forms excluded; no g12/g13 exclusion claimed.",
+  "seconds": 0.017784
+}

@@ -1,0 +1,62 @@
+{
+  "status": "pass",
+  "scope": "Regular bipartite digraphs with common positive indegree and outdegree, and their full strictly positive rational weight expansions. Arbitrary support deletion and irregular orientations are outside this application.",
+  "primary_source": {
+    "authors": [
+      "Paul Seymour",
+      "Sophie Spirkl"
+    ],
+    "title": "Short directed cycles in bipartite digraphs",
+    "revision_date_on_pdf": "2019-10-05",
+    "access_date": "2026-09-12",
+    "url": "https://web.math.princeton.edu/~pds/papers/bipch/paper.pdf",
+    "theorem": "4.2",
+    "printed_pages": [
+      5,
+      6
+    ],
+    "zero_based_pdf_pages": [
+      6,
+      7
+    ],
+    "claim": "Exact indegree alpha times opposite-part size, at least that outdegree, alpha>1/(k+1), implies girth<=2k"
+  },
+  "root_primary_review": "Read Theorem 4.2 and its proof in the author PDF revised 2019-10-05. Confirmed the unconditional theorem, exact indegree and lower outdegree hypotheses, and strict alpha > 1/(k+1) condition. With common degree d and equal part size m, k=floor(m/d) meets the strict condition even when m/d is integral. The subsequent CH-conditional argument is a different theorem.",
+  "root_source_and_control_review": "Read the full construction note and source. Checked equal part sizes by arc counting, the exact uniform primal and dual, the elementary digon-free bipartite cover bound, the full-positive-weight scope and the outgoing-twin nontransitivity invariant.",
+  "root_replay": {
+    "all_mathematical_fields_match": true,
+    "replay_seconds": 0.001932
+  },
+  "result": {
+    "general_bound": "g <= 2*floor(m/d) <= 2*m/d = tau",
+    "mechanism_excluded_in_stated_scope": true,
+    "control_order": 12,
+    "control_indegree_and_outdegree": 3,
+    "control_girth": 4,
+    "control_tau": "4",
+    "control_positive_expansion": {
+      "N": 12,
+      "r": 3
+    },
+    "fractional_gap_to_girth_minus_one": "1",
+    "integer_slack": 3,
+    "control_strongly_connected": true,
+    "control_not_vertex_transitive": true,
+    "benchmark_improvement": false,
+    "counterexample_found": false
+  },
+  "computation": {
+    "solver_calls": 0,
+    "target_search_calls": 0,
+    "graph_scan_calls": 0
+  },
+  "source_sha256": {
+    "direction_external_mechanism.md": "555c08e87b41e6fa6ac1468c2fce4339727c7e30dfac1c1771a5623d84e9376b",
+    "direction_external_mechanism.py": "2ecbeb4840c7c0b0e0f7fbf0278035cf2880e0b81cff4371b0ae11ca0a9c9428",
+    "direction_external_mechanism.json": "c8eb598420e9a7e9b6d163341d5239a390b3d9613ec1e9461d71e067b85de8b7",
+    "direction_external_mechanism.pdf": "5f3aa27447d1bd25ed32b3d6183d23afe01cb1a74443140c0a59a227b18de946",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+    "verify_weighted.py": "38f530ae4194b466f9d1d84492dfefdac666d485142407cf6077bec3280fad92",
+    "weighted_verify.py": "cba6b5fe2a9a733a97a71b89ac7d341699037b5cfc5d83f0695f6505747eebb7"
+  }
+}
