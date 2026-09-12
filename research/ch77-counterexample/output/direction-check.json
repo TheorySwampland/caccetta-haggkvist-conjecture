@@ -49,7 +49,7 @@
   "composition_control_replay_matched_except_runtime": true,
   "independent_mathematical_review": "Exact and verification agents accepted the stated scope and proofs; core degree1 and zero-support route distinctions were explicitly reviewed.",
   "source_sha256": {
-    "direction.md": "b8be83d6894a44fd6794748d5cb1b7f31c1910ef01ca00cb234bdddc17fe8846",
+    "direction.md": "d0f217bfcef37d7292009b2fd64aa3c5ac801d7a793d5b646d56d33b1bfbd37d",
     "direction_composition.md": "5794fc36867c1bc45027a369375dbff20fcc14a30cfcf3ae6a47e0b90658fa5c",
     "direction_composition.py": "b727537325b38d815f1a60f3fc699d26c8dd090e59d5557123104bdb0b9fe5c1",
     "direction_composition_result.json": "55eed165417e608cad2c2d8787244a13ebee12b5cf6df947063d380ad7e5ee09",
@@ -164,5 +164,9 @@
   "reset_compression_documentation_continuation": {
     "record": "reset-compression-check.json",
     "scope": "Current documentation includes deterministic quotient classification and reset-support bounds. Historical mathematical and execution fields remain unchanged."
+  },
+  "shared_destination_documentation_continuation": {
+    "previous_commit": "881bd3d562e7550a2c2d38a39b023c31305a03bf",
+    "reason": "Refresh documentation and preceding-audit bindings for the shared-destination continuation; historical mathematical and execution fields remain unchanged."
   }
 }

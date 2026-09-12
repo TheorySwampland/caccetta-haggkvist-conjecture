@@ -834,13 +834,13 @@
     "direction_uniform.json": "b883ed19e691d89661df89968c7680e60c5153ce4ba9ec7cc14e24b262c24d6a",
     "direction_uniform.md": "898dd62285b25e46e5301856b19ced39b015c23e73d95ced852009f07e7c9147",
     "direction_uniform.py": "719fcd68dc82c2fa2a4ea91d80051119bf32decaa2eb833ac0d675a6f04bf219",
-    "direction.md": "b8be83d6894a44fd6794748d5cb1b7f31c1910ef01ca00cb234bdddc17fe8846",
+    "direction.md": "d0f217bfcef37d7292009b2fd64aa3c5ac801d7a793d5b646d56d33b1bfbd37d",
     "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
-    "../README.md": "ce02c181a0c09079ab4f454347458ef10a8afcfb8f1b586be6955212277a7e95",
-    "../output/report.md": "8b16bbb97ff3b597fb8b7b3a21ec939ba5cd967e7acd314c782b5647debe784d",
-    "../output/core-direction-check.json": "bbb379a9a52775cb2d352bac915163f278ffb22bc8b3e2709dc8a8d9ef484113",
-    "../output/direction-check.json": "524ea6d46b33dbc480721c9a2a72aaafbb031712faed9daa5c5745794fccb8b8",
-    "../output/spectrum-direction-check.json": "2e1e6ad0d1b180b3eb748917887318c0d9d4f5331aa724576524a66f9bd0ec18"
+    "../README.md": "e2cc43f35de65b750ffe912e0af10971424f62115d44681421a8e0c63b69e331",
+    "../output/report.md": "9f0536fc2d0e35cd2710f58dc154f277e82100d9cc109e7ad6828b24e3f956fa",
+    "../output/core-direction-check.json": "b1d91ee4f6c36d811c3ca4fd9ec9cb358083c894eba05b9dc0d87e0cb1cb9090",
+    "../output/direction-check.json": "4a1ac56a76a254861e865107649ed2acfba198e05a0fae24a1dedaa4e924780f",
+    "../output/spectrum-direction-check.json": "c9fab9c861b0184459537dafc4dcd58bbac012df91590488e53ac81a3b52ebe2"
   },
   "correction": [
     "Independent trace parser preprocessing initially used zero-based record ordinals; corrected to the saved one-based convention before the sole independent checker call. No formula or proof bytes changed.",
@@ -963,5 +963,9 @@
   "reset_compression_documentation_continuation": {
     "record": "reset-compression-check.json",
     "scope": "Current documentation includes deterministic quotient classification and reset-support bounds. Historical mathematical and execution fields remain unchanged."
+  },
+  "shared_destination_documentation_continuation": {
+    "previous_commit": "881bd3d562e7550a2c2d38a39b023c31305a03bf",
+    "reason": "Refresh documentation and preceding-audit bindings for the shared-destination continuation; historical mathematical and execution fields remain unchanged."
   }
 }

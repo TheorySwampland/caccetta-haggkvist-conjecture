@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-09-12",
+  "previous_commit": "881bd3d562e7550a2c2d38a39b023c31305a03bf",
+  "status": "complete_bounded_diagnostic_no_counterexample",
+  "counterexample": false,
+  "goal_status": "active",
+  "previous_goal_turn_classification": "progress",
+  "attachment": {
+    "general_order": "N+g",
+    "general_outdegree": "r+1",
+    "exact_single_cycle_girth_criterion": "1+d_H_positive(f(i),x)+((i-a(x)) mod g)>=g for every i,x",
+    "all_mixed_returns_covered": true,
+    "multiple_auxiliary_cycle_pairwise_extension_claimed": false,
+    "universal_zero_extension": "tau(new)<=tau(H)",
+    "directed_parent_cycle_control": "tau(new)=tau(H) when every x equals or points to f(a(x))",
+    "self_entries_in_control_covered": true,
+    "fixed_base": {
+      "order": 8,
+      "outdegree": 2,
+      "girth": 4,
+      "cover": "4",
+      "noncirculant_by_unequal_indegrees": true
+    },
+    "fixed_candidate": {
+      "order": 12,
+      "outdegree": 3,
+      "girth": 4,
+      "cover": "7/2",
+      "parents": [
+        0,
+        0,
+        2,
+        4
+      ],
+      "entries": [
+        0,
+        2,
+        2,
+        2,
+        3,
+        3,
+        0,
+        0
+      ]
+    },
+    "positive_support": {
+      "order": 7,
+      "outdegree": 2,
+      "girth": 4,
+      "cover": "7/2",
+      "identified_as": "C7(1,2)",
+      "cyclic_order": [
+        8,
+        1,
+        2,
+        10,
+        4,
+        11,
+        6
+      ]
+    },
+    "matched_control_cover": "4",
+    "mechanism_cover_gain": "1/2",
+    "comparison_cover": "10/3",
+    "benchmark_improvement": false,
+    "discovery": {
+      "parent_tuples_screened": 4096,
+      "feasible_parent_tuples": 960,
+      "entry_assignments_counted": 40064,
+      "all_counted_graphs_generated": false,
+      "selected_parent_tuples_for_lp": 1,
+      "lp_calls": 24,
+      "predeclared_lp_cap": 200,
+      "lp_objective_counts_producer_report": {
+        "7/2": 6,
+        "4": 18
+      },
+      "all_lp_objectives_independently_certified": false,
+      "versions_producer_report": {
+        "Python": "3.13.2",
+        "SciPy": "1.18.1",
+        "NumPy": "2.5.3"
+      },
+      "abandoned_polynomial_graphs_producer_report": 885
+    },
+    "root_independent_check": {
+      "parent_screen_reproduced": true,
+      "fixed_graphs_certified": 4,
+      "lp_calls": 0,
+      "exact_rational_certificates": true,
+      "BFS": true
+    },
+    "new_parent_or_base_scan_selected": false
+  },
+  "concatenation": {
+    "source": {
+      "title": "Concatenating bipartite graphs",
+      "authors": [
+        "Maria Chudnovsky",
+        "Patrick Hompe",
+        "Alex Scott",
+        "Paul Seymour",
+        "Sophie Spirkl"
+      ],
+      "url": "https://web.math.princeton.edu/~pds/papers/chain/paper.pdf",
+      "doi": "10.37236/8451",
+      "author_version_revised": "2022-10-01",
+      "pdf_sha256": "35a0e33a8f5b4b45f6d26bcbe0471f10fa8b01b995929584e0a6c6e47dc5f485",
+      "figure": "Figure1, printed page5, PDF page7",
+      "independent_visual_transcriptions": 2,
+      "general_source_theorems_revalidated": false,
+      "part_label_typo_noted": true
+    },
+    "directed_closure_is_local_derivation": true,
+    "fixed_matrix_order": 7,
+    "matrix_determinant": 13,
+    "complement_determinant": 14,
+    "matching_control": {
+      "order": 21,
+      "minimum_outdegree": 1,
+      "girth": 6,
+      "cover": "2003/182",
+      "strong": true,
+      "unique_positive_optimum": true
+    },
+    "shared_three_subsets": {
+      "order": 17,
+      "minimum_outdegree": 1,
+      "girth": 6,
+      "cover": "105/13",
+      "strong": true
+    },
+    "first_support_reoptimized": {
+      "order": 13,
+      "girth": 6,
+      "cover": "15/2"
+    },
+    "final_support": {
+      "order": 9,
+      "girth": 6,
+      "cover": "15/2",
+      "strong": true,
+      "unique_positive_optimum": true,
+      "determinant": 2,
+      "primitive_expansion": {
+        "order": 15,
+        "outdegree": 2,
+        "girth": 6,
+        "rational_gap": "5/2",
+        "integer_slack": 5
+      }
+    },
+    "fixed_nonempty_subsets_checked": 127,
+    "admissible_transit_types": 51,
+    "all_type_families_enumerated": false,
+    "full_family_optimization_selected": false,
+    "target_solver_calls": 0,
+    "general_theorem": {
+      "hypotheses": [
+        "finite square zero-one M with diagonal1",
+        "nonempty transit subsets covering every middle index",
+        "each return set nonempty",
+        "return set contains exactly all first-layer rows avoiding the transit subset"
+      ],
+      "actual_girth": 6,
+      "cover_lower_bound": "tau(M)+4 >= 5+1/(m-1) >5",
+      "fixed_M_cover_lower_bound": "79/13",
+      "full_positive_integer_blowups_excluded": true,
+      "arbitrary_support_deletion_excluded": false,
+      "arbitrary_return_arc_deletion_excluded": false
+    },
+    "root_check": {
+      "graphs": 4,
+      "rational_primal_dual_checks": true,
+      "BFS_girth_and_strong_connectivity": true,
+      "determinants": true,
+      "optimizers": 0
+    },
+    "benchmark_improvement": false
+  },
+  "verification": {
+    "attachment_proof_child_review": "accepted",
+    "attachment_root_exact_check": "passed",
+    "source_figure_child_review": "accepted",
+    "general_return_theorem_and_late_quantitative_extension_review": "accepted",
+    "independent_concatenation_rational_and_BFS_check": "passed",
+    "concatenation_checker_review": "accepted",
+    "attachment_canonical_lane_review": "accepted; temporal wording clarified",
+    "final_mechanical_bindings": "passed: independent review verified all29 new bindings, all390 historical bindings,12 preserved historical records and2 checker hashes; root also verified unit scope, source syntax, local links and math delimiters.",
+    "root_integrity_counts": {
+      "owned_files": 24,
+      "markdown_files": 7,
+      "python_files": 2,
+      "json_files": 15,
+      "local_links": 338,
+      "source_bindings": 419,
+      "historical_records_preserved": 12,
+      "checker_result_bindings": 2
+    }
+  },
+  "direction": {
+    "local_circulant_repair_paused": true,
+    "full_maximal_complement_optimization_retired": true,
+    "specific_new_followup_selected": false,
+    "full_counterexample_objective_unchanged": true
+  },
+  "historical_audit_names": [
+    "direction-check.json",
+    "core-direction-check.json",
+    "spectrum-direction-check.json",
+    "realization-direction-check.json",
+    "majority-direction-check.json",
+    "affine-cayley-check.json",
+    "tiling-direction-check.json",
+    "rectangle-direction-check.json",
+    "global-return-check.json",
+    "geometry-direction-check.json",
+    "irregular-direction-check.json",
+    "reset-compression-check.json"
+  ],
+  "historical_mathematical_and_execution_fields_unchanged": true,
+  "source_sha256": {
+    "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
+    "../README.md": "e2cc43f35de65b750ffe912e0af10971424f62115d44681421a8e0c63b69e331",
+    "direction.md": "d0f217bfcef37d7292009b2fd64aa3c5ac801d7a793d5b646d56d33b1bfbd37d",
+    "../output/report.md": "9f0536fc2d0e35cd2710f58dc154f277e82100d9cc109e7ad6828b24e3f956fa",
+    "log.md": "6e7db67782319ce65f251edd30f7b09ee4aa2dc0d9fd768505c5bc76e36c5c03",
+    "direction_shared_attachment.md": "927e3e4978e9c50b6640e063be43b78f3fca22d3c8694766a616d683edf1be9b",
+    "direction_shared_attachment_check.py": "221b0907d875c624fe0158924b4efdde44ff4f1dd5af0561a378a1ef23e24219",
+    "direction_shared_attachment_check.json": "55b77179ae904b2b2406321009bfbfab9aa1e0526525bdd0c3f75090267c76b1",
+    "direction_concatenation_source.md": "1cf8182276b988aeda6e3aa4f4737849eb3377b29cf94b78bc5f900e05781389",
+    "direction_concatenation_return.md": "772275313c4a99af5e90694ebf6dc198c65b07128175b9287e023eb9474468ac",
+    "direction_concatenation_return.py": "7daeb36afd3a3b75e45c0f5ada5fd56a144de8b9f7aaac36438ac418b4db7948",
+    "direction_concatenation_return.json": "9da7cf7d52e9f69a47c6e8646f42bac92d7c7e5ee26f89a268822cb8af7afcb9",
+    "direction_thomassen_source.md": "e2a1c90111a2ad7d14f1a00695ca1d70a0f432bb8fefe5715cdc1a969bbfe74d",
+    "direction_uniform.md": "898dd62285b25e46e5301856b19ced39b015c23e73d95ced852009f07e7c9147",
+    "direction_reset_congruence.md": "e955bf84a6446d32c9e46911f5edbd18f355b8c00f853e20f45a8e7aa61a5301",
+    "direction_reset_support.md": "ab5d7d4040bb410f2bee17a25ff55d3d07930b9156eae3393f2016acfd41b585",
+    "direction_balance_transfer.md": "3aa51701a8a017e107a020bec6d82bedb80708b231243a2dc4d317fff6ce389c",
+    "../output/direction-check.json": "4a1ac56a76a254861e865107649ed2acfba198e05a0fae24a1dedaa4e924780f",
+    "../output/core-direction-check.json": "b1d91ee4f6c36d811c3ca4fd9ec9cb358083c894eba05b9dc0d87e0cb1cb9090",
+    "../output/spectrum-direction-check.json": "c9fab9c861b0184459537dafc4dcd58bbac012df91590488e53ac81a3b52ebe2",
+    "../output/realization-direction-check.json": "e1a7e05912e8468187b971eab166eb793d14cae4c3ecc1e473c46555906fcab3",
+    "../output/majority-direction-check.json": "229bf34e3f8830fae706b469ed0a900a65cc8206620a7cd62a446afdf14cec7f",
+    "../output/affine-cayley-check.json": "57030f66c397865ffe937b394638e6a7169ce654f2585c3083f77599efb563c8",
+    "../output/tiling-direction-check.json": "4e64d8db57962f2d5ed16c3b11ac6b2c86c0a12a6bf1fd7cf3aaed3f3384fe4f",
+    "../output/rectangle-direction-check.json": "5d09ae59d02485024615f3393be7737e6331ee3713d910ad65fde5d59aef43b2",
+    "../output/global-return-check.json": "fc76f1339ba79fc064cfa55fdf5c4f833cfc5540dbc4373baf72ac30ac5ccc9e",
+    "../output/geometry-direction-check.json": "cf0f7aebba4ac68c8de55581c069d5f4652412df76dd1c674dca6e1ff32fcf52",
+    "../output/irregular-direction-check.json": "183ae81b1554770a79ce1165baacf464b6710f3adf112398157cd93ffec77190",
+    "../output/reset-compression-check.json": "4f69a5b23ef3056dd51bccf6ac94085239b82270c43252c51ecaf4f4d1b7fffd"
+  }
+}

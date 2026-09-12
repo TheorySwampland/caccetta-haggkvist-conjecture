@@ -38,6 +38,8 @@ The preceding [irregular-construction review](work/direction.md#current-allocati
 
 The [completed memory-compression follow-up](work/direction.md#current-allocation) now classifies every deterministic quotient retaining the tag: any nontrivial one loses girth twelve. A separate [support theorem](work/direction_reset_support.md) proves CH for every ordinary subgraph of the generalized reset family, using the published Shen bound. For the fixed twelve-tag, mod-thirteen rule, weighted supports of actual girth twelve through 23 have cover at least their girth; higher-girth weighted supports remain outside that exclusion. The [batch record](output/reset-compression-check.json) preserves these distinct scopes and the independently checked shortest-cycle refinement. No graph or solver was needed.
 
+The latest [shared-destination diagnostic](work/direction.md#current-allocation) tests two concrete cost corrections. One shared auxiliary cycle reduces cover from four to \(7/2\), but its positive support is the known seven-vertex circulant. A source-derived transit merger improves a different control, yet its final girth-six support still has cover \(15/2\). A general [complement-return theorem](work/direction_concatenation_return.md) closes the full proposed transit optimization. The [audit](output/shared-destination-check.json) binds exact graph certificates, independent reviews and the limits of the discovery runs. No counterexample or new benchmark resulted.
+
 ## Workspace
 
 * `input/` contains fixed source snapshots; ongoing research leaves them unchanged.

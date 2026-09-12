@@ -176,7 +176,7 @@
   },
   "counterexample": false,
   "source_sha256": {
-    "direction.md": "b8be83d6894a44fd6794748d5cb1b7f31c1910ef01ca00cb234bdddc17fe8846",
+    "direction.md": "d0f217bfcef37d7292009b2fd64aa3c5ac801d7a793d5b646d56d33b1bfbd37d",
     "direction_composition.md": "5794fc36867c1bc45027a369375dbff20fcc14a30cfcf3ae6a47e0b90658fa5c",
     "direction_core.json": "c3abf29982f4b57d1b7f15dfe7917559341a9b60078e1d2d68705603d3a3dbcb",
     "direction_core.md": "b4ba24bc577cfb8a30a25cf36bd2ff27ce9e46c307c73a631c273b5c7d28312e",
@@ -279,5 +279,9 @@
   "reset_compression_documentation_continuation": {
     "record": "reset-compression-check.json",
     "scope": "Current documentation includes deterministic quotient classification and reset-support bounds. Historical mathematical and execution fields remain unchanged."
+  },
+  "shared_destination_documentation_continuation": {
+    "previous_commit": "881bd3d562e7550a2c2d38a39b023c31305a03bf",
+    "reason": "Refresh documentation and preceding-audit bindings for the shared-destination continuation; historical mathematical and execution fields remain unchanged."
   }
 }

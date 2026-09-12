@@ -1146,12 +1146,12 @@
     "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
     "weighted_verify.py": "cba6b5fe2a9a733a97a71b89ac7d341699037b5cfc5d83f0695f6505747eebb7",
     "verify_weighted.py": "38f530ae4194b466f9d1d84492dfefdac666d485142407cf6077bec3280fad92",
-    "direction.md": "b8be83d6894a44fd6794748d5cb1b7f31c1910ef01ca00cb234bdddc17fe8846",
-    "../README.md": "ce02c181a0c09079ab4f454347458ef10a8afcfb8f1b586be6955212277a7e95",
+    "direction.md": "d0f217bfcef37d7292009b2fd64aa3c5ac801d7a793d5b646d56d33b1bfbd37d",
+    "../README.md": "e2cc43f35de65b750ffe912e0af10971424f62115d44681421a8e0c63b69e331",
     "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
-    "../output/report.md": "8b16bbb97ff3b597fb8b7b3a21ec939ba5cd967e7acd314c782b5647debe784d",
-    "../output/core-direction-check.json": "bbb379a9a52775cb2d352bac915163f278ffb22bc8b3e2709dc8a8d9ef484113",
-    "../output/direction-check.json": "524ea6d46b33dbc480721c9a2a72aaafbb031712faed9daa5c5745794fccb8b8"
+    "../output/report.md": "9f0536fc2d0e35cd2710f58dc154f277e82100d9cc109e7ad6828b24e3f956fa",
+    "../output/core-direction-check.json": "b1d91ee4f6c36d811c3ca4fd9ec9cb358083c894eba05b9dc0d87e0cb1cb9090",
+    "../output/direction-check.json": "4a1ac56a76a254861e865107649ed2acfba198e05a0fae24a1dedaa4e924780f"
   },
   "realization_documentation_continuation": {
     "previous_document_bindings": {
@@ -1257,5 +1257,9 @@
   "reset_compression_documentation_continuation": {
     "record": "reset-compression-check.json",
     "scope": "Current documentation includes deterministic quotient classification and reset-support bounds. Historical mathematical and execution fields remain unchanged."
+  },
+  "shared_destination_documentation_continuation": {
+    "previous_commit": "881bd3d562e7550a2c2d38a39b023c31305a03bf",
+    "reason": "Refresh documentation and preceding-audit bindings for the shared-destination continuation; historical mathematical and execution fields remain unchanged."
   }
 }

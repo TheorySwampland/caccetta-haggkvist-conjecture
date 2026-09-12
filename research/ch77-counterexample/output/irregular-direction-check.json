@@ -187,29 +187,33 @@
   "historical_audit_mathematical_and_execution_fields_unchanged": true,
   "source_sha256": {
     "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
-    "../README.md": "ce02c181a0c09079ab4f454347458ef10a8afcfb8f1b586be6955212277a7e95",
-    "direction.md": "b8be83d6894a44fd6794748d5cb1b7f31c1910ef01ca00cb234bdddc17fe8846",
-    "../output/report.md": "8b16bbb97ff3b597fb8b7b3a21ec939ba5cd967e7acd314c782b5647debe784d",
-    "log.md": "bfa8202e2c7f0daee3c129b11f837b72db66c3c6428d3260cb24a29ee94c5f4d",
+    "../README.md": "e2cc43f35de65b750ffe912e0af10971424f62115d44681421a8e0c63b69e331",
+    "direction.md": "d0f217bfcef37d7292009b2fd64aa3c5ac801d7a793d5b646d56d33b1bfbd37d",
+    "../output/report.md": "9f0536fc2d0e35cd2710f58dc154f277e82100d9cc109e7ad6828b24e3f956fa",
+    "log.md": "6e7db67782319ce65f251edd30f7b09ee4aa2dc0d9fd768505c5bc76e36c5c03",
     "direction_reset_age.md": "db7c74d5ca67820974305dc5cd5fa959005595c9e12dbacd7693f7a155d1e33e",
     "direction_balance_transfer.md": "3aa51701a8a017e107a020bec6d82bedb80708b231243a2dc4d317fff6ce389c",
     "direction_thomassen_source.md": "e2a1c90111a2ad7d14f1a00695ca1d70a0f432bb8fefe5715cdc1a969bbfe74d",
     "direction_composition.md": "5794fc36867c1bc45027a369375dbff20fcc14a30cfcf3ae6a47e0b90658fa5c",
     "direction_core.md": "b4ba24bc577cfb8a30a25cf36bd2ff27ce9e46c307c73a631c273b5c7d28312e",
     "direction_mader_source.md": "b2b23754ebaccce67d24c418f057c152d4225b918b7746d13ca76955da07712d",
-    "../output/direction-check.json": "524ea6d46b33dbc480721c9a2a72aaafbb031712faed9daa5c5745794fccb8b8",
-    "../output/core-direction-check.json": "bbb379a9a52775cb2d352bac915163f278ffb22bc8b3e2709dc8a8d9ef484113",
-    "../output/spectrum-direction-check.json": "2e1e6ad0d1b180b3eb748917887318c0d9d4f5331aa724576524a66f9bd0ec18",
-    "../output/realization-direction-check.json": "5521c9ebac8f34fd11b69677dceda896974a7de60d86c6d9468b940a293632b9",
-    "../output/majority-direction-check.json": "8877f0b59b590cd8e5663e550bf6ebcb3726face9fa1c336875b31d25eb2e95b",
-    "../output/affine-cayley-check.json": "eaff1edf7cb44062c3aeb47f6c785be854461d4e63af2cb2a74949e306589e24",
-    "../output/tiling-direction-check.json": "fd20fe8bde5e3e6f696e6b8bc612db5184d17b75eb1761d9c631bcd896c2efd0",
-    "../output/rectangle-direction-check.json": "9e710dbd79be224bc4c3ec1b52dfcb92c81fc38a15e8989476c714a177c3143c",
-    "../output/global-return-check.json": "4edf2a898534b10f685e49919d6de4e3565f1a6c8a039909aaab64f4cefe1fa5",
-    "../output/geometry-direction-check.json": "589607e7f8472d779254df1f97fc4d3fd0516a180a25aabd5527d74910651919"
+    "../output/direction-check.json": "4a1ac56a76a254861e865107649ed2acfba198e05a0fae24a1dedaa4e924780f",
+    "../output/core-direction-check.json": "b1d91ee4f6c36d811c3ca4fd9ec9cb358083c894eba05b9dc0d87e0cb1cb9090",
+    "../output/spectrum-direction-check.json": "c9fab9c861b0184459537dafc4dcd58bbac012df91590488e53ac81a3b52ebe2",
+    "../output/realization-direction-check.json": "e1a7e05912e8468187b971eab166eb793d14cae4c3ecc1e473c46555906fcab3",
+    "../output/majority-direction-check.json": "229bf34e3f8830fae706b469ed0a900a65cc8206620a7cd62a446afdf14cec7f",
+    "../output/affine-cayley-check.json": "57030f66c397865ffe937b394638e6a7169ce654f2585c3083f77599efb563c8",
+    "../output/tiling-direction-check.json": "4e64d8db57962f2d5ed16c3b11ac6b2c86c0a12a6bf1fd7cf3aaed3f3384fe4f",
+    "../output/rectangle-direction-check.json": "5d09ae59d02485024615f3393be7737e6331ee3713d910ad65fde5d59aef43b2",
+    "../output/global-return-check.json": "fc76f1339ba79fc064cfa55fdf5c4f833cfc5540dbc4373baf72ac30ac5ccc9e",
+    "../output/geometry-direction-check.json": "cf0f7aebba4ac68c8de55581c069d5f4652412df76dd1c674dca6e1ff32fcf52"
   },
   "reset_compression_documentation_continuation": {
     "record": "reset-compression-check.json",
     "scope": "Current documentation includes deterministic quotient classification and reset-support bounds. Historical mathematical and execution fields remain unchanged."
+  },
+  "shared_destination_documentation_continuation": {
+    "previous_commit": "881bd3d562e7550a2c2d38a39b023c31305a03bf",
+    "reason": "Refresh documentation and preceding-audit bindings for the shared-destination continuation; historical mathematical and execution fields remain unchanged."
   }
 }

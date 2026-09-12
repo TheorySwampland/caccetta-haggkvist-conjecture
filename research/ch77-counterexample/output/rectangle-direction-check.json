@@ -179,20 +179,20 @@
     "direction_rectangle_theory.md": "fa5d0f8ba34b975d32b84124387226c6e56d0c2dc97450068e958a69b9c7d432",
     "direction_priority_return.md": "a8c6fce836debe21ba48c032ffb9390c5f8bf83f67972e1bf64b74f32520a6ca",
     "direction_stochastic_factor.md": "8f095091c94d4fc02b7acdbfcda9b65ae5eab62f141f671e8e09e99e27de7dfc",
-    "direction.md": "b8be83d6894a44fd6794748d5cb1b7f31c1910ef01ca00cb234bdddc17fe8846",
-    "log.md": "bfa8202e2c7f0daee3c129b11f837b72db66c3c6428d3260cb24a29ee94c5f4d",
+    "direction.md": "d0f217bfcef37d7292009b2fd64aa3c5ac801d7a793d5b646d56d33b1bfbd37d",
+    "log.md": "6e7db67782319ce65f251edd30f7b09ee4aa2dc0d9fd768505c5bc76e36c5c03",
     "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
-    "../README.md": "ce02c181a0c09079ab4f454347458ef10a8afcfb8f1b586be6955212277a7e95",
-    "../output/report.md": "8b16bbb97ff3b597fb8b7b3a21ec939ba5cd967e7acd314c782b5647debe784d",
+    "../README.md": "e2cc43f35de65b750ffe912e0af10971424f62115d44681421a8e0c63b69e331",
+    "../output/report.md": "9f0536fc2d0e35cd2710f58dc154f277e82100d9cc109e7ad6828b24e3f956fa",
     "../pyproject.toml": "804006b15b700d48f7221cce456bd7ab32b58d80010197284a4b11ee278edc25",
     "../uv.lock": "b23a102483d97adfa068129f2e45cecd690f33af4b90a4ab2aecdbbf2ffbbef3",
-    "../output/direction-check.json": "524ea6d46b33dbc480721c9a2a72aaafbb031712faed9daa5c5745794fccb8b8",
-    "../output/core-direction-check.json": "bbb379a9a52775cb2d352bac915163f278ffb22bc8b3e2709dc8a8d9ef484113",
-    "../output/spectrum-direction-check.json": "2e1e6ad0d1b180b3eb748917887318c0d9d4f5331aa724576524a66f9bd0ec18",
-    "../output/realization-direction-check.json": "5521c9ebac8f34fd11b69677dceda896974a7de60d86c6d9468b940a293632b9",
-    "../output/majority-direction-check.json": "8877f0b59b590cd8e5663e550bf6ebcb3726face9fa1c336875b31d25eb2e95b",
-    "../output/affine-cayley-check.json": "eaff1edf7cb44062c3aeb47f6c785be854461d4e63af2cb2a74949e306589e24",
-    "../output/tiling-direction-check.json": "fd20fe8bde5e3e6f696e6b8bc612db5184d17b75eb1761d9c631bcd896c2efd0"
+    "../output/direction-check.json": "4a1ac56a76a254861e865107649ed2acfba198e05a0fae24a1dedaa4e924780f",
+    "../output/core-direction-check.json": "b1d91ee4f6c36d811c3ca4fd9ec9cb358083c894eba05b9dc0d87e0cb1cb9090",
+    "../output/spectrum-direction-check.json": "c9fab9c861b0184459537dafc4dcd58bbac012df91590488e53ac81a3b52ebe2",
+    "../output/realization-direction-check.json": "e1a7e05912e8468187b971eab166eb793d14cae4c3ecc1e473c46555906fcab3",
+    "../output/majority-direction-check.json": "229bf34e3f8830fae706b469ed0a900a65cc8206620a7cd62a446afdf14cec7f",
+    "../output/affine-cayley-check.json": "57030f66c397865ffe937b394638e6a7169ce654f2585c3083f77599efb563c8",
+    "../output/tiling-direction-check.json": "4e64d8db57962f2d5ed16c3b11ac6b2c86c0a12a6bf1fd7cf3aaed3f3384fe4f"
   },
   "integrity": {
     "fixed_inputs": 8,
@@ -254,5 +254,9 @@
   "reset_compression_documentation_continuation": {
     "record": "reset-compression-check.json",
     "scope": "Current documentation includes deterministic quotient classification and reset-support bounds. Historical mathematical and execution fields remain unchanged."
+  },
+  "shared_destination_documentation_continuation": {
+    "previous_commit": "881bd3d562e7550a2c2d38a39b023c31305a03bf",
+    "reason": "Refresh documentation and preceding-audit bindings for the shared-destination continuation; historical mathematical and execution fields remain unchanged."
   }
 }
