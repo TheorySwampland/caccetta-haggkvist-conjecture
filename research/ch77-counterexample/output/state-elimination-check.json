@@ -1,0 +1,140 @@
+{
+  "amalgamation": {
+    "all_positive_power_scope": "Rectangular theorem, supplemented by exact products and traces through8; finite traces alone are not the theorem.",
+    "child": {
+      "best_induced_gap": "1/2",
+      "cover": "7/2",
+      "girth": 4,
+      "known": "C7(1,2)",
+      "order": 7,
+      "primitive_integer_slack": 1
+    },
+    "finite_domain": {
+      "child_masks": 128,
+      "child_viable": 29,
+      "parent_masks": 256,
+      "parent_viable": 45
+    },
+    "note": "direction_amalgamation.md",
+    "parent": {
+      "best_induced_gap": "1",
+      "cover": "4",
+      "girth": 4,
+      "order": 8
+    },
+    "proof": "Exact rectangular products preserve all positive-power traces; singleton/forest covering integrality controls every parent and proper-child support.",
+    "shear_scope": "Equal incoming columns instantiate the branch retaining enlarged vertex and omitting donor, outside the previous full-shear comparison.",
+    "spectral_scope": "Regular parent and same-order nonnegative cospectral child cannot increase minimum outdegree; this is not a cover exclusion."
+  },
+  "counterexample": false,
+  "dag_suppression": {
+    "child": {
+      "cover": "8/3",
+      "gap": "2/3",
+      "girth": 3,
+      "known": "Published Figure2 Q already used in composition/core-contraction notes.",
+      "order": 5,
+      "primitive_degree": 3,
+      "primitive_expansion_order": 8,
+      "primitive_integer_slack": 2
+    },
+    "comparison": "Every independent deletion of this parent has best viable induced gap exactly1; specified adjacent DAG deletion returns Q gap2/3.",
+    "finite_domain": {
+      "admissible_superset": 216,
+      "all_deletion_masks": 32768,
+      "component_length_checks": 1728,
+      "cyclic_strong_base_components": 8,
+      "independent_sets": 902,
+      "length_cube": 243,
+      "realized_length_patterns": 112
+    },
+    "general_proof": [
+      "Restriction of every feasible cover stays feasible.",
+      "Minimum outdegree is retained when loops count as destinations.",
+      "Actual girth equals minimum surviving-vertex count on an original simple cycle."
+    ],
+    "induced_support_scope": "Analytical terminal-SCC reduction to fully retained chains; arbitrary supports were not individually enumerated.",
+    "iteration_scope": "Acyclic suppression is realizable by successive singleton eliminations; separation is from one simultaneous independent deletion.",
+    "note": "direction_dag_suppression.md",
+    "old_parent_scope": "One-branch-cycle full-cover obstruction survives every DAG suppression; supports destroying its forcing cycle remain unclassified.",
+    "operator": "Complete Boolean first-return closure through an acyclic deleted set; retain loops.",
+    "parent": {
+      "construction": "Three-state serial expansion of known Q.",
+      "cover": "38/3",
+      "girth": 9,
+      "order": 15
+    }
+  },
+  "direction": {
+    "assessment": "Earlier literal circulant concentration broadened, but inverse expansion of known children is another repeated calibration loop.",
+    "decision": "End these inverse-calibration questions. Renew calibrated operators only with an independently obtained input and a concrete unknown complete-graph comparison.",
+    "historical_unknown_status_changed": false,
+    "new_search_selected": false,
+    "open_scope": "Global adjacency, independent connections and arbitrary mother-conjecture parameters remain available; no new structural hypothesis is imposed.",
+    "overlap": "Line-graph inverse and all-induced parent cover>=g already appear in direction_rectangle_theory.md; not new results."
+  },
+  "entry_reread_in_full": true,
+  "execution": {
+    "checker_invocations": 1,
+    "elapsed_seconds": 0.3792995829717256,
+    "execution_corrections": 0,
+    "finished_utc": "2026-09-12T15:23:36.741308+00:00",
+    "limit_seconds": 60,
+    "loop_control": "Three-cycle input specified in source; deleting two adjacent vertices yields stored single loop of girth1.",
+    "optimizer_calls": 0,
+    "pre_execution_adjustment": "Static reviewer requested explicit empty-mask examination before exclusion; fixed before sole invocation.",
+    "protocol": "direction_state_calibration.md",
+    "python": "3.13.2",
+    "record": "direction_state_calibration.json",
+    "replays": 0,
+    "review": "Separate finished-file analytic review of both notes; root full proof read; independent static source/protocol review before execution and final reporting review afterward.",
+    "solver_calls": 0,
+    "source": "direction_state_calibration.py",
+    "source_changed_after_execution": false,
+    "started_utc": "2026-09-12T15:23:36.362014+00:00",
+    "status": "ACCEPTED",
+    "target_search_calls": 0,
+    "verification": "BFS versus Boolean girth; traversal versus Boolean elimination; exact rational primal/dual certificates; complete finite prescribed domains."
+  },
+  "goal_status": "active",
+  "historical_record": {
+    "old_audits_modified": false,
+    "old_execution_fields_modified": false,
+    "older_audits_checked": 65
+  },
+  "new_extremal_benchmark": false,
+  "previous_commit": "d2a40e010b2fce4340394370a36d5bad96a46ebc",
+  "previous_goal_turn": "progress: committed analytic reflection screen, one joint-certificate UNKNOWN diagnostic and independent acceptance",
+  "recorded_on": "2026-09-12",
+  "schema_version": 1,
+  "source_resolution": {
+    "kind": "record_commit",
+    "path_base": "research/ch77-counterexample/work",
+    "record_path": "research/ch77-counterexample/output/state-elimination-check.json",
+    "rule": "Resolve top-level source_sha256 against the unique Git commit introducing this immutable audit path, using git log --diff-filter=A from repository root. Before its first commit only, use worktree bytes. Missing or ambiguous history after commit is unresolved, never a live-tree fallback. Corrections require a new audit path."
+  },
+  "source_sha256": {
+    "../.python-version": "f8237a9fc32a95b709a7ebe37ce43ffe209e90001405f777fc6075d93bce1eb8",
+    "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
+    "../README.md": "fb8100f901f7b82be3ec9c73a1262e2d811b98ae3882de0018272667620aa1e2",
+    "../output/report.md": "c00cad979bd19f74c4a04d8f09837e5c3c5b20957dedc9ae5c442c5a1892f851",
+    "direction.md": "6021e6f72211982b030d7d3fcc9d7f13d587ee228129421bc18cec5a45eb0cae",
+    "direction_amalgamation.md": "7070c1bec888f7f4dfc48605334d298678d0cecfa41d2dee259f2a9f4d28f1d8",
+    "direction_composition.md": "5794fc36867c1bc45027a369375dbff20fcc14a30cfcf3ae6a47e0b90658fa5c",
+    "direction_core_contraction.json": "17e1b855e0fa012e2ede722d3eb32fd97547f8a5573bc8b47fd118fb19a27c22",
+    "direction_core_contraction.md": "b168ac2878dfc55bc551b3b82a2b3fe818dcef57c6ca2b70c6d1ef1920ef4586",
+    "direction_cut_fusion.md": "2bb0eaabca712ecbd68b78833fa00cefdee4cb775eaf278678f9a9aec5baa4a8",
+    "direction_cycle_branch.md": "c2e40182ba2edaeb89042048bb79a9d800d87ac9f5dc8e0f1f27966d56c6f1df",
+    "direction_dag_suppression.md": "146316a3b61796f8e9dc45f21a3cfba926f438aa0873ce4313191d83ee7dbb83",
+    "direction_rectangle_theory.md": "fa5d0f8ba34b975d32b84124387226c6e56d0c2dc97450068e958a69b9c7d432",
+    "direction_shear.md": "6d17fb61e560467428f39329264648243ec67d75d12206f5353b129e50458f55",
+    "direction_state_calibration.json": "b97b16f997146192d965dae1f07876aa7e68c4cd4d2d53e30798f52258e382b2",
+    "direction_state_calibration.md": "d6b9d09828d2a44cd618c747b0e413d8aabb34eb0e38b92d23943731b929efae",
+    "direction_state_calibration.py": "baf694d356deb34f377ae0da03d95a5d9312aecf9a6678452c7019af56b8c046",
+    "direction_state_calibration_result.md": "440203034f535b7c0bb9aa1dc59550503f8ea47c2ddf028b6844019ce9cd0542",
+    "direction_suppression.md": "9cacef167395c53807e28767980888d34d06754723de157e63213ffb5789244b",
+    "log.md": "5f6eea8ef2f410d0e0de6b19e7a8022f0a476e95367d61ecac8a0335f2c95ead",
+    "new_fractional_result.json": "b931ab03a4246640ae95a88f959c3a44994141058d0aa005c6bb916fa3895e31"
+  },
+  "status": "complete_fixed_state_elimination_calibration_and_direction_review"
+}

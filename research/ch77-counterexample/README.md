@@ -10,6 +10,8 @@ Owner requested a renewed review of the concentration on local circulant variant
 
 Automatic local variants remain paused. The constructive work now gives a finite development window to global adjacency generation and to an independently sourced mechanism. A transparent return theorem is useful but is not required before a complete irregular graph can be tested. Candidate retention includes distinct actual-girth–mass tradeoffs, with exact covering certificates used for evaluation and acceptance.
 
+The latest [state-elimination review](work/direction_state_calibration_result.md) also identifies repeated inverse calibration as a source of concentration. Two reviewed and exactly checked controls show that [amalgamation](work/direction_amalgamation.md) and [acyclic suppression](work/direction_dag_suppression.md) can improve fair induced-subgraph comparisons, but both return known children. The line-graph universality argument was already in the earlier rectangle note. These calibration questions are closed; renewed construction needs a way to obtain an unknown complete graph independently of reverse-expanding its intended answer. Historical UNKNOWN targets retain their status.
+
 A new [selection regression](work/direction_support_selection.md) makes this correction concrete. One 70-vertex strong graph has a unique optimal cover supported on a triangle, yet contains the known 64-vertex noncirculant control with a better girth–mass tradeoff. All three prescribed shortest-cycle deletion branches recover that control exactly. This diagnoses a selection limitation; it is not a new benchmark or evidence of a missed counterexample in historical runs.
 
 The [convex generation operator](work/direction_convex_generation.md) combines complete adjacency matrices while preserving a forbidden-cycle bound. Its exact planted calibration identifies a loss caused by prematurely trimming parental rows; the [unplanted joint-parent control](work/direction_convex_synthesis.md) then returned SAT in 0.481321 seconds. All arcs were free, but its child is exactly the known 22-vertex degree-seven circulant, with uniquely optimal cover \(22/7\). This validates the operator on the control, without a new topology or benchmark.
@@ -39,7 +41,8 @@ Earlier structural work remains scoped. The [Hall projection](work/direction_att
 | [Direction](work/direction.md) | Current allocation, renewal policy and historical construction checkpoints |
 | [Assessment](output/report.md) | Reviewed results, exclusions, unresolved search outcomes and limitations |
 | [Log](work/log.md) | Coordination, source checks, corrections and batch history |
-| [Latest batch record](output/reflection-synthesis-check.json) | Joint adjacency/certificate synthesis, parent obstruction and shear comparison |
+| [Latest batch record](output/state-elimination-check.json) | Exact state-elimination controls, induced comparison and calibration stopping decision |
+| [Reflection synthesis record](output/reflection-synthesis-check.json) | Joint adjacency/certificate synthesis, parent obstruction and shear comparison |
 | [Closure/reflection record](output/square-switch-check.json) | Free-parent closure diagnostic, matrix reflection calibration and analytic criteria |
 | [Suppression record](output/suppression-check.json) | Global shortcut diagnostic, packing correction and independent acceptance |
 | [Positive-core record](output/positive-cut-check.json) | Complete positive-core construction, uniqueness, root cuts and retained comparison |
