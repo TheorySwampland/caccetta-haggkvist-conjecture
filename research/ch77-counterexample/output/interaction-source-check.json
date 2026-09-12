@@ -1,0 +1,231 @@
+{
+  "coalition_order": {
+    "arc_color_labels": 13,
+    "construction_scope": "Topological extensions of pair-deleted DAGs can add output arcs; only containment, not equality, is proved.",
+    "equivalent_conditions": [
+      "The given graph is a spanning subgraph of a star-coalition output from total-order parents.",
+      "Some thirteen-color arc assignment leaves a DAG after deletion of any two color classes.",
+      "Some thirteen-color arc assignment uses at least twelve distinct colors on every directed cycle."
+    ],
+    "graph_class_separation_proved": false,
+    "history": "The majority return guarantee and uniform strict convex threshold already exist; this note identifies the exact total-order input and immediate overlap branch.",
+    "independent_competitive_input_supplied": false,
+    "minimum_distinct_cycle_colors": 12,
+    "parent_orders": 78,
+    "parent_solve_selected": false,
+    "source": "direction_coalition_order.md",
+    "status": "reviewed_equivalence_without_independent_input",
+    "unused_color_reduction": "If a chosen witness coloring globally uses at most twelve labels, orders indexed by pairs containing one unused label give an eleven-of-twelve majority output containing the same graph."
+  },
+  "counterexample": false,
+  "direction": {
+    "assessment": "Actual return interaction is representable, but the independent source briefs produced no competitive complete graph. Pure-girth two-row completion is simpler than full trace optimization.",
+    "decision": "Keep the rank-two and distance interfaces available without selecting implementation or target computation from expressiveness alone. Close these bounded source screens; do not reopen frozen endpoints or launch neighboring turn/color scans automatically.",
+    "full_domain": "The finite mother-conjecture counterexample remains the goal, CH77 preferred but other parameters and irregular graphs allowed.",
+    "historical_unknown_status_changed": false,
+    "new_extremal_candidate_supplied": false,
+    "new_mandatory_graph_restriction": false,
+    "new_target_run_selected": false,
+    "next_question": "Obtain an independently motivated complete graph with useful joint return and outgoing-mass structure, or a concrete global update whose computation tests that structure."
+  },
+  "distance_completion": {
+    "U_ell": "{x!=u: d_B(x,u)>=g-1 and d_B(x,v)>=ell-1}",
+    "V_ell": "{y!=v: d_B(y,v)>=g-1 and d_B(y,u)>=g-ell-1}",
+    "applied_to_archived_graph": false,
+    "base": "B clears the two source rows u,v; other rows are fixed. d_B(x,x)=0 and unreachable distance is infinity.",
+    "computation_if_used": "After the separate retained-cycle check, two reverse BFS traversals supply the needed distances, followed by g-1 threshold-capacity checks.",
+    "direct_root_boundaries": "A head v belongs only to U_1; a head u belongs only to V_(g-1). For g>=3 both direct opposed arcs cannot pass one common threshold; g=2 correctly allows digons.",
+    "exact_degree_condition": "Some threshold has |U_ell|>=r and |V_ell|>=r. Any independent r-subsets of those domains give a completion of girth at least g.",
+    "fixed_cover_extension": "For given nonnegative rational weights and already covered unchanged rows, replace cardinalities by allowed-domain masses at least one and select all allowed heads. This does not preserve exact degree or indegree or change the supplied weights.",
+    "full_trace_optimizer": false,
+    "g_minimum": 2,
+    "girth_identity": "For chosen rows, girth=min(g(B),s_u,s_v,p+q), where s values are shortest self excursions and p,q shortest cross excursions through B.",
+    "history": "The complete-reset gate interface already proves the excursion principle on an acyclic base. Here the retained base may be cyclic and the pair of row choices is eliminated explicitly.",
+    "implemented": false,
+    "path_scope": "Cross excursions may intersect; their concatenation is a positive closed walk containing a cycle no longer than it. No path-disjointness premise.",
+    "r_minimum": 1,
+    "retained_cycle_condition": "g(B)>=g is independently necessary.",
+    "source": "direction_return_interaction.md",
+    "status": "reviewed_exact_two_row_feasibility_theorem",
+    "threshold_domain": "Every integer ell from 1 through g-1."
+  },
+  "entry_reread_in_full": true,
+  "execution": {
+    "endpoint_repair_invocations": 0,
+    "historical_replay_invocations": 0,
+    "lp_calls": 0,
+    "model_construction_invocations": 0,
+    "new_research_process_handles": 0,
+    "numerical_control_invocations": 0,
+    "optimizer_calls": 0,
+    "other_activity": "Read-only repository/source inspection, primary web searches, symbolic derivation and independent review, documentation and provenance checks.",
+    "research_import_or_build_only_invocations": 0,
+    "research_source_executions": 0,
+    "sat_calls": 0,
+    "target_graph_generation_invocations": 0
+  },
+  "goal_status": "active",
+  "historical_record": {
+    "baseline_commit": "f67122eeabcb95ae28c340fc035512f558d3ff3d",
+    "old_audits_modified": false,
+    "old_research_execution_records_modified": false,
+    "older_audits_checked": 69
+  },
+  "interaction": {
+    "analytical_controls": [
+      {
+        "H": "z^2+alpha*beta*(z^3-z^2)",
+        "effect": "00,10,01 have identical complete traces; 11 changes the only two-cycle to a three-cycle.",
+        "scope": "Synergy for the selected two rows only. A third-row single change improves the original graph; not a whole single-row local trap.",
+        "status": "algebraic_elaboration_of_previously_recorded_control",
+        "vertices": 3
+      },
+      {
+        "H": "-3*z^2/(1-z^2)^2",
+        "degree": 1,
+        "determinant_ratio": "(1-z^6)/(1-z^2)^3",
+        "scope": "Nonzero determinant interaction validates the symbolic cancellation. Original graph also admits an ordinary two-edge-switch gain; not a stationary escape example.",
+        "status": "hand_derived_three_digons_to_six_cycle",
+        "trace_changes": {
+          "2": -6,
+          "4": -6,
+          "6": 0
+        },
+        "vertices": 6
+      }
+    ],
+    "archived_endpoint_escape_proved": false,
+    "coefficient_scope": "Signed determinant coefficients, not nonnegative first-return or simple-cycle counts. Candidate comparison requires a common base.",
+    "control_executions": 0,
+    "history": "General multirow determinant and three-state domain already appear in direction_return_row.md; rank-one sorting and its stationary-set limit appear in direction_return_exchange.md. New content is the explicit finite bilinear interface and its scoped degree-preserving model.",
+    "identity": "For A=B+ER and F=zR(I-zB)^(-1)E with two columns in E, det(I-zA)/det(I-zB)=1-H, where H=F11+F22+F12F21-F11F22.",
+    "lexicographic_equivalence": "At the first differing coefficient k, the corresponding trace difference equals k times the h-coefficient difference; loopless models have h1=c1=0.",
+    "model_constructed": false,
+    "optimizer_implemented": false,
+    "recurrence": "c_k=k*h_k+sum_{j=1}^{k-1}h_j*c_{k-j}; c_k=tr(A^k)-tr(B^k).",
+    "source": "direction_return_interaction.md",
+    "status": "reviewed_exact_finite_model_not_implemented",
+    "target_run_selected": false,
+    "three_balanced_rows": {
+      "base": "The unchanged full original adjacency A0, not a three-row-cleared matrix.",
+      "destination_union_upper_bound": 21,
+      "domain": "All legal redistributions of three selected outgoing rows preserving every incoming and outgoing degree.",
+      "factorization": "Delta=(e_u-e_w)(a-a0)^T+(e_v-e_w)(b-b0)^T.",
+      "low_order_warning": "Individual diagonal F entries can have nonzero signed z coefficients although H1=0; their products must be retained.",
+      "primary_bits_upper_bound": 42,
+      "product_bits_upper_bound": 441,
+      "r": 7,
+      "reconstruction": "t_i=a0_i+b0_i+c0_i; c_i=t_i-a_i-b_i; 0<=c_i<=1, row sums r, and all three diagonal bits zero.",
+      "scope": "Destinations outside the old three-row union cannot be introduced. Three rows are the minimum number that can have rank two while preserving column sums."
+    },
+    "two_arbitrary_rows": {
+      "and_inequalities_upper_bound": 17328,
+      "base": "Original graph with exactly the two selected outgoing rows cleared.",
+      "domain": "Every loopless binary pair of outgoing rows of exact degree r, with every other row fixed; no indegree constraint.",
+      "exact_row_sum_constraints": 2,
+      "expression": "Each h_k is affine bilinear in candidate rows a,b. Exact q_ij=a_i*b_j constraints linearize all products.",
+      "global_block_optimality_requires": "Exact proof of the lexicographic optimum; a feasible improvement or timeout alone is insufficient.",
+      "n": 77,
+      "primary_bits": 152,
+      "product_bits_upper_bound": 5776,
+      "r": 7,
+      "strict_improvement": "Disjunction over first changed coordinate, fixing earlier coefficients and lowering the selected integer coefficient by at least one.",
+      "total_bits_upper_bound": 5928
+    }
+  },
+  "new_extremal_benchmark": false,
+  "previous_commit": "f67122eeabcb95ae28c340fc035512f558d3ff3d",
+  "previous_goal_turn": "progress: committed exact balanced trajectory, one justified continuation, terminal structure and independent acceptance",
+  "recorded_on": "2026-09-13",
+  "review": {
+    "additional_coalition_and_turn_scope_review": "PASS",
+    "final_reporting_and_audit_review": "PASS after clarifying that the cited Shen proof was not inspected, without implying an earlier full-proof read.",
+    "independent_coalition_order_review": "PASS",
+    "independent_ranktwo_and_distance_proof_review": "PASS",
+    "independent_turn_local_and_full_alphabet_review": "PASS",
+    "pre_freeze_clarifications": [
+      "Scope integer recurrence to integer graph models.",
+      "Recognize the three-state illustration and gate-excursion theorem as existing work.",
+      "State the retained-cycle condition separately and check all direct/unreachable/intersecting-path cases.",
+      "Distinguish total-order containment from exact graph equality and a globally unused color from local non-use.",
+      "Keep ordinary full-state counting distinct from state deletion and weighted expansion."
+    ],
+    "root_full_entry_read": true,
+    "root_full_new_note_reads": true
+  },
+  "schema_version": 1,
+  "source_resolution": {
+    "kind": "record_commit",
+    "path_base": "research/ch77-counterexample/work",
+    "record_path": "research/ch77-counterexample/output/interaction-source-check.json",
+    "rule": "Resolve top-level source_sha256 against the unique Git commit introducing this immutable audit path, using git log --diff-filter=A from repository root. Before its first commit only, use worktree bytes. Missing or ambiguous history after commit is unresolved, never a live-tree fallback. Corrections require a new audit path."
+  },
+  "source_sha256": {
+    "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
+    "../README.md": "28a04bd262caca700f97def1448a8fb1b7a56fd102d744bcd196151b22c23a2a",
+    "../input/statement.md": "028b34f17e3f5a910a84aa485ab1f208d5edf5883ed46f42105ce23f09251d9c",
+    "../output/balanced-exchange-check.json": "c904ad025f1f57ce284eb7af1fbca5f9ce63d4430556949570149256f8117b46",
+    "../output/report.md": "aad3072ff60595975b60e313001989089df305efd54f270c20ae1518f5fa6948",
+    "direction.md": "e0447970b26bdded3bbb897e23fdfa0e2823c2aa8c8f04e661fe9a1ebfd38e76",
+    "direction_coalition.md": "9ca62063a1227cc247d4fee971d00718617b0180cbcac28a3a3a71016bd8f194",
+    "direction_coalition_order.md": "4d5d8fc7397c96d58d943a8f72d422902b056c096ef1c6a6afb363103ecde75d",
+    "direction_convex_generation.md": "94aff37fdd8ae7b3f69c0180c424949f5e776778f666c2a08182523d1b052fdb",
+    "direction_duality.md": "2c244d9ca5f9ebfc4f4e8091839e1af65cd7b66001e57f88f6511a92208760d1",
+    "direction_gate_interface.md": "824faa028222985c4c5bffa46564f54fb44c0083f4fbda1f7ed31db6eb58131d",
+    "direction_independent_source.md": "5160b4888a10fb23e6905514857a2710db90bcccd80ba60e9758051c1bd6d1ab",
+    "direction_majority.md": "267a7e72f5e756b2aff92037b1ece60c6a9451fda88a41723939e68974395b67",
+    "direction_memory.md": "2df7e17ac501d92d7827c28345165ca4b971b8bc095ba7e854820d2c64789bd2",
+    "direction_rectangle_theory.md": "fa5d0f8ba34b975d32b84124387226c6e56d0c2dc97450068e958a69b9c7d432",
+    "direction_return_exchange.md": "6101891ab1395abe2a349adf32d366d45bbd5a606d41df69957633c3f4ab1591",
+    "direction_return_interaction.md": "4dc5963c2c4ff5486a56916488e48164214cc777161ad29b0583b383f67d1f1b",
+    "direction_return_row.md": "1d29df51ffb26b691dd7257afa356856d167cf09aa60c664a7f5a4b1733851b7",
+    "log.md": "f248cae529882b555f548afa7e59cadff21c66117af41524d1bc709be6ac997f",
+    "regular_heuristic.md": "d933331b8c3639edcfb6a47b85cb726a77ea3451fd59ceda1dc799efde96fdc1",
+    "structure.md": "eee5014c9616a7f41d775b3d46c6b569f804e1cebb78d75e1993da9bfdaadfa7",
+    "weighted.md": "9becc556ec7f2091b60f15e0366fe822d6c1e232daa199ae5fd9af863fb6b6e8"
+  },
+  "status": "reviewed_analytic_interaction_interface_and_independent_source_assessment_without_research_execution",
+  "target_exclusion_certified": false,
+  "target_research_verdict": "UNKNOWN",
+  "turn_source": {
+    "construction": "Retained states are distinct-symbol ordered pairs (u,v); each nonempty row selects arbitrary permitted exits (v,w).",
+    "external_dependency": {
+      "access_scope": "Indexed primary publisher abstract independently rechecked by root and reviewers; direct page fetch returned 403; full proof not inspected.",
+      "accessed_on": "2026-09-13",
+      "author": "Jian Shen",
+      "doi": "10.1016/S0012-365X(99)00323-4",
+      "full_proof_inspected": false,
+      "publication": "Discrete Mathematics 211 (2000), 167-181",
+      "statement": "girth<=max(ceil(N/r),2r-2), hence CH for N>=2r^2-3r+1.",
+      "title": "On the girth of digraphs",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0012365X99003234"
+    },
+    "full_alphabet": {
+      "conclusion": "Ordinary unweighted CH holds for every complete full-alphabet turn graph, including arbitrary transition deletion.",
+      "cycle_packing": "N(q-2) nonbacktracking ambient transitions partition into directed triangles; N backtracking transitions partition into digons.",
+      "degree": "r=min outdegree>=1",
+      "order": "N=q(q-1), q>=2",
+      "order_bound": "N > 9r^2/4-3r/2 >= 2r^2-3r+1 for positive integer r.",
+      "short_case": "N/r>=q settles graphs containing a digon; a triangle requires q>=3 and is also below the CH threshold.",
+      "state_deletion_covered": false,
+      "triangle_free_degree_bound": "r <= 2(q-2)/3+1/2 = (4q-5)/6 < 2q/3",
+      "weighted_expansion_covered": false
+    },
+    "graph_generation_selected": false,
+    "independent_competitive_input_supplied": false,
+    "literature_novelty_claim": false,
+    "local_cover": {
+      "active_heads": "H consists exactly of symbols occurring as heads of retained pair states.",
+      "arbitrary_local_integrality_claim": false,
+      "circular_interval_covered": false,
+      "decomposition": "tau(T)=sum_{v in H}tau_v>=|H|; exit-coordinate groups are disjoint and inactive-tail variables carry no demand.",
+      "floor_consequence": "tau(T)=|H| implies a functional turn cycle of length at most |H|.",
+      "integrality_consequence": "Integral optima in every local block yield an integral global optimum whose positive support is sinkless, hence girth<=tau.",
+      "interval_control": "Linear-interval exit families have integral optima by greedy right endpoints and disjoint triggering intervals.",
+      "mass_one_equivalence": "tau_v=1 iff all allowed exit sets for that active head share a common exit."
+    },
+    "remaining_input": "A retained-state graph with nonintegral local covering and a useful joint actual-girth/cover certificate is not supplied.",
+    "source": "direction_independent_source.md",
+    "status": "reviewed_ordinary_full_alphabet_exclusion_and_local_cover_gate"
+  }
+}
