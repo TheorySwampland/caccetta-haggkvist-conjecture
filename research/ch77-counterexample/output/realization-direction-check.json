@@ -834,13 +834,13 @@
     "direction_uniform.json": "b883ed19e691d89661df89968c7680e60c5153ce4ba9ec7cc14e24b262c24d6a",
     "direction_uniform.md": "898dd62285b25e46e5301856b19ced39b015c23e73d95ced852009f07e7c9147",
     "direction_uniform.py": "719fcd68dc82c2fa2a4ea91d80051119bf32decaa2eb833ac0d675a6f04bf219",
-    "direction.md": "bf80ea5e7e3e0e617eab1ff10c5d7bfb8206176f96a957a9f1b9e7c61acc13f2",
+    "direction.md": "ae1e947d59e9741c62a52200f73bdf7a91ab0276ee4c6a7676c3385a19d1a384",
     "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
-    "../README.md": "2a725bc2303786a97c121ca3045addf9da9461da6fbfcf8cdf8b4211ff556bd3",
-    "../output/report.md": "7fbba4bb1ebf36e230a695f3a7af8b623297b8e5ae99b02c2cee202a524982e6",
-    "../output/core-direction-check.json": "15b2ac6615f36da3fc02bfd0e1b01655e0a201f83ae6d05a6b0d229fe90c3d79",
-    "../output/direction-check.json": "689ce7251260e3ea0ba1a34cae5bfaf559b0c4a5f11df369e14b8903a934fcda",
-    "../output/spectrum-direction-check.json": "6b4612daf7a1b2f57bee92ca6f850592812320d994022ac61c1c935bef71290e"
+    "../README.md": "1f95e3c9932e1153a8e2410b9fc0f63f6ba4d0cd47ae3c71b1898d7c2e7fdb6d",
+    "../output/report.md": "c1c34f5e123a0cd269d67226c9f7f5b3d697041e79fcde1e5a4ae46dbab00e5e",
+    "../output/core-direction-check.json": "0f7150969cb46d8effc977d0266d94f07a6e6df95597199e21444034ca8f936d",
+    "../output/direction-check.json": "4626a34b77a09b1ad5802a2408e9f924aa79a735316eef05194ba6fc1e459783",
+    "../output/spectrum-direction-check.json": "172c9cc15b942ab7b1665ef880f40abe05e3ba4dfa2b19193de9cc8840d3da82"
   },
   "correction": [
     "Independent trace parser preprocessing initially used zero-based record ordinals; corrected to the saved one-based convention before the sole independent checker call. No formula or proof bytes changed.",
@@ -927,5 +927,27 @@
       "../output/spectrum-direction-check.json": "4aa1ee6d238502be6259b4bcd237887986a1d608b482291efbf04233c4c5ff1a"
     },
     "scope": "Only current documentation and downstream audit bindings are refreshed. Historical mathematical results, execution records, review attributions and original integrity counts remain unchanged; the rectangle test belongs to the separate continuation audit."
+  },
+  "global_return_documentation_continuation": {
+    "recorded_on": "2026-09-12",
+    "previous_commit": "1f875c2",
+    "new_continuation_audit": "global-return-check.json",
+    "updated_source_keys": [
+      "direction.md",
+      "../README.md",
+      "../output/report.md",
+      "../output/core-direction-check.json",
+      "../output/direction-check.json",
+      "../output/spectrum-direction-check.json"
+    ],
+    "previous_source_sha256": {
+      "direction.md": "bf80ea5e7e3e0e617eab1ff10c5d7bfb8206176f96a957a9f1b9e7c61acc13f2",
+      "../README.md": "2a725bc2303786a97c121ca3045addf9da9461da6fbfcf8cdf8b4211ff556bd3",
+      "../output/report.md": "7fbba4bb1ebf36e230a695f3a7af8b623297b8e5ae99b02c2cee202a524982e6",
+      "../output/core-direction-check.json": "15b2ac6615f36da3fc02bfd0e1b01655e0a201f83ae6d05a6b0d229fe90c3d79",
+      "../output/direction-check.json": "689ce7251260e3ea0ba1a34cae5bfaf559b0c4a5f11df369e14b8903a934fcda",
+      "../output/spectrum-direction-check.json": "6b4612daf7a1b2f57bee92ca6f850592812320d994022ac61c1c935bef71290e"
+    },
+    "scope": "Only current documentation and downstream audit bindings are refreshed. Historical mathematical results, execution records, review attributions and original integrity counts remain unchanged; the global return proofs belong to the separate continuation audit."
   }
 }

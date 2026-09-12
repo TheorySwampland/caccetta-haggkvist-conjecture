@@ -49,7 +49,7 @@
   "composition_control_replay_matched_except_runtime": true,
   "independent_mathematical_review": "Exact and verification agents accepted the stated scope and proofs; core degree1 and zero-support route distinctions were explicitly reviewed.",
   "source_sha256": {
-    "direction.md": "bf80ea5e7e3e0e617eab1ff10c5d7bfb8206176f96a957a9f1b9e7c61acc13f2",
+    "direction.md": "ae1e947d59e9741c62a52200f73bdf7a91ab0276ee4c6a7676c3385a19d1a384",
     "direction_composition.md": "5794fc36867c1bc45027a369375dbff20fcc14a30cfcf3ae6a47e0b90658fa5c",
     "direction_composition.py": "b727537325b38d815f1a60f3fc699d26c8dd090e59d5557123104bdb0b9fe5c1",
     "direction_composition_result.json": "55eed165417e608cad2c2d8787244a13ebee12b5cf6df947063d380ad7e5ee09",
@@ -138,5 +138,17 @@
       "direction.md": "3b068a79dbab8567f6a72c55f68d1e343429930924ac9ff7312911da28682ac3"
     },
     "scope": "Only current documentation and downstream audit bindings are refreshed. Historical mathematical results, execution records, review attributions and original integrity counts remain unchanged; the rectangle test belongs to the separate continuation audit."
+  },
+  "global_return_documentation_continuation": {
+    "recorded_on": "2026-09-12",
+    "previous_commit": "1f875c2",
+    "new_continuation_audit": "global-return-check.json",
+    "updated_source_keys": [
+      "direction.md"
+    ],
+    "previous_source_sha256": {
+      "direction.md": "bf80ea5e7e3e0e617eab1ff10c5d7bfb8206176f96a957a9f1b9e7c61acc13f2"
+    },
+    "scope": "Only current documentation and downstream audit bindings are refreshed. Historical mathematical results, execution records, review attributions and original integrity counts remain unchanged; the global return proofs belong to the separate continuation audit."
   }
 }

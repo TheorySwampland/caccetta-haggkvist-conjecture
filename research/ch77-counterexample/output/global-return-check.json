@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-09-12",
+  "status": "verified",
+  "counterexample": false,
+  "goal_status": "active",
+  "previous_commit": "1f875c2",
+  "scope": "Two independent concrete global construction mechanisms closed analytically in their stated scopes. No graph generation, optimizer or finite graph checker was required. No counterexample, benchmark improvement or automatic neighboring-family renewal.",
+  "complete_lift": {
+    "parameters": "integers p>=1, q>=2; q fibers each of size p",
+    "arcs": "Exactly one complete perfect matching for every ordered pair of distinct fibers; no within-fiber arcs; reverse permutations independent.",
+    "order": "pq",
+    "in_degree": "q-1",
+    "out_degree": "q-1",
+    "pair_lemma": "If g>p, every two-fiber induced graph is one directed 2p-cycle. The weaker sufficient hypothesis g>2 floor(p/2) also works.",
+    "connectivity": "Under g>p, deleting at most q-2 vertices leaves two whole fibers; their single directed cycle absorbs all remaining vertices via incoming and outgoing matching arcs. Therefore kappa>=q-1.",
+    "return_cycle_lemma": "A direct split-vertex unit-capacity flow proof gives r directed cycles through a fixed vertex with pairwise disjoint interiors in every strongly r-connected loopless digraph on at least r+1 vertices.",
+    "conclusion": "n>=1+r(g-1), hence g<=ceil(pq/(q-1)); if g<=p this bound is immediate. The p=1 and q=2 cases are included; q=1 has r=0 and is outside the task.",
+    "target": {
+      "p": 7,
+      "q": 8,
+      "n": 56,
+      "r": 7,
+      "girth_required": 9,
+      "forced_order_lower_bound": 57,
+      "excluded": true
+    },
+    "arbitrary_induced_supports_excluded": false,
+    "scope_of_support_exception": "Vertex deletion or weighted support selection can destroy the complete matching/fiber hypotheses; no such test was part of this full-graph proposal or is selected automatically."
+  },
+  "noncommuting_illustration": {
+    "state_rule": "(a,y) in Z7 x F2^3; labels e=1,...,7; C=(0 1 2 3 4 5 6), t1=id, t_e swaps 0 and e-1; T_e(a,y)=(t_e C t_e(a), y XOR e).",
+    "n": 56,
+    "both_degrees": 7,
+    "each_action_orbit_length": 14,
+    "exact_girth": 3,
+    "exact_ordinary_cover": "8",
+    "triangle": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "triangle_labels": [
+      1,
+      4,
+      5
+    ],
+    "noncommutation": {
+      "start": [
+        0,
+        0
+      ],
+      "labels_4_then_1": [
+        5,
+        5
+      ],
+      "labels_1_then_4": [
+        2,
+        5
+      ]
+    },
+    "no_digon_reason": "XOR forces equal labels in a two-step return; the square of a seven-cycle has no fixed point.",
+    "verification": "Direct symbolic substitution, permutation orders and matching primal/dual sums; no adjacency graph was generated."
+  },
+  "token_quotient": {
+    "parameters": "integers R>=2, k>=1, M>kR",
+    "spaces": [
+      "all k-element multisets of Z_M",
+      "all k-element subsets of Z_M"
+    ],
+    "order_formulas": [
+      "binomial(M+k-1,k)",
+      "binomial(M,k)"
+    ],
+    "arc_rule": "Token occurrences can be matched so every token advances clockwise by an integer from 1 through R; all matchings to one destination define one arc.",
+    "exact_girth": "ceil(M/(kR))",
+    "full_space_cover_lower_bound": "M/R",
+    "return_realization": "L=ceil(M/(kR)); A_t={ floor((iL+t)M/(kL)) mod M : 0<=i<k }, 0<=t<=L. Token positions remain distinct and all steps lie in 1,...,R.",
+    "loopless_reason": "A one-step positive total displacement lies between k and kR<M, so cannot be divisible by M.",
+    "full_space_exclusion": "Full girth at least g requires M>(g-1)kR, hence tau>=M/R>k(g-1)>=g-1. Both full spaces and their full positive integer blowups are excluded.",
+    "multiset_dual": "M coincident-token rows; each target belongs to at most R corresponding length-R windows.",
+    "subset_dual": "M consecutive-token rows; successors are all k-subsets of a length-(R+k-1) window. Cyclic-gap counting bounds each target multiplicity by R.",
+    "exact_cover_value_claimed": false,
+    "control": {
+      "M": 64,
+      "k": 1,
+      "R": 21,
+      "girth": 4,
+      "mass": "64/21"
+    },
+    "two_token_digon": [
+      [
+        0,
+        32
+      ],
+      [
+        16,
+        48
+      ],
+      [
+        0,
+        32
+      ]
+    ],
+    "restored_full_girth_four": {
+      "k": 2,
+      "R": 21,
+      "least_M": 127,
+      "cover_lower_bound_at_127": "127/21",
+      "strictly_above": 6
+    }
+  },
+  "circular_phase": {
+    "domain": "Nonempty sink-free graph, phases in Z_M, every arc has phase increment in 1,...,K with 1<=K<M. Duplicate phases permitted.",
+    "cover_lower_bound": "M/K",
+    "dual": "Choose one row representative per occupied phase and weight it by the gap to the next occupied phase divided by K. Total weight M/K; predecessor gaps at any target telescope to at most K.",
+    "restriction": "Vertex and edge restriction preserve the phase bound, with gaps recomputed. A sink makes the primal infeasible.",
+    "token_specialization": "K=kR",
+    "exclusion_gate": "M>(g_target-1)kR excludes tau<=g_target-1",
+    "all_higher_girth_supports_excluded": false,
+    "exception": "A selected support whose actual girth is larger and for which M<=(g_actual-1)kR remains outside this exclusion; packed-row and exact-girth full-space conclusions need not survive deletion."
+  },
+  "primary_source": {
+    "title": "On the Girth of Digraphs with High Connectivity",
+    "authors": [
+      "Jian Shen",
+      "D. A. Gregory"
+    ],
+    "journal": "Ars Combinatoria 60 (2001), 201–207",
+    "theorem": 1,
+    "journal_page": 204,
+    "url": "https://combinatorialpress.com/article/ars/Volume%20060/volume-60-paper-16.pdf",
+    "pdf_sha256": "2082e54c5f4213c0cc3b411009fe708c51ef1e4d5e9b25657ff0017de69c7835",
+    "statement": "For positive r=min(delta+,delta-), kappa>=r-1 implies g<=ceil(n/r).",
+    "visual_verification": "Independent reviewer inspected original scanned publisher pages and corrected unreliable OCR floor/ceiling rendering. Paper also records n-1>=kappa(g-1) and the shared-vertex disjoint-cycle argument.",
+    "secondary_degree_six_manuscript_used_as_proof": false,
+    "new_pdf_in_unit": false,
+    "temporary_download_and_render": true,
+    "stronger_extension_needed_for_complete_lift_proof": false
+  },
+  "construction_constraint": {
+    "general_counterexample": "If minimum outdegree is r, then kappa<=r-1 by the direct return-cycle lemma.",
+    "with_indegree_assumption": "If additionally minimum indegree is at least r, the published theorem strengthens this to kappa<=r-2.",
+    "regularity_required_by_objective": false,
+    "separator_catalogue_selected": false
+  },
+  "execution": {
+    "graph_generation_calls": 0,
+    "target_solver_calls": 0,
+    "lp_calls": 0,
+    "finite_graph_checker_calls": 0,
+    "parameter_sweeps": 0,
+    "activity": "Direct analytic construction, independent symbolic proof review, primary-source reading/rendering, and documentation/integrity checks."
+  },
+  "review": {
+    "complete_lift": "Lead pair/connectivity proof independently checked by two agents; split-vertex return proof, edge cases and concrete action law separately audited. Final semidegree consequences also independently accepted.",
+    "token_quotient": "Independent analytic audit accepted exact return, multiset and distinct-token packed-row bounds, collision avoidance and circular-phase dual; lead read the complete proof.",
+    "direction": "Independent scope review accepted both mechanisms and the necessary connectivity conditions, without selecting neighboring families. Its README correction distinguishing an always-valid phase lower bound from a threshold-limited exclusion was applied.",
+    "final_audit": "Independent read-only review passed all 17 source bindings and parsed equality of all 8 historical audits outside declared documentation updates. It accepted the full-blowup versus arbitrary-thinning scope and requested two metadata refinements: restoring the g>p connectivity premise and labeling the relaxed pair threshold as a weaker hypothesis. Both were applied without changing the proofs. Root mechanical integrity also passed."
+  },
+  "decision": {
+    "full_matching_family_closed": true,
+    "full_token_family_closed_in_stated_range": true,
+    "restricted_phase_gate_closed": true,
+    "automatic_neighboring_matching_or_token_parameter": false,
+    "automatic_support_search": false,
+    "automatic_old_solver_restart": false,
+    "full_mother_conjecture_remains_open": true
+  },
+  "source_sha256": {
+    "direction_complete_lift.md": "6fc1eaaefffd9a0eaa64e93a6a2ec22ac7959cf4dc394611b5b0705669f19ca4",
+    "direction_token_quotient.md": "3d4a3f5b5e7356aa48a42b276012874cc179eba532ea2823ca73ad98d4216a4f",
+    "direction.md": "ae1e947d59e9741c62a52200f73bdf7a91ab0276ee4c6a7676c3385a19d1a384",
+    "log.md": "503ec3d5ca4a9cf7a1f223b11bc0d61a3a95821fadda80dfe81d0f02ddd87c15",
+    "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
+    "../README.md": "1f95e3c9932e1153a8e2410b9fc0f63f6ba4d0cd47ae3c71b1898d7c2e7fdb6d",
+    "../output/report.md": "c1c34f5e123a0cd269d67226c9f7f5b3d697041e79fcde1e5a4ae46dbab00e5e",
+    "../pyproject.toml": "804006b15b700d48f7221cce456bd7ab32b58d80010197284a4b11ee278edc25",
+    "../uv.lock": "b23a102483d97adfa068129f2e45cecd690f33af4b90a4ab2aecdbbf2ffbbef3",
+    "../output/direction-check.json": "4626a34b77a09b1ad5802a2408e9f924aa79a735316eef05194ba6fc1e459783",
+    "../output/core-direction-check.json": "0f7150969cb46d8effc977d0266d94f07a6e6df95597199e21444034ca8f936d",
+    "../output/spectrum-direction-check.json": "172c9cc15b942ab7b1665ef880f40abe05e3ba4dfa2b19193de9cc8840d3da82",
+    "../output/realization-direction-check.json": "c3dd570e89121d0bdce9136d23075f49c4e78fe3842ce4312d3b3a51e0f35e13",
+    "../output/majority-direction-check.json": "951710c0c178ce335e4c4372b9deb35efb8cdaaabb02c9094b406e5454f777eb",
+    "../output/affine-cayley-check.json": "1580070fa8a39ba50e44b0c762d846f928ef6523350fa478366e88480fc1d1ba",
+    "../output/tiling-direction-check.json": "6653ce71e7c1e8247533af3548b311be64ffcc08a43872ab47d744bc897d4e3d",
+    "../output/rectangle-direction-check.json": "cf8dfdabbdbfff794760ce4239417568af62ed4e71fc7f90738681a983963ed1"
+  },
+  "integrity": {
+    "fixed_inputs": 8,
+    "output_audits": 9,
+    "output_source_bindings": 278,
+    "local_markdown_links": 900,
+    "owned_files": 15,
+    "text_files": 15,
+    "json_files": 9,
+    "python_source_files_added_or_changed": 0,
+    "historical_mathematical_and_execution_fields_unchanged": true,
+    "whitespace_passed": true,
+    "owned_path_scope_exact": true,
+    "new_pdf_in_unit": false,
+    "mathematical_computation_executed": false
+  }
+}
