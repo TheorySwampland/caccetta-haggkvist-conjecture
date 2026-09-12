@@ -1,0 +1,1 @@
+{"status": "ACCEPTED", "target_status": "FOUND_COMPLETION", "blocks_checked": 7739, "profiles_checked": 433354, "fixed_three_row_girth_five_exclusion_certified": false, "elapsed_seconds": 14.374998791026883}

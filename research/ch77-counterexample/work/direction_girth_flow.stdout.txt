@@ -1,0 +1,2 @@
+{"event": "ready", "pid": 45389, "monotonic": 347200.485826916, "wall_seconds": 60}
+{"status": "FOUND_COMPLETION", "blocks_checked": 7739, "profiles_checked": 433354, "persistence_wall_seconds": 0.07004587497795, "output": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_girth_flow.json", "output_sha256": "82a41d3e705ed9e3d53723c7644616593f443824203963a7d10cbe10dcdebe5c"}

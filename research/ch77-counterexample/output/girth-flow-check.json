@@ -1,0 +1,517 @@
+{
+  "acceptance": {
+    "committed_blocks_verified": 7739,
+    "distance_method": "Forward BFS from each old destination; generator uses reverse BFS from roots.",
+    "elapsed_seconds": 14.374998791026883,
+    "first_failed_mask_histogram": [
+      253055,
+      137095,
+      7267,
+      34659,
+      672,
+      321,
+      284
+    ],
+    "generator_imported": false,
+    "input_and_controls_reconstructed": true,
+    "old_acceptance_reexecuted": false,
+    "old_trajectory_reexecuted": false,
+    "process_exit_code": 0,
+    "process_handle_polled_to_terminal": true,
+    "profiles_verified": 433354,
+    "protocol": "direction_girth_flow_accept.md",
+    "record": "direction_girth_flow_accept.json",
+    "runtime_hash_locally_verified": true,
+    "source": "direction_girth_flow_accept.py",
+    "status": "ACCEPTED",
+    "stderr_empty": true,
+    "target_flow_method": "Literal allowed binary incidence and exact row/column demand verification.",
+    "tiny_flow_method": "Exhaust all partial incidence assignments to obtain maximum feasible value, independent of generator max-flow implementation.",
+    "wall_limit_seconds": 120
+  },
+  "candidate": {
+    "actual_girth": 5,
+    "added_arcs": [
+      [
+        28,
+        69
+      ],
+      [
+        38,
+        12
+      ],
+      [
+        58,
+        38
+      ]
+    ],
+    "adjacency_sha256": "ef433e1ef3fa952acdb838f118a90cf6d89b1acb44ac345270d5b7375e1afc56",
+    "all_other_entries_unchanged": true,
+    "arc_count": 539,
+    "export_scope": "Literal serialization of the already independently accepted adjacency, with source/result bindings; no additional mathematical verification invocation.",
+    "file": "direction_girth_flow_graph.json",
+    "flow_value": 21,
+    "full_outgoing_cover": "11",
+    "incoming_degree": 7,
+    "n": 77,
+    "outgoing_degree": 7,
+    "profile": [
+      2,
+      4,
+      2
+    ],
+    "r": 7,
+    "rank": 2,
+    "rank_two_minor": {
+      "columns": [
+        12,
+        38
+      ],
+      "determinant": 1,
+      "entries": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "rows": [
+        28,
+        38
+      ]
+    },
+    "removed_arcs": [
+      [
+        28,
+        38
+      ],
+      [
+        38,
+        69
+      ],
+      [
+        58,
+        12
+      ]
+    ],
+    "roots": [
+      28,
+      38,
+      58
+    ],
+    "strict_graph": {
+      "algorithms_agree": true,
+      "arc_count": 539,
+      "bfs_girth": 5,
+      "bfs_shortest_cycle": [
+        0,
+        1,
+        7,
+        16,
+        19,
+        0
+      ],
+      "boolean_matrix_girth": 5,
+      "canonical_adjacency_sha256": "ef433e1ef3fa952acdb838f118a90cf6d89b1acb44ac345270d5b7375e1afc56",
+      "ch77_parameters_match": true,
+      "ch_threshold": 11,
+      "digon_count": 0,
+      "digons": [],
+      "is_ch77_counterexample": false,
+      "is_counterexample": false,
+      "mode": "ch77",
+      "n": 77,
+      "no_cycle_at_or_below_ch_threshold": false,
+      "outdegree": {
+        "exactly_r": true,
+        "maximum": 7,
+        "minimum": 7
+      },
+      "positive_degree_cycle_exists": true,
+      "r": 7,
+      "raw_file_sha256": null,
+      "schema_version": 1,
+      "valid_graph": true,
+      "verdict": "not_counterexample"
+    },
+    "uniform_primal_dual_entry": "1/7"
+  },
+  "control": {
+    "hall": {
+      "case_count": 1536,
+      "case_sha256": "ec39c771e77a4f8d346b8909effc3b8ff7803e6cb200ec3603ce566bb6e382f9",
+      "families": [
+        {
+          "demand_compatible_assignments": 6,
+          "demands": [
+            1,
+            1,
+            1
+          ],
+          "feasible_mask_cases": 247,
+          "mask_cases": 512,
+          "r": 1,
+          "raw_row_tuples_enumerated": 27
+        },
+        {
+          "demand_compatible_assignments": 6,
+          "demands": [
+            2,
+            2,
+            2
+          ],
+          "feasible_mask_cases": 34,
+          "mask_cases": 512,
+          "r": 2,
+          "raw_row_tuples_enumerated": 27
+        },
+        {
+          "demand_compatible_assignments": 3,
+          "demands": [
+            1,
+            2,
+            3
+          ],
+          "feasible_mask_cases": 19,
+          "mask_cases": 512,
+          "r": 2,
+          "raw_row_tuples_enumerated": 27
+        }
+      ]
+    },
+    "positive_graph": {
+      "assignment_sha256": "ecb27dfbf0bf57c8f56f11331bd2265ba3af8bf33427dcea0f6eaa099cd563cd",
+      "demand_compatible_assignments": 6,
+      "demands": [
+        1,
+        1,
+        1
+      ],
+      "distances": [
+        [
+          1,
+          null,
+          null
+        ],
+        [
+          null,
+          1,
+          null
+        ],
+        [
+          null,
+          null,
+          1
+        ]
+      ],
+      "fixed_adjacency": [
+        [
+          3
+        ],
+        [
+          0
+        ],
+        [
+          5
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          4
+        ]
+      ],
+      "fixed_girth": 6,
+      "fixed_rows": [
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          1
+        ]
+      ],
+      "girth_five_assignments": 2,
+      "heads": [
+        1,
+        3,
+        5
+      ],
+      "input_adjacency": [
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          5
+        ],
+        [
+          4
+        ]
+      ],
+      "passing_profiles": 8,
+      "profile_sha256": "e30b99a0c0d4ad598efe58480115388c3aff9c56a6a0b6363a8596b24f3adfdb",
+      "profiles_checked": 56,
+      "rank_two_certificate": {
+        "changed_roots": [
+          0,
+          2,
+          4
+        ],
+        "column_order": [
+          1,
+          3,
+          5
+        ],
+        "difference_rows": [
+          [
+            -1,
+            1,
+            0
+          ],
+          [
+            0,
+            -1,
+            1
+          ],
+          [
+            1,
+            0,
+            -1
+          ]
+        ],
+        "row_sum_zero": true,
+        "top_left_minor_determinant": 1
+      },
+      "raw_row_tuples_enumerated": 27,
+      "roots": [
+        0,
+        2,
+        4
+      ]
+    },
+    "status": "PASSED",
+    "threshold": {
+      "case_count": 15625,
+      "case_sha256": "afb40ec8d49c000e77909a1e4b8c2238150935b1ae43b9a3d51bd0090f05c9ed",
+      "profile_count": 56,
+      "safe_case_count": 6771
+    },
+    "wall_seconds": 0.19130904198391363
+  },
+  "counterexample": false,
+  "direction": {
+    "assessment": "The new local interaction succeeds on its stated question; it does not close the broader independent-source gap.",
+    "automatic_followup_selected": false,
+    "decision": "End this successful local diagnostic. Retain the exact completion mechanism and complete graph; do not automatically continue on the new endpoint.",
+    "diagnostic_scope": "One fixed accepted input, at most three outgoing rows, all incoming and outgoing degrees preserved, target actual girth at least five.",
+    "full_domain": "The mother-conjecture counterexample remains the goal; CH77 is preferred, with other parameters and arbitrary incoming degrees allowed.",
+    "historical_unknown_status_changed": false,
+    "independent_competitive_source_supplied": false,
+    "new_mandatory_graph_restriction": false,
+    "next_question": "Obtain an independently motivated complete graph or a justified whole-graph construction proposal with joint return and outgoing-cover control. The existing free-adjacency rational-cover formulation remains available, without a new finite run selected.",
+    "selection_basis": [
+      "Unique accepted four-cycle gives a complete hitting domain.",
+      "Two-row degree-preserving changes are already ruled out by common-base rank-one stationarity.",
+      "Pair-tight thresholds and seven Hall cuts make the first potentially stronger row block exactly testable."
+    ]
+  },
+  "domain": {
+    "all_root_triples": 73150,
+    "hitting_triples": 10954,
+    "indegree_preserved": true,
+    "maximum_root_profile_pairs": 613424,
+    "nonhitting_triples_excluded_analytically": 62196,
+    "outdegree_preserved": true,
+    "profiles_per_triple": 56
+  },
+  "entry_reread_in_full": true,
+  "execution": {
+    "all_research_process_handles_terminal": true,
+    "external_solver_calls": 0,
+    "general_optimizer_calls": 0,
+    "hall_control_integral_flow_calls": 1536,
+    "historical_replays": 0,
+    "independent_acceptance_invocations": 1,
+    "independent_control_reconstructions": 1,
+    "lp_calls": 0,
+    "positive_graph_control_integral_flow_calls": 8,
+    "post_execution_source_corrections": 0,
+    "research_import_or_build_only_invocations": 0,
+    "sat_calls": 0,
+    "semantic_suite_invocations": 1,
+    "target_continuations": 0,
+    "target_generation_invocations": 1,
+    "target_integral_flow_calls": 1,
+    "target_restarts": 0
+  },
+  "generation": {
+    "alarm_fired": false,
+    "committed_blocks": 7739,
+    "committed_profiles": 433354,
+    "completely_negative_blocks": 7738,
+    "computation_wall_seconds": 9.960035791969858,
+    "control_wall_seconds": 0.19130904198391363,
+    "error": null,
+    "first_success_stopping_rule": true,
+    "later_unchecked_triples": 3215,
+    "negative_profiles": 433353,
+    "pending": null,
+    "persistence_wall_seconds": 0.07004587497795,
+    "process_exit_code": 0,
+    "process_handle_polled_to_terminal": true,
+    "protocol": "direction_girth_flow.md",
+    "record": "direction_girth_flow.json",
+    "source": "direction_girth_flow.py",
+    "status": "FOUND_COMPLETION",
+    "stderr_empty": true,
+    "successful_profile_ordinal": 26,
+    "wall_limit_seconds": 60
+  },
+  "goal_status": "active",
+  "historical_record": {
+    "baseline_commit": "cc8d8d050c7d3e39d3d8eb2e8a326251e216924c",
+    "old_audits_modified": false,
+    "old_research_execution_records_modified": false,
+    "older_audits_checked": 70
+  },
+  "independent_source": {
+    "actual_girth": "k",
+    "arbitrary_state_deletion_excluded": false,
+    "competitive_input_supplied": false,
+    "construction": "Weak compositions of h into k>=3 boxes; transfer any positive amount from a nonempty box to its predecessor. h>=1.",
+    "cover_equality_cases": "h=1, or (k,h)=(3,2)",
+    "cover_witness": "Uniform primal/dual 1/h; independently, the k pure-state outgoing neighborhoods are pairwise disjoint.",
+    "exact_full_cover": "binomial(h+k-1,k-1)/h >= k",
+    "full_rotation_quotient": "Pure-state orbit has a loop; loop deletion leaves a digon for h>=2, and a sink for h=1.",
+    "incoming_outgoing_degree": "h",
+    "literature_novelty_claim": false,
+    "neighboring_variant_selected": false,
+    "order": "binomial(h+k-1,k-1)",
+    "positive_full_vertex_expansion_excluded": true,
+    "research_computation_invocations": 0,
+    "source": "direction_construction_input.md",
+    "status": "reviewed_full_resource_transfer_source_and_rotation_quotient_obstruction"
+  },
+  "input": {
+    "acceptance": "direction_return_exchange_finish_accept.json",
+    "adjacency_sha256": "0c042256de7404e00249bd320256d03f50434751a002dcc6cb4cc99e83c7d7aa",
+    "exchange_stationarity_previously_accepted": true,
+    "girth": 4,
+    "n": 77,
+    "r": 7,
+    "result": "direction_return_exchange_finish.json",
+    "state_index": 60,
+    "unique_short_cycle": [
+      12,
+      55,
+      59,
+      58,
+      12
+    ]
+  },
+  "interpretation": {
+    "actual_rank_two_escape_from_accepted_two_edge_switch_minimum": true,
+    "complete_three_row_exclusion_certified": false,
+    "controlled_method_performance_comparison": false,
+    "fourth_trace_after": 0,
+    "fourth_trace_before": 4,
+    "new_graph_stationarity_proved": false,
+    "rank_one_tie_path_impossibility_proved": false,
+    "three_row_trace_stationarity_certified": false,
+    "unrestricted_row_minimum_escape_proved": false
+  },
+  "new_extremal_benchmark": false,
+  "previous_commit": "cc8d8d050c7d3e39d3d8eb2e8a326251e216924c",
+  "previous_goal_turn": "progress: committed reviewed interaction models, distance completion and independent source limits without research execution",
+  "recorded_on": "2026-09-13",
+  "review": {
+    "final_reporting_and_audit_review": "PASS by independent main reviewer and child; clarified entrywise threshold decrease and h=1 quotient sink before commit.",
+    "independent_allocation_review": "PASS for the single bounded local diagnostic, with independent-source limitation explicit",
+    "independent_control_and_chronology_review": "PASS",
+    "independent_resource_transfer_review": "PASS",
+    "independent_result_interpretation_review": "PASS; ties and new-graph stationarity remain unresolved",
+    "independent_threshold_hall_proof_review": "PASS",
+    "root_full_entry_read": true,
+    "root_full_resource_transfer_note_read": true,
+    "root_full_source_protocol_theory_reads_before_execution": true
+  },
+  "schema_version": 1,
+  "source_resolution": {
+    "kind": "record_commit",
+    "path_base": "research/ch77-counterexample/work",
+    "record_path": "research/ch77-counterexample/output/girth-flow-check.json",
+    "rule": "Resolve top-level source_sha256 against the unique Git commit introducing this immutable audit path, using git log --diff-filter=A from repository root. Before its first commit only, use worktree bytes. Missing or ambiguous history after commit is unresolved, never a live-tree fallback. Corrections require a new audit path."
+  },
+  "source_sha256": {
+    "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
+    "../README.md": "ceae81448864402a80b7cb2700de1fe883f3445298fd346ec2b48370401a0a72",
+    "../input/statement.md": "028b34f17e3f5a910a84aa485ab1f208d5edf5883ed46f42105ce23f09251d9c",
+    "../output/balanced-exchange-check.json": "c904ad025f1f57ce284eb7af1fbca5f9ce63d4430556949570149256f8117b46",
+    "../output/interaction-source-check.json": "62c427af82b49a9d2089e08b0a47b477e8daeb00effea3a9ebcebb5ea5d0eed6",
+    "../output/report.md": "9dd8864cf19269d2744493fef08990b148402adb07f354b7fecb65e9720347b5",
+    "direction.md": "7f1abc21386a950baed75bee08ee4efddd84e84193a1427461692117811d3167",
+    "direction_construction_input.md": "be04a97bc9233fd7ebe653742e2597140665c47dcfbeeb410fc36a99e0f9cc66",
+    "direction_girth_flow.json": "82a41d3e705ed9e3d53723c7644616593f443824203963a7d10cbe10dcdebe5c",
+    "direction_girth_flow.md": "c76f90b8a4ede4f993d9bdc52a1988840cc417afe2ee399d05634b007b4ce6cf",
+    "direction_girth_flow.py": "47ecb31200c052c04393ae3a0c0a57eb34f375c9a86b8e537e8b70b4eafd2a25",
+    "direction_girth_flow.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "direction_girth_flow.stdout.txt": "cdf62bef01698ffed5b8da85341cc485c84d2fe692bf3e1385219b47e1253c3c",
+    "direction_girth_flow_accept.json": "8c7672b869b5367a2375380c31d871d9e563f8622a8028329b2e5c34d9bbeaa8",
+    "direction_girth_flow_accept.md": "d70fce624e6f46cc51345c00f552a92732f0bc31e7cd691bff7879c6a4cf2312",
+    "direction_girth_flow_accept.py": "ecfe7669821e9851bd31ed0ffb8048b435080d2849e0b5368ad7bac6b151d2c6",
+    "direction_girth_flow_accept.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "direction_girth_flow_accept.stdout.txt": "1fec008c2338d9b54b3ff24e16ee7f9e6bd6e37cc178747c84b540a550087cc1",
+    "direction_girth_flow_graph.json": "ef9d199d64cea259de2a0f913699dcd7ff730b8a7ba8d25894e0934d6eeb400b",
+    "direction_girth_flow_result.md": "de7e43da871e841a5569d60f23efa76205027c1646017e84d4a9ef6efa7f28d9",
+    "direction_girth_flow_theory.md": "da73c3d8544132293b503893e3b1cecbb8f5a892917ee0b3118e958539c7f832",
+    "direction_return_exchange.md": "6101891ab1395abe2a349adf32d366d45bbd5a606d41df69957633c3f4ab1591",
+    "direction_return_exchange_finish.json": "9d314d37e28b17da7da6623e936d62b3d1c6b4a363a3bf1ad41b4e4537198dea",
+    "direction_return_exchange_finish.md": "ba12979dc88e2bd29d116c150e59f0d33dcb43fb825e52df6b5e45b555d18d39",
+    "direction_return_exchange_finish.py": "f6cb3c0eaccb56a6879da4440b2aed0c64fb59b002f84c6fdea51fd097f42006",
+    "direction_return_exchange_finish_accept.json": "026b8eecab84b61c2c3e8fe3cddb392e43d499a7cd26471d7aaf09f75528d75f",
+    "direction_return_exchange_finish_accept.py": "cae6a48369715821fb9d92529efe83ca32821dd73b496b71cf49cb12b97f82a6",
+    "direction_return_exchange_result.md": "32da574bdcc69e4cce26be318b1d826fe4a47021c26c906f2fc4f99a98ffb7b9",
+    "direction_return_interaction.md": "4dc5963c2c4ff5486a56916488e48164214cc777161ad29b0583b383f67d1f1b",
+    "log.md": "c0ec324759460f101eb7860146a1ddaa83addddf67c893b2bd3709f1108af448",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+    "weighted.md": "9becc556ec7f2091b60f15e0366fe822d6c1e232daa199ae5fd9af863fb6b6e8"
+  },
+  "status": "accepted_rank_two_girth_gain_and_reviewed_independent_source_obstruction",
+  "target_exclusion_certified": false,
+  "target_research_verdict": "UNKNOWN",
+  "theory": {
+    "allowed_edge": "x differs from root_i and 1+d_B(x,root_j)>=Lij for every j; infinity is allowed.",
+    "base": "Clear selected root rows; all other rows remain fixed. Retained girth at least g is separately necessary.",
+    "degree_preservation": "Head universe is the union of old selected rows. Row supply r, binary row/head edges and old column demands exactly preserve all degrees.",
+    "destination_union_upper_bound": 21,
+    "g": 5,
+    "hall_criterion": "For every nonempty row subset X, r|X| <= sum_x min(t_x,|X intersect M_x|).",
+    "intersecting_paths_permitted": true,
+    "nonempty_hall_cuts": 7,
+    "profile_sufficiency_proved": true,
+    "profiles": 56,
+    "source": "direction_girth_flow_theory.md",
+    "status": "reviewed_exact_threshold_and_integral_flow_completion",
+    "three_root_profile": "L01=a,L12=b,L20=c; reverse values g-a,g-b,g-c; a,b,c in 1..g-1 and g<=a+b+c<=2g.",
+    "threshold": "Lii=g, Lij in 1..g-1; every simple directed root cycle has total threshold at least g.",
+    "threshold_completeness_proved": true,
+    "two_row_limit": "At the accepted exchange minimum, every degree-preserving two-row change has a lexicographically nonnegative signed rank-one response on the common original base."
+  }
+}
