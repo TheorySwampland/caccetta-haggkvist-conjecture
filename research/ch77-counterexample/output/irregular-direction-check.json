@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-09-12",
+  "previous_commit": "95672b7db993aee6461cc371d9ccbcd6baea131d",
+  "status": "complete_analytic_diagnostic_no_counterexample",
+  "counterexample": false,
+  "goal_status": "active",
+  "scope": "Exact construction formulas, source reconstruction and weighted transfer proofs. No full graph, new solver run, parameter scan, or arbitrary induced-support classification.",
+  "direction": {
+    "local_circulant_renewals_paused": true,
+    "new_named_family_required_each_turn": false,
+    "counterexample_level_win_required_for_followup": false,
+    "same_threshold_minimum_indegree_imposed_globally": false,
+    "next_target_run_selected": false
+  },
+  "reset_age": {
+    "tags": 12,
+    "age_modulus": 13,
+    "action_tag_increments": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "order": 21505924728444,
+    "outdegree": 7,
+    "girth": 12,
+    "other_verified_cycle_length": 13,
+    "strong_components": 1,
+    "minimum_indegree": 1,
+    "maximum_indegree": 79,
+    "noninjective_maps": 6,
+    "preimages_per_image_noninjective_map": 13,
+    "full_cover_lower_bound": {
+      "numerator": 21505924728444,
+      "denominator": 79
+    },
+    "full_cover_upper_bound": {
+      "numerator": 21505924728444,
+      "denominator": 7
+    },
+    "control": {
+      "raw_order": 279577021469772,
+      "strong_components": 1792160394037,
+      "component_order": 156,
+      "component_degree": 7,
+      "component_girth": 13,
+      "exact_component_cover": "156/7"
+    },
+    "actual_girth_reference": {
+      "order": 78,
+      "degree": 7,
+      "girth": 12,
+      "cover": "78/7"
+    },
+    "coarse_quotient_self_loop": {
+      "retained_age_classes": [
+        "0",
+        "1",
+        "other"
+      ],
+      "source_tag": 0,
+      "source_ages": [
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "action": 0,
+      "target_ages": [
+        0,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "arbitrary_induced_supports_excluded": false,
+    "full_graph_materialized": false
+  },
+  "balance_transfer": {
+    "hypotheses": "A invertible; x,y strictly positive; Ax=A^T y=1; p=qx positive integral",
+    "same_threshold_minimum_indegree_equivalent_to": "x=y",
+    "local_capacity_inequality": "(g-1)*lambda_v(x)<=sum(x)-x_v",
+    "positive_threshold_consequence": "Every root has a cycle-hitting set of x-mass strictly less than one",
+    "inherited_control": {
+      "base_order": 7,
+      "primal_numerators": [
+        3,
+        3,
+        3,
+        7,
+        2,
+        2,
+        2
+      ],
+      "dual_numerators": [
+        2,
+        2,
+        2,
+        7,
+        3,
+        3,
+        3
+      ],
+      "denominator": 9,
+      "primitive_order": 22,
+      "primitive_outdegree": 9,
+      "girth": 3,
+      "indegree_by_fibre": [
+        10,
+        10,
+        10,
+        6,
+        11,
+        11,
+        11
+      ],
+      "nine_times_local_capacity": [
+        9,
+        9,
+        9,
+        6,
+        9,
+        9,
+        9
+      ]
+    },
+    "root_inline_check": {
+      "fixed_graphs": 1,
+      "roots": 7,
+      "separator_masks_per_root": 64,
+      "total_masks": 448,
+      "persistent_acceptance_basis": "Exact manual cut and fractional-packing certificates in direction_balance_transfer.md; no dependence on a new checker"
+    }
+  },
+  "attachment": {
+    "inspected_source": "Mader 2010 JGT, journal page 103",
+    "source_pdf_url": "https://www.matem.unam.mx/~ilan/mader2009.pdf",
+    "source_pdf_sha256": "6ae367e858dff66c213c3de609249203034767087af356feeebd776a9263c9af",
+    "thomassen_1985_full_text_obtained": false,
+    "derived_recursion_attributed_to_unseen_original": false,
+    "derived_fixed_girth_order": "g*(g+1)^(r-1)",
+    "full_attachment_output_satisfies_CH_unconditionally": true,
+    "one_way_reverse_copy_join_preserves_cycles": true,
+    "sink_component_preserves_added_indegree": false
+  },
+  "verification": {
+    "construction_child_symbolic_review": true,
+    "attachment_child_symbolic_review": true,
+    "root_independent_balance_and_manual_certificates_review": true,
+    "root_construction_formula_review": true,
+    "final_cross_note_review": "accepted after correcting the separate connectivity hypothesis and discrete indegree wording",
+    "solver_invocations": 0,
+    "full_graph_generations": 0
+  },
+  "historical_audit_names": [
+    "direction-check.json",
+    "core-direction-check.json",
+    "spectrum-direction-check.json",
+    "realization-direction-check.json",
+    "majority-direction-check.json",
+    "affine-cayley-check.json",
+    "tiling-direction-check.json",
+    "rectangle-direction-check.json",
+    "global-return-check.json",
+    "geometry-direction-check.json"
+  ],
+  "historical_audit_mathematical_and_execution_fields_unchanged": true,
+  "source_sha256": {
+    "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
+    "../README.md": "5604786612095962a1e922d6ab29bdea0ae131fe0a4af9ec0b8013b86a404748",
+    "direction.md": "22db4f140261ff21f6d604d844957009563731ae952a1a5dd2c169e5032ef822",
+    "../output/report.md": "4d60601e30baef3a01a8bf3f5b20b66fed12d451969fd53a41bb0e51fa9b637a",
+    "log.md": "e4e719b4743816669fc616e7a9cae38bd5aeb13cc76677e3bf9b7bd058df3a72",
+    "direction_reset_age.md": "5140877cf5e6c4148873b75a930330070e6de06628800723721d4ee960d80ac4",
+    "direction_balance_transfer.md": "3aa51701a8a017e107a020bec6d82bedb80708b231243a2dc4d317fff6ce389c",
+    "direction_thomassen_source.md": "e2a1c90111a2ad7d14f1a00695ca1d70a0f432bb8fefe5715cdc1a969bbfe74d",
+    "direction_composition.md": "5794fc36867c1bc45027a369375dbff20fcc14a30cfcf3ae6a47e0b90658fa5c",
+    "direction_core.md": "b4ba24bc577cfb8a30a25cf36bd2ff27ce9e46c307c73a631c273b5c7d28312e",
+    "direction_mader_source.md": "b2b23754ebaccce67d24c418f057c152d4225b918b7746d13ca76955da07712d",
+    "../output/direction-check.json": "e030b88807ff7220dd74ca09579ca0234ca997d7a5337b628e842a0381dab36a",
+    "../output/core-direction-check.json": "6c296f6ff8259b23e5b5b6a1d7515fa738a4be430e9d4b80880af5bc8aa67c45",
+    "../output/spectrum-direction-check.json": "3583cb929164274a9ca204e9b249516d75f9133917de892188c1ad76240c7de4",
+    "../output/realization-direction-check.json": "26b48e53c4defce14de835d3437b5dafde4feb6a6f6345f1fef07c24f53c77ef",
+    "../output/majority-direction-check.json": "88cec3c4602ac750fa5c000cce98a355277d86266fd00758ca66aaaa38eb66f7",
+    "../output/affine-cayley-check.json": "4c91b53dbf4cdc6b5dd6a8582b26f7ed339887cab1827f89747624601f1ac4df",
+    "../output/tiling-direction-check.json": "fcb4580860e8a89b424412439afc3ae6e556f5cda7af7aa78204a13d2802d33d",
+    "../output/rectangle-direction-check.json": "83fa9834a4131a6336366d04258008ae6a9ca057b35439ae29f73fe3d3843ad6",
+    "../output/global-return-check.json": "89d9df87c25da424683cec19150858c383ff057dc0b711d1b0546c2031df460e",
+    "../output/geometry-direction-check.json": "b6a02f8c3a8df68c60ea1f43666acff3ca57eebfbe75e059d1af6459734bec33"
+  }
+}

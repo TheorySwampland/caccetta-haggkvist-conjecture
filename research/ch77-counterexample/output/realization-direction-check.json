@@ -834,13 +834,13 @@
     "direction_uniform.json": "b883ed19e691d89661df89968c7680e60c5153ce4ba9ec7cc14e24b262c24d6a",
     "direction_uniform.md": "898dd62285b25e46e5301856b19ced39b015c23e73d95ced852009f07e7c9147",
     "direction_uniform.py": "719fcd68dc82c2fa2a4ea91d80051119bf32decaa2eb833ac0d675a6f04bf219",
-    "direction.md": "fd4617821e1987694f1693ca947a4c472315197845461ca60c3e835415761c5c",
+    "direction.md": "22db4f140261ff21f6d604d844957009563731ae952a1a5dd2c169e5032ef822",
     "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
-    "../README.md": "62644d6f2b81c9f567ee6ed7cea4717950568bed2ced79eb73c167c6e693b535",
-    "../output/report.md": "834932a6f7099811eebb235c5ceb5dc25d7441ac97286a4f5a27ea31deb833dd",
-    "../output/core-direction-check.json": "7f21c167a0142b16ad1e68f068afb9ca41377ea46f00488cafeb96db434a2f4d",
-    "../output/direction-check.json": "a0604210b5bdf30f597943daaf2179ed2862b86ff28b03b0d370d946aa1415c1",
-    "../output/spectrum-direction-check.json": "cc267fb95f8450e05dfffe676dc5a7ef5147c623f6478968dad54ba73d7838bf"
+    "../README.md": "5604786612095962a1e922d6ab29bdea0ae131fe0a4af9ec0b8013b86a404748",
+    "../output/report.md": "4d60601e30baef3a01a8bf3f5b20b66fed12d451969fd53a41bb0e51fa9b637a",
+    "../output/core-direction-check.json": "6c296f6ff8259b23e5b5b6a1d7515fa738a4be430e9d4b80880af5bc8aa67c45",
+    "../output/direction-check.json": "e030b88807ff7220dd74ca09579ca0234ca997d7a5337b628e842a0381dab36a",
+    "../output/spectrum-direction-check.json": "3583cb929164274a9ca204e9b249516d75f9133917de892188c1ad76240c7de4"
   },
   "correction": [
     "Independent trace parser preprocessing initially used zero-based record ordinals; corrected to the saved one-based convention before the sole independent checker call. No formula or proof bytes changed.",
@@ -955,5 +955,9 @@
     "previous_commit": "efbd6ac",
     "scope": "Canonical current-allocation, result, log and dependent audit bindings refreshed after the geometry diagnostic. Every historical mathematical, execution, review and integrity field is unchanged.",
     "historical_fields_unchanged": true
+  },
+  "irregular_documentation_continuation": {
+    "record": "irregular-direction-check.json",
+    "scope": "Current canonical documentation now includes the analytic irregular-construction diagnostic. Historical mathematical, execution and verification fields remain unchanged."
   }
 }

@@ -176,7 +176,7 @@
   },
   "counterexample": false,
   "source_sha256": {
-    "direction.md": "fd4617821e1987694f1693ca947a4c472315197845461ca60c3e835415761c5c",
+    "direction.md": "22db4f140261ff21f6d604d844957009563731ae952a1a5dd2c169e5032ef822",
     "direction_composition.md": "5794fc36867c1bc45027a369375dbff20fcc14a30cfcf3ae6a47e0b90658fa5c",
     "direction_core.json": "c3abf29982f4b57d1b7f15dfe7917559341a9b60078e1d2d68705603d3a3dbcb",
     "direction_core.md": "b4ba24bc577cfb8a30a25cf36bd2ff27ce9e46c307c73a631c273b5c7d28312e",
@@ -271,5 +271,9 @@
     "previous_commit": "efbd6ac",
     "scope": "Canonical current-allocation, result, log and dependent audit bindings refreshed after the geometry diagnostic. Every historical mathematical, execution, review and integrity field is unchanged.",
     "historical_fields_unchanged": true
+  },
+  "irregular_documentation_continuation": {
+    "record": "irregular-direction-check.json",
+    "scope": "Current canonical documentation now includes the analytic irregular-construction diagnostic. Historical mathematical, execution and verification fields remain unchanged."
   }
 }

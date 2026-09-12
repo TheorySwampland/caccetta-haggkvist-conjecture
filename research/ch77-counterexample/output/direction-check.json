@@ -49,7 +49,7 @@
   "composition_control_replay_matched_except_runtime": true,
   "independent_mathematical_review": "Exact and verification agents accepted the stated scope and proofs; core degree1 and zero-support route distinctions were explicitly reviewed.",
   "source_sha256": {
-    "direction.md": "fd4617821e1987694f1693ca947a4c472315197845461ca60c3e835415761c5c",
+    "direction.md": "22db4f140261ff21f6d604d844957009563731ae952a1a5dd2c169e5032ef822",
     "direction_composition.md": "5794fc36867c1bc45027a369375dbff20fcc14a30cfcf3ae6a47e0b90658fa5c",
     "direction_composition.py": "b727537325b38d815f1a60f3fc699d26c8dd090e59d5557123104bdb0b9fe5c1",
     "direction_composition_result.json": "55eed165417e608cad2c2d8787244a13ebee12b5cf6df947063d380ad7e5ee09",
@@ -156,5 +156,9 @@
     "previous_commit": "efbd6ac",
     "scope": "Canonical current-allocation, result, log and dependent audit bindings refreshed after the geometry diagnostic. Every historical mathematical, execution, review and integrity field is unchanged.",
     "historical_fields_unchanged": true
+  },
+  "irregular_documentation_continuation": {
+    "record": "irregular-direction-check.json",
+    "scope": "Current canonical documentation now includes the analytic irregular-construction diagnostic. Historical mathematical, execution and verification fields remain unchanged."
   }
 }
