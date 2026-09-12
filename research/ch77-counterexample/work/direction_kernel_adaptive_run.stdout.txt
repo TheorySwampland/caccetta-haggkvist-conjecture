@@ -1,0 +1,2 @@
+{"event": "launched", "pid": 70304, "pgid": 70304, "started_monotonic": 353154.739853041, "deadline_monotonic": 353214.739853041}
+{"status": "WORKER_EXITED", "return_code": 0, "leader_reaped": true, "process_group_exists": false, "deadline_fired": false, "finalization_wall_seconds": 0.005663749994710088, "terminal_sha256": "596a616ba7f7d51f921a9e80dd3ba45879f6664ea5d467eecdfc265d272c79b6", "output_directory": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_adaptive_artifact"}

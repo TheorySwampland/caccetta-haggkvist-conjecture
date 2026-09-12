@@ -1,0 +1,93 @@
+{
+  "schema": "ch77-kernel-adaptive-supervisor-v1",
+  "frozen": {
+    "supervisor_source_sha256": "954aad1e0eced106cc616e2f459891284ef5babd0b1528d93d061e27dfc3c07b",
+    "supervisor_primitives_sha256": "62048d210052421fc7136374909a6eb663e293464424b6e9221894e425eaec6d",
+    "worker_source_sha256": "f64616782d03097c0107db0ab3f8756e05636fb210e24cf551ba29407f883e65",
+    "worker_protocol_sha256": "29d000d012f85e8a0801ce74156389974591f50c171d7d876417d019197acbe8",
+    "python_version": "3.13.2",
+    "python_executable": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
+    "python_executable_sha256": "b6019173e99ba481ce8a2852ffbf19cdaa9b7352d7e40c92bbd408d47da11b2b",
+    "sage_launcher": "/usr/local/bin/sage",
+    "sage_launcher_sha256": "9efabd3eb4d5955d119ce0d8b2c5e96d098479f126d46ccb2d3740413a9db1dc",
+    "sage_python_executable": "/Applications/SageMath-10-9.app/Contents/Frameworks/Sage.framework/Versions/10.9/local/bin/python3.14",
+    "sage_python_executable_sha256": "8613b82ac3d429b4ee02d03200da80a1a863b903b71cd54e9bbe65ae6bff3f78",
+    "expected_sage_version": "10.9",
+    "expected_sage_python_version": "3.14.3",
+    "theory_sha256": "140811cae6d4d923119a0bef0914c2bba2a7a628acf6f64f4fb4a38690cde656",
+    "step_theory_sha256": "b97c5b4f0c01e42d84b0a0f6375a3c385bc32a255eb2359f2c7d41c5077099c2",
+    "acceptor_source_sha256": "45c0ae79eea456db6b7f1dabb4bc34648d0ab5023468a0a17e1d18a140ebdacc",
+    "acceptor_protocol_sha256": "aacacb5ae42bde125756d4cc3af1c2eb4f240f7d0ee2ffcbc66488062a963aec",
+    "predecessor": {
+      "acceptance": {
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_global_accept.json",
+        "sha256": "2539a5d27e649a230b800e43b315d922ed4ec43a28182289c961547fa3333dcb"
+      },
+      "artifact_directory": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_global_artifact",
+      "artifact_sha256": {
+        "checkpoint.json": "b800f204a74480fdf4c5067b8c7d331606354c529eed516032d5e38c21f66551",
+        "controls.json": "a08cda7b21cf690faecf1cf9031e1cf5edcc406745e079858cab0e6247b9c081",
+        "manifest.json": "d9c53cfdc1764b79ecd9278f8f3a55826f4b7950f6e175a17bb7ba9e6c8b8050",
+        "oracle-0000.json": "f4ea9bf4b5d38a5e6ac9d89cf77c80d2cc22476f4d168e16e8c9ec24543809eb",
+        "oracle-0001.json": "7aa795bb3fa89beccab86c25c28ded8e63c828e7bfd37d551468962bc18045cd",
+        "progress.json": "7d8027c19f3c89cd6f15d72e3d240aed67b54928a3750628f4d5433402e9563f",
+        "runtime.json": "319d0bf5568eba3de65691716ee6e57e71e0a56571c035fc4276760af2f55877",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.log": "6ae4ab38d98be77ead13e159d4099cbe4d85a86f056c89f551db829d0d280511",
+        "step-0001.json": "efefd1e474eb7a3559f1fe5df5302102bfe3e09141edcc201f513b864cdc643d",
+        "supervisor.json": "a860f8113d68500dd58a3f464007d15a8e4ffcd389a9492c180733fe3d217dd7",
+        "terminal.json": "a260ca47eadcae65f7c26085584d42c241a166643a22dc3720233e7fb9e79cbc",
+        "worker-result.json": "d8002b42d401d337943b681a8fd85290a527f8fb8f2fba8871eb224c61fb102e"
+      },
+      "source_bindings": {
+        "direction_kernel_global.md": "5b37349ead4e830a6c229d75f11a60fb32ff554d47e0b06e2d5b247267eba992",
+        "direction_kernel_global.py": "5fa5c86bf30ec0d89cfb4a0a277faebbb850fb86d2b4adf39fb8ae8b1f5c6213",
+        "direction_kernel_global_accept.md": "bd0663ce797edb8ad818063b10c8ef9dc23305ea40375b87aa0a73d677f8d27a",
+        "direction_kernel_global_accept.py": "9ac919440e45ce2964a43882c15f9bb68f8a538528144fe9422b704b7ca3c590",
+        "direction_kernel_global_run.py": "62048d210052421fc7136374909a6eb663e293464424b6e9221894e425eaec6d",
+        "direction_kernel_rounding.md": "140811cae6d4d923119a0bef0914c2bba2a7a628acf6f64f4fb4a38690cde656",
+        "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+      },
+      "inherited_initial_oracle": {
+        "file": "oracle-0000.json",
+        "sha256": "f4ea9bf4b5d38a5e6ac9d89cf77c80d2cc22476f4d168e16e8c9ec24543809eb"
+      },
+      "inherited_first_gradient_oracle": {
+        "file": "oracle-0001.json",
+        "sha256": "7aa795bb3fa89beccab86c25c28ded8e63c828e7bfd37d551468962bc18045cd"
+      }
+    },
+    "new_gradient_oracle_limit": 23,
+    "new_lp_solve_limit": 46,
+    "inherited_target_oracles": 2,
+    "controls_rerun": false,
+    "old_oracles_rerun": false,
+    "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+    "argv": [
+      "/usr/local/bin/sage",
+      "-python",
+      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_adaptive.py",
+      "--output-dir",
+      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_adaptive_artifact",
+      "--expect-source-sha256",
+      "f64616782d03097c0107db0ab3f8756e05636fb210e24cf551ba29407f883e65",
+      "--expect-protocol-sha256",
+      "29d000d012f85e8a0801ce74156389974591f50c171d7d876417d019197acbe8"
+    ],
+    "environment_overrides": {
+      "DOT_SAGE": "/private/tmp/ch77-kernel-sage",
+      "UV_CACHE_DIR": "/private/tmp/ch77-uv-cache",
+      "PYTHONPYCACHEPREFIX": "/private/tmp/ch77-pycache"
+    },
+    "wall_seconds": 60.0,
+    "term_grace_seconds": 1.0,
+    "kill_reap_seconds": 2.0,
+    "restarts": 0
+  },
+  "started_utc": "2026-09-12T20:21:10.492384+00:00",
+  "started_monotonic": 353154.739853041,
+  "deadline_monotonic": 353214.739853041,
+  "output_directory": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_adaptive_artifact",
+  "budget_scope": "Supervisor source and predecessor validation, Sage startup, inherited-record loading, all adaptive worker work and snapshot writes",
+  "deadline_semantics": "Terminate at the first scheduled observation of the deadline; raw worker status alone does not establish durable publication before the boundary"
+}

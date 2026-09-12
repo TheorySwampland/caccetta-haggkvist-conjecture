@@ -1,0 +1,1 @@
+{"status": "ACCEPTED", "verification_wall_seconds": 0.5660904159885831, "verified_new_gradient_oracles": 23, "verified_new_step_files": 24, "committed_accepted_steps": 24, "stop_reason": "combined_gradient_oracle_limit", "output_sha256": "c94128dea7933cfa7af5d721a999d3ff420e9b1ce4e1e75b484584cc82061b77"}

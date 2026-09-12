@@ -1,0 +1,36 @@
+{
+  "committed": false,
+  "counts": {
+    "accepted_steps": 24,
+    "certified_oracles": 23,
+    "coefficient_calculations": 24,
+    "dyadic_cost_evaluations": 168,
+    "gradient_oracles_completed": 23,
+    "graph_evaluations": 94,
+    "kernel_evaluations": 47,
+    "lp_completed": 46,
+    "lp_started": 46,
+    "safe_cost_evaluations": 24,
+    "target_oracles_completed": 23
+  },
+  "cumulative_counts": {
+    "accepted_steps": 24,
+    "certified_oracles": 26,
+    "coefficient_calculations": 24,
+    "dyadic_cost_evaluations": 175,
+    "gradient_oracles_completed": 24,
+    "graph_evaluations": 108,
+    "kernel_evaluations": 54,
+    "lp_completed": 52,
+    "lp_started": 52,
+    "safe_cost_evaluations": 24,
+    "target_oracles_completed": 25
+  },
+  "denominator_boundary_record": null,
+  "elapsed_worker_seconds": 11.405527417024132,
+  "oracle_index": 24,
+  "record_prepared_monotonic_seconds": 353166.462462583,
+  "schema": "kernel-adaptive-v1",
+  "stage": "finished",
+  "stop_reason": "combined_gradient_oracle_limit"
+}

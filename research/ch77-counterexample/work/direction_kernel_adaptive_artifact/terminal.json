@@ -1,0 +1,1172 @@
+{
+  "schema": "ch77-kernel-adaptive-supervisor-v1",
+  "status": "WORKER_EXITED",
+  "frozen": {
+    "supervisor_source_sha256": "954aad1e0eced106cc616e2f459891284ef5babd0b1528d93d061e27dfc3c07b",
+    "supervisor_primitives_sha256": "62048d210052421fc7136374909a6eb663e293464424b6e9221894e425eaec6d",
+    "worker_source_sha256": "f64616782d03097c0107db0ab3f8756e05636fb210e24cf551ba29407f883e65",
+    "worker_protocol_sha256": "29d000d012f85e8a0801ce74156389974591f50c171d7d876417d019197acbe8",
+    "python_version": "3.13.2",
+    "python_executable": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
+    "python_executable_sha256": "b6019173e99ba481ce8a2852ffbf19cdaa9b7352d7e40c92bbd408d47da11b2b",
+    "sage_launcher": "/usr/local/bin/sage",
+    "sage_launcher_sha256": "9efabd3eb4d5955d119ce0d8b2c5e96d098479f126d46ccb2d3740413a9db1dc",
+    "sage_python_executable": "/Applications/SageMath-10-9.app/Contents/Frameworks/Sage.framework/Versions/10.9/local/bin/python3.14",
+    "sage_python_executable_sha256": "8613b82ac3d429b4ee02d03200da80a1a863b903b71cd54e9bbe65ae6bff3f78",
+    "expected_sage_version": "10.9",
+    "expected_sage_python_version": "3.14.3",
+    "theory_sha256": "140811cae6d4d923119a0bef0914c2bba2a7a628acf6f64f4fb4a38690cde656",
+    "step_theory_sha256": "b97c5b4f0c01e42d84b0a0f6375a3c385bc32a255eb2359f2c7d41c5077099c2",
+    "acceptor_source_sha256": "45c0ae79eea456db6b7f1dabb4bc34648d0ab5023468a0a17e1d18a140ebdacc",
+    "acceptor_protocol_sha256": "aacacb5ae42bde125756d4cc3af1c2eb4f240f7d0ee2ffcbc66488062a963aec",
+    "predecessor": {
+      "acceptance": {
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_global_accept.json",
+        "sha256": "2539a5d27e649a230b800e43b315d922ed4ec43a28182289c961547fa3333dcb"
+      },
+      "artifact_directory": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_global_artifact",
+      "artifact_sha256": {
+        "checkpoint.json": "b800f204a74480fdf4c5067b8c7d331606354c529eed516032d5e38c21f66551",
+        "controls.json": "a08cda7b21cf690faecf1cf9031e1cf5edcc406745e079858cab0e6247b9c081",
+        "manifest.json": "d9c53cfdc1764b79ecd9278f8f3a55826f4b7950f6e175a17bb7ba9e6c8b8050",
+        "oracle-0000.json": "f4ea9bf4b5d38a5e6ac9d89cf77c80d2cc22476f4d168e16e8c9ec24543809eb",
+        "oracle-0001.json": "7aa795bb3fa89beccab86c25c28ded8e63c828e7bfd37d551468962bc18045cd",
+        "progress.json": "7d8027c19f3c89cd6f15d72e3d240aed67b54928a3750628f4d5433402e9563f",
+        "runtime.json": "319d0bf5568eba3de65691716ee6e57e71e0a56571c035fc4276760af2f55877",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.log": "6ae4ab38d98be77ead13e159d4099cbe4d85a86f056c89f551db829d0d280511",
+        "step-0001.json": "efefd1e474eb7a3559f1fe5df5302102bfe3e09141edcc201f513b864cdc643d",
+        "supervisor.json": "a860f8113d68500dd58a3f464007d15a8e4ffcd389a9492c180733fe3d217dd7",
+        "terminal.json": "a260ca47eadcae65f7c26085584d42c241a166643a22dc3720233e7fb9e79cbc",
+        "worker-result.json": "d8002b42d401d337943b681a8fd85290a527f8fb8f2fba8871eb224c61fb102e"
+      },
+      "source_bindings": {
+        "direction_kernel_global.md": "5b37349ead4e830a6c229d75f11a60fb32ff554d47e0b06e2d5b247267eba992",
+        "direction_kernel_global.py": "5fa5c86bf30ec0d89cfb4a0a277faebbb850fb86d2b4adf39fb8ae8b1f5c6213",
+        "direction_kernel_global_accept.md": "bd0663ce797edb8ad818063b10c8ef9dc23305ea40375b87aa0a73d677f8d27a",
+        "direction_kernel_global_accept.py": "9ac919440e45ce2964a43882c15f9bb68f8a538528144fe9422b704b7ca3c590",
+        "direction_kernel_global_run.py": "62048d210052421fc7136374909a6eb663e293464424b6e9221894e425eaec6d",
+        "direction_kernel_rounding.md": "140811cae6d4d923119a0bef0914c2bba2a7a628acf6f64f4fb4a38690cde656",
+        "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+      },
+      "inherited_initial_oracle": {
+        "file": "oracle-0000.json",
+        "sha256": "f4ea9bf4b5d38a5e6ac9d89cf77c80d2cc22476f4d168e16e8c9ec24543809eb"
+      },
+      "inherited_first_gradient_oracle": {
+        "file": "oracle-0001.json",
+        "sha256": "7aa795bb3fa89beccab86c25c28ded8e63c828e7bfd37d551468962bc18045cd"
+      }
+    },
+    "new_gradient_oracle_limit": 23,
+    "new_lp_solve_limit": 46,
+    "inherited_target_oracles": 2,
+    "controls_rerun": false,
+    "old_oracles_rerun": false,
+    "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+    "argv": [
+      "/usr/local/bin/sage",
+      "-python",
+      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_adaptive.py",
+      "--output-dir",
+      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_adaptive_artifact",
+      "--expect-source-sha256",
+      "f64616782d03097c0107db0ab3f8756e05636fb210e24cf551ba29407f883e65",
+      "--expect-protocol-sha256",
+      "29d000d012f85e8a0801ce74156389974591f50c171d7d876417d019197acbe8"
+    ],
+    "environment_overrides": {
+      "DOT_SAGE": "/private/tmp/ch77-kernel-sage",
+      "UV_CACHE_DIR": "/private/tmp/ch77-uv-cache",
+      "PYTHONPYCACHEPREFIX": "/private/tmp/ch77-pycache"
+    },
+    "wall_seconds": 60.0,
+    "term_grace_seconds": 1.0,
+    "kill_reap_seconds": 2.0,
+    "restarts": 0
+  },
+  "started_monotonic": 353154.739853041,
+  "deadline_monotonic": 353214.739853041,
+  "launch_started_monotonic": 353154.763284791,
+  "launch_completed_monotonic": 353154.764203125,
+  "pid": 70304,
+  "pgid": 70304,
+  "deadline_fired": false,
+  "signals": [],
+  "process": {
+    "return_code": 0,
+    "leader_reaped": true,
+    "process_group_exists": false,
+    "terminal_poll_monotonic": 353166.58252625
+  },
+  "external_stop_requests": [],
+  "worker_lifecycle_wall_seconds": 11.842757750011515,
+  "finished_worker_utc": "2026-09-12T20:21:22.317316+00:00",
+  "supervisor_error": null,
+  "records": {
+    "files": [
+      {
+        "path": "checkpoint.json",
+        "kind": "ATOMIC_WORKER_CHECKPOINT",
+        "sha256": "2fd4a4c5a46354ec926466f0d86f283593128e0c5542f2d2484528a6887eab0b",
+        "size_bytes": 5360
+      },
+      {
+        "path": "manifest.json",
+        "kind": "IMMUTABLE_WORKER_RECORD",
+        "sha256": "851638d9f21829eb5b4bddf2a782c8c68208a8f01afe87b943bf051364cb8573",
+        "size_bytes": 3057
+      },
+      {
+        "path": "oracle-0002.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "5a25931ecf66fb49af05fa7b66f623f00b68972580229e39ea3297b04f1afdff",
+        "size_bytes": 11523
+      },
+      {
+        "path": "oracle-0003.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "594f4c4e1ad0788d4df46fcf4a5ca25c26debdaf180a043a2398793f6524f74b",
+        "size_bytes": 11702
+      },
+      {
+        "path": "oracle-0004.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "d1cfc3db93416be9e4112453b45d92137ab67f92161600c3cc132d42f76cbce6",
+        "size_bytes": 12972
+      },
+      {
+        "path": "oracle-0005.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "9cf8beacfae47573b45da5a6ccbdba511c351024412f1f11cb068b97d90a86eb",
+        "size_bytes": 12668
+      },
+      {
+        "path": "oracle-0006.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "a541b6428f398c1d140851f3b36b0b298d533f9d819b650bcad51a78aa9c62f7",
+        "size_bytes": 13335
+      },
+      {
+        "path": "oracle-0007.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "da8c43dcb535920287fba84fb691d01cd09b26c768c8474958bfd405e6d1df8f",
+        "size_bytes": 13079
+      },
+      {
+        "path": "oracle-0008.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "b29669849bccc032f513e9ffa4abf4c2e2fc335bad561ae27a5e058985475e01",
+        "size_bytes": 13938
+      },
+      {
+        "path": "oracle-0009.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "d9585e0adbecd0d9df884dd91607361f3bb880da53f5e018bd6280826b7c6d16",
+        "size_bytes": 13800
+      },
+      {
+        "path": "oracle-0010.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "5575a7f8a95e20dffa0fc198e5ab47f39e49df49a09c0d208416ec3510d3f0d4",
+        "size_bytes": 14670
+      },
+      {
+        "path": "oracle-0011.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "0502abe7ffacd1b62c2f5bf11d76d62d82353af82584dded5f85f16530688ce5",
+        "size_bytes": 14534
+      },
+      {
+        "path": "oracle-0012.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "460a77256b26a007ca186155deb61369a4dfaecc27983fd28d9583ebfbb3a30c",
+        "size_bytes": 15460
+      },
+      {
+        "path": "oracle-0013.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "40b783ba38858848a74341f082bf8e977f0d6f7d0613dc90f0fa5115e519fb7d",
+        "size_bytes": 15255
+      },
+      {
+        "path": "oracle-0014.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "c066e47a69673e7b5404e207b8c8953d9167b2d4cceee1ebef1def4694436ae9",
+        "size_bytes": 16194
+      },
+      {
+        "path": "oracle-0015.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "af4cccba673691c1e570e88915d132a66aa7553aaa63df2a3f161cbe4010918a",
+        "size_bytes": 16024
+      },
+      {
+        "path": "oracle-0016.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "de6d82a1142afdf792e2b2880ceae7920cbb28e5bd98cb9cf7ed0591446cf172",
+        "size_bytes": 16925
+      },
+      {
+        "path": "oracle-0017.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "f10c51fee4c7cf24d57b90da45e715a4ed48f8fbfd5e1e9f38e2c7788d8ef0c7",
+        "size_bytes": 16854
+      },
+      {
+        "path": "oracle-0018.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "a002d608a4de3113178bd1343c161afd7a7e43023fc332ba4b6027d9fabdfc8a",
+        "size_bytes": 17893
+      },
+      {
+        "path": "oracle-0019.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "cd0508ffc2377dade37b8ed56226889ae45becbd2b19a790e1674d71a88cf0d1",
+        "size_bytes": 17779
+      },
+      {
+        "path": "oracle-0020.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "02125c87f8260c05eca7d17743d92dcb851118c1c5f75b1ef87774d1818ed7b9",
+        "size_bytes": 18840
+      },
+      {
+        "path": "oracle-0021.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "2602a4cf4646f9512e0f45abd5c9706111b5466cc53865d585eb7fe1847407a8",
+        "size_bytes": 18701
+      },
+      {
+        "path": "oracle-0022.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "32f8ae1aad5a4ceebc3c785cdad288dbe2933e97c7d1d8674ad38b8322f5753d",
+        "size_bytes": 19798
+      },
+      {
+        "path": "oracle-0023.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "2a41cd0c8995cf444546f2e77c9df8236e0a71cb5d24e54a208c0375a0cc35c4",
+        "size_bytes": 19644
+      },
+      {
+        "path": "oracle-0024.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "57b64e8f456ffd684e40be1cdb4433b1268a8a00ee8aa6484e15ed53e6e1728b",
+        "size_bytes": 20774
+      },
+      {
+        "path": "progress.json",
+        "kind": "ATOMIC_WORKER_PROGRESS",
+        "sha256": "80d398672f2aa78dccf9426380bb1d6ec4540dad73b4b325d9c0beafdfeb4731",
+        "size_bytes": 1025
+      },
+      {
+        "path": "reuse.json",
+        "kind": "IMMUTABLE_WORKER_RECORD",
+        "sha256": "77f6f5788590b32214fd2a9f86ddd7ba7fffbfb8eeab8688c0e56047af753018",
+        "size_bytes": 2857
+      },
+      {
+        "path": "reused-oracle-0000.json",
+        "kind": "IMMUTABLE_INHERITED_ORACLE",
+        "sha256": "f4ea9bf4b5d38a5e6ac9d89cf77c80d2cc22476f4d168e16e8c9ec24543809eb",
+        "size_bytes": 9083
+      },
+      {
+        "path": "reused-oracle-0001.json",
+        "kind": "IMMUTABLE_INHERITED_ORACLE",
+        "sha256": "7aa795bb3fa89beccab86c25c28ded8e63c828e7bfd37d551468962bc18045cd",
+        "size_bytes": 10378
+      },
+      {
+        "path": "runtime.json",
+        "kind": "IMMUTABLE_WORKER_RECORD",
+        "sha256": "691a5942a649d93d97daa5ea9ea15ddc21a3f5d861fb43208a3e255357355950",
+        "size_bytes": 901
+      },
+      {
+        "path": "stderr.log",
+        "kind": "WORKER_LOG",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_bytes": 0
+      },
+      {
+        "path": "stdout.log",
+        "kind": "WORKER_LOG",
+        "sha256": "8616de3b56f26a6e576d341e6dffeb9198a49d19bab71b39433b56c2d3e36dcf",
+        "size_bytes": 1363
+      },
+      {
+        "path": "step-0001.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "3c729b1075e9aff53ba76e1530e013e18165650d92cad4dd8d2b30306134b52c",
+        "size_bytes": 8093
+      },
+      {
+        "path": "step-0002.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "6ce9d0f875679deba921e17b4e875a9b63abbd7f70c9156673b40d9cc74d6aeb",
+        "size_bytes": 8746
+      },
+      {
+        "path": "step-0003.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "e7b841da1be64036a3f3488de330fa01b3e8aa3cf100d6494affc13665136c4c",
+        "size_bytes": 9316
+      },
+      {
+        "path": "step-0004.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "50e1bab6648993be032c548e635d0019586af8ea0db83b6b4d1f7cbd190a7ed2",
+        "size_bytes": 9998
+      },
+      {
+        "path": "step-0005.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "cfaf1bc407419c60038deb094b8200baf55b3ba3726cb2d7fa0e9908297cf9e2",
+        "size_bytes": 10211
+      },
+      {
+        "path": "step-0006.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "647f98b21c9317ed8aa9ca2737a20cece3f199e7705bf6d48974b4eb2db9321e",
+        "size_bytes": 10446
+      },
+      {
+        "path": "step-0007.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "8f164df8bf1f323244f5bcd3b1fbc7e5500cb5db08500de68020b139098d8fa3",
+        "size_bytes": 10779
+      },
+      {
+        "path": "step-0008.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "6d63d236e4c162e85b1eddc51cc35280b564c42b86c7de72c8ce50e8e57c1e8b",
+        "size_bytes": 11164
+      },
+      {
+        "path": "step-0009.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "9c92a6b258b68f98ce3a8a031aa454f8c66c3f6d12cce400db216567dd0868f6",
+        "size_bytes": 11540
+      },
+      {
+        "path": "step-0010.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "0f51cbf1ad2e3074036d80cda8378d8925d14bfd042db0f8ab07bb8a39642fb9",
+        "size_bytes": 11939
+      },
+      {
+        "path": "step-0011.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "987f23859b2ce8352e678036bb70dfdbe9ee6564429d0ec4267d8262698409ae",
+        "size_bytes": 12389
+      },
+      {
+        "path": "step-0012.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "32b731536dd1ac775af2186ac4a74d1011ea85a165950cc5baa25eb4318b3a78",
+        "size_bytes": 12714
+      },
+      {
+        "path": "step-0013.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "8d5fec1106a945637fb0446d5d2b6d97cc6cefa246f9aaca5dd6f44b3350be32",
+        "size_bytes": 13145
+      },
+      {
+        "path": "step-0014.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "0d7a55f08c08d40ae9662bb73e034ed0fdf78a36d71af11ae4c7a607b5f41c87",
+        "size_bytes": 13543
+      },
+      {
+        "path": "step-0015.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "8d00a8b51438253c3ce80367925a87ef355cbcb893f5983c25358acfb4312811",
+        "size_bytes": 13916
+      },
+      {
+        "path": "step-0016.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "f4a65ddcfdd499690c2f58d7e1b35ede530ea0177bbe7a3e20389ddb85386d12",
+        "size_bytes": 14334
+      },
+      {
+        "path": "step-0017.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "6306e989742e663902699168525181f8fcc98c72691272dce6d60e5f66228976",
+        "size_bytes": 14811
+      },
+      {
+        "path": "step-0018.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "a52a6cb4419130a7be2bbc21888bf27f5c7b496b93c2c8b9b51a7ed6aefefb77",
+        "size_bytes": 15343
+      },
+      {
+        "path": "step-0019.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "0767f8b1100a62a3deee6e4a4a328d7aed148575c39fc7000e1839f687f5a1c8",
+        "size_bytes": 15826
+      },
+      {
+        "path": "step-0020.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "6ba4c65dd456b650bc71c9a45741731a917f9e453b86718355b4cd970b4b7471",
+        "size_bytes": 16310
+      },
+      {
+        "path": "step-0021.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "92807ea2f182ffba08c4ad86e278de24144036719a958c4411cccf1842139fb8",
+        "size_bytes": 16825
+      },
+      {
+        "path": "step-0022.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "87ca121c84965c6fcf46268129abcb19b09b1a6499f684ca3dab976dbcd347b0",
+        "size_bytes": 17322
+      },
+      {
+        "path": "step-0023.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "46592be7344df26e769ea56a6c8432328ebeeb50582cd19de5b77ad125b5b12d",
+        "size_bytes": 17853
+      },
+      {
+        "path": "step-0024.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "efb39acbfa981cf72073cd763555af6a28b5e19d7e02376836a2ee13fbca6cc2",
+        "size_bytes": 18322
+      },
+      {
+        "path": "supervisor.json",
+        "kind": "IMMUTABLE_SUPERVISOR_METADATA",
+        "sha256": "7240a95da576454c32ecce88292ab47b26318d8f119ecaaf9046a554bfe4efce",
+        "size_bytes": 6110
+      },
+      {
+        "path": "worker-result.json",
+        "kind": "IMMUTABLE_WORKER_RECORD",
+        "sha256": "3d68709911f9f0034cfc27970acc3ad9bad5d2fc879d7805d1f94206fe9d3856",
+        "size_bytes": 1579
+      }
+    ],
+    "checkpoint": {
+      "candidate_record": null,
+      "counts": {
+        "accepted_steps": 24,
+        "certified_oracles": 23,
+        "coefficient_calculations": 24,
+        "dyadic_cost_evaluations": 168,
+        "gradient_oracles_completed": 23,
+        "graph_evaluations": 94,
+        "kernel_evaluations": 47,
+        "lp_completed": 46,
+        "lp_started": 46,
+        "safe_cost_evaluations": 24,
+        "target_oracles_completed": 23
+      },
+      "cumulative_counts": {
+        "accepted_steps": 24,
+        "certified_oracles": 26,
+        "coefficient_calculations": 24,
+        "dyadic_cost_evaluations": 175,
+        "gradient_oracles_completed": 24,
+        "graph_evaluations": 108,
+        "kernel_evaluations": 54,
+        "lp_completed": 52,
+        "lp_started": 52,
+        "safe_cost_evaluations": 24,
+        "target_oracles_completed": 25
+      },
+      "current_state": {
+        "P": [
+          [
+            "0",
+            "0",
+            "7149319248984769458984375/77371252455336267181195264",
+            "5945462262523072088523045705/19807040628566084398385987584",
+            "0",
+            "0",
+            "26851640291833095703125/302231454903657293676544",
+            "0",
+            "5095370232361625526910963127/19807040628566084398385987584",
+            "78983052181636231101257/302231454903657293676544"
+          ],
+          [
+            "0",
+            "0",
+            "2934500689036045458984375/77371252455336267181195264",
+            "754189692773942397041015625/19807040628566084398385987584",
+            "0",
+            "0",
+            "43065182551037559100853/75557863725914323419136",
+            "0",
+            "6258161359811621430910963127/19807040628566084398385987584",
+            "11507845839357041015625/302231454903657293676544"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "25544776237726309316336055/77371252455336267181195264",
+            "0",
+            "0",
+            "0",
+            "0",
+            "6264053376881372235910963127/19807040628566084398385987584",
+            "7003524534826776977492994377/19807040628566084398385987584"
+          ],
+          [
+            "0",
+            "0",
+            "12803516093739307420892993207/19807040628566084398385987584",
+            "0",
+            "0",
+            "0",
+            "7003524534826776977492994377/19807040628566084398385987584",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "2934500689036045458984375/77371252455336267181195264",
+            "1278649537706337890625/18889465931478580854784",
+            "0",
+            "0",
+            "7290706401097002179523045705/19807040628566084398385987584",
+            "0",
+            "4839494583128288715910963127/19807040628566084398385987584",
+            "85217990879785231101257/302231454903657293676544"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "2934500689036045458984375/77371252455336267181195264",
+            "0",
+            "0",
+            "7290706401097002179523045705/19807040628566084398385987584",
+            "0",
+            "5509875191953269195910963127/19807040628566084398385987584",
+            "95447187181435934226257/302231454903657293676544"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "19804106127877048352927003209/19807040628566084398385987584",
+            "0",
+            "0",
+            "0",
+            "0",
+            "2934500689036045458984375/19807040628566084398385987584",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "74436751766300221722210889/77371252455336267181195264",
+            "0",
+            "0",
+            "748297675704191592041015625/19807040628566084398385987584",
+            "0",
+            "2934500689036045458984375/19807040628566084398385987584",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "11507845839357041015625/38685626227668133590597632",
+            "0",
+            "0",
+            "0",
+            "13542987251684712162475024457/19807040628566084398385987584",
+            "2934500689036045458984375/19807040628566084398385987584",
+            "0",
+            "95447187181435934226257/302231454903657293676544"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "13542987251684712162475024457/19807040628566084398385987584",
+            "0",
+            "6264053376881372235910963127/19807040628566084398385987584",
+            "0"
+          ]
+        ],
+        "x": [
+          "0",
+          "0",
+          "12803516093739307420892993207/19807040628566084398385987584",
+          "19804106127877048352927003209/19807040628566084398385987584",
+          "0",
+          "0",
+          "13542987251684712162475024457/19807040628566084398385987584",
+          "2934500689036045458984375/19807040628566084398385987584",
+          "6264053376881372235910963127/19807040628566084398385987584",
+          "7003524534826776977492994377/19807040628566084398385987584"
+        ]
+      },
+      "current_state_sha256": "9bcfb8a16853a46637b46484b5a4be616d7d9437d76037513454180c5ee4a1c9",
+      "denominator_boundary_record": null,
+      "elapsed_worker_seconds": 11.404616874991916,
+      "last_commit": {
+        "file": "step-0024.json",
+        "sha256": "efb39acbfa981cf72073cd763555af6a28b5e19d7e02376836a2ee13fbca6cc2"
+      },
+      "last_complete_oracle": {
+        "file": "oracle-0024.json",
+        "sha256": "57b64e8f456ffd684e40be1cdb4433b1268a8a00ee8aa6484e15ed53e6e1728b"
+      },
+      "last_complete_step": {
+        "file": "step-0024.json",
+        "sha256": "efb39acbfa981cf72073cd763555af6a28b5e19d7e02376836a2ee13fbca6cc2"
+      },
+      "phase": "finished",
+      "record_prepared_monotonic_seconds": 353166.461548083,
+      "schema": "kernel-adaptive-v1",
+      "stop_reason": "combined_gradient_oracle_limit"
+    },
+    "progress": {
+      "committed": false,
+      "counts": {
+        "accepted_steps": 24,
+        "certified_oracles": 23,
+        "coefficient_calculations": 24,
+        "dyadic_cost_evaluations": 168,
+        "gradient_oracles_completed": 23,
+        "graph_evaluations": 94,
+        "kernel_evaluations": 47,
+        "lp_completed": 46,
+        "lp_started": 46,
+        "safe_cost_evaluations": 24,
+        "target_oracles_completed": 23
+      },
+      "cumulative_counts": {
+        "accepted_steps": 24,
+        "certified_oracles": 26,
+        "coefficient_calculations": 24,
+        "dyadic_cost_evaluations": 175,
+        "gradient_oracles_completed": 24,
+        "graph_evaluations": 108,
+        "kernel_evaluations": 54,
+        "lp_completed": 52,
+        "lp_started": 52,
+        "safe_cost_evaluations": 24,
+        "target_oracles_completed": 25
+      },
+      "denominator_boundary_record": null,
+      "elapsed_worker_seconds": 11.405527417024132,
+      "oracle_index": 24,
+      "record_prepared_monotonic_seconds": 353166.462462583,
+      "schema": "kernel-adaptive-v1",
+      "stage": "finished",
+      "stop_reason": "combined_gradient_oracle_limit"
+    },
+    "manifest": {
+      "budget": "3",
+      "cumulative_counts": {
+        "accepted_steps": 0,
+        "certified_oracles": 3,
+        "coefficient_calculations": 0,
+        "dyadic_cost_evaluations": 7,
+        "gradient_oracles_completed": 1,
+        "graph_evaluations": 14,
+        "kernel_evaluations": 7,
+        "lp_completed": 6,
+        "lp_started": 6,
+        "safe_cost_evaluations": 0,
+        "target_oracles_completed": 2
+      },
+      "denominator_bit_limit": 8192,
+      "denominator_boundary_record": null,
+      "eta": "1/90",
+      "expected_python_executable_sha256": "8613b82ac3d429b4ee02d03200da80a1a863b903b71cd54e9bbe65ae6bff3f78",
+      "expected_python_version": "3.14.3",
+      "external_supervisor_required": true,
+      "extra_candidate": "largest dyadic at most gap/(2*max(gap,b_positive+c_positive))",
+      "global_time_limit_seconds": 60,
+      "historical_counts": {
+        "accepted_steps": 0,
+        "certified_oracles": 3,
+        "dyadic_cost_evaluations": 7,
+        "gradient_oracles_completed": 1,
+        "graph_evaluations": 14,
+        "kernel_evaluations": 7,
+        "lp_completed": 6,
+        "lp_started": 6,
+        "target_oracles_completed": 2
+      },
+      "integer_string_conversion_limit": 0,
+      "maximum_combined_gradient_oracles": 24,
+      "maximum_new_gradient_oracles": 23,
+      "n": 10,
+      "objective_coefficients": {
+        "trace_three": 243000,
+        "trace_two": 4050
+      },
+      "old_controls_reexecuted": false,
+      "old_oracle_solves_reexecuted": false,
+      "original_grid": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/16",
+        "1/32",
+        "1/64"
+      ],
+      "protocol_sha256": "29d000d012f85e8a0801ce74156389974591f50c171d7d876417d019197acbe8",
+      "python_executable": "/var/tmp/sage-10.9-current/local/bin/python3",
+      "python_executable_sha256": "8613b82ac3d429b4ee02d03200da80a1a863b903b71cd54e9bbe65ae6bff3f78",
+      "python_version": "3.14.3",
+      "record_prepared_monotonic_seconds": 353155.101275916,
+      "reused_oracle_records": 2,
+      "schema": "kernel-adaptive-v1",
+      "source_bindings": {
+        "direction_kernel_global.md": "5b37349ead4e830a6c229d75f11a60fb32ff554d47e0b06e2d5b247267eba992",
+        "direction_kernel_global.py": "5fa5c86bf30ec0d89cfb4a0a277faebbb850fb86d2b4adf39fb8ae8b1f5c6213",
+        "direction_kernel_global_accept.json": "2539a5d27e649a230b800e43b315d922ed4ec43a28182289c961547fa3333dcb",
+        "direction_kernel_global_artifact/oracle-0000.json": "f4ea9bf4b5d38a5e6ac9d89cf77c80d2cc22476f4d168e16e8c9ec24543809eb",
+        "direction_kernel_global_artifact/oracle-0001.json": "7aa795bb3fa89beccab86c25c28ded8e63c828e7bfd37d551468962bc18045cd",
+        "direction_kernel_global_artifact/step-0001.json": "efefd1e474eb7a3559f1fe5df5302102bfe3e09141edcc201f513b864cdc643d",
+        "direction_kernel_global_artifact/worker-result.json": "d8002b42d401d337943b681a8fd85290a527f8fb8f2fba8871eb224c61fb102e",
+        "direction_kernel_rounding.md": "140811cae6d4d923119a0bef0914c2bba2a7a628acf6f64f4fb4a38690cde656",
+        "direction_kernel_step.md": "b97c5b4f0c01e42d84b0a0f6375a3c385bc32a255eb2359f2c7d41c5077099c2"
+      },
+      "source_sha256": "f64616782d03097c0107db0ab3f8756e05636fb210e24cf551ba29407f883e65",
+      "worker_started_monotonic_seconds": 353155.056925583
+    },
+    "runtime": {
+      "cumulative_counts": {
+        "accepted_steps": 0,
+        "certified_oracles": 3,
+        "coefficient_calculations": 0,
+        "dyadic_cost_evaluations": 7,
+        "gradient_oracles_completed": 1,
+        "graph_evaluations": 14,
+        "kernel_evaluations": 7,
+        "lp_completed": 6,
+        "lp_started": 6,
+        "safe_cost_evaluations": 0,
+        "target_oracles_completed": 2
+      },
+      "denominator_boundary_record": null,
+      "expected_sage_release_date": "2026-05-04",
+      "expected_sage_version_text": "SageMath version 10.9",
+      "integer_string_conversion_limit": 0,
+      "python_executable": "/var/tmp/sage-10.9-current/local/bin/python3",
+      "python_executable_sha256": "8613b82ac3d429b4ee02d03200da80a1a863b903b71cd54e9bbe65ae6bff3f78",
+      "python_version": "3.14.3",
+      "record_prepared_monotonic_seconds": 353157.478905083,
+      "sage_version": "SageMath version 10.9, Release Date: 2026-05-04",
+      "schema": "kernel-adaptive-v1"
+    },
+    "reuse": {
+      "copied_oracles": [
+        {
+          "file": "reused-oracle-0000.json",
+          "sha256": "f4ea9bf4b5d38a5e6ac9d89cf77c80d2cc22476f4d168e16e8c9ec24543809eb"
+        },
+        {
+          "file": "reused-oracle-0001.json",
+          "sha256": "7aa795bb3fa89beccab86c25c28ded8e63c828e7bfd37d551468962bc18045cd"
+        }
+      ],
+      "counts": {
+        "accepted_steps": 0,
+        "certified_oracles": 0,
+        "coefficient_calculations": 0,
+        "dyadic_cost_evaluations": 0,
+        "gradient_oracles_completed": 0,
+        "graph_evaluations": 0,
+        "kernel_evaluations": 0,
+        "lp_completed": 0,
+        "lp_started": 0,
+        "safe_cost_evaluations": 0,
+        "target_oracles_completed": 0
+      },
+      "cumulative_counts": {
+        "accepted_steps": 0,
+        "certified_oracles": 3,
+        "coefficient_calculations": 0,
+        "dyadic_cost_evaluations": 7,
+        "gradient_oracles_completed": 1,
+        "graph_evaluations": 14,
+        "kernel_evaluations": 7,
+        "lp_completed": 6,
+        "lp_started": 6,
+        "safe_cost_evaluations": 0,
+        "target_oracles_completed": 2
+      },
+      "denominator_boundary_record": null,
+      "first_oracle_state_sha256": "e150c3dcf168316558673a946fb1fe2aa67d65a9c0c0ea0bd9c1caaebc8b3cfd",
+      "historical_counts": {
+        "accepted_steps": 0,
+        "certified_oracles": 3,
+        "dyadic_cost_evaluations": 7,
+        "gradient_oracles_completed": 1,
+        "graph_evaluations": 14,
+        "kernel_evaluations": 7,
+        "lp_completed": 6,
+        "lp_started": 6,
+        "target_oracles_completed": 2
+      },
+      "initial_state_sha256": "0962e8bece5e2b59e0601e053b98ed99fc8b9977b90999be2e1f834b4f5945b3",
+      "predecessor_acceptance": {
+        "file": "direction_kernel_global_accept.json",
+        "sha256": "2539a5d27e649a230b800e43b315d922ed4ec43a28182289c961547fa3333dcb",
+        "status": "ACCEPTED"
+      },
+      "record_prepared_monotonic_seconds": 353157.481723458,
+      "schema": "kernel-adaptive-v1",
+      "source_bindings": {
+        "direction_kernel_global.md": "5b37349ead4e830a6c229d75f11a60fb32ff554d47e0b06e2d5b247267eba992",
+        "direction_kernel_global.py": "5fa5c86bf30ec0d89cfb4a0a277faebbb850fb86d2b4adf39fb8ae8b1f5c6213",
+        "direction_kernel_global_accept.json": "2539a5d27e649a230b800e43b315d922ed4ec43a28182289c961547fa3333dcb",
+        "direction_kernel_global_artifact/oracle-0000.json": "f4ea9bf4b5d38a5e6ac9d89cf77c80d2cc22476f4d168e16e8c9ec24543809eb",
+        "direction_kernel_global_artifact/oracle-0001.json": "7aa795bb3fa89beccab86c25c28ded8e63c828e7bfd37d551468962bc18045cd",
+        "direction_kernel_global_artifact/step-0001.json": "efefd1e474eb7a3559f1fe5df5302102bfe3e09141edcc201f513b864cdc643d",
+        "direction_kernel_global_artifact/worker-result.json": "d8002b42d401d337943b681a8fd85290a527f8fb8f2fba8871eb224c61fb102e",
+        "direction_kernel_rounding.md": "140811cae6d4d923119a0bef0914c2bba2a7a628acf6f64f4fb4a38690cde656",
+        "direction_kernel_step.md": "b97c5b4f0c01e42d84b0a0f6375a3c385bc32a255eb2359f2c7d41c5077099c2"
+      }
+    },
+    "worker_result": {
+      "candidate_record": null,
+      "counts": {
+        "accepted_steps": 24,
+        "certified_oracles": 23,
+        "coefficient_calculations": 24,
+        "dyadic_cost_evaluations": 168,
+        "gradient_oracles_completed": 23,
+        "graph_evaluations": 94,
+        "kernel_evaluations": 47,
+        "lp_completed": 46,
+        "lp_started": 46,
+        "safe_cost_evaluations": 24,
+        "target_oracles_completed": 23
+      },
+      "cumulative_counts": {
+        "accepted_steps": 24,
+        "certified_oracles": 26,
+        "coefficient_calculations": 24,
+        "dyadic_cost_evaluations": 175,
+        "gradient_oracles_completed": 24,
+        "graph_evaluations": 108,
+        "kernel_evaluations": 54,
+        "lp_completed": 52,
+        "lp_started": 52,
+        "safe_cost_evaluations": 24,
+        "target_oracles_completed": 25
+      },
+      "current_state_sha256": "9bcfb8a16853a46637b46484b5a4be616d7d9437d76037513454180c5ee4a1c9",
+      "denominator_boundary_record": null,
+      "elapsed_worker_seconds": 11.40503120800713,
+      "full_counterexample_goal_completed": false,
+      "last_commit": {
+        "file": "step-0024.json",
+        "sha256": "efb39acbfa981cf72073cd763555af6a28b5e19d7e02376836a2ee13fbca6cc2"
+      },
+      "last_complete_oracle": {
+        "file": "oracle-0024.json",
+        "sha256": "57b64e8f456ffd684e40be1cdb4433b1268a8a00ee8aa6484e15ed53e6e1728b"
+      },
+      "last_complete_step": {
+        "file": "step-0024.json",
+        "sha256": "efb39acbfa981cf72073cd763555af6a28b5e19d7e02376836a2ee13fbca6cc2"
+      },
+      "record_prepared_monotonic_seconds": 353166.46196325,
+      "schema": "kernel-adaptive-v1",
+      "status": "worker_finished",
+      "stop_reason": "combined_gradient_oracle_limit"
+    },
+    "worker_error": null,
+    "snapshot_errors": [],
+    "canonical_oracle_files": [
+      "oracle-0002.json",
+      "oracle-0003.json",
+      "oracle-0004.json",
+      "oracle-0005.json",
+      "oracle-0006.json",
+      "oracle-0007.json",
+      "oracle-0008.json",
+      "oracle-0009.json",
+      "oracle-0010.json",
+      "oracle-0011.json",
+      "oracle-0012.json",
+      "oracle-0013.json",
+      "oracle-0014.json",
+      "oracle-0015.json",
+      "oracle-0016.json",
+      "oracle-0017.json",
+      "oracle-0018.json",
+      "oracle-0019.json",
+      "oracle-0020.json",
+      "oracle-0021.json",
+      "oracle-0022.json",
+      "oracle-0023.json",
+      "oracle-0024.json"
+    ],
+    "canonical_inherited_oracle_files": [
+      "reused-oracle-0000.json",
+      "reused-oracle-0001.json"
+    ],
+    "canonical_step_files": [
+      "step-0001.json",
+      "step-0002.json",
+      "step-0003.json",
+      "step-0004.json",
+      "step-0005.json",
+      "step-0006.json",
+      "step-0007.json",
+      "step-0008.json",
+      "step-0009.json",
+      "step-0010.json",
+      "step-0011.json",
+      "step-0012.json",
+      "step-0013.json",
+      "step-0014.json",
+      "step-0015.json",
+      "step-0016.json",
+      "step-0017.json",
+      "step-0018.json",
+      "step-0019.json",
+      "step-0020.json",
+      "step-0021.json",
+      "step-0022.json",
+      "step-0023.json",
+      "step-0024.json"
+    ],
+    "observed_canonical_counts": {
+      "oracles": 23,
+      "inherited_oracles": 2,
+      "steps": 24
+    },
+    "checkpoint_reported_step_prefix": [
+      "step-0001.json",
+      "step-0002.json",
+      "step-0003.json",
+      "step-0004.json",
+      "step-0005.json",
+      "step-0006.json",
+      "step-0007.json",
+      "step-0008.json",
+      "step-0009.json",
+      "step-0010.json",
+      "step-0011.json",
+      "step-0012.json",
+      "step-0013.json",
+      "step-0014.json",
+      "step-0015.json",
+      "step-0016.json",
+      "step-0017.json",
+      "step-0018.json",
+      "step-0019.json",
+      "step-0020.json",
+      "step-0021.json",
+      "step-0022.json",
+      "step-0023.json",
+      "step-0024.json"
+    ],
+    "observed_checkpoint_step_prefix": [
+      "step-0001.json",
+      "step-0002.json",
+      "step-0003.json",
+      "step-0004.json",
+      "step-0005.json",
+      "step-0006.json",
+      "step-0007.json",
+      "step-0008.json",
+      "step-0009.json",
+      "step-0010.json",
+      "step-0011.json",
+      "step-0012.json",
+      "step-0013.json",
+      "step-0014.json",
+      "step-0015.json",
+      "step-0016.json",
+      "step-0017.json",
+      "step-0018.json",
+      "step-0019.json",
+      "step-0020.json",
+      "step-0021.json",
+      "step-0022.json",
+      "step-0023.json",
+      "step-0024.json"
+    ],
+    "missing_checkpoint_step_files": [],
+    "checkpoint_transition_oracle_references": [
+      "oracle-0002.json",
+      "oracle-0003.json",
+      "oracle-0004.json",
+      "oracle-0005.json",
+      "oracle-0006.json",
+      "oracle-0007.json",
+      "oracle-0008.json",
+      "oracle-0009.json",
+      "oracle-0010.json",
+      "oracle-0011.json",
+      "oracle-0012.json",
+      "oracle-0013.json",
+      "oracle-0014.json",
+      "oracle-0015.json",
+      "oracle-0016.json",
+      "oracle-0017.json",
+      "oracle-0018.json",
+      "oracle-0019.json",
+      "oracle-0020.json",
+      "oracle-0021.json",
+      "oracle-0022.json",
+      "oracle-0023.json",
+      "oracle-0024.json",
+      "reused-oracle-0000.json",
+      "reused-oracle-0001.json"
+    ],
+    "oracle_files_outside_checkpoint_transition_prefix": [],
+    "inherited_oracle_files_outside_checkpoint_transition_prefix": [],
+    "step_files_outside_checkpoint_prefix": [],
+    "worker_reported_counts": {
+      "checkpoint": {
+        "accepted_steps": 24,
+        "certified_oracles": 23,
+        "coefficient_calculations": 24,
+        "dyadic_cost_evaluations": 168,
+        "gradient_oracles_completed": 23,
+        "graph_evaluations": 94,
+        "kernel_evaluations": 47,
+        "lp_completed": 46,
+        "lp_started": 46,
+        "safe_cost_evaluations": 24,
+        "target_oracles_completed": 23
+      },
+      "progress": {
+        "accepted_steps": 24,
+        "certified_oracles": 23,
+        "coefficient_calculations": 24,
+        "dyadic_cost_evaluations": 168,
+        "gradient_oracles_completed": 23,
+        "graph_evaluations": 94,
+        "kernel_evaluations": 47,
+        "lp_completed": 46,
+        "lp_started": 46,
+        "safe_cost_evaluations": 24,
+        "target_oracles_completed": 23
+      },
+      "worker_result": {
+        "accepted_steps": 24,
+        "certified_oracles": 23,
+        "coefficient_calculations": 24,
+        "dyadic_cost_evaluations": 168,
+        "gradient_oracles_completed": 23,
+        "graph_evaluations": 94,
+        "kernel_evaluations": 47,
+        "lp_completed": 46,
+        "lp_started": 46,
+        "safe_cost_evaluations": 24,
+        "target_oracles_completed": 23
+      },
+      "worker_error": null,
+      "reuse": {
+        "accepted_steps": 0,
+        "certified_oracles": 0,
+        "coefficient_calculations": 0,
+        "dyadic_cost_evaluations": 0,
+        "gradient_oracles_completed": 0,
+        "graph_evaluations": 0,
+        "kernel_evaluations": 0,
+        "lp_completed": 0,
+        "lp_started": 0,
+        "safe_cost_evaluations": 0,
+        "target_oracles_completed": 0
+      }
+    },
+    "worker_reported_cumulative_counts": {
+      "checkpoint": {
+        "accepted_steps": 24,
+        "certified_oracles": 26,
+        "coefficient_calculations": 24,
+        "dyadic_cost_evaluations": 175,
+        "gradient_oracles_completed": 24,
+        "graph_evaluations": 108,
+        "kernel_evaluations": 54,
+        "lp_completed": 52,
+        "lp_started": 52,
+        "safe_cost_evaluations": 24,
+        "target_oracles_completed": 25
+      },
+      "progress": {
+        "accepted_steps": 24,
+        "certified_oracles": 26,
+        "coefficient_calculations": 24,
+        "dyadic_cost_evaluations": 175,
+        "gradient_oracles_completed": 24,
+        "graph_evaluations": 108,
+        "kernel_evaluations": 54,
+        "lp_completed": 52,
+        "lp_started": 52,
+        "safe_cost_evaluations": 24,
+        "target_oracles_completed": 25
+      },
+      "worker_result": {
+        "accepted_steps": 24,
+        "certified_oracles": 26,
+        "coefficient_calculations": 24,
+        "dyadic_cost_evaluations": 175,
+        "gradient_oracles_completed": 24,
+        "graph_evaluations": 108,
+        "kernel_evaluations": 54,
+        "lp_completed": 52,
+        "lp_started": 52,
+        "safe_cost_evaluations": 24,
+        "target_oracles_completed": 25
+      },
+      "worker_error": null,
+      "reuse": {
+        "accepted_steps": 0,
+        "certified_oracles": 3,
+        "coefficient_calculations": 0,
+        "dyadic_cost_evaluations": 7,
+        "gradient_oracles_completed": 1,
+        "graph_evaluations": 14,
+        "kernel_evaluations": 7,
+        "lp_completed": 6,
+        "lp_started": 6,
+        "safe_cost_evaluations": 0,
+        "target_oracles_completed": 2
+      }
+    },
+    "worker_reported_stage": {
+      "checkpoint_phase": "finished",
+      "checkpoint_stop_reason": "combined_gradient_oracle_limit",
+      "progress_stage": "finished",
+      "progress_oracle_index": 24,
+      "progress_lp_role": null,
+      "worker_result_stop_reason": "combined_gradient_oracle_limit"
+    },
+    "prefix_scope": "Checkpoint-reported prefix only; inherited copies are prior accepted evidence, and all complete records outside the prefix remain archived",
+    "partial_files": []
+  },
+  "child_resource": {
+    "user_cpu_seconds": 10.622729,
+    "system_cpu_seconds": 0.43678799999999995,
+    "maximum_rss_native": 270499840,
+    "rss_unit": "bytes"
+  },
+  "record_scope": "New canonical files, inherited copies and raw snapshots are inventoried, not mathematically accepted; temporary files are incomplete",
+  "records_observed_after_group_exit": true,
+  "deadline_semantics": "Terminate at the first scheduled observation of the deadline; raw worker status alone does not establish durable publication before the boundary",
+  "mathematical_acceptance_claim": false,
+  "finalization_scope": "Posttermination file hashing and terminal serialization only"
+}

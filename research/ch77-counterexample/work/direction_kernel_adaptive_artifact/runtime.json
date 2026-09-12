@@ -1,0 +1,25 @@
+{
+  "cumulative_counts": {
+    "accepted_steps": 0,
+    "certified_oracles": 3,
+    "coefficient_calculations": 0,
+    "dyadic_cost_evaluations": 7,
+    "gradient_oracles_completed": 1,
+    "graph_evaluations": 14,
+    "kernel_evaluations": 7,
+    "lp_completed": 6,
+    "lp_started": 6,
+    "safe_cost_evaluations": 0,
+    "target_oracles_completed": 2
+  },
+  "denominator_boundary_record": null,
+  "expected_sage_release_date": "2026-05-04",
+  "expected_sage_version_text": "SageMath version 10.9",
+  "integer_string_conversion_limit": 0,
+  "python_executable": "/var/tmp/sage-10.9-current/local/bin/python3",
+  "python_executable_sha256": "8613b82ac3d429b4ee02d03200da80a1a863b903b71cd54e9bbe65ae6bff3f78",
+  "python_version": "3.14.3",
+  "record_prepared_monotonic_seconds": 353157.478905083,
+  "sage_version": "SageMath version 10.9, Release Date: 2026-05-04",
+  "schema": "kernel-adaptive-v1"
+}
