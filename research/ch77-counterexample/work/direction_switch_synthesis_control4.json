@@ -1,0 +1,595 @@
+{
+  "experiment": "Exact denominator-twelve directed block-reflection synthesis",
+  "mode": "control4",
+  "status": "OPTIMAL",
+  "source_sha256": "e7710a3ca9915b36b3a84163bd4b0a2ab7e49ca985f0840838bcd692f9034937",
+  "protocol_sha256": "8d37985a810b59690435e11e79634b8e268913840f71c231743130a25dc80f4c",
+  "accepted_controls": {},
+  "versions": {
+    "python": "3.13.2",
+    "ortools": "9.15.6755",
+    "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+    "executable": "/private/tmp/ch77-uv-cache/builds-v0/.tmpndSJgF/bin/python"
+  },
+  "started_utc": "2026-09-12T14:48:54.632305+00:00",
+  "solver_calls_started": 1,
+  "domain": {
+    "n": 16,
+    "X": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "denominator": 12,
+    "parent_outdegree_constraint": null,
+    "parent_forbidden_cycle_lengths": [
+      1,
+      2,
+      3
+    ],
+    "incidence_counts": [
+      0,
+      2,
+      4
+    ],
+    "child": "exact SAS reflection",
+    "parent_primal_integer_sum": 48,
+    "parent_dual_integer_sum": 48,
+    "parent_primal_positive": true,
+    "parent_all_primal_and_dual_loads_tight": true,
+    "child_primal_integer_mass_cap": 48,
+    "target_adjacency_free": false,
+    "invertibility_required": false,
+    "indegree_constraint": null,
+    "connectivity_constraint": null,
+    "graph_seed": null,
+    "graph_hint": null,
+    "symmetry_normalization": null,
+    "prescribed_cycle": null,
+    "transported_primal_positivity": null,
+    "control_relabel_new_to_old": [
+      0,
+      1,
+      8,
+      9,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "model": {
+    "variables": 1320,
+    "constraints": 3415,
+    "category": {
+      "parent_independent_X": 12,
+      "child_independent_X": 12,
+      "outside_block_unchanged": 132,
+      "parent_digon": 120,
+      "parent_triangle": 1120,
+      "incidence_count_selector": 96,
+      "exact_reflection": 192,
+      "exact_binary_integer_product": 1440,
+      "parent_tight_primal": 16,
+      "parent_tight_dual": 16,
+      "parent_primal_mass": 1,
+      "parent_dual_mass": 1,
+      "child_primal_cover": 16,
+      "child_primal_mass": 1,
+      "fixed_control_parent": 240
+    },
+    "all_constraints_linear": true,
+    "text_sha256": "4bc44cc986b534263b44c61d9a944eb76de5165f78bee1bff56d34d612437411",
+    "text_bytes": 564052,
+    "binary_sha256": "b43187e598a5c6d0877855cd4328ebd778213c533920c457abe293f951cf705f",
+    "binary_bytes": 114019,
+    "manifest_sha256": "6d51dc707c08a0fc796ecf710de85e7b81c8f11ed5982f71b6894e66deea8346",
+    "manifest_bytes": 370359
+  },
+  "limits": {
+    "mass_cap": 48,
+    "internal_seconds": 5,
+    "external_seconds": 7,
+    "expected": "FEASIBLE_OR_OPTIMAL",
+    "startup_seconds": 20,
+    "workers": 1,
+    "random_seed": 0,
+    "objective": null,
+    "proof_logging": false,
+    "maximum_solver_calls": 1,
+    "restart": false
+  },
+  "solver_ready": {
+    "event": "ready",
+    "ready_monotonic_ns": 333219191724333,
+    "parameters_pbtxt": "random_seed: 0\nmax_time_in_seconds: 5\nlog_search_progress: false\nnum_search_workers: 1"
+  },
+  "solve_wall_seconds": 0.050073042046278715,
+  "response_stats": "CpSolverResponse summary:\nstatus: OPTIMAL\nobjective: 0\nbest_bound: 0\nintegers: 0\nbooleans: 0\nconflicts: 0\nbranches: 0\npropagations: 0\ninteger_propagations: 0\nrestarts: 0\nlp_iterations: 0\nwalltime: 0.046865\nusertime: 0.046866\ndeterministic_time: 0.00017984\ngap_integral: 0\nsolution_fingerprint: 0x1c99cd519d32c1d8\n",
+  "verification": {
+    "checked_variable_domains": 1320,
+    "checked_original_constraints": 3415,
+    "active_linear_constraints": 2551,
+    "literal_reflection_verified": true,
+    "graphs": {
+      "A": {
+        "adjacency": [
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            2,
+            3,
+            10,
+            11
+          ],
+          [
+            2,
+            3,
+            10,
+            11
+          ],
+          [
+            2,
+            3,
+            10,
+            11
+          ],
+          [
+            2,
+            3,
+            10,
+            11
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ]
+        ],
+        "adjacency_sha256": "b64569c8dca2b6c2272ae1bf35cef14322f06616f848ea182a4b1e4ba1092c89",
+        "outdegree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "indegree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "girth": 4,
+        "boolean_girth": 4,
+        "shortest_cycle": [
+          0,
+          6,
+          2,
+          12
+        ]
+      },
+      "H": {
+        "adjacency": [
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            0,
+            1,
+            10,
+            11
+          ],
+          [
+            0,
+            1,
+            10,
+            11
+          ],
+          [
+            0,
+            1,
+            10,
+            11
+          ],
+          [
+            0,
+            1,
+            10,
+            11
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "adjacency_sha256": "388ab49e8978e507d8382d789b3f66f1fc39663bb28d8d28801620da22879266",
+        "outdegree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "indegree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "girth": 4,
+        "boolean_girth": 4,
+        "shortest_cycle": [
+          0,
+          12,
+          2,
+          6
+        ]
+      }
+    },
+    "certificate": {
+      "denominator": 12,
+      "parent_primal_integer": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        9,
+        1,
+        1,
+        1,
+        9,
+        1,
+        9,
+        1,
+        1,
+        1,
+        9
+      ],
+      "parent_primal": [
+        "1/12",
+        "1/12",
+        "1/12",
+        "1/12",
+        "1/12",
+        "3/4",
+        "1/12",
+        "1/12",
+        "1/12",
+        "3/4",
+        "1/12",
+        "3/4",
+        "1/12",
+        "1/12",
+        "1/12",
+        "3/4"
+      ],
+      "parent_dual_integer": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        0,
+        12,
+        0,
+        12,
+        0,
+        0,
+        0,
+        12
+      ],
+      "parent_dual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "parent_exact_optimum": "4",
+      "child_primal_integer": [
+        12,
+        0,
+        12,
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        0
+      ],
+      "child_primal": [
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "child_row_load_integer": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "child_cover_upper_bound": "4",
+      "child_optimality_claimed": false,
+      "strict_full_graph_gain": false
+    }
+  },
+  "worker_returncode": 0,
+  "worker_stderr": "",
+  "resource": {
+    "parent_total_wall_seconds": 0.5196774999494664,
+    "worker_user_cpu_seconds": 0.29959199999999997,
+    "worker_system_cpu_seconds": 0.06994,
+    "worker_maxrss_native": 106577920,
+    "maxrss_unit": "bytes on macOS; KiB on Linux"
+  },
+  "parent_observed_seconds_from_ready": 0.107911458,
+  "artifacts": {
+    "model_text": {
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control4.model.pbtxt",
+      "sha256": "4bc44cc986b534263b44c61d9a944eb76de5165f78bee1bff56d34d612437411",
+      "bytes": 564052
+    },
+    "model_binary": {
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control4.model.pb",
+      "sha256": "b43187e598a5c6d0877855cd4328ebd778213c533920c457abe293f951cf705f",
+      "bytes": 114019
+    },
+    "model_manifest": {
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control4.model.json",
+      "sha256": "6d51dc707c08a0fc796ecf710de85e7b81c8f11ed5982f71b6894e66deea8346",
+      "bytes": 370359
+    },
+    "response_text": {
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control4.response.pbtxt",
+      "sha256": "0e8f7c0ae85c6d70be92e6c86079dfc81284c63a779586e03e98f33549d47c50",
+      "bytes": 16012
+    },
+    "response_binary": {
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control4.response.pb",
+      "sha256": "6f9cb6f5a67969b90097bf5b57e225a4193a83eaa8087fa01c7827c35e788cc7",
+      "bytes": 1361
+    },
+    "assignment": {
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control4.assignment.json",
+      "sha256": "83d32cd579b52c17e5aa453de8652db87adee637a5823b2db47dbb17f9a98708",
+      "bytes": 17929
+    }
+  },
+  "control_passed": true,
+  "independent_infeasibility_proof": false,
+  "interpretation": "A verified cover is an upper bound only; reported INFEASIBLE is not an independently checked exclusion; UNKNOWN supplies no exclusion",
+  "finished_utc": "2026-09-12T14:48:55.155244+00:00"
+}

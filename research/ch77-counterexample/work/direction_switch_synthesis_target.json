@@ -1,0 +1,149 @@
+{
+  "experiment": "Exact denominator-twelve directed block-reflection synthesis",
+  "mode": "target",
+  "status": "UNKNOWN",
+  "source_sha256": "e7710a3ca9915b36b3a84163bd4b0a2ab7e49ca985f0840838bcd692f9034937",
+  "protocol_sha256": "8d37985a810b59690435e11e79634b8e268913840f71c231743130a25dc80f4c",
+  "accepted_controls": {
+    "control4": {
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control4.json",
+      "sha256": "cc7ee3ffa2fe4355b03a3e277e8f3e77a75c0b5eb13472bf04f0865b0305e947"
+    },
+    "control_gain": {
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control_gain.json",
+      "sha256": "362cc5da11ebb984eaa01c6f270f19c47496c6b79babcaece075440704c83f1c"
+    }
+  },
+  "versions": {
+    "python": "3.13.2",
+    "ortools": "9.15.6755",
+    "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+    "executable": "/private/tmp/ch77-uv-cache/builds-v0/.tmpMVzBrG/bin/python"
+  },
+  "started_utc": "2026-09-12T14:49:16.408008+00:00",
+  "solver_calls_started": 1,
+  "domain": {
+    "n": 16,
+    "X": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "denominator": 12,
+    "parent_outdegree_constraint": null,
+    "parent_forbidden_cycle_lengths": [
+      1,
+      2,
+      3
+    ],
+    "incidence_counts": [
+      0,
+      2,
+      4
+    ],
+    "child": "exact SAS reflection",
+    "parent_primal_integer_sum": 48,
+    "parent_dual_integer_sum": 48,
+    "parent_primal_positive": true,
+    "parent_all_primal_and_dual_loads_tight": true,
+    "child_primal_integer_mass_cap": 47,
+    "target_adjacency_free": true,
+    "invertibility_required": false,
+    "indegree_constraint": null,
+    "connectivity_constraint": null,
+    "graph_seed": null,
+    "graph_hint": null,
+    "symmetry_normalization": null,
+    "prescribed_cycle": null,
+    "transported_primal_positivity": null,
+    "control_relabel_new_to_old": null
+  },
+  "model": {
+    "variables": 1320,
+    "constraints": 3175,
+    "category": {
+      "parent_independent_X": 12,
+      "child_independent_X": 12,
+      "outside_block_unchanged": 132,
+      "parent_digon": 120,
+      "parent_triangle": 1120,
+      "incidence_count_selector": 96,
+      "exact_reflection": 192,
+      "exact_binary_integer_product": 1440,
+      "parent_tight_primal": 16,
+      "parent_tight_dual": 16,
+      "parent_primal_mass": 1,
+      "parent_dual_mass": 1,
+      "child_primal_cover": 16,
+      "child_primal_mass": 1
+    },
+    "all_constraints_linear": true,
+    "text_sha256": "e80999b582fb77db50c657c16d1aa654f08c44c12e8d9425b6b74738ccf6d645",
+    "text_bytes": 543282,
+    "binary_sha256": "122c5bd3db460768e3a6add1fa015c68b7cd31b1622421e498b6feccf6755afb",
+    "binary_bytes": 110547,
+    "manifest_sha256": "9da099343e1d7935567e568386e027031d8af5210271f40efbf1bb7d36ae130b",
+    "manifest_bytes": 351509
+  },
+  "limits": {
+    "mass_cap": 47,
+    "internal_seconds": 120,
+    "external_seconds": 122,
+    "expected": null,
+    "startup_seconds": 20,
+    "workers": 1,
+    "random_seed": 0,
+    "objective": null,
+    "proof_logging": false,
+    "maximum_solver_calls": 1,
+    "restart": false
+  },
+  "solver_ready": {
+    "event": "ready",
+    "ready_monotonic_ns": 333240897543541,
+    "parameters_pbtxt": "random_seed: 0\nmax_time_in_seconds: 120\nlog_search_progress: false\nnum_search_workers: 1"
+  },
+  "solve_wall_seconds": 120.00101295899367,
+  "response_stats": "CpSolverResponse summary:\nstatus: UNKNOWN\nobjective: 0\nbest_bound: 0\nintegers: 828\nbooleans: 1323\nconflicts: 2971527\nbranches: 7015701\npropagations: 247098168\ninteger_propagations: 383966684\nrestarts: 2789\nlp_iterations: 0\nwalltime: 120.001\nusertime: 120.001\ndeterministic_time: 152.076\ngap_integral: 0\n",
+  "worker_returncode": 0,
+  "worker_stderr": "",
+  "resource": {
+    "parent_total_wall_seconds": 120.38342445797753,
+    "worker_user_cpu_seconds": 117.871184,
+    "worker_system_cpu_seconds": 1.031852,
+    "worker_maxrss_native": 152977408,
+    "maxrss_unit": "bytes on macOS; KiB on Linux"
+  },
+  "parent_observed_seconds_from_ready": 120.041480417,
+  "artifacts": {
+    "model_text": {
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_target.model.pbtxt",
+      "sha256": "e80999b582fb77db50c657c16d1aa654f08c44c12e8d9425b6b74738ccf6d645",
+      "bytes": 543282
+    },
+    "model_binary": {
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_target.model.pb",
+      "sha256": "122c5bd3db460768e3a6add1fa015c68b7cd31b1622421e498b6feccf6755afb",
+      "bytes": 110547
+    },
+    "model_manifest": {
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_target.model.json",
+      "sha256": "9da099343e1d7935567e568386e027031d8af5210271f40efbf1bb7d36ae130b",
+      "bytes": 351509
+    },
+    "response_text": {
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_target.response.pbtxt",
+      "sha256": "204111bd2bc74d033997dd3f4e43d9a8a60f948673897ee238b60ecd3984163e",
+      "bytes": 270
+    },
+    "response_binary": {
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_target.response.pb",
+      "sha256": "30d7f44068daff4c7f246932b633af59bb7193937b9fa3e5af3c3d367b4dfb45",
+      "bytes": 61
+    }
+  },
+  "independent_infeasibility_proof": false,
+  "interpretation": "A verified cover is an upper bound only; reported INFEASIBLE is not an independently checked exclusion; UNKNOWN supplies no exclusion",
+  "finished_utc": "2026-09-12T14:51:16.796242+00:00"
+}

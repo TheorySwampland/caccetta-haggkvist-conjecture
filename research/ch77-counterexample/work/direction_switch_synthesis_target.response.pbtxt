@@ -1,0 +1,10 @@
+num_booleans: 1323
+num_conflicts: 2971527
+num_branches: 7015701
+num_binary_propagations: 247098168
+num_integer_propagations: 383966684
+wall_time: 120.00064400000001
+user_time: 120.00064400000001
+deterministic_time: 152.07568143340498
+num_restarts: 2789
+num_integers: 828

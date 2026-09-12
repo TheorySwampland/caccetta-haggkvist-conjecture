@@ -1,0 +1,504 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-09-12",
+  "previous_commit": "d3b4a1b3bc176390c324dcf642786d0cbce5bf8a",
+  "previous_goal_turn": "progress: completed and committed closure/reflection diagnostics and independent acceptance",
+  "status": "complete_analytic_screen_and_one_joint_certificate_diagnostic_unknown",
+  "goal_status": "active",
+  "counterexample": false,
+  "new_extremal_benchmark": false,
+  "entry_reread_in_full": true,
+  "direction": "After analytically closing a uniform-degree reflection parent, synthesize heterogeneous adjacency and exact covering certificates jointly; preserve independent construction review and induced-graph comparisons.",
+  "parent_screen": {
+    "note": "direction_switch_parent.md",
+    "domain": {
+      "order": 12,
+      "outdegree": 3,
+      "reflected_independent_block": 4,
+      "incidence_counts": [
+        0,
+        2,
+        4
+      ],
+      "forbidden_directed_cycle_lengths": [
+        1,
+        2,
+        3
+      ],
+      "nonnegative_tight_parent_dual": true
+    },
+    "conclusion": "Parent and reflected full covering optima both equal4; no strict full-cover gain, without invertibility or denominator restriction.",
+    "mechanism": [
+      "If QB=PB for a permutation P, transport any nonnegative tight dual as (P y_X,y_Y), without CQ=CP.",
+      "All six K4 pair types leave only two outside ports; tight dual and short-cycle constraints force a routing contradiction or a regular bipartite graph."
+    ],
+    "equal_size_scope": "Equal reflected/outside blocks exclude strict-gain qualification for an invertible no-digon/no-triangle parent with positive tight primal; invertible equal-block parents themselves can exist.",
+    "introductory_scope_correction": "Independent reviewer supplied k6 B with offsets0,1,3; C=J-B^T,D=0 as an invertible positive-primal example. Root corrected introductory wording before commit; n12 theorem unaffected.",
+    "n12_draft_built": false,
+    "n12_solver_calls": 0,
+    "n12_control_calls": 0,
+    "denominator_extension_selected": false,
+    "review": "Root full proof read and independent derivation of routing cases; additional fresh read-only proof audit passed after introductory scope correction."
+  },
+  "joint_synthesis": {
+    "protocol": "direction_switch_synthesis.md",
+    "result_note": "direction_switch_synthesis_result.md",
+    "domain": {
+      "n": 16,
+      "X": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "denominator": 12,
+      "parent_outdegree_constraint": null,
+      "parent_forbidden_cycle_lengths": [
+        1,
+        2,
+        3
+      ],
+      "incidence_counts": [
+        0,
+        2,
+        4
+      ],
+      "child": "exact SAS reflection",
+      "parent_primal_integer_sum": 48,
+      "parent_dual_integer_sum": 48,
+      "parent_primal_positive": true,
+      "parent_all_primal_and_dual_loads_tight": true,
+      "child_primal_integer_mass_cap": 47,
+      "target_adjacency_free": true,
+      "invertibility_required": false,
+      "indegree_constraint": null,
+      "connectivity_constraint": null,
+      "graph_seed": null,
+      "graph_hint": null,
+      "symmetry_normalization": null,
+      "prescribed_cycle": null,
+      "transported_primal_positivity": null,
+      "control_relabel_new_to_old": null
+    },
+    "exact_certificate": "A p=12*1, A^T q=12*1, p>0, q,z>=0, sum p=sum q=48; H z>=12*1, sum z<=47; H is literal SAS.",
+    "prospective_parent_optimum": "4",
+    "prospective_child_cover_upper_bound": "47/12",
+    "prospective_full_cover_saving_lower_bound": "1/12",
+    "gain_achieved": false,
+    "finite_scope": "Order16, block4, denominator12, positive tight parent primal and tight nonnegative dual; no completeness claim for reflection or counterexample discovery.",
+    "source_review": "Root full-source read and independent static review before execution; source frozen before build/solve.",
+    "source_sha256": "e7710a3ca9915b36b3a84163bd4b0a2ab7e49ca985f0840838bcd692f9034937",
+    "protocol_sha256": "8d37985a810b59690435e11e79634b8e268913840f71c231743130a25dc80f4c",
+    "pre_execution": {
+      "installed_api_inspection": true,
+      "two_variable_api_demonstration_without_solve": true,
+      "final_source_build_only_calls": 1,
+      "build_only_artifact_writes": 0,
+      "abandoned_n12_draft_executed": false
+    },
+    "runtime": {
+      "python": "3.13.2",
+      "ortools": "9.15.6755",
+      "worker_processes_per_call": 1,
+      "random_seed": 0,
+      "objective": null,
+      "solver_calls_total": 3,
+      "control_calls": 2,
+      "target_calls": 1,
+      "automatic_process_restart": false,
+      "target_correction": false,
+      "parameter_growth": false,
+      "exact_lp_calls": 0
+    },
+    "call": {
+      "control4": {
+        "status": "OPTIMAL",
+        "versions": {
+          "python": "3.13.2",
+          "ortools": "9.15.6755",
+          "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+          "executable": "/private/tmp/ch77-uv-cache/builds-v0/.tmpndSJgF/bin/python"
+        },
+        "model": {
+          "variables": 1320,
+          "constraints": 3415,
+          "category": {
+            "parent_independent_X": 12,
+            "child_independent_X": 12,
+            "outside_block_unchanged": 132,
+            "parent_digon": 120,
+            "parent_triangle": 1120,
+            "incidence_count_selector": 96,
+            "exact_reflection": 192,
+            "exact_binary_integer_product": 1440,
+            "parent_tight_primal": 16,
+            "parent_tight_dual": 16,
+            "parent_primal_mass": 1,
+            "parent_dual_mass": 1,
+            "child_primal_cover": 16,
+            "child_primal_mass": 1,
+            "fixed_control_parent": 240
+          },
+          "all_constraints_linear": true,
+          "text_sha256": "4bc44cc986b534263b44c61d9a944eb76de5165f78bee1bff56d34d612437411",
+          "text_bytes": 564052,
+          "binary_sha256": "b43187e598a5c6d0877855cd4328ebd778213c533920c457abe293f951cf705f",
+          "binary_bytes": 114019,
+          "manifest_sha256": "6d51dc707c08a0fc796ecf710de85e7b81c8f11ed5982f71b6894e66deea8346",
+          "manifest_bytes": 370359
+        },
+        "limits": {
+          "mass_cap": 48,
+          "internal_seconds": 5,
+          "external_seconds": 7,
+          "expected": "FEASIBLE_OR_OPTIMAL",
+          "startup_seconds": 20,
+          "workers": 1,
+          "random_seed": 0,
+          "objective": null,
+          "proof_logging": false,
+          "maximum_solver_calls": 1,
+          "restart": false
+        },
+        "accepted_controls": {},
+        "started_utc": "2026-09-12T14:48:54.632305+00:00",
+        "finished_utc": "2026-09-12T14:48:55.155244+00:00",
+        "solve_wall_seconds": 0.050073042046278715,
+        "parent_observed_seconds_from_ready": 0.107911458,
+        "worker_returncode": 0,
+        "resource": {
+          "parent_total_wall_seconds": 0.5196774999494664,
+          "worker_user_cpu_seconds": 0.29959199999999997,
+          "worker_system_cpu_seconds": 0.06994,
+          "worker_maxrss_native": 106577920,
+          "maxrss_unit": "bytes on macOS; KiB on Linux"
+        },
+        "artifacts": {
+          "model_text": {
+            "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control4.model.pbtxt",
+            "sha256": "4bc44cc986b534263b44c61d9a944eb76de5165f78bee1bff56d34d612437411",
+            "bytes": 564052
+          },
+          "model_binary": {
+            "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control4.model.pb",
+            "sha256": "b43187e598a5c6d0877855cd4328ebd778213c533920c457abe293f951cf705f",
+            "bytes": 114019
+          },
+          "model_manifest": {
+            "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control4.model.json",
+            "sha256": "6d51dc707c08a0fc796ecf710de85e7b81c8f11ed5982f71b6894e66deea8346",
+            "bytes": 370359
+          },
+          "response_text": {
+            "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control4.response.pbtxt",
+            "sha256": "0e8f7c0ae85c6d70be92e6c86079dfc81284c63a779586e03e98f33549d47c50",
+            "bytes": 16012
+          },
+          "response_binary": {
+            "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control4.response.pb",
+            "sha256": "6f9cb6f5a67969b90097bf5b57e225a4193a83eaa8087fa01c7827c35e788cc7",
+            "bytes": 1361
+          },
+          "assignment": {
+            "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control4.assignment.json",
+            "sha256": "83d32cd579b52c17e5aa453de8652db87adee637a5823b2db47dbb17f9a98708",
+            "bytes": 17929
+          }
+        }
+      },
+      "control_gain": {
+        "status": "INFEASIBLE",
+        "versions": {
+          "python": "3.13.2",
+          "ortools": "9.15.6755",
+          "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+          "executable": "/private/tmp/ch77-uv-cache/builds-v0/.tmp1EoyWS/bin/python"
+        },
+        "model": {
+          "variables": 1320,
+          "constraints": 3415,
+          "category": {
+            "parent_independent_X": 12,
+            "child_independent_X": 12,
+            "outside_block_unchanged": 132,
+            "parent_digon": 120,
+            "parent_triangle": 1120,
+            "incidence_count_selector": 96,
+            "exact_reflection": 192,
+            "exact_binary_integer_product": 1440,
+            "parent_tight_primal": 16,
+            "parent_tight_dual": 16,
+            "parent_primal_mass": 1,
+            "parent_dual_mass": 1,
+            "child_primal_cover": 16,
+            "child_primal_mass": 1,
+            "fixed_control_parent": 240
+          },
+          "all_constraints_linear": true,
+          "text_sha256": "e4a7523b83188eb3cc6f8d8188f4075f866dbc34b0ea16dead11374a76aeab12",
+          "text_bytes": 564052,
+          "binary_sha256": "58b75b17d77f4f09a8207d0b5df747265d3fa6e6bf8241ccded19d36b1340bac",
+          "binary_bytes": 114019,
+          "manifest_sha256": "d2b17a62db3b364748530f78b4f68a9a75063638e5338a26d7f9878e98c7a07a",
+          "manifest_bytes": 370359
+        },
+        "limits": {
+          "mass_cap": 47,
+          "internal_seconds": 5,
+          "external_seconds": 7,
+          "expected": "INFEASIBLE",
+          "startup_seconds": 20,
+          "workers": 1,
+          "random_seed": 0,
+          "objective": null,
+          "proof_logging": false,
+          "maximum_solver_calls": 1,
+          "restart": false
+        },
+        "accepted_controls": {},
+        "started_utc": "2026-09-12T14:49:02.644697+00:00",
+        "finished_utc": "2026-09-12T14:49:02.985203+00:00",
+        "solve_wall_seconds": 0.0037300840485841036,
+        "parent_observed_seconds_from_ready": 0.041236708,
+        "worker_returncode": 0,
+        "resource": {
+          "parent_total_wall_seconds": 0.33756566600641236,
+          "worker_user_cpu_seconds": 0.275843,
+          "worker_system_cpu_seconds": 0.054466,
+          "worker_maxrss_native": 104136704,
+          "maxrss_unit": "bytes on macOS; KiB on Linux"
+        },
+        "artifacts": {
+          "model_text": {
+            "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control_gain.model.pbtxt",
+            "sha256": "e4a7523b83188eb3cc6f8d8188f4075f866dbc34b0ea16dead11374a76aeab12",
+            "bytes": 564052
+          },
+          "model_binary": {
+            "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control_gain.model.pb",
+            "sha256": "58b75b17d77f4f09a8207d0b5df747265d3fa6e6bf8241ccded19d36b1340bac",
+            "bytes": 114019
+          },
+          "model_manifest": {
+            "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control_gain.model.json",
+            "sha256": "d2b17a62db3b364748530f78b4f68a9a75063638e5338a26d7f9878e98c7a07a",
+            "bytes": 370359
+          },
+          "response_text": {
+            "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control_gain.response.pbtxt",
+            "sha256": "b1999157bd6ef05b649ca9dc2dfd28f987196d48dc17c6839c29270e50f5933d",
+            "bytes": 84
+          },
+          "response_binary": {
+            "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control_gain.response.pb",
+            "sha256": "45e821b60ec9a3a888c63750b3f4e6c2adf557da4e5caa5cd5667a1b38d7ee5d",
+            "bytes": 21
+          }
+        }
+      },
+      "target": {
+        "status": "UNKNOWN",
+        "versions": {
+          "python": "3.13.2",
+          "ortools": "9.15.6755",
+          "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+          "executable": "/private/tmp/ch77-uv-cache/builds-v0/.tmpMVzBrG/bin/python"
+        },
+        "model": {
+          "variables": 1320,
+          "constraints": 3175,
+          "category": {
+            "parent_independent_X": 12,
+            "child_independent_X": 12,
+            "outside_block_unchanged": 132,
+            "parent_digon": 120,
+            "parent_triangle": 1120,
+            "incidence_count_selector": 96,
+            "exact_reflection": 192,
+            "exact_binary_integer_product": 1440,
+            "parent_tight_primal": 16,
+            "parent_tight_dual": 16,
+            "parent_primal_mass": 1,
+            "parent_dual_mass": 1,
+            "child_primal_cover": 16,
+            "child_primal_mass": 1
+          },
+          "all_constraints_linear": true,
+          "text_sha256": "e80999b582fb77db50c657c16d1aa654f08c44c12e8d9425b6b74738ccf6d645",
+          "text_bytes": 543282,
+          "binary_sha256": "122c5bd3db460768e3a6add1fa015c68b7cd31b1622421e498b6feccf6755afb",
+          "binary_bytes": 110547,
+          "manifest_sha256": "9da099343e1d7935567e568386e027031d8af5210271f40efbf1bb7d36ae130b",
+          "manifest_bytes": 351509
+        },
+        "limits": {
+          "mass_cap": 47,
+          "internal_seconds": 120,
+          "external_seconds": 122,
+          "expected": null,
+          "startup_seconds": 20,
+          "workers": 1,
+          "random_seed": 0,
+          "objective": null,
+          "proof_logging": false,
+          "maximum_solver_calls": 1,
+          "restart": false
+        },
+        "accepted_controls": {
+          "control4": {
+            "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control4.json",
+            "sha256": "cc7ee3ffa2fe4355b03a3e277e8f3e77a75c0b5eb13472bf04f0865b0305e947"
+          },
+          "control_gain": {
+            "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control_gain.json",
+            "sha256": "362cc5da11ebb984eaa01c6f270f19c47496c6b79babcaece075440704c83f1c"
+          }
+        },
+        "started_utc": "2026-09-12T14:49:16.408008+00:00",
+        "finished_utc": "2026-09-12T14:51:16.796242+00:00",
+        "solve_wall_seconds": 120.00101295899367,
+        "parent_observed_seconds_from_ready": 120.041480417,
+        "worker_returncode": 0,
+        "resource": {
+          "parent_total_wall_seconds": 120.38342445797753,
+          "worker_user_cpu_seconds": 117.871184,
+          "worker_system_cpu_seconds": 1.031852,
+          "worker_maxrss_native": 152977408,
+          "maxrss_unit": "bytes on macOS; KiB on Linux"
+        },
+        "artifacts": {
+          "model_text": {
+            "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_target.model.pbtxt",
+            "sha256": "e80999b582fb77db50c657c16d1aa654f08c44c12e8d9425b6b74738ccf6d645",
+            "bytes": 543282
+          },
+          "model_binary": {
+            "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_target.model.pb",
+            "sha256": "122c5bd3db460768e3a6add1fa015c68b7cd31b1622421e498b6feccf6755afb",
+            "bytes": 110547
+          },
+          "model_manifest": {
+            "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_target.model.json",
+            "sha256": "9da099343e1d7935567e568386e027031d8af5210271f40efbf1bb7d36ae130b",
+            "bytes": 351509
+          },
+          "response_text": {
+            "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_target.response.pbtxt",
+            "sha256": "204111bd2bc74d033997dd3f4e43d9a8a60f948673897ee238b60ecd3984163e",
+            "bytes": 270
+          },
+          "response_binary": {
+            "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_target.response.pb",
+            "sha256": "30d7f44068daff4c7f246932b633af59bb7193937b9fa3e5af3c3d367b4dfb45",
+            "bytes": 61
+          }
+        }
+      }
+    },
+    "target_return": {
+      "status": "UNKNOWN",
+      "normal_worker_exit": true,
+      "external_kill_needed": false,
+      "candidate_assignment": false,
+      "conflicts": 2971527,
+      "branches": 7015701,
+      "internal_search_restarts": 2789,
+      "internal_restarts_are_not_extra_calls": true,
+      "target_exclusion": false
+    }
+  },
+  "independent_acceptance": {
+    "record": "direction_switch_synthesis_accept.json",
+    "status": "ACCEPTED",
+    "executions": 1,
+    "elapsed_seconds": 0.11446325003635138,
+    "python": "3.13.2",
+    "limit_seconds": 60,
+    "source_sha256": "ce9ed5c71b7f84ba6ecacae75a67564e1b48b62f7dfb28082b7526560d9457d3",
+    "semantic_constraint_reconstruction": {
+      "control4": 3415,
+      "control_gain": 3415,
+      "target": 3175
+    },
+    "variables_checked": 1320,
+    "positive_control_constraints_checked": 3415,
+    "target_is_control_gain_without_240_parent_pins": true,
+    "control4_differs_only_in_child_mass_cap": true,
+    "similarity": "M=2S; M^2=4I and all256 entries MAM=4H checked; exact closed-walk trace equality through16.",
+    "graph_verification": "BFS and Boolean girth, exact supplied rational certificates, explicit shortest cycles and induced cycle controls.",
+    "negative_control_proof": "Summing Hz>=12 gives4*sum(z)>=192, contradicting sum(z)<=47",
+    "negative_control_scope": "Independent infeasibility certificate for the fixed control only",
+    "target": {
+      "mathematical_target_exclusion_claimed": false,
+      "observed_seconds_from_ready": 120.041480417,
+      "scope": "UNKNOWN with no assignment or candidate; neither SAT nor an infeasibility conclusion",
+      "solve_wall_seconds": 120.00101295899367,
+      "status": "UNKNOWN",
+      "worker_returncode": 0
+    },
+    "raw_protobuf_scope": "All raw hashes checked; complete logical model reconstructed from manifest; response solution checked against full assignment",
+    "new_solver_calls": 0,
+    "optimizer_calls": 0
+  },
+  "independent_shear": {
+    "note": "direction_shear.md",
+    "hypothesis": "D loopless without sinks, distinct u,v, Nminus(u) subset Nminus(v), disjoint outgoing rows.",
+    "operator": "T=I+E_uv; A prime=T A T^-1=A+E_uv A-A E_uv. Union v row into u and delete p->v for p->u.",
+    "return": "Every closed-walk count and actual girth preserved.",
+    "comparison": "D-u has one fewer vertex, at least child minimum outdegree and girth; each full child cover transfers at identical mass by y_v=x_u+x_v.",
+    "support_scope": "Same domination for child-induced graphs retaining both u,v; omitting u while retaining v is edge deletion with potentially changed girth; retaining u without v is outside transfer proof.",
+    "new_graph_or_parent_selected": false,
+    "computation_calls": 0,
+    "review": "Root full derivation and separate independent analytic review.",
+    "other_fresh_proposal": "Conditional inverse suppression overlapped existing operation; no qualifying parent or new run."
+  },
+  "historical_record": {
+    "older_audits_checked": 64,
+    "old_audits_modified": false,
+    "old_execution_fields_modified": false,
+    "previous_commit_binds_prior_record": true
+  },
+  "source_resolution": {
+    "kind": "record_commit",
+    "record_path": "research/ch77-counterexample/output/reflection-synthesis-check.json",
+    "path_base": "research/ch77-counterexample/work",
+    "rule": "Resolve top-level source_sha256 against the unique Git commit introducing this immutable audit path, using git log --diff-filter=A from repository root. Before its first commit only, use worktree bytes. Missing or ambiguous history after commit is unresolved, never a live-tree fallback. Corrections require a new audit path."
+  },
+  "source_sha256": {
+    "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
+    "../README.md": "11cd7866b91caecd580280c275744827b11477a7a669845bacadb7ab300ffbd2",
+    "../output/report.md": "668fda54f0243142842ddd6c9867b89cdeb11eb1d91bf5344bd7994ce703ba08",
+    "../.python-version": "f8237a9fc32a95b709a7ebe37ce43ffe209e90001405f777fc6075d93bce1eb8",
+    "direction.md": "3d912a084062b5426be22f71558441b33fab74071f87e575e05f39982bbf3080",
+    "log.md": "c3ff7ee3c9ff8804ad9b40197a48053e485ae9ebcaa17781e4f7c4500ddd3c76",
+    "direction_switch.md": "f62cee1447c48f96e539f4c40a1ed1cff860e9af4274e538924e29d2c826f400",
+    "direction_switch_gain.md": "81d6f370553f14937736cc404d24461fcdcee6b1593d1445e3cb2425f364360c",
+    "direction_switch.json": "8d7822d2947296713fb0661607635c791539ce81c1987e76a62fa6d01d4a0b77",
+    "direction_switch_parent.md": "578022cac5c9946e2b4b5faac52a272ec86c84769b5b23d54af2bb8e22201ed9",
+    "direction_shear.md": "6d17fb61e560467428f39329264648243ec67d75d12206f5353b129e50458f55",
+    "direction_switch_synthesis.md": "8d37985a810b59690435e11e79634b8e268913840f71c231743130a25dc80f4c",
+    "direction_switch_synthesis.py": "e7710a3ca9915b36b3a84163bd4b0a2ab7e49ca985f0840838bcd692f9034937",
+    "direction_switch_synthesis_accept.json": "9d64b7b35e011bed31b6c864bcd92b1db49dae22983bb0caccfe3360d461464c",
+    "direction_switch_synthesis_accept.py": "ce9ed5c71b7f84ba6ecacae75a67564e1b48b62f7dfb28082b7526560d9457d3",
+    "direction_switch_synthesis_control4.assignment.json": "83d32cd579b52c17e5aa453de8652db87adee637a5823b2db47dbb17f9a98708",
+    "direction_switch_synthesis_control4.json": "cc7ee3ffa2fe4355b03a3e277e8f3e77a75c0b5eb13472bf04f0865b0305e947",
+    "direction_switch_synthesis_control4.model.json": "6d51dc707c08a0fc796ecf710de85e7b81c8f11ed5982f71b6894e66deea8346",
+    "direction_switch_synthesis_control4.model.pb": "b43187e598a5c6d0877855cd4328ebd778213c533920c457abe293f951cf705f",
+    "direction_switch_synthesis_control4.model.pbtxt": "4bc44cc986b534263b44c61d9a944eb76de5165f78bee1bff56d34d612437411",
+    "direction_switch_synthesis_control4.response.pb": "6f9cb6f5a67969b90097bf5b57e225a4193a83eaa8087fa01c7827c35e788cc7",
+    "direction_switch_synthesis_control4.response.pbtxt": "0e8f7c0ae85c6d70be92e6c86079dfc81284c63a779586e03e98f33549d47c50",
+    "direction_switch_synthesis_control_gain.json": "362cc5da11ebb984eaa01c6f270f19c47496c6b79babcaece075440704c83f1c",
+    "direction_switch_synthesis_control_gain.model.json": "d2b17a62db3b364748530f78b4f68a9a75063638e5338a26d7f9878e98c7a07a",
+    "direction_switch_synthesis_control_gain.model.pb": "58b75b17d77f4f09a8207d0b5df747265d3fa6e6bf8241ccded19d36b1340bac",
+    "direction_switch_synthesis_control_gain.model.pbtxt": "e4a7523b83188eb3cc6f8d8188f4075f866dbc34b0ea16dead11374a76aeab12",
+    "direction_switch_synthesis_control_gain.response.pb": "45e821b60ec9a3a888c63750b3f4e6c2adf557da4e5caa5cd5667a1b38d7ee5d",
+    "direction_switch_synthesis_control_gain.response.pbtxt": "b1999157bd6ef05b649ca9dc2dfd28f987196d48dc17c6839c29270e50f5933d",
+    "direction_switch_synthesis_result.md": "d643fdcf40103ad257cd9966afda9eea502bda172241abb0683dee23307cf7de",
+    "direction_switch_synthesis_target.json": "af6dfb436341c963580c418805dc3d9897777bc1aaedf78b466c8d4fb08836a8",
+    "direction_switch_synthesis_target.model.json": "9da099343e1d7935567e568386e027031d8af5210271f40efbf1bb7d36ae130b",
+    "direction_switch_synthesis_target.model.pb": "122c5bd3db460768e3a6add1fa015c68b7cd31b1622421e498b6feccf6755afb",
+    "direction_switch_synthesis_target.model.pbtxt": "e80999b582fb77db50c657c16d1aa654f08c44c12e8d9425b6b74738ccf6d645",
+    "direction_switch_synthesis_target.response.pb": "30d7f44068daff4c7f246932b633af59bb7193937b9fa3e5af3c3d367b4dfb45",
+    "direction_switch_synthesis_target.response.pbtxt": "204111bd2bc74d033997dd3f4e43d9a8a60f948673897ee238b60ecd3984163e"
+  }
+}

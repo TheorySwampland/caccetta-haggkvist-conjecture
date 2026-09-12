@@ -1,0 +1,1639 @@
+{
+  "control4": {
+    "active_linear_constraints": 2551,
+    "certificate": {
+      "child_cover_upper_bound": "4",
+      "child_optimality_claimed": false,
+      "child_primal": [
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "child_primal_integer": [
+        12,
+        0,
+        12,
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        0
+      ],
+      "child_row_load_integer": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "denominator": 12,
+      "parent_dual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "parent_dual_integer": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        0,
+        12,
+        0,
+        12,
+        0,
+        0,
+        0,
+        12
+      ],
+      "parent_exact_optimum": "4",
+      "parent_primal": [
+        "1/12",
+        "1/12",
+        "1/12",
+        "1/12",
+        "1/12",
+        "3/4",
+        "1/12",
+        "1/12",
+        "1/12",
+        "3/4",
+        "1/12",
+        "3/4",
+        "1/12",
+        "1/12",
+        "1/12",
+        "3/4"
+      ],
+      "parent_primal_integer": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        9,
+        1,
+        1,
+        1,
+        9,
+        1,
+        9,
+        1,
+        1,
+        1,
+        9
+      ],
+      "strict_full_graph_gain": false
+    },
+    "child_counterexample_cover": false,
+    "constraints_checked": 3415,
+    "full_graph_gain_lower_bound": "0",
+    "graphs": {
+      "A": {
+        "adjacency": [
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            2,
+            3,
+            10,
+            11
+          ],
+          [
+            2,
+            3,
+            10,
+            11
+          ],
+          [
+            2,
+            3,
+            10,
+            11
+          ],
+          [
+            2,
+            3,
+            10,
+            11
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ]
+        ],
+        "adjacency_sha256": "b64569c8dca2b6c2272ae1bf35cef14322f06616f848ea182a4b1e4ba1092c89",
+        "girth": 4,
+        "indegree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "induced_cycle_control": {
+          "adjacency": [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              0
+            ]
+          ],
+          "exact_cover": "4",
+          "gap": "1",
+          "labels": [
+            0,
+            6,
+            2,
+            12
+          ]
+        },
+        "outdegree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "shortest_cycle": [
+          0,
+          6,
+          2,
+          12
+        ]
+      },
+      "H": {
+        "adjacency": [
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            0,
+            1,
+            10,
+            11
+          ],
+          [
+            0,
+            1,
+            10,
+            11
+          ],
+          [
+            0,
+            1,
+            10,
+            11
+          ],
+          [
+            0,
+            1,
+            10,
+            11
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "adjacency_sha256": "388ab49e8978e507d8382d789b3f66f1fc39663bb28d8d28801620da22879266",
+        "girth": 4,
+        "indegree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "induced_cycle_control": {
+          "adjacency": [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              0
+            ]
+          ],
+          "exact_cover": "4",
+          "gap": "1",
+          "labels": [
+            0,
+            12,
+            2,
+            6
+          ]
+        },
+        "outdegree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "shortest_cycle": [
+          0,
+          12,
+          2,
+          6
+        ]
+      }
+    },
+    "parent_counterexample_cover": false,
+    "scope": "Parent optimum certified; child supplied cover is an upper bound, with no optimizer or expansion here",
+    "similarity": {
+      "MAM_equals_4H_entries_checked": 256,
+      "M_squared_equals_4I": true,
+      "literal_reflection_agrees": true,
+      "scaled_reflection_matrix": [
+        [
+          -1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "trace_A_powers_1_to_16": [
+        0,
+        0,
+        0,
+        1024,
+        0,
+        0,
+        0,
+        262144,
+        0,
+        0,
+        0,
+        67108864,
+        0,
+        0,
+        0,
+        17179869184
+      ],
+      "trace_H_powers_1_to_16": [
+        0,
+        0,
+        0,
+        1024,
+        0,
+        0,
+        0,
+        262144,
+        0,
+        0,
+        0,
+        67108864,
+        0,
+        0,
+        0,
+        17179869184
+      ]
+    },
+    "variables_checked": 1320
+  },
+  "control4_differs_only_in_child_mass_cap": true,
+  "control_gain_certificate": {
+    "child_integer_mass_lower_bound": 48,
+    "each_column_multiplicity": 4,
+    "exact_parent_and_child_cover": "4",
+    "fixed_cap": 47,
+    "graphs": {
+      "A": {
+        "adjacency": [
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            2,
+            3,
+            10,
+            11
+          ],
+          [
+            2,
+            3,
+            10,
+            11
+          ],
+          [
+            2,
+            3,
+            10,
+            11
+          ],
+          [
+            2,
+            3,
+            10,
+            11
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ]
+        ],
+        "adjacency_sha256": "b64569c8dca2b6c2272ae1bf35cef14322f06616f848ea182a4b1e4ba1092c89",
+        "girth": 4,
+        "indegree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "induced_cycle_control": {
+          "adjacency": [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              0
+            ]
+          ],
+          "exact_cover": "4",
+          "gap": "1",
+          "labels": [
+            0,
+            6,
+            2,
+            12
+          ]
+        },
+        "outdegree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "shortest_cycle": [
+          0,
+          6,
+          2,
+          12
+        ]
+      },
+      "H": {
+        "adjacency": [
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            6,
+            7,
+            8,
+            9
+          ],
+          [
+            0,
+            1,
+            10,
+            11
+          ],
+          [
+            0,
+            1,
+            10,
+            11
+          ],
+          [
+            0,
+            1,
+            10,
+            11
+          ],
+          [
+            0,
+            1,
+            10,
+            11
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "adjacency_sha256": "388ab49e8978e507d8382d789b3f66f1fc39663bb28d8d28801620da22879266",
+        "girth": 4,
+        "indegree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "induced_cycle_control": {
+          "adjacency": [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              0
+            ]
+          ],
+          "exact_cover": "4",
+          "gap": "1",
+          "labels": [
+            0,
+            12,
+            2,
+            6
+          ]
+        },
+        "outdegree": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "shortest_cycle": [
+          0,
+          12,
+          2,
+          6
+        ]
+      }
+    },
+    "proof": "Summing Hz>=12 gives4*sum(z)>=192, contradicting sum(z)<=47",
+    "scope": "Independent infeasibility certificate for the fixed control only",
+    "similarity": {
+      "MAM_equals_4H_entries_checked": 256,
+      "M_squared_equals_4I": true,
+      "literal_reflection_agrees": true,
+      "scaled_reflection_matrix": [
+        [
+          -1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "trace_A_powers_1_to_16": [
+        0,
+        0,
+        0,
+        1024,
+        0,
+        0,
+        0,
+        262144,
+        0,
+        0,
+        0,
+        67108864,
+        0,
+        0,
+        0,
+        17179869184
+      ],
+      "trace_H_powers_1_to_16": [
+        0,
+        0,
+        0,
+        1024,
+        0,
+        0,
+        0,
+        262144,
+        0,
+        0,
+        0,
+        67108864,
+        0,
+        0,
+        0,
+        17179869184
+      ]
+    },
+    "sum_child_row_demands": 192,
+    "uniform_dual": [
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4"
+    ],
+    "uniform_primal": [
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4"
+    ]
+  },
+  "elapsed_seconds": 0.11446325003635138,
+  "limit_seconds": 60,
+  "new_solver_calls": 0,
+  "optimizer_calls": 0,
+  "python": "3.13.2",
+  "raw_protobuf_scope": "All raw hashes checked; complete logical model reconstructed from manifest; response solution checked against full assignment",
+  "semantic_constraint_reconstruction": {
+    "control4": 3415,
+    "control_gain": 3415,
+    "target": 3175
+  },
+  "source_binding": {
+    "direction_switch_synthesis.md": {
+      "bytes": 8670,
+      "sha256": "8d37985a810b59690435e11e79634b8e268913840f71c231743130a25dc80f4c"
+    },
+    "direction_switch_synthesis.py": {
+      "bytes": 23887,
+      "sha256": "e7710a3ca9915b36b3a84163bd4b0a2ab7e49ca985f0840838bcd692f9034937"
+    },
+    "direction_switch_synthesis_accept.py": {
+      "bytes": 24611,
+      "sha256": "ce9ed5c71b7f84ba6ecacae75a67564e1b48b62f7dfb28082b7526560d9457d3"
+    },
+    "direction_switch_synthesis_control4.assignment.json": {
+      "bytes": 17929,
+      "sha256": "83d32cd579b52c17e5aa453de8652db87adee637a5823b2db47dbb17f9a98708"
+    },
+    "direction_switch_synthesis_control4.json": {
+      "bytes": 12278,
+      "sha256": "cc7ee3ffa2fe4355b03a3e277e8f3e77a75c0b5eb13472bf04f0865b0305e947"
+    },
+    "direction_switch_synthesis_control4.model.json": {
+      "bytes": 370359,
+      "sha256": "6d51dc707c08a0fc796ecf710de85e7b81c8f11ed5982f71b6894e66deea8346"
+    },
+    "direction_switch_synthesis_control4.model.pb": {
+      "bytes": 114019,
+      "sha256": "b43187e598a5c6d0877855cd4328ebd778213c533920c457abe293f951cf705f"
+    },
+    "direction_switch_synthesis_control4.model.pbtxt": {
+      "bytes": 564052,
+      "sha256": "4bc44cc986b534263b44c61d9a944eb76de5165f78bee1bff56d34d612437411"
+    },
+    "direction_switch_synthesis_control4.response.pb": {
+      "bytes": 1361,
+      "sha256": "6f9cb6f5a67969b90097bf5b57e225a4193a83eaa8087fa01c7827c35e788cc7"
+    },
+    "direction_switch_synthesis_control4.response.pbtxt": {
+      "bytes": 16012,
+      "sha256": "0e8f7c0ae85c6d70be92e6c86079dfc81284c63a779586e03e98f33549d47c50"
+    },
+    "direction_switch_synthesis_control_gain.json": {
+      "bytes": 5601,
+      "sha256": "362cc5da11ebb984eaa01c6f270f19c47496c6b79babcaece075440704c83f1c"
+    },
+    "direction_switch_synthesis_control_gain.model.json": {
+      "bytes": 370359,
+      "sha256": "d2b17a62db3b364748530f78b4f68a9a75063638e5338a26d7f9878e98c7a07a"
+    },
+    "direction_switch_synthesis_control_gain.model.pb": {
+      "bytes": 114019,
+      "sha256": "58b75b17d77f4f09a8207d0b5df747265d3fa6e6bf8241ccded19d36b1340bac"
+    },
+    "direction_switch_synthesis_control_gain.model.pbtxt": {
+      "bytes": 564052,
+      "sha256": "e4a7523b83188eb3cc6f8d8188f4075f866dbc34b0ea16dead11374a76aeab12"
+    },
+    "direction_switch_synthesis_control_gain.response.pb": {
+      "bytes": 21,
+      "sha256": "45e821b60ec9a3a888c63750b3f4e6c2adf557da4e5caa5cd5667a1b38d7ee5d"
+    },
+    "direction_switch_synthesis_control_gain.response.pbtxt": {
+      "bytes": 84,
+      "sha256": "b1999157bd6ef05b649ca9dc2dfd28f987196d48dc17c6839c29270e50f5933d"
+    },
+    "direction_switch_synthesis_target.json": {
+      "bytes": 5912,
+      "sha256": "af6dfb436341c963580c418805dc3d9897777bc1aaedf78b466c8d4fb08836a8"
+    },
+    "direction_switch_synthesis_target.model.json": {
+      "bytes": 351509,
+      "sha256": "9da099343e1d7935567e568386e027031d8af5210271f40efbf1bb7d36ae130b"
+    },
+    "direction_switch_synthesis_target.model.pb": {
+      "bytes": 110547,
+      "sha256": "122c5bd3db460768e3a6add1fa015c68b7cd31b1622421e498b6feccf6755afb"
+    },
+    "direction_switch_synthesis_target.model.pbtxt": {
+      "bytes": 543282,
+      "sha256": "e80999b582fb77db50c657c16d1aa654f08c44c12e8d9425b6b74738ccf6d645"
+    },
+    "direction_switch_synthesis_target.response.pb": {
+      "bytes": 61,
+      "sha256": "30d7f44068daff4c7f246932b633af59bb7193937b9fa3e5af3c3d367b4dfb45"
+    },
+    "direction_switch_synthesis_target.response.pbtxt": {
+      "bytes": 270,
+      "sha256": "204111bd2bc74d033997dd3f4e43d9a8a60f948673897ee238b60ecd3984163e"
+    }
+  },
+  "status": "ACCEPTED",
+  "target": {
+    "mathematical_target_exclusion_claimed": false,
+    "observed_seconds_from_ready": 120.041480417,
+    "scope": "UNKNOWN with no assignment or candidate; neither SAT nor an infeasibility conclusion",
+    "solve_wall_seconds": 120.00101295899367,
+    "status": "UNKNOWN",
+    "worker_returncode": 0
+  },
+  "target_is_control_gain_without_240_parent_pins": true
+}
