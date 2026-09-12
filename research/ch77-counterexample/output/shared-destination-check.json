@@ -250,5 +250,11 @@
     "../output/geometry-direction-check.json": "cf0f7aebba4ac68c8de55581c069d5f4652412df76dd1c674dca6e1ff32fcf52",
     "../output/irregular-direction-check.json": "183ae81b1554770a79ce1165baacf464b6710f3adf112398157cd93ffec77190",
     "../output/reset-compression-check.json": "4f69a5b23ef3056dd51bccf6ac94085239b82270c43252c51ecaf4f4d1b7fffd"
+  },
+  "source_resolution": {
+    "kind": "git_revision",
+    "revision": "e1548f8884e41a49093132051c99530b2a0f0787",
+    "path_base": "research/ch77-counterexample/work",
+    "scope": "Resolve this top-level source_sha256 map against the preserved last-verified snapshot, not the current worktree. This is not a claim that every historical execution occurred at this revision; nested execution and proposal bindings retain their recorded meanings."
   }
 }

@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-09-12",
+  "previous_commit": "e1548f8884e41a49093132051c99530b2a0f0787",
+  "status": "completed_direction_reassessment_and_bounded_diagnostic",
+  "counterexample": false,
+  "new_extremal_benchmark": false,
+  "goal_status": "active",
+  "entry_reread_in_full": true,
+  "direction": {
+    "finding": "Earlier literal circulant concentration evolved into methodological concentration on transparent templates, one cover optimum, selected supports and short pilots.",
+    "qualification": "Recent majority, reset, geometry and incidence mechanisms did change real graph structure; they are not all local circulant variants.",
+    "existing_renewal_rule_required_benchmark_win": false,
+    "change": [
+      "Finite constructive development window: calibration, one unplanted diagnostic, at most one evidence-based correction.",
+      "Computed girth is allowed for complete irregular adjacency; a clean return theorem is not required for admission.",
+      "Keep relevant original graphs and independently selected induced graphs with distinct actual-girth and covering-mass tradeoffs.",
+      "Do not normalize every discovery parent to exact minimum outdegree.",
+      "No automatic local variant, parameter growth, historical UNKNOWN retry, or larger neighboring exclusion."
+    ],
+    "remaining_bottleneck": "Global freedom still allowed the solver to reconstruct a familiar critical circulant through three nearly matching parents. The remaining stage needs a named hypothesis beyond forbidding this one output or changing parameters."
+  },
+  "support_selection": {
+    "scope": "One planted 70-vertex wrapper around the previously recorded noncirculant64 core; no parameter scan or LP.",
+    "unique_full_row_cover": "3",
+    "unique_positive_support": {
+      "order": 3,
+      "girth": 3,
+      "cover": "3",
+      "gap": "1"
+    },
+    "independent_induced_core": {
+      "order": 64,
+      "girth": 4,
+      "cover": "64/21",
+      "gap": "1/21"
+    },
+    "primitive_integer_slack_both_controls": 1,
+    "shortest_cycle_deletion_branches": 3,
+    "all_branches_recover_literal_core": true,
+    "important_scope": "Core rows are evaluated after deleting wrapper vertices; the core is not a feasible support of the original full-row LP.",
+    "all_optima_sampling_sufficient_for_this_example": false
+  },
+  "hall_result": {
+    "exact_projection": "Old dual packing plus z({x:J_x subset U})<=|U| for every auxiliary-destination set U.",
+    "threshold_equivalence": "tau(full attachment)<=g-1 iff the old packing with only |U|<=g-2 Hall cuts has optimum<=g-1.",
+    "admissible_gap_bound": "For surviving Z=g-1+Delta>g-1, tau>=g-1+Delta/(ceil(g/2)+Delta).",
+    "fixed_gain": "4 to7/2 uses only a positive three-destination defect at g4 and cannot cross threshold3 by that defect alone.",
+    "higher_girth_induced_graphs_excluded": false,
+    "new_graph_scan_or_lp": false
+  },
+  "phase_product": {
+    "full_graphs": 2,
+    "strong_components": 4,
+    "full_order_each": 225,
+    "prescribed_component_gain": "25/36",
+    "minimum_component_cover_both": "25/3",
+    "component_girth": 4,
+    "gain_after_both_select_components": "0",
+    "full_bipartite_tournament_product_exclusion": "tau>=g=4, distinguishing actual periods2 and4.",
+    "arbitrary_correlated_supports_excluded": false,
+    "all_optimal_supports_enumerated": false
+  },
+  "convex_operator": {
+    "primary_source": {
+      "author": "Pierre Charbit",
+      "title": "Circuits in Graphs and Digraphs via Embeddings",
+      "version": "Doctoral thesis defended 2005-12-12; English PDF",
+      "section": "5.3, printed pages 64-68; convex iteration on pages 67-68",
+      "url": "https://www.irif.fr/~charbit/Recherche/publis/these_en.pdf",
+      "retrieved": "2026-09-12",
+      "bytes": 721084,
+      "sha256": "e814029d8612c9133086698c89960830dab064b4a79ca56e444e1e8facbe690f",
+      "local_pdf_hash_verified": true
+    },
+    "source_printed_pages_67_68_visually_checked": true,
+    "threshold": "strictly greater than1-1/k",
+    "general_girth_preservation_reviewed": true,
+    "iterated_generation_scope": "All loopless digraphs with no cycle of length<=k, starting from all labeled total-order tournaments; complete acyclic base supplied.",
+    "efficient_generation_claimed": false,
+    "degree_obstruction": "A parental maximum outdegree cap d0<=k-1 persists under iteration.",
+    "consensus_limitation": "Each nonempty child has expected missing parental overlap less than1/k of its arc set.",
+    "planted_control": {
+      "order": 8,
+      "parent_minimum_outdegree": 1,
+      "child_minimum_outdegree": 2,
+      "child_girth": 4,
+      "trimmed_child_maximum_outdegree": 1,
+      "trimmed_child_girth": 7
+    }
+  },
+  "unplanted_synthesis": {
+    "domain": {
+      "n": 22,
+      "forbidden_max_cycle_length": 3,
+      "parent_count": 4,
+      "parent_row_degree_range": [
+        6,
+        8
+      ],
+      "designated_degree_six_vertex": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_deficit_scope": "Distinct parental degree-six witnesses are an explicit domain restriction; not assumed WLOG for arbitrary parent families",
+      "child_membership": "arc iff present in at least three of four parents",
+      "child_minimum_outdegree": 7,
+      "redundant_child_digon_triangle_exclusions": true,
+      "fixed_arcs_or_seed": null,
+      "indegree_constraint": null,
+      "block_cyclic_or_symmetry_constraint": null
+    },
+    "formula": {
+      "variables": 21482,
+      "clauses": 59029,
+      "dimacs_bytes": 1009513,
+      "dimacs_sha256": "89dc39fa2889e5aafe44041bbf68c1f13eef80d938b8c7b0d6e5ebc55906a778",
+      "reconstruct": "Run this script with --prepare-only using the recorded PySAT version"
+    },
+    "status": "SAT",
+    "target_solver_calls": 1,
+    "solver": "CaDiCaL195 (CaDiCaL 1.9.5 backend)",
+    "python_version": "3.13.2",
+    "python_sat_version": "1.9.dev15",
+    "solve_wall_seconds": 0.4813211250002496,
+    "limit": {
+      "target_solver_calls": 1,
+      "solver_wall_seconds": 120,
+      "worker_processes": 1
+    },
+    "complete_graphs_independently_verified": 5,
+    "child_identity": "C22 with arcs v->v-j mod22 for1<=j<=7",
+    "exact_child_cover": "22/7",
+    "unique_full_support": true,
+    "girth": 4,
+    "rational_gap": "1/7",
+    "integer_slack": 1,
+    "parent_missing_extra": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        107,
+        86
+      ]
+    ],
+    "parent_cover_optimized": false,
+    "child_lp_calls": 0,
+    "second_target_solve": false,
+    "interpretation": "Unplanted joint synthesis and minimum-degree gain are verified; child topology and extremal ratio are familiar.",
+    "worker_rss_bytes": 94633984
+  },
+  "review": {
+    "independent_portfolio_review": "Completed; qualified diagnosis and actionable candidate-retention correction.",
+    "hall_adversarial_review": "Passed complete transport, threshold, quantitative gap, boundary and fixed examples.",
+    "phase_product_review": "Passed proof and saved-artifact audit, including period2/4 correction and correlated-support boundary.",
+    "support_selection_review": "Passed general wrapper proof; root exact replay passed three specified deletion branches.",
+    "convex_generation_review": "Passed strict threshold, complete generation base, degree/consensus bounds and finite calibration.",
+    "synthesis_review": "Root and child reviewed encoding before launch; child independently checked exported graph conditions afterward.",
+    "root_acceptance": "Five literal graph checks, exact memberships, all circulant arcs, rational primal/dual and unique-support proof passed without another solver."
+  },
+  "historical_record": {
+    "names": [
+      "direction-check.json",
+      "core-direction-check.json",
+      "spectrum-direction-check.json",
+      "realization-direction-check.json",
+      "majority-direction-check.json",
+      "affine-cayley-check.json",
+      "tiling-direction-check.json",
+      "rectangle-direction-check.json",
+      "global-return-check.json",
+      "geometry-direction-check.json",
+      "irregular-direction-check.json",
+      "reset-compression-check.json",
+      "shared-destination-check.json"
+    ],
+    "preserved_verified_revision": "e1548f8884e41a49093132051c99530b2a0f0787",
+    "source_hashes_verified": 419,
+    "only_added_field": "source_resolution",
+    "all_prior_fields_and_source_hashes_unchanged": true,
+    "snapshot_is_not_claimed_to_be_every_original_execution_revision": true,
+    "independent_git_byte_check_passed": true
+  },
+  "source_resolution": {
+    "kind": "record_commit",
+    "record_path": "research/ch77-counterexample/output/portfolio-reset-check.json",
+    "path_base": "research/ch77-counterexample/work",
+    "rule": "Resolve top-level source_sha256 against the unique Git commit that introduced this immutable record path (git log --diff-filter=A). Before its initial commit only, use the working tree. After commit, missing or ambiguous history is unresolved provenance, never a live-tree fallback. Later corrections use a new audit path."
+  },
+  "source_sha256": {
+    "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
+    "../README.md": "3f3af14578a106122e7af951fbf3afdc0b0925e5f7d40245512dc81513bda100",
+    "direction.md": "a40e92b44dc1a73b428bd7e4b879d6e3053e1c85391f01909e39c59a42ad7dae",
+    "../output/report.md": "06e99606a6432203ccefa8ffaa0f3c9f17462f058e52bb460e93eade40d68be8",
+    "log.md": "6ffb201982ef3a5d0c571476799fd4cc007032d2f2635f7946e3535bebd48eb0",
+    "direction_attachment_hall.md": "313743dfd6db92a8937279104fd3853a925cec32cbaeac054f04635b3a7e6829",
+    "direction_shared_attachment.md": "927e3e4978e9c50b6640e063be43b78f3fca22d3c8694766a616d683edf1be9b",
+    "direction_shared_attachment_check.py": "221b0907d875c624fe0158924b4efdde44ff4f1dd5af0561a378a1ef23e24219",
+    "direction_shared_attachment_check.json": "55b77179ae904b2b2406321009bfbfab9aa1e0526525bdd0c3f75090267c76b1",
+    "direction_phase_product.md": "0d16a077204dca717b2e47cf5d7b371a9935d83f0ff9950a62da4f6e1abe3c31",
+    "direction_phase_product_check.py": "6ddb844eef537fdc535f6efe35b8a9dcd1fc8d824115701dd3bd94b511b72258",
+    "direction_phase_product_check.json": "42b9142105bf1b34d125a3352dbf9efd97bfe475fd2ef1e5cef216b7ac4d9a1b",
+    "direction_support_selection.md": "c4f7869cd781ecc79c17ece48a819325cccb8acc3872220abc0918a84af6d056",
+    "direction_support_selection.py": "b9e041d1f1de4156dc9b4dc4d5cf700cc9f0aa6e5927cad05246fe6909143637",
+    "direction_support_selection.json": "df1bf6594cb72992ce0232edbdca3b7b1d65e2f125afd995f49c5b7ea4418b16",
+    "direction_extremal.md": "e17dd71497155fa915f2e52cc5d7441001750b18d36f6c70c787d86b3f16a2be",
+    "direction_extremal.json": "80acd225936d7294d77b5580d8cb076ee5b05c7e2018a9e82eaddc9f4cf342b8",
+    "direction_convex_generation.md": "94aff37fdd8ae7b3f69c0180c424949f5e776778f666c2a08182523d1b052fdb",
+    "direction_convex_generation.py": "89824d03f01c20729237031629aff713a1d35248e6f9f747646761dac2d093fd",
+    "direction_convex_generation.json": "51ac4dfb8507b119d7cc13b3e68b1152c767891e82839c640f9289c2042041cf",
+    "direction_convex_synthesis.md": "556860dedd103530b698c8d0112236a315b7ccd151cf80f53e3a45c5d515d0d0",
+    "direction_convex_synthesis.py": "5808ef8ec65bd771e753e5fe7832bb17452ce05f46f4633b987a104a42278780",
+    "direction_convex_synthesis.json": "e58d118e9eedbc9321db2386ec2e3b9001ca825588f6d55e5af64451cc98af0f",
+    "direction_convex_accept.py": "011d766bb750b3d7e55dbc2a72c7a4989c91864976f06d9c08fa66e8fefdacc4",
+    "direction_convex_accept.json": "1e4a1591df8ae839973e3e9713794395feddaae588f4e6b837baf3aa04a4a19e",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  }
+}

@@ -4,6 +4,47 @@ Owner requested this reassessment on 2026-09-12. The lead reread [ENTRY.md](../E
 
 ## Current allocation
 
+The full mother-conjecture counterexample remains the objective. On Owner's renewed request, Lacia reread ENTRY.md and commissioned a portfolio review separately from a fresh construction brief. The assessment is qualified: early effort was too concentrated on literal circulant repairs; recent majority, reset, geometry and incidence work has materially changed structure. The remaining concentration is methodological. Transparent return templates, one covering optimum, one selected support and short pilots have repeatedly led to reliable local exclusions without a new extremal benchmark.
+
+The weighted formulation remains useful and exact. The adjustment is to topology generation, candidate retention and the opportunity for a construction method to develop. A new name or a graph without transitive automorphisms is not enough; which outgoing rows, correlations or retained vertices can change together must be explicit.
+
+### Constructive window
+
+Two constructive lanes receive a finite three-stage development window: calibration, one unplanted construction diagnostic, and at most one correction tied to a measured bottleneck. This is an allocation of work, not an instruction to restart historical UNKNOWN solvers or a promise that every lane receives an arbitrary runtime increase. Each actual run records its finite domain and resource limit before execution. A stage can finish analytically if its named question is already settled.
+
+* **Global adjacency generation.** Retain complete irregular graphs and allow coordinated changes in many rows. No cyclic, layered, balanced-indegree or gate backbone is prescribed. Actual girth may be computed on completed objects; a clean global return theorem is not an admission requirement. Exact outgoing-degree thinning is an acceptance construction, not a compulsory normalization of every parent used for discovery.
+* **Independent connection.** Begin from ENTRY and acceptance conditions before exposing the historical mechanism catalogue. The fresh brief independently rediscovered weighted blowups, finite gate returns and one-stage majority orders; these were recognized as existing work before being rerun. The potentially different question is iterative convex recombination of complete safe adjacency matrices, with arbitrary parent topology and heterogeneous row degrees. The [source and planted operator calibration](direction_convex_generation.md) are recorded separately; universality alone supplies no efficient search or competitive graph. The [single joint-parent control](direction_convex_synthesis.md) at order 22 ran with a 120-second limit, all parental arcs free and no supplied child. It returned SAT in 0.481321 seconds; its exact child is the known degree-seven circulant with cover \(22/7\), not a new topology or benchmark.
+
+The lanes may share an operator when evidence supports it, but they must not both collapse into variations of one prescribed parent graph. A structural task should answer an active construction bottleneck. Once a scoped obstruction answers it, record the result and return effort to construction; do not commission a larger neighboring exclusion merely because it is accessible.
+
+### Candidate retention
+
+Keep several complete objects when they express different actual-girth–mass tradeoffs or materially different induced graphs. A single LP optimum remains a valid evaluated outcome. It does not exhaust the graph's useful induced subgraphs, even when unique. Retain the progenitor alongside a selected LP support when a specific higher-girth question remains. This does not authorize an expensive enumeration of all optimal vectors or supports.
+
+The new [exact selection regression](direction_support_selection.md) proves the distinction. A six-vertex wrapper makes the full covering optimum uniquely supported on a triangle while preserving an arbitrary induced graph with its own row demands. The fixed 70-vertex wrapper hides the existing 64-vertex noncirculant control: the selected triangle has gap one, while the independently evaluated core has girth four and gap \(1/21\). Three prescribed shortest-cycle deletion branches recover the literal core. Both controls retain integer slack one. This is a successful calibration of a corrective support operation, not a new extremal object or evidence that past data hide a counterexample.
+
+The global generator has completed its planted calibration and one unplanted diagnostic. The latter raises minimum outdegree from six in each parent to seven in the child, but three parents miss only two child arcs each; the fourth misses 107 and adds 86 others. Thus the solver can satisfy the control through concentrated repairs even when its formulation permits global change. All four parents and the child remain recorded. The [independent acceptance](direction_convex_accept.json) proves that the child's full uniform optimum is unique, with girth four, gap \(1/7\) and integer slack one; no support was discarded and no LP rerun was needed.
+
+This result does not retire the universal operator or select a neighboring circulant repair. The remaining development stage needs a concrete hypothesis about distributed parental deficits or candidate selection that tests more than recovery of a critical graph. Merely banning this isomorphism, requiring asymmetry, or increasing the parameter is not that hypothesis. The same full counterexample objective and open allocation remain in force.
+
+### Completed boundary
+
+The [shared-attachment Hall theorem](direction_attachment_hall.md) projects the new dual exactly onto the old packing polytope with destination-capacity inequalities. Reaching cover at most \(g-1\) requires the inequalities on at most \(g-2\) destinations to eliminate every old packing above that threshold. The fixed \(4\to7/2\) gain uses a larger Hall defect and cannot do this. Full outgoing rows and the fixed girth parameter are essential; arbitrary induced graphs with greater actual girth remain outside the conclusion. No new attachment scan ran.
+
+The [phase-product diagnostic](direction_phase_product.md) verifies two full 225-vertex graphs and four strong components. The prescribed component saves \(25/36\), but both graphs have minimum component cover \(25/3\) and actual girth four. Allowing component selection in both removes the gain. The general phase-cost formula, common-return argument and bipartite-tournament product exclusion are retained, including the necessary period-two/period-four distinction. Arbitrary correlated supports are not excluded. This completed diagnostic does not select a clock or product continuation.
+
+The previous shared-destination and complement-return batch remains below as a historical checkpoint.
+
+### Renewal and assessment
+
+The written renewal rule already allows noncompetitive mechanism gains and a falsifiable correction to a diagnosed loss. Keep that rule. A first useful diagnostic need not beat a critical graph: doing so at fixed degree and girth would already be a counterexample. Conversely, a failed instance, UNKNOWN, a new denominator or a nearest unexcluded exception is insufficient by itself. An applicable family theorem closes its scope; failure of one graph or one selected support does not close the entire representation.
+
+At the next checkpoint, assess complete graphs produced, jointly changeable structure, distinct retained tradeoffs, measured degree or return effects, and the remaining construction bottleneck. The [batch record](../output/portfolio-reset-check.json) binds the completed checks and preserves historical execution fields. Do not assess success by the number of excluded families, proof pages or audit files. CH77 remains a preferred initial target; different degrees, girths and orders remain available under ENTRY. No counterexample has been found.
+
+## Shared-destination checkpoint
+
+The following records the preceding batch; its last paragraph is a historical selection decision, not the current allocation.
+
 The full mother-conjecture counterexample remains the objective. Owner's request prompted another complete reading of ENTRY.md and independent construction briefs. Automatic circulant repairs and the subsequent small-spectrum, tiling, lift, token, rectangle and balanced-geometry extensions remain paused. The newer risk is a cycle of proposing different-looking mechanisms and collecting their easiest exclusions. Reliable exclusions guide selection; their number and proof volume do not establish construction progress.
 
 Keep roughly sixty percent of effort on a concrete construction question, twenty percent on structure that informs it, and twenty percent on independent falsification and acceptance. These are allocation guides, not a new compute budget or a requirement to invent a new family every turn. A first test needs a complete rule, an explicit outgoing-sharing and return hypothesis, a matched control, bounded execution, and honest stopping outcomes. A formula whose size or elementary bound already settles that diagnostic need not be materialized as a graph or sent to a solver.

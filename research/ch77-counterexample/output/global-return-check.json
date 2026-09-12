@@ -231,5 +231,11 @@
   "shared_destination_documentation_continuation": {
     "previous_commit": "881bd3d562e7550a2c2d38a39b023c31305a03bf",
     "reason": "Refresh documentation and preceding-audit bindings for the shared-destination continuation; historical mathematical and execution fields remain unchanged."
+  },
+  "source_resolution": {
+    "kind": "git_revision",
+    "revision": "e1548f8884e41a49093132051c99530b2a0f0787",
+    "path_base": "research/ch77-counterexample/work",
+    "scope": "Resolve this top-level source_sha256 map against the preserved last-verified snapshot, not the current worktree. This is not a claim that every historical execution occurred at this revision; nested execution and proposal bindings retain their recorded meanings."
   }
 }
