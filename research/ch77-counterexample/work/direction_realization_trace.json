@@ -1,0 +1,405 @@
+{
+  "original_solver_status": "unknown",
+  "original_target_calls": 1,
+  "new_target_solver_calls": 0,
+  "original_trace_scan": {
+    "records": 1591299,
+    "additions": 730042,
+    "deletions": 861257,
+    "empty_clause_records": 0,
+    "maximum_variable": 171,
+    "units": [
+      {
+        "action": "add",
+        "literal": -93,
+        "record": 14618,
+        "byte_offset": 194434
+      },
+      {
+        "action": "add",
+        "literal": -99,
+        "record": 60582,
+        "byte_offset": 1153933
+      },
+      {
+        "action": "add",
+        "literal": -92,
+        "record": 63953,
+        "byte_offset": 1206792
+      },
+      {
+        "action": "add",
+        "literal": -116,
+        "record": 65433,
+        "byte_offset": 1225820
+      },
+      {
+        "action": "add",
+        "literal": -162,
+        "record": 68348,
+        "byte_offset": 1270380
+      },
+      {
+        "action": "add",
+        "literal": -171,
+        "record": 80287,
+        "byte_offset": 1449174
+      },
+      {
+        "action": "add",
+        "literal": -148,
+        "record": 88233,
+        "byte_offset": 1574934
+      },
+      {
+        "action": "add",
+        "literal": -114,
+        "record": 197335,
+        "byte_offset": 3999972
+      },
+      {
+        "action": "add",
+        "literal": -91,
+        "record": 244711,
+        "byte_offset": 5449154
+      },
+      {
+        "action": "add",
+        "literal": -104,
+        "record": 256037,
+        "byte_offset": 5671031
+      },
+      {
+        "action": "add",
+        "literal": -133,
+        "record": 269701,
+        "byte_offset": 5885369
+      },
+      {
+        "action": "add",
+        "literal": -165,
+        "record": 271316,
+        "byte_offset": 5910412
+      },
+      {
+        "action": "add",
+        "literal": -159,
+        "record": 290144,
+        "byte_offset": 6207125
+      },
+      {
+        "action": "add",
+        "literal": -140,
+        "record": 293788,
+        "byte_offset": 6266118
+      },
+      {
+        "action": "add",
+        "literal": -151,
+        "record": 296631,
+        "byte_offset": 6311714
+      },
+      {
+        "action": "add",
+        "literal": -136,
+        "record": 335867,
+        "byte_offset": 6932773
+      },
+      {
+        "action": "add",
+        "literal": -142,
+        "record": 413809,
+        "byte_offset": 10202673
+      },
+      {
+        "action": "add",
+        "literal": -101,
+        "record": 424579,
+        "byte_offset": 10394691
+      },
+      {
+        "action": "add",
+        "literal": -164,
+        "record": 448808,
+        "byte_offset": 10795040
+      },
+      {
+        "action": "add",
+        "literal": -118,
+        "record": 450215,
+        "byte_offset": 10813139
+      },
+      {
+        "action": "add",
+        "literal": -125,
+        "record": 530995,
+        "byte_offset": 13193943
+      },
+      {
+        "action": "add",
+        "literal": -95,
+        "record": 570309,
+        "byte_offset": 14924868
+      },
+      {
+        "action": "add",
+        "literal": -119,
+        "record": 588949,
+        "byte_offset": 15735889
+      },
+      {
+        "action": "add",
+        "literal": -161,
+        "record": 617389,
+        "byte_offset": 16161555
+      },
+      {
+        "action": "add",
+        "literal": -96,
+        "record": 617576,
+        "byte_offset": 16166129
+      },
+      {
+        "action": "add",
+        "literal": -112,
+        "record": 625593,
+        "byte_offset": 16278851
+      },
+      {
+        "action": "add",
+        "literal": -117,
+        "record": 630891,
+        "byte_offset": 16348484
+      },
+      {
+        "action": "add",
+        "literal": -97,
+        "record": 631152,
+        "byte_offset": 16352204
+      },
+      {
+        "action": "add",
+        "literal": -160,
+        "record": 636733,
+        "byte_offset": 16436220
+      },
+      {
+        "action": "add",
+        "literal": -134,
+        "record": 787941,
+        "byte_offset": 21255801
+      },
+      {
+        "action": "add",
+        "literal": -109,
+        "record": 797206,
+        "byte_offset": 21385720
+      },
+      {
+        "action": "add",
+        "literal": -158,
+        "record": 826133,
+        "byte_offset": 21876463
+      },
+      {
+        "action": "add",
+        "literal": -103,
+        "record": 826885,
+        "byte_offset": 21886573
+      },
+      {
+        "action": "add",
+        "literal": -152,
+        "record": 837742,
+        "byte_offset": 22048737
+      },
+      {
+        "action": "add",
+        "literal": -111,
+        "record": 839619,
+        "byte_offset": 22076507
+      },
+      {
+        "action": "add",
+        "literal": -94,
+        "record": 841483,
+        "byte_offset": 22111185
+      },
+      {
+        "action": "add",
+        "literal": -127,
+        "record": 1041846,
+        "byte_offset": 26803572
+      },
+      {
+        "action": "add",
+        "literal": -130,
+        "record": 1063810,
+        "byte_offset": 27182754
+      },
+      {
+        "action": "add",
+        "literal": -141,
+        "record": 1535995,
+        "byte_offset": 41635055
+      },
+      {
+        "action": "add",
+        "literal": -102,
+        "record": 1536463,
+        "byte_offset": 41641579
+      },
+      {
+        "action": "add",
+        "literal": -149,
+        "record": 1550237,
+        "byte_offset": 41867041
+      },
+      {
+        "action": "add",
+        "literal": -106,
+        "record": 1551188,
+        "byte_offset": 41880232
+      },
+      {
+        "action": "add",
+        "literal": -154,
+        "record": 1553846,
+        "byte_offset": 41920620
+      }
+    ]
+  },
+  "selector_disjunction": [
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    99,
+    101,
+    102,
+    103,
+    104,
+    106,
+    109,
+    111,
+    112,
+    114,
+    116,
+    117,
+    118,
+    119,
+    125,
+    127,
+    130,
+    133,
+    134,
+    136,
+    140,
+    141,
+    142,
+    148,
+    149,
+    151,
+    152,
+    154,
+    158,
+    159,
+    160,
+    161,
+    162,
+    164,
+    165,
+    171
+  ],
+  "frozen_spectrum_indices": [
+    15,
+    21,
+    26,
+    31,
+    42,
+    48,
+    53,
+    62,
+    65,
+    70,
+    75,
+    79,
+    90,
+    114,
+    124,
+    133,
+    137,
+    142,
+    149,
+    150,
+    152,
+    170,
+    181,
+    189,
+    199,
+    200,
+    205,
+    219,
+    223,
+    237,
+    263,
+    267,
+    273,
+    283,
+    291,
+    301,
+    302,
+    306,
+    307,
+    311,
+    319,
+    320,
+    331
+  ],
+  "strengthened_formula": {
+    "variables": 171,
+    "clauses": 274261,
+    "bytes": 10112676,
+    "sha256": "2c417de21d3752eae542c8fc35afa479f470858f73ce7874b946f505fcf69278",
+    "recipe": "Original CNF body, with header clause count increased by one and the recorded selector disjunction appended."
+  },
+  "augmented_proof": {
+    "bytes": 42543348,
+    "sha256": "070c026e2ec5bdf5fb6707658c4e71fd1db956df77d93dc57001143ee9e6ae41",
+    "appended_hex": "6100",
+    "recipe": "Exact original binary trace followed by the two bytes encoding addition of the empty clause."
+  },
+  "scope": "Only a successful complete proof check against the strengthened formula excludes the recorded43 spectra. The original81-branch solver status remains UNKNOWN.",
+  "rat_caveat": "RAT additions preserve satisfiability and need not be original logical consequences. Added input clauses can invalidate earlier RAT steps; all steps must be checked anew.",
+  "binary_format_source": "https://github.com/marijnheule/drat-trim/blob/2e3b2dc0ecf938addbd779d42877b6ed69d9a985/README.md#binary-drat-format",
+  "source_sha256": {
+    "direction_realization_trace.py": "e3dfcf31427ef5511283c66d36e4b8c1a50c76240ca9233918f3f00508753d9d",
+    "direction_realization_target.json": "845ad084f89ea24b883e330dc8f114556e94018eb3610f32f49828efea32e390",
+    "direction_realization.py": "6ccfc39bf1fff5ac7bf1066cbd24790f04dea35238697894a0ccf27f5ee91dbe"
+  },
+  "original_artifact_sha256": {
+    "direction_realization_target.cnf": "a3673cfbb1ab1c1e18cafe1484c1485668836202991032c059a3920e2bff6707",
+    "direction_realization_target.drat": "ac12f09938184aab3e8a7f2170cecd827b0e83ee0200c578b74ec959c3a1ffad"
+  },
+  "status": "restricted_unsat_proof_checked",
+  "exclusion_certified": true,
+  "preparation_seconds": 8.046812,
+  "proof_check_calls": 1,
+  "checker_seconds_limit": 120,
+  "external_seconds_limit": 122,
+  "checker_binary_sha256": "f58f63b0f76945d4c4c9ff6e87afaf870f579e67c0f7cca589492df8fc7ebd47",
+  "checker_command": [
+    "/Users/Reiko/.local/bin/drat-trim",
+    "/private/tmp/ch77-trace-certificate-qs37tt1j/restricted.cnf",
+    "/private/tmp/ch77-trace-certificate-qs37tt1j/augmented.drat",
+    "-t",
+    "120"
+  ],
+  "checker_returncode": 0,
+  "external_timeout": false,
+  "checker_seconds": 15.02326,
+  "log_sha256": "254b5d8e369021b6a78cffdaa5559749b17ac006197d70d46e361569129ddb76"
+}

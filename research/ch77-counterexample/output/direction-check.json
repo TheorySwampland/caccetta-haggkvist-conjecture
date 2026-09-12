@@ -49,7 +49,7 @@
   "composition_control_replay_matched_except_runtime": true,
   "independent_mathematical_review": "Exact and verification agents accepted the stated scope and proofs; core degree1 and zero-support route distinctions were explicitly reviewed.",
   "source_sha256": {
-    "direction.md": "4f151c5abf64890874ecf01727b801bbd295104313829c8168d7ee76b0a08a32",
+    "direction.md": "8503e19afdabb6141dd62df0894af24ad6ec63be461696f24ed21b5602225014",
     "direction_composition.md": "5794fc36867c1bc45027a369375dbff20fcc14a30cfcf3ae6a47e0b90658fa5c",
     "direction_composition.py": "b727537325b38d815f1a60f3fc699d26c8dd090e59d5557123104bdb0b9fe5c1",
     "direction_composition_result.json": "55eed165417e608cad2c2d8787244a13ebee12b5cf6df947063d380ad7e5ee09",
@@ -91,5 +91,14 @@
     "historical_mathematical_results_unchanged": true,
     "new_continuation_audit": "spectrum-direction-check.json",
     "scope": "New spectrum, pattern and projective-pair results belong to the separate continuation audit; historical result fields here remain unchanged."
+  },
+  "realization_documentation_continuation": {
+    "previous_document_bindings": {
+      "direction.md": "4f151c5abf64890874ecf01727b801bbd295104313829c8168d7ee76b0a08a32"
+    },
+    "binding_only_refresh": true,
+    "historical_mathematical_results_unchanged": true,
+    "new_continuation_audit": "realization-direction-check.json",
+    "scope": "The new realization certificate, analytic reduction, triangle-complex pair and transitive-pattern direction belong to the separate continuation audit. Prior review attributions cover their historical findings only."
   }
 }

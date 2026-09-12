@@ -1,0 +1,183 @@
+{
+  "verified": true,
+  "scope": "Uniform positive tight cores of order at most ten and girth at least four cannot have tau below 10/3.",
+  "complete_integer_pairs_checked": 42,
+  "pairs_strictly_between_three_and_ten_thirds": [],
+  "oriented_density_and_threshold_survivors": [
+    {
+      "order": 5,
+      "degree": 2,
+      "uniform_tau": "5/2",
+      "outneighborhood_order": 2,
+      "forced_internal_minimum_outdegree": 2,
+      "rejection": "positive_outdegree_on_at_most_three_vertices"
+    },
+    {
+      "order": 6,
+      "degree": 2,
+      "uniform_tau": "3",
+      "outneighborhood_order": 2,
+      "forced_internal_minimum_outdegree": 1,
+      "rejection": "positive_outdegree_on_at_most_three_vertices"
+    },
+    {
+      "order": 7,
+      "degree": 3,
+      "uniform_tau": "7/3",
+      "outneighborhood_order": 3,
+      "forced_internal_minimum_outdegree": 3,
+      "rejection": "positive_outdegree_on_at_most_three_vertices"
+    },
+    {
+      "order": 8,
+      "degree": 3,
+      "uniform_tau": "8/3",
+      "outneighborhood_order": 3,
+      "forced_internal_minimum_outdegree": 2,
+      "rejection": "positive_outdegree_on_at_most_three_vertices"
+    },
+    {
+      "order": 9,
+      "degree": 3,
+      "uniform_tau": "3",
+      "outneighborhood_order": 3,
+      "forced_internal_minimum_outdegree": 1,
+      "rejection": "positive_outdegree_on_at_most_three_vertices"
+    },
+    {
+      "order": 9,
+      "degree": 4,
+      "uniform_tau": "9/4",
+      "outneighborhood_order": 4,
+      "forced_internal_minimum_outdegree": 4,
+      "rejection": "too_many_arcs_in_oriented_four_vertex_neighborhood"
+    },
+    {
+      "order": 10,
+      "degree": 4,
+      "uniform_tau": "5/2",
+      "outneighborhood_order": 4,
+      "forced_internal_minimum_outdegree": 3,
+      "rejection": "too_many_arcs_in_oriented_four_vertex_neighborhood"
+    }
+  ],
+  "fixed_boundary_control": {
+    "adjacency": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        7,
+        8,
+        9
+      ],
+      [
+        0,
+        8,
+        9
+      ],
+      [
+        0,
+        1,
+        9
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "order": 10,
+    "indegree": 3,
+    "outdegree": 3,
+    "primal": [
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3"
+    ],
+    "dual": [
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3"
+    ],
+    "exact_tau": "10/3",
+    "girth": {
+      "bfs": 4,
+      "boolean": 4
+    },
+    "cycle": [
+      0,
+      1,
+      4,
+      7,
+      0
+    ],
+    "strict_threshold_met": false
+  },
+  "external_theorems_used_in_proof": [],
+  "primary_context": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/0095895687900098",
+      "title": "A note on minimal directed graphs with given girth",
+      "doi": "10.1016/0095-8956(87)90009-8",
+      "verified_scope": "Publisher abstract states the CH case r=3."
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/0012365X87901221",
+      "title": "A note on short cycles in digraphs",
+      "doi": "10.1016/0012-365X(87)90122-1",
+      "verified_scope": "Publisher abstract states the CH cases r=4 and r=5."
+    }
+  ],
+  "source_inspection": "Indexed primary publisher abstracts; direct full-text retrieval failed. The proof does not use these theorems.",
+  "source_sha256": {
+    "direction_uniform.py": "719fcd68dc82c2fa2a4ea91d80051119bf32decaa2eb833ac0d675a6f04bf219",
+    "direction_uniform.md": "898dd62285b25e46e5301856b19ced39b015c23e73d95ced852009f07e7c9147",
+    "direction_core.md": "b4ba24bc577cfb8a30a25cf36bd2ff27ce9e46c307c73a631c273b5c7d28312e"
+  },
+  "solver_calls": 0,
+  "target_graph_search_calls": 0,
+  "fixed_control_graph_count": 1,
+  "seconds": 0.00075
+}

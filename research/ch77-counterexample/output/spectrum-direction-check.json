@@ -1146,11 +1146,24 @@
     "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
     "weighted_verify.py": "cba6b5fe2a9a733a97a71b89ac7d341699037b5cfc5d83f0695f6505747eebb7",
     "verify_weighted.py": "38f530ae4194b466f9d1d84492dfefdac666d485142407cf6077bec3280fad92",
-    "direction.md": "4f151c5abf64890874ecf01727b801bbd295104313829c8168d7ee76b0a08a32",
-    "../README.md": "21e30188664fd39e1aaccb168ecd59fe04d45ca18d2b2580e6ae98a62c4fe01c",
+    "direction.md": "8503e19afdabb6141dd62df0894af24ad6ec63be461696f24ed21b5602225014",
+    "../README.md": "479f385fbb83f01bb383b96552c3f66ae68f33b62a25120a3e9e8ce69c4eb92b",
     "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
-    "../output/report.md": "b80c30fe03784bf8d46d60eadfb52e4c25369ed07aec345bb0ac622b2145fcc6",
-    "../output/core-direction-check.json": "e01087e1a49a3fefecf39ae832198754ba504634aa61af020813eb5aad0ac01a",
-    "../output/direction-check.json": "f84bd6bf04e43e93d85ab9ffaf9278e4a0fbe76b4b222e8c83267a65bb4a4cbf"
+    "../output/report.md": "f46730534879df104f7a6512d34ed03b833fecef362f3cbab4b400f71e6d6b75",
+    "../output/core-direction-check.json": "1f2b8ca0fb7d419db33bd9c61c757187e0a6f18a62a857010f247067c945fc12",
+    "../output/direction-check.json": "bb6575e4cad452be6c1e839e0638d5da41a633eb31b28927a53a20be82c1e491"
+  },
+  "realization_documentation_continuation": {
+    "previous_document_bindings": {
+      "direction.md": "4f151c5abf64890874ecf01727b801bbd295104313829c8168d7ee76b0a08a32",
+      "../README.md": "21e30188664fd39e1aaccb168ecd59fe04d45ca18d2b2580e6ae98a62c4fe01c",
+      "../output/report.md": "b80c30fe03784bf8d46d60eadfb52e4c25369ed07aec345bb0ac622b2145fcc6",
+      "../output/core-direction-check.json": "e01087e1a49a3fefecf39ae832198754ba504634aa61af020813eb5aad0ac01a",
+      "../output/direction-check.json": "f84bd6bf04e43e93d85ab9ffaf9278e4a0fbe76b4b222e8c83267a65bb4a4cbf"
+    },
+    "binding_only_refresh": true,
+    "historical_mathematical_results_unchanged": true,
+    "new_continuation_audit": "realization-direction-check.json",
+    "scope": "The new realization certificate, analytic reduction, triangle-complex pair and transitive-pattern direction belong to the separate continuation audit. Prior review attributions cover their historical findings only."
   }
 }

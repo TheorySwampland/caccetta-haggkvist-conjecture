@@ -1,0 +1,868 @@
+{
+  "status": "pass",
+  "scope": "Uniform-core exclusion and further two-weight restrictions at girth at least four, order at most ten, tau below 10/3; one completed independent triangle-complex pair; order-independent T5 restriction only below cover 16/5 in the triangle-free regime. No counterexample or benchmark improvement.",
+  "root_source_review": "Read complete new notes and executable sources; reviewed the elementary neighborhood proof, averaged five-transversal inequality, full guarded Boolean semantics and one-shot runner, binary trace reconstruction and RAT caveat, ordinary support reoptimization, and the T5 support blowup and attachment identities. Visually read Grzesik Theorem 6 on the saved publisher page 4.",
+  "root_replay": {
+    "root_replay": [
+      {
+        "module": "direction_uniform",
+        "all_mathematical_fields_match": true,
+        "all_source_bindings_match": true,
+        "seconds": 0.005297
+      },
+      {
+        "module": "direction_realization_structure",
+        "all_mathematical_fields_match": true,
+        "all_source_bindings_match": true,
+        "seconds": 0.015375
+      },
+      {
+        "module": "direction_realization",
+        "all_mathematical_fields_match": true,
+        "all_source_bindings_match": true,
+        "seconds": 0.919838
+      },
+      {
+        "module": "direction_independent_trial",
+        "stored_certificate_check_passed": true,
+        "new_lp_calls": 0,
+        "seconds_recorded": false
+      },
+      {
+        "module": "direction_transitive",
+        "all_mathematical_fields_match": true,
+        "all_source_bindings_match": true,
+        "seconds": 0.012339,
+        "final_freeze_replay": true
+      }
+    ],
+    "witness_parser_cases": 4,
+    "five_vertex_oracle": {
+      "all_oriented_labeled_graphs_on_five_vertices": 59049,
+      "positive_outdegree_triangle_free": 774,
+      "internal_outdegree_profiles": [
+        {
+          "degree": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "count": 144
+        },
+        {
+          "degree": [
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "count": 360
+        },
+        {
+          "degree": [
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "count": 120
+        },
+        {
+          "degree": [
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "count": 120
+        },
+        {
+          "degree": [
+            4,
+            1,
+            1,
+            1,
+            1
+          ],
+          "count": 30
+        }
+      ],
+      "capped_degree_sum_at_most_two": true,
+      "seconds": 0.102356
+    }
+  },
+  "independent_review": {
+    "uniform": "Verification and root accepted the elementary proof and exact boundary control. No external small-degree theorem is required.",
+    "five_transversal": "Structure independently averaged 6290 eligible rows and reproduced all 301 coefficient vectors/minima and bounds; Verification accepted the complete proof. Root independently checked all 59049 oriented labeled five-vertex graphs and the 774 eligible cases.",
+    "encoding": "Verification accepted the full branch-extension argument and weighted row clauses, independently checked 1024 cross-branch cases (55 accepted) and all 81 row-count generating functions. Root replayed the preparation. Runner review included four witness-parser cases (one valid, three invalid) independently and four parser controls by root.",
+    "trace": "Exact_search independently scanned all 1591299 records and matched the 43 unit-to-spectrum mappings. Verification accepted the strengthened-input proof logic and independently reconstructed both byte streams from gzip archives before one full DRAT recheck; its retained execution record is included below.",
+    "combined": "Exact_search independently mapped every selector, supplied weight vector, denominator, order and frozen spectrum index and recomputed all row-product sums. The read-only report replay exactly matched. Verification independently matched the 33/43/15/20 counts.",
+    "triangle_complex": "Row_obstruction independently reconstructed roles through a separate perfect-matching recursion, checked eleven graph records with Boolean girth/SCC/Fraction determinants and all eleven ordinary certificates, and accepted every selected support transition. These are selected chains, not an all-optima classification.",
+    "transitive": "Row_obstruction independently opened the publisher PDF and page image, reviewed all weighted-transfer quantifiers and attachment conditions, rebuilt C64, checked Boolean girth and exact row/column certificates, all 59 attachments and 1144 exterior arcs. An independent invariant-subspace determinant calculation reproduced -8610509061. No scope correction.",
+    "global_assessment": "Heuristic and Structure independently reread ENTRY.md and identified the second concentration risk. They advised closing the bounded catalogue at its evidence boundary and giving most next-cycle effort to a construction hypothesis with an explicit possible connection to counterexample parameters.",
+    "canonical_direction": "Heuristic accepted the global allocation, conjectural first-test bridge, selected support-chain scope, original UNKNOWN versus separate proof distinction, and nonautomatic T5 question. Requested corrections explicitly restored orientedness in both T5 summaries and qualified exact mass identities by positive tight primal/dual hypotheses; all canonical mentions were corrected.",
+    "final_batch": "Verification accepted all 36 new source bindings, the embedded independent proof report/log and archive manifest, and the three historical audits' binding-only changes plus explicit continuation metadata. Final wording corrections restore nonemptiness in two T5 summaries and accurately describe its four witness-parser cases as one valid and three invalid. The corrected final version and all refreshed bindings were accepted; no remaining defect and no additional solver/checker call."
+  },
+  "result": {
+    "uniform_optimal_core_branch_excluded": true,
+    "two_weight_scope": "The two-optimal-value branch of a minimum-order core at girth at least four, order at most ten and tau below10/3. Other weight branches and larger orders remain outside this count.",
+    "stage": {
+      "previously_remaining": {
+        "count": 81,
+        "frozen_spectrum_indices": [
+          15,
+          21,
+          26,
+          31,
+          42,
+          48,
+          53,
+          56,
+          62,
+          63,
+          65,
+          70,
+          75,
+          79,
+          85,
+          90,
+          91,
+          103,
+          114,
+          115,
+          124,
+          133,
+          134,
+          137,
+          138,
+          142,
+          149,
+          150,
+          152,
+          153,
+          156,
+          161,
+          163,
+          168,
+          170,
+          175,
+          181,
+          183,
+          188,
+          189,
+          190,
+          194,
+          199,
+          200,
+          204,
+          205,
+          206,
+          212,
+          218,
+          219,
+          223,
+          237,
+          239,
+          246,
+          251,
+          261,
+          262,
+          263,
+          267,
+          268,
+          273,
+          283,
+          285,
+          291,
+          296,
+          297,
+          298,
+          301,
+          302,
+          306,
+          307,
+          311,
+          318,
+          319,
+          320,
+          322,
+          323,
+          324,
+          327,
+          328,
+          331
+        ],
+        "threshold_group": {
+          "below_three": {
+            "count": 57,
+            "indices": [
+              21,
+              42,
+              53,
+              63,
+              65,
+              70,
+              75,
+              85,
+              91,
+              103,
+              115,
+              124,
+              133,
+              134,
+              138,
+              149,
+              150,
+              152,
+              153,
+              156,
+              161,
+              163,
+              168,
+              170,
+              175,
+              181,
+              183,
+              189,
+              190,
+              194,
+              200,
+              205,
+              206,
+              212,
+              218,
+              219,
+              239,
+              251,
+              262,
+              263,
+              268,
+              283,
+              285,
+              291,
+              297,
+              298,
+              301,
+              302,
+              307,
+              318,
+              319,
+              320,
+              323,
+              324,
+              327,
+              328,
+              331
+            ]
+          },
+          "equal_three": {
+            "count": 12,
+            "indices": [
+              15,
+              31,
+              56,
+              62,
+              114,
+              142,
+              188,
+              223,
+              237,
+              296,
+              311,
+              322
+            ]
+          },
+          "benchmark_only": {
+            "count": 12,
+            "indices": [
+              26,
+              48,
+              79,
+              90,
+              137,
+              199,
+              204,
+              246,
+              261,
+              267,
+              273,
+              306
+            ]
+          }
+        },
+        "raw_labeled_row_choice_product_sum": 953592034907249293013
+      },
+      "after_five_transversal": {
+        "count": 48,
+        "frozen_spectrum_indices": [
+          26,
+          31,
+          42,
+          48,
+          62,
+          79,
+          90,
+          91,
+          103,
+          114,
+          115,
+          133,
+          137,
+          142,
+          149,
+          152,
+          161,
+          168,
+          181,
+          188,
+          189,
+          194,
+          199,
+          204,
+          205,
+          212,
+          218,
+          219,
+          223,
+          237,
+          246,
+          251,
+          261,
+          262,
+          267,
+          273,
+          283,
+          291,
+          296,
+          297,
+          301,
+          306,
+          311,
+          318,
+          319,
+          322,
+          323,
+          327
+        ],
+        "threshold_group": {
+          "below_three": {
+            "count": 26,
+            "indices": [
+              42,
+              91,
+              103,
+              115,
+              133,
+              149,
+              152,
+              161,
+              168,
+              181,
+              189,
+              194,
+              205,
+              212,
+              218,
+              219,
+              251,
+              262,
+              283,
+              291,
+              297,
+              301,
+              318,
+              319,
+              323,
+              327
+            ]
+          },
+          "equal_three": {
+            "count": 10,
+            "indices": [
+              31,
+              62,
+              114,
+              142,
+              188,
+              223,
+              237,
+              296,
+              311,
+              322
+            ]
+          },
+          "benchmark_only": {
+            "count": 12,
+            "indices": [
+              26,
+              48,
+              79,
+              90,
+              137,
+              199,
+              204,
+              246,
+              261,
+              267,
+              273,
+              306
+            ]
+          }
+        },
+        "raw_labeled_row_choice_product_sum": 695140893146335469343
+      },
+      "after_independently_checked_trace": {
+        "count": 20,
+        "frozen_spectrum_indices": [
+          91,
+          103,
+          115,
+          161,
+          168,
+          188,
+          194,
+          204,
+          212,
+          218,
+          246,
+          251,
+          261,
+          262,
+          296,
+          297,
+          318,
+          322,
+          323,
+          327
+        ],
+        "threshold_group": {
+          "below_three": {
+            "count": 14,
+            "indices": [
+              91,
+              103,
+              115,
+              161,
+              168,
+              194,
+              212,
+              218,
+              251,
+              262,
+              297,
+              318,
+              323,
+              327
+            ]
+          },
+          "equal_three": {
+            "count": 3,
+            "indices": [
+              188,
+              296,
+              322
+            ]
+          },
+          "benchmark_only": {
+            "count": 3,
+            "indices": [
+              204,
+              246,
+              261
+            ]
+          }
+        },
+        "raw_labeled_row_choice_product_sum": 308428105724533241472
+      }
+    },
+    "analytic_exclusions": 33,
+    "checked_trace_exclusions": 43,
+    "overlap": 15,
+    "new_trace_exclusions": 28,
+    "total_original_spectra_excluded": 316,
+    "remaining_realizability_claim": false,
+    "three_or_more_optimal_values_excluded": false,
+    "original_target": {
+      "status": "unknown",
+      "target_calls": 1,
+      "solver_seconds": 30.028585,
+      "solver_returncode": 0,
+      "external_timeout": false,
+      "counterexample": false,
+      "exclusion_certified": false
+    },
+    "restricted_certificate": {
+      "status": "restricted_unsat_proof_checked",
+      "exclusion_certified": true,
+      "frozen_spectrum_indices": [
+        15,
+        21,
+        26,
+        31,
+        42,
+        48,
+        53,
+        62,
+        65,
+        70,
+        75,
+        79,
+        90,
+        114,
+        124,
+        133,
+        137,
+        142,
+        149,
+        150,
+        152,
+        170,
+        181,
+        189,
+        199,
+        200,
+        205,
+        219,
+        223,
+        237,
+        263,
+        267,
+        273,
+        283,
+        291,
+        301,
+        302,
+        306,
+        307,
+        311,
+        319,
+        320,
+        331
+      ],
+      "strengthened_formula": {
+        "variables": 171,
+        "clauses": 274261,
+        "bytes": 10112676,
+        "sha256": "2c417de21d3752eae542c8fc35afa479f470858f73ce7874b946f505fcf69278",
+        "recipe": "Original CNF body, with header clause count increased by one and the recorded selector disjunction appended."
+      },
+      "augmented_proof": {
+        "bytes": 42543348,
+        "sha256": "070c026e2ec5bdf5fb6707658c4e71fd1db956df77d93dc57001143ee9e6ae41",
+        "appended_hex": "6100",
+        "recipe": "Exact original binary trace followed by the two bytes encoding addition of the empty clause."
+      },
+      "checker_seconds": 15.02326,
+      "proof_check_calls": 1,
+      "log_sha256": "254b5d8e369021b6a78cffdaa5559749b17ac006197d70d46e361569129ddb76"
+    },
+    "independent_certificate_recheck": {
+      "reconstruction_verified": true,
+      "archive_bindings_verified": true,
+      "trace_scan_matched": true,
+      "counts": {
+        "input": 81,
+        "proof_excluded": 43,
+        "analytic_excluded": 33,
+        "overlap": 15,
+        "combined_excluded": 61,
+        "remaining": 20,
+        "benchmark_remaining": 3,
+        "remaining_indices": [
+          91,
+          103,
+          115,
+          161,
+          168,
+          188,
+          194,
+          204,
+          212,
+          218,
+          246,
+          251,
+          261,
+          262,
+          296,
+          297,
+          318,
+          322,
+          323,
+          327
+        ],
+        "benchmark_remaining_indices": [
+          204,
+          246,
+          261
+        ]
+      },
+      "formula_sha256": "2c417de21d3752eae542c8fc35afa479f470858f73ce7874b946f505fcf69278",
+      "augmented_proof_sha256": "070c026e2ec5bdf5fb6707658c4e71fd1db956df77d93dc57001143ee9e6ae41",
+      "checker_binary_sha256": "f58f63b0f76945d4c4c9ff6e87afaf870f579e67c0f7cca589492df8fc7ebd47",
+      "review_script_sha256": "4fd4aca5f66ed5747539146e450d4af073f9b2a523597372ef4f4a77da6fea48",
+      "command": [
+        "/Users/Reiko/.local/bin/drat-trim",
+        "/private/tmp/ch77-independent-trace-dip_i89s/restricted.cnf",
+        "/private/tmp/ch77-independent-trace-dip_i89s/augmented.drat",
+        "-t",
+        "120"
+      ],
+      "checker_limit": 120,
+      "external_limit": 122,
+      "target_solver_calls": 0,
+      "independent_proof_check_calls": 1,
+      "original_solver_status": "unknown",
+      "returncode": 0,
+      "external_timeout": false,
+      "seconds": 13.129697,
+      "verified": true,
+      "log_sha256": "fcccbe365598059cd2227013441455518aa4799a6bae637af936eca80d5f841b",
+      "report_path": "/private/tmp/ch77-independent-trace-dip_i89s/recheck.json",
+      "log_path": "/private/tmp/ch77-independent-trace-dip_i89s/proof.log",
+      "retained_checker_log": "\rc turning on binary mode checking\n\rc parsing input formula with 171 variables and 274261 clauses\n\rc finished parsing, read 42543348 bytes from proof file\n\rc detected empty clause; start verification via backward checking\n\rc 61735 of 274261 clauses in core                            \n\rc 246875 of 730044 lemmas in core using 4702616 resolution steps\n\rc 0 RAT lemmas in core; 104142 redundant literals in core lemmas\n\rs VERIFIED\n\rc verification time: 13.073 seconds\n",
+      "temporary_path_scope": "Original review execution locations only. Durable reconstruction is provided by direction_realization_trace.py and the original gzip archives bound below."
+    },
+    "triangle_complex": {
+      "n_each": 15,
+      "degree_each": 3,
+      "girth_control_candidate": [
+        3,
+        4
+      ],
+      "ordinary_tau_each": "5",
+      "selected_support_chain": [
+        {
+          "label": "control",
+          "n": 15,
+          "tau": "5",
+          "girth": 3
+        },
+        {
+          "label": "control/positive_support",
+          "n": 10,
+          "tau": "5",
+          "girth": 3
+        },
+        {
+          "label": "control/positive_support/positive_support",
+          "n": 5,
+          "tau": "4",
+          "girth": 3
+        },
+        {
+          "label": "control/positive_support/positive_support/positive_support",
+          "n": 4,
+          "tau": "3",
+          "girth": 3
+        },
+        {
+          "label": "control/positive_support/positive_support/positive_support/positive_support",
+          "n": 3,
+          "tau": "3",
+          "girth": 3
+        },
+        {
+          "label": "candidate",
+          "n": 15,
+          "tau": "5",
+          "girth": 4
+        },
+        {
+          "label": "candidate/positive_support",
+          "n": 5,
+          "tau": "5",
+          "girth": 5
+        }
+      ],
+      "terminal_cycle_orders": [
+        3,
+        5
+      ],
+      "terminal_gap_each": "1",
+      "support_gain_survives": false,
+      "all_optimal_supports_enumerated": false,
+      "benchmark_improvement": false,
+      "run": {
+        "distinct_exact_lp_calls": 7,
+        "exact_lp_and_support_seconds": 0.152941,
+        "finite_check_seconds": 0.0034,
+        "sage_version": "SageMath version 10.9, Release Date: 2026-05-04"
+      },
+      "lp_count_interpretation": "Seven distinct ordinary covering problems; each uses an exact PPL primal and dual solve (fourteen individual solves). Stored certificate replay invokes no LP."
+    },
+    "transitive": {
+      "primary_theorem": {
+        "author": "Andrzej Grzesik",
+        "title": "On the Caccetta-Haggkvist Conjecture with a Forbidden Transitive Tournament",
+        "journal": "Electronic Journal of Combinatorics 24(2) (2017), P2.19",
+        "published": "2017-05-05",
+        "submitted": "2016-02-18",
+        "accepted": "2017-04-21",
+        "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v24i2p19/pdf",
+        "theorem": 6,
+        "printed_page": 4,
+        "pdf_pages": 8,
+        "pdf_bytes": 140857,
+        "statement": "Every oriented graph on n vertices with no directed triangle and no transitive T5 has minimum outdegree at most 5n/16.",
+        "printed_statement_visually_checked": true,
+        "published_flag_certificate_replayed": false
+      },
+      "weighted_transfer": {
+        "lower_bound": "16/5",
+        "hypotheses": "Nonempty oriented directed-triangle-free T5-free graph with no empty outgoing row.",
+        "support_implication": "Every feasible cover of total strictly below 16/5 retains a transitive T5 on its positive support.",
+        "equality_forces_T5": false,
+        "applies_to_CH77_threshold_11": false
+      },
+      "fixed_control": {
+        "n": 64,
+        "outdegree": 21,
+        "girth": 4,
+        "exact_tau": "64/21",
+        "adjacency_determinant": -8610509061,
+        "unique_positive_optimum": true,
+        "ordered_T5_vertices": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "outside_arc_count_checked": 1144,
+        "fractional_gap": "1/21",
+        "counterexample": false
+      },
+      "attachment_conditions_complete_with_outside_triangle_freeness": true,
+      "tight_primal_and_dual_budget_identities_verified": true,
+      "containing_pattern_is_not_escape_evidence": true,
+      "new_construction_selected": false
+    }
+  },
+  "direction": {
+    "full_ENTRY_reread_at_start_and_after_owner_steering": true,
+    "second_local_optimum_risk": "Small-order two-weight classification and low-degree toy controls have no demonstrated competitive construction mechanism.",
+    "paused_automatic_extension": [
+      "local circulant repair and split/step variants",
+      "bounded weight catalogue and survivor solver restarts",
+      "adjacent small orders and encodings",
+      "additional low-degree toy pairs"
+    ],
+    "next_cycle_effort_guide_percent": {
+      "construction_hypothesis": 60,
+      "relevant_structure": 20,
+      "independent_falsification_and_acceptance": 20
+    },
+    "new_compute_budget": false,
+    "first_test": "An explicit falsifiable return/cover hypothesis, a possible connection to qualifying counterexample parameters, fixed instance list, matched control, bounded cost and stopping outcome. The first instance need not be competitive.",
+    "renewal": "A benchmark gain or a mechanism gain surviving exact support/SCC and matched-reference comparison, with a named remaining loss addressed by any bounded follow-up.",
+    "next_question": "Can return routing around the necessary transitive pattern share outgoing mass competitively while departing from the known hierarchical class?",
+    "T5_question_reduces_full_objective_to_triangle_case": false,
+    "new_attachment_catalogue_or_solver_selected": false
+  },
+  "computation": {
+    "new_target_sat_calls": 1,
+    "target_seconds_limit": 30,
+    "old_solver_restarts": 0,
+    "extracted_proof_attempts": 1,
+    "independent_proof_rechecks": 1,
+    "literal_candidate_control_pairs": 1,
+    "new_primary_pdfs": 1,
+    "new_T5_candidate_enumerations": 0
+  },
+  "archive": {
+    "verified": true,
+    "original_terminal_report_unchanged": true,
+    "format": "gzip, level9, empty filename and mtime0",
+    "artifact": [
+      {
+        "original": "direction_realization_target.cnf",
+        "original_bytes": 10112510,
+        "original_sha256": "a3673cfbb1ab1c1e18cafe1484c1485668836202991032c059a3920e2bff6707",
+        "archive": "direction_realization_target.cnf.gz",
+        "archive_bytes": 714183,
+        "archive_sha256": "631b57266b66e74313e977dc445661608febacebd34190fd5eec17a67a076a93",
+        "roundtrip_verified": true
+      },
+      {
+        "original": "direction_realization_target.drat",
+        "original_bytes": 42543346,
+        "original_sha256": "ac12f09938184aab3e8a7f2170cecd827b0e83ee0200c578b74ec959c3a1ffad",
+        "archive": "direction_realization_target.drat.gz",
+        "archive_bytes": 15202181,
+        "archive_sha256": "239e786c1ab201f2fd6b734b354f10559452aa2f34f52ec486bd7d75c31cfb51",
+        "roundtrip_verified": true
+      }
+    ],
+    "source_sha256": {
+      "direction_realization_archive.py": "fb2ace6f4228205bafa109ad8a7d3bb00b34b303cd623d23a63d19d08beb8788",
+      "direction_realization_target.json": "845ad084f89ea24b883e330dc8f114556e94018eb3610f32f49828efea32e390"
+    }
+  },
+  "counterexample": false,
+  "source_sha256": {
+    "direction_independent_trial.json": "9469e776cbb4f5960d48913b373fdad5798c5e1263935054834a1e9cb20aec59",
+    "direction_independent_trial.md": "036317cf0736c55c16f6e3f1104ec891aaea215dee097ba9f34bfc1fda2ba299",
+    "direction_independent_trial.py": "f5180a5d86a21db0a11483eae8d0b3080590d7b04bff3689bd6488bde6c4a25e",
+    "direction_realization.json": "86b8dfd68a4c2331e01400148452e4c2b586bd6e7e9aa90af41c9a0a2d921fab",
+    "direction_realization.md": "ad496781fb1eb8613f7db5d1434b7c756ae3b2471523d3504074f537bbc85839",
+    "direction_realization.py": "6ccfc39bf1fff5ac7bf1066cbd24790f04dea35238697894a0ccf27f5ee91dbe",
+    "direction_realization_archive.json": "d6c99ef7d602d252c9cf7fd3b24b55bfdafafd98165b987b679bfce654cb8283",
+    "direction_realization_archive.py": "fb2ace6f4228205bafa109ad8a7d3bb00b34b303cd623d23a63d19d08beb8788",
+    "direction_realization_combined.json": "2f813295022f34c8cd49db1e23c0f9927e8a4722a667409c916e54eaec8c3a81",
+    "direction_realization_combined.py": "a02e7a940df25d016e90a4090d2024f18029c0a31e5a385755e1d67bbe41bbde",
+    "direction_realization_run.py": "3dc5765c8dce72f6a70da0aa20219057d1a6d0666192938253614f37ba1a844a",
+    "direction_realization_structure.json": "8144553ea2ae11caea7d5dfb5bade6811dd39436171c5e0fc1eae021c46a6555",
+    "direction_realization_structure.md": "72f87f8d6b27a6117b5582a96d6e54d4a8c2e86c46cb1bcfe95f6f5d25517081",
+    "direction_realization_structure.py": "f0c84ff16b96830fc72986f8b7cedb02acf88071b5fe1bd0d4299c433d70a318",
+    "direction_realization_target.cnf.gz": "631b57266b66e74313e977dc445661608febacebd34190fd5eec17a67a076a93",
+    "direction_realization_target.drat.gz": "239e786c1ab201f2fd6b734b354f10559452aa2f34f52ec486bd7d75c31cfb51",
+    "direction_realization_target.json": "845ad084f89ea24b883e330dc8f114556e94018eb3610f32f49828efea32e390",
+    "direction_realization_target.log": "8fba55cea0f98be36fab7b65349dda867a58aabfcf974a46098f5123830ac5cb",
+    "direction_realization_trace.json": "b750c7e1865b18f34c1b3b56dc0689a0a9e6a9e6703ec331b54cd450669af824",
+    "direction_realization_trace.log": "254b5d8e369021b6a78cffdaa5559749b17ac006197d70d46e361569129ddb76",
+    "direction_realization_trace.md": "51df2f54cb0831e7895533f2bda99ba538b44f23aa3b2bffe6b642d1d952dfeb",
+    "direction_realization_trace.py": "e3dfcf31427ef5511283c66d36e4b8c1a50c76240ca9233918f3f00508753d9d",
+    "direction_transitive.json": "5d79b495d01cce64fec6e62d87bdaa02ca4473e843f7e1c861a1c1d7710d7189",
+    "direction_transitive.md": "fe00efab8eb390e54e75654f723185b7608e07d7a00928c1980953d15a08ed63",
+    "direction_transitive.py": "d9ef2da94289b0e82a589ae52f62f295ee723382a56ed87ac7965aacd3879c8d",
+    "direction_transitive_source.pdf": "1323152475ccd8328199f9a8381c2e684b866512a66c6df71fc1694ae8eba012",
+    "direction_uniform.json": "b883ed19e691d89661df89968c7680e60c5153ce4ba9ec7cc14e24b262c24d6a",
+    "direction_uniform.md": "898dd62285b25e46e5301856b19ced39b015c23e73d95ced852009f07e7c9147",
+    "direction_uniform.py": "719fcd68dc82c2fa2a4ea91d80051119bf32decaa2eb833ac0d675a6f04bf219",
+    "direction.md": "8503e19afdabb6141dd62df0894af24ad6ec63be461696f24ed21b5602225014",
+    "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
+    "../README.md": "479f385fbb83f01bb383b96552c3f66ae68f33b62a25120a3e9e8ce69c4eb92b",
+    "../output/report.md": "f46730534879df104f7a6512d34ed03b833fecef362f3cbab4b400f71e6d6b75",
+    "../output/core-direction-check.json": "1f2b8ca0fb7d419db33bd9c61c757187e0a6f18a62a857010f247067c945fc12",
+    "../output/direction-check.json": "bb6575e4cad452be6c1e839e0638d5da41a633eb31b28927a53a20be82c1e491",
+    "../output/spectrum-direction-check.json": "de088d01c4f58e39cd4173a0fcfaa1f6163f332d16f809879f1a93b39cd8e42c"
+  },
+  "correction": [
+    "Independent trace parser preprocessing initially used zero-based record ordinals; corrected to the saved one-based convention before the sole independent checker call. No formula or proof bytes changed.",
+    "Canonical T5 summaries now explicitly retain orientedness and qualify exact mass identities by positive tight primal/dual hypotheses. No mathematical source or graph changed.",
+    "Final canonical review restored nonemptiness in two T5 summaries and corrected the independent parser-case description to one valid and three invalid. No source theorem, graph, formula or proof changed."
+  ],
+  "integrity": {
+    "fixed_inputs": 8,
+    "output_audits": 4,
+    "output_source_bindings": 128,
+    "embedded_source_bindings": 50,
+    "local_markdown_links": 783,
+    "owned_files": 37,
+    "text_files": 34,
+    "json_files": 13,
+    "binary_files": 3,
+    "new_primary_pdfs": 1,
+    "lossless_gzip_archives": 2,
+    "strengthened_proof_reconstruction_hashes_match": true,
+    "raw_original_files_archived_and_absent": true,
+    "authored_text_whitespace_files": 32,
+    "verbatim_logs": 2,
+    "raw_checker_log_whitespace_preserved": "The cached whitespace check flags terminal progress-line spaces in direction_realization_trace.log. Preserve these original checker bytes and their digest; the authored text files pass separately."
+  }
+}
