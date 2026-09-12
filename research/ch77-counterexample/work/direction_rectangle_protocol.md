@@ -1,0 +1,25 @@
+# Fixed rectangle-state diagnostic
+
+This is one first test of the [rectangle transformation](direction_rectangle_theory.md), following Owner's request to reconsider the overall direction. Shared rectangular incidences might combine outgoing demands at a lower covering cost; every return in the new graph maps to a closed walk of the same length in the template. The experiment tests whether selecting induced states actually realizes that possible saving. The general representation alone is not an advantage, and the line-graph inverse shows why a universal exclusion would be too strong.
+
+## Fixed input and control
+
+Use only [the already verified 24-point graph](direction_tiling_launch.candidate.json), SHA-256 `bf42c12f6e420f346705f3bdb15ba670f45d4a9e825139b6af3fd3dd8f840f05`. Its girth is four and its exact ordinary cover is 24/7. Do not change the tiling, labels or template after seeing the result. Its uncolored noncirculancy is not established. An initially considered order-22 unrestricted-search output was rejected as a proposed distinct template before execution: the existing record identifies that output with the standard circulant.
+
+Enumerate every nonempty maximal rectangle (S,T), S×T contained in the fixed adjacency. For each nonempty subset T of each original outgoing row, compute S as the common predecessors of T and close T to the common successors of S; deduplicate the resulting pairs. This exhausts maximal rectangles because each such T lies in any one row indexed by S. Add all column stars (N⁻(v),{v}) if absent. Sort pairs by their two vertex tuples. Stop preparation at ten seconds or more than 1024 states; an exceeded guard supplies no exclusion and selects no alternate template.
+
+Define i→j precisely when T_i intersects S_j. Give weight 1/7 to each column-star state and zero elsewhere. Check both the full ordinary primal and dual certificates of total 24/7 and check that the star-induced adjacency is the original graph. This is the exact matched control; it requires no control solver. All maximal rectangles suffice for mass optimization under the inherited girth-four lower bound by enlargement and merging, while the stars make the completion equality explicit. Enlargement need not preserve a selected support's larger actual girth; this is not an exhaustive search of all higher-girth rectangle counterexamples.
+
+## One activation solve
+
+For each state i use binary z_i and real 0≤x_i≤1. Minimize sum x_i, subject to x_i≤z_i, sum of x_j over outgoing neighbors of i at least z_i, sum z_i≥1, and sum x_i≤24/7. Thus positive weights activate their own row demands; zero-weight active states can be deleted. Every induced covered subgraph has such an assignment after clipping weights to one. There is no denominator bound, symmetry restriction or short-cycle clause. The rectangle theorem supplies the girth lower bound.
+
+Use the already available Sage Python SciPy/HiGHS interface, one thread, one target call, 30 solver seconds and a 45-second external deadline. Imports are preflighted separately before mathematical preparation. Save the entire floating result and solver log. Numeric optimality, infeasibility, bounds and gaps are diagnostic only. A timeout without an incumbent is UNKNOWN. No result authorizes an automatic restart or adjacent template.
+
+## Exact acceptance and stopping
+
+Decode only the binary activation coordinates, requiring each within 10⁻⁶ of zero or one. Reoptimize that induced graph with exact rational PPL primal and dual LPs; check certificates with Fraction arithmetic. Repeatedly delete zero primal weights, and after positivity restrict to the sink SCC with the smallest original state label if needed. Reoptimize after each strict deletion until the returned graph is positive and strongly connected. This evaluates one deterministic chain, not all optimal supports or all SCCs. A 90-second external acceptance deadline bounds this phase; preserve partial certificates if reached.
+
+Record the actual girth independently, exact mass, positive support and SCC, denominator, primitive integer expansion, rational gap and integer slack. Expand and deterministically thin whenever expanded order is at most 4096; a larger exact specification remains pending explicit graph acceptance and cannot be reported as a completed counterexample. Compare with the matched mass 24/7; also report the degree-seven reference 22/7 as a numerical reference, and compare the final primitive (N,r,g) with the critical same-degree, same-girth construction (g−1)r+1. Use actual final girth for the counterexample verdict. A base-girth calculation alone does not settle a returned support.
+
+Independent review checks the enumeration and model before the solve and the saved exact output afterward. Stop this fixed diagnostic after its one target call and acceptance. A surviving mass or girth gain can motivate a new explicit proposal; no gain leaves no renewal evidence. None of the stopping outcomes settles all rectangle selections or the mother conjecture without an exact proof.

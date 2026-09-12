@@ -224,15 +224,15 @@
     "direction_cayley_support.json": "cbcab14a38a7b23ed0aaaccd74cde646b379cae1fe726978b585bcaedf133eca",
     "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
     "structure.md": "eee5014c9616a7f41d775b3d46c6b569f804e1cebb78d75e1993da9bfdaadfa7",
-    "direction.md": "3b068a79dbab8567f6a72c55f68d1e343429930924ac9ff7312911da28682ac3",
+    "direction.md": "bf80ea5e7e3e0e617eab1ff10c5d7bfb8206176f96a957a9f1b9e7c61acc13f2",
     "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
-    "../README.md": "42fac188bc29ddaa94e1dde60d66d224bbebbaa68a3ef19b498bcacafc012155",
-    "../output/report.md": "df3add0a05aa6ef2e9e0df4a0fd56ce4e37a91cc054831960759ce6eebd8510a",
-    "../output/core-direction-check.json": "a9d8f87e78a265c8d90dabd6ffa1cea90924e3c4df2c0fb9bf75d89cc04b724c",
-    "../output/direction-check.json": "ef93bbdb219e7284ab74cb216a9511f0bcfdb93c58fca267e04cd34d7bdaecdf",
-    "../output/spectrum-direction-check.json": "4aa1ee6d238502be6259b4bcd237887986a1d608b482291efbf04233c4c5ff1a",
-    "../output/realization-direction-check.json": "deeed9799debd0357ea9dff0a44640322ce0cde77b3e4bff4b06839e16d6ac1e",
-    "../output/majority-direction-check.json": "230dc7ab6230ccd3e81d07220b1e70f95596a4cf7e4369d12363e9de2fe4f3e8"
+    "../README.md": "2a725bc2303786a97c121ca3045addf9da9461da6fbfcf8cdf8b4211ff556bd3",
+    "../output/report.md": "7fbba4bb1ebf36e230a695f3a7af8b623297b8e5ae99b02c2cee202a524982e6",
+    "../output/core-direction-check.json": "15b2ac6615f36da3fc02bfd0e1b01655e0a201f83ae6d05a6b0d229fe90c3d79",
+    "../output/direction-check.json": "689ce7251260e3ea0ba1a34cae5bfaf559b0c4a5f11df369e14b8903a934fcda",
+    "../output/spectrum-direction-check.json": "6b4612daf7a1b2f57bee92ca6f850592812320d994022ac61c1c935bef71290e",
+    "../output/realization-direction-check.json": "7271588724c843dbb5dfedd8830285b97a0b3238d679834e992cf0eaecbe932d",
+    "../output/majority-direction-check.json": "8588eeb60033b88150e14aba997117823ba4a575482bfa85e2e44b43944cb830"
   },
   "integrity": {
     "fixed_inputs": 8,
@@ -263,5 +263,31 @@
     ],
     "new_continuation_audit": "tiling-direction-check.json",
     "scope": "Exact-tiling theorems, the fixed selector and its completed graph/support acceptance belong to the separate continuation audit. Earlier mathematical results, execution records and review attributions remain unchanged."
+  },
+  "rectangle_documentation_continuation": {
+    "recorded_on": "2026-09-12",
+    "previous_commit": "4ae83dc",
+    "new_continuation_audit": "rectangle-direction-check.json",
+    "updated_source_keys": [
+      "direction.md",
+      "../README.md",
+      "../output/report.md",
+      "../output/core-direction-check.json",
+      "../output/direction-check.json",
+      "../output/spectrum-direction-check.json",
+      "../output/realization-direction-check.json",
+      "../output/majority-direction-check.json"
+    ],
+    "previous_source_sha256": {
+      "direction.md": "3b068a79dbab8567f6a72c55f68d1e343429930924ac9ff7312911da28682ac3",
+      "../README.md": "42fac188bc29ddaa94e1dde60d66d224bbebbaa68a3ef19b498bcacafc012155",
+      "../output/report.md": "df3add0a05aa6ef2e9e0df4a0fd56ce4e37a91cc054831960759ce6eebd8510a",
+      "../output/core-direction-check.json": "a9d8f87e78a265c8d90dabd6ffa1cea90924e3c4df2c0fb9bf75d89cc04b724c",
+      "../output/direction-check.json": "ef93bbdb219e7284ab74cb216a9511f0bcfdb93c58fca267e04cd34d7bdaecdf",
+      "../output/spectrum-direction-check.json": "4aa1ee6d238502be6259b4bcd237887986a1d608b482291efbf04233c4c5ff1a",
+      "../output/realization-direction-check.json": "deeed9799debd0357ea9dff0a44640322ce0cde77b3e4bff4b06839e16d6ac1e",
+      "../output/majority-direction-check.json": "230dc7ab6230ccd3e81d07220b1e70f95596a4cf7e4369d12363e9de2fe4f3e8"
+    },
+    "scope": "Only current documentation and downstream audit bindings are refreshed. Historical mathematical results, execution records, review attributions and original integrity counts remain unchanged; the rectangle test belongs to the separate continuation audit."
   }
 }

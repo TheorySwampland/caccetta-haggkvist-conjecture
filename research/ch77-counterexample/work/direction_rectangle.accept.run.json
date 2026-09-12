@@ -1,0 +1,22 @@
+{
+  "external_limit_seconds": 90,
+  "model_sha256": "dde67cd311afaba3e65ab538e8898fba76e9e0368f4c160b48d4180a043ff550",
+  "phase": "accept",
+  "process": {
+    "elapsed_seconds": 4.560263583029155,
+    "external_timeout": false,
+    "pid": 11932,
+    "returncode": 0
+  },
+  "source_sha256": {
+    "direction_fresh.py": "646d9f62a930df3e4e45b4095830c967456142ad27afa87464f3491573ff9e97",
+    "direction_rectangle.py": "92213b3e5a65e4d88a95fb23a386d342c90de32033cd4deec19e57a859c5ca22",
+    "direction_rectangle_protocol.md": "0a986c9dcf1a9b4f92a67066d3a21d996feedf24d465489095040c61c0755b97",
+    "direction_rectangle_theory.md": "fa5d0f8ba34b975d32b84124387226c6e56d0c2dc97450068e958a69b9c7d432",
+    "direction_separation_accept.py": "9cdb6f32c722a51a33d031b9484c7b28dd343e9e576f754ead1c1a4306ba5648",
+    "direction_tiling_launch.candidate.json": "bf42c12f6e420f346705f3bdb15ba670f45d4a9e825139b6af3fd3dd8f840f05",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+    "verify_weighted.py": "38f530ae4194b466f9d1d84492dfefdac666d485142407cf6077bec3280fad92"
+  },
+  "status": "terminal"
+}
