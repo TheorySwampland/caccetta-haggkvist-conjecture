@@ -1,0 +1,15 @@
+{
+  "completed_pairs": 10,
+  "cumulative_counts": {
+    "completed_pairs": 64,
+    "cuts_completed": 64,
+    "lp_calls_started": 128,
+    "sat_calls_started": 64
+  },
+  "cuts_completed": 10,
+  "elapsed_seconds": 8.221276041993406,
+  "lp_calls_started": 20,
+  "round": 63,
+  "sat_calls_started": 10,
+  "stage": "worker_finished"
+}
