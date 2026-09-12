@@ -1,0 +1,10 @@
+{
+  "expected_sage_release_date": "2026-05-04",
+  "expected_sage_version_text": "SageMath version 10.9",
+  "python_executable": "/var/tmp/sage-10.9-current/local/bin/python3",
+  "python_executable_sha256": "8613b82ac3d429b4ee02d03200da80a1a863b903b71cd54e9bbe65ae6bff3f78",
+  "python_version": "3.14.3",
+  "record_prepared_monotonic_seconds": 350949.542630166,
+  "sage_version": "SageMath version 10.9, Release Date: 2026-05-04",
+  "schema": "kernel-global-v1"
+}

@@ -1,0 +1,168 @@
+{
+  "candidate_record": null,
+  "counts": {
+    "accepted_steps": 0,
+    "certified_oracles": 3,
+    "dyadic_cost_evaluations": 7,
+    "gradient_oracles_completed": 1,
+    "graph_evaluations": 14,
+    "kernel_evaluations": 7,
+    "lp_completed": 6,
+    "lp_started": 6,
+    "target_oracles_completed": 2
+  },
+  "current_state": {
+    "P": [
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "x": [
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "1"
+    ]
+  },
+  "current_state_sha256": "0962e8bece5e2b59e0601e053b98ed99fc8b9977b90999be2e1f834b4f5945b3",
+  "elapsed_worker_seconds": 6.560522125044372,
+  "last_commit": {
+    "file": "step-0001.json",
+    "sha256": "efefd1e474eb7a3559f1fe5df5302102bfe3e09141edcc201f513b864cdc643d"
+  },
+  "last_complete_oracle": {
+    "file": "oracle-0001.json",
+    "sha256": "7aa795bb3fa89beccab86c25c28ded8e63c828e7bfd37d551468962bc18045cd"
+  },
+  "last_complete_step": {
+    "file": "step-0001.json",
+    "sha256": "efefd1e474eb7a3559f1fe5df5302102bfe3e09141edcc201f513b864cdc643d"
+  },
+  "phase": "finished",
+  "record_prepared_monotonic_seconds": 350950.472765583,
+  "schema": "kernel-global-v1",
+  "stop_reason": "dyadic_grid_stall"
+}

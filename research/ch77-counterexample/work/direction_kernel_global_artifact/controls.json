@@ -1,0 +1,787 @@
+{
+  "all_controls_passed": true,
+  "counts_after_controls": {
+    "accepted_steps": 0,
+    "certified_oracles": 1,
+    "dyadic_cost_evaluations": 0,
+    "gradient_oracles_completed": 0,
+    "graph_evaluations": 10,
+    "kernel_evaluations": 5,
+    "lp_completed": 2,
+    "lp_started": 2,
+    "target_oracles_completed": 0
+  },
+  "fractional_oracle": {
+    "budget": "3/2",
+    "certificate": {
+      "P": [
+        [
+          "0",
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "0",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "1/2",
+          "0"
+        ]
+      ],
+      "dual": {
+        "capacity_price": [
+          [
+            "0",
+            "5",
+            "3"
+          ],
+          [
+            "6",
+            "0",
+            "3"
+          ],
+          [
+            "0",
+            "1",
+            "0"
+          ]
+        ],
+        "mass_price": "6",
+        "objective": "3",
+        "row_price": [
+          "5",
+          "6",
+          "1"
+        ],
+        "upper_price": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "primal_objective": "3",
+      "x": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ]
+    },
+    "costs": [
+      [
+        "0",
+        "0",
+        "2"
+      ],
+      [
+        "0",
+        "0",
+        "3"
+      ],
+      [
+        "1",
+        "0",
+        "0"
+      ]
+    ],
+    "n": 3
+  },
+  "mixture_union": {
+    "evaluations": [
+      {
+        "F": "729000",
+        "raw_graph": {
+          "adjacency": [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              0
+            ]
+          ],
+          "adjacency_sha256": "5192a8adafe3486d996b4e77aa4b84028fc4a3f8c15da3486386f568ecb6dff0",
+          "cover": [
+            "1",
+            "1",
+            "1"
+          ],
+          "cover_is_asserted_optimal": false,
+          "cover_mass": "3",
+          "girth": 3,
+          "girth_four_benchmark_improved": false,
+          "positive_labels": [
+            0,
+            1,
+            2
+          ],
+          "row_masses": [
+            "1",
+            "1",
+            "1"
+          ],
+          "weighted_counterexample_witness": null
+        },
+        "threshold": {
+          "eta": "1/90",
+          "graph": {
+            "adjacency": [
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                0
+              ]
+            ],
+            "adjacency_sha256": "5192a8adafe3486d996b4e77aa4b84028fc4a3f8c15da3486386f568ecb6dff0",
+            "cover": [
+              "1",
+              "1",
+              "1"
+            ],
+            "cover_is_asserted_optimal": false,
+            "cover_mass": "3",
+            "girth": 3,
+            "girth_four_benchmark_improved": false,
+            "positive_labels": [
+              0,
+              1,
+              2
+            ],
+            "row_masses": [
+              "1",
+              "1",
+              "1"
+            ],
+            "weighted_counterexample_witness": null
+          },
+          "h": "1",
+          "raw_cover": [
+            "1",
+            "1",
+            "1"
+          ],
+          "raw_cover_mass": "3",
+          "retained_transition_masses": [
+            "1",
+            "1",
+            "1"
+          ],
+          "trace_gate_passed": false
+        },
+        "trace_three": "3",
+        "trace_two": "0"
+      },
+      {
+        "F": "729000",
+        "raw_graph": {
+          "adjacency": [
+            [
+              2
+            ],
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          "adjacency_sha256": "1a78c583bb5c1bcd6d95470d9e6524e26b50856949324094531b0fc2ee0c76d0",
+          "cover": [
+            "1",
+            "1",
+            "1"
+          ],
+          "cover_is_asserted_optimal": false,
+          "cover_mass": "3",
+          "girth": 3,
+          "girth_four_benchmark_improved": false,
+          "positive_labels": [
+            0,
+            1,
+            2
+          ],
+          "row_masses": [
+            "1",
+            "1",
+            "1"
+          ],
+          "weighted_counterexample_witness": null
+        },
+        "threshold": {
+          "eta": "1/90",
+          "graph": {
+            "adjacency": [
+              [
+                2
+              ],
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "adjacency_sha256": "1a78c583bb5c1bcd6d95470d9e6524e26b50856949324094531b0fc2ee0c76d0",
+            "cover": [
+              "1",
+              "1",
+              "1"
+            ],
+            "cover_is_asserted_optimal": false,
+            "cover_mass": "3",
+            "girth": 3,
+            "girth_four_benchmark_improved": false,
+            "positive_labels": [
+              0,
+              1,
+              2
+            ],
+            "row_masses": [
+              "1",
+              "1",
+              "1"
+            ],
+            "weighted_counterexample_witness": null
+          },
+          "h": "1",
+          "raw_cover": [
+            "1",
+            "1",
+            "1"
+          ],
+          "raw_cover_mass": "3",
+          "retained_transition_masses": [
+            "1",
+            "1",
+            "1"
+          ],
+          "trace_gate_passed": false
+        },
+        "trace_three": "3",
+        "trace_two": "0"
+      },
+      {
+        "F": "188325",
+        "raw_graph": {
+          "adjacency": [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "adjacency_sha256": "b2a03ce9ad120ea9e5c851bb7b9e962491675fd5110e7b997f63c594a70c85cb",
+          "cover": [
+            "1",
+            "1",
+            "1"
+          ],
+          "cover_is_asserted_optimal": false,
+          "cover_mass": "3",
+          "girth": 2,
+          "girth_four_benchmark_improved": false,
+          "positive_labels": [
+            0,
+            1,
+            2
+          ],
+          "row_masses": [
+            "2",
+            "2",
+            "2"
+          ],
+          "weighted_counterexample_witness": null
+        },
+        "threshold": {
+          "eta": "1/90",
+          "graph": {
+            "adjacency": [
+              [
+                1,
+                2
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "adjacency_sha256": "b2a03ce9ad120ea9e5c851bb7b9e962491675fd5110e7b997f63c594a70c85cb",
+            "cover": [
+              "1",
+              "1",
+              "1"
+            ],
+            "cover_is_asserted_optimal": false,
+            "cover_mass": "3",
+            "girth": 2,
+            "girth_four_benchmark_improved": false,
+            "positive_labels": [
+              0,
+              1,
+              2
+            ],
+            "row_masses": [
+              "2",
+              "2",
+              "2"
+            ],
+            "weighted_counterexample_witness": null
+          },
+          "h": "1",
+          "raw_cover": [
+            "1",
+            "1",
+            "1"
+          ],
+          "raw_cover_mass": "3",
+          "retained_transition_masses": [
+            "1",
+            "1",
+            "1"
+          ],
+          "trace_gate_passed": false
+        },
+        "trace_three": "3/4",
+        "trace_two": "3/2"
+      }
+    ],
+    "states": [
+      {
+        "P": [
+          [
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "1",
+            "0",
+            "0"
+          ]
+        ],
+        "x": [
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "P": [
+          [
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0"
+          ]
+        ],
+        "x": [
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "P": [
+          [
+            "0",
+            "1/2",
+            "1/2"
+          ],
+          [
+            "1/2",
+            "0",
+            "1/2"
+          ],
+          [
+            "1/2",
+            "1/2",
+            "0"
+          ]
+        ],
+        "x": [
+          "1",
+          "1",
+          "1"
+        ]
+      }
+    ]
+  },
+  "record_prepared_monotonic_seconds": 350949.6867475,
+  "schema": "kernel-global-v1",
+  "threshold_boundary": {
+    "at_epsilon": {
+      "F": "18144/125",
+      "raw_graph": {
+        "adjacency": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "adjacency_sha256": "a7a24ef368c2b2a256585f26e9bfcf27e78c6731f99849a334650b7be90b2267",
+        "cover": [
+          "99/100",
+          "99/100",
+          "99/100",
+          "99/100",
+          "1/100",
+          "1/100"
+        ],
+        "cover_is_asserted_optimal": false,
+        "cover_mass": "199/50",
+        "girth": 2,
+        "girth_four_benchmark_improved": false,
+        "positive_labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "row_masses": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weighted_counterexample_witness": null
+      },
+      "threshold": {
+        "eta": "1/100",
+        "graph": {
+          "adjacency": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "adjacency_sha256": "a7a24ef368c2b2a256585f26e9bfcf27e78c6731f99849a334650b7be90b2267",
+          "cover": [
+            "99/100",
+            "99/100",
+            "99/100",
+            "99/100",
+            "1/100",
+            "1/100"
+          ],
+          "cover_is_asserted_optimal": false,
+          "cover_mass": "199/50",
+          "girth": 2,
+          "girth_four_benchmark_improved": false,
+          "positive_labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "row_masses": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "weighted_counterexample_witness": null
+        },
+        "h": "1",
+        "raw_cover": [
+          "99/100",
+          "99/100",
+          "99/100",
+          "99/100",
+          "1/100",
+          "1/100"
+        ],
+        "raw_cover_mass": "199/50",
+        "retained_transition_masses": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "trace_gate_passed": false
+      },
+      "trace_three": "297/500000",
+      "trace_two": "1/5000"
+    },
+    "at_twice_epsilon": {
+      "F": "18144/125",
+      "raw_graph": {
+        "adjacency": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "adjacency_sha256": "a7a24ef368c2b2a256585f26e9bfcf27e78c6731f99849a334650b7be90b2267",
+        "cover": [
+          "99/100",
+          "99/100",
+          "99/100",
+          "99/100",
+          "1/100",
+          "1/100"
+        ],
+        "cover_is_asserted_optimal": false,
+        "cover_mass": "199/50",
+        "girth": 2,
+        "girth_four_benchmark_improved": false,
+        "positive_labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "row_masses": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weighted_counterexample_witness": null
+      },
+      "threshold": {
+        "eta": "1/50",
+        "graph": {
+          "adjacency": [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              3
+            ]
+          ],
+          "adjacency_sha256": "c755464f4b5562f94448a642c10f440f8155f37bb1b4b6c5f61111cad500a50d",
+          "cover": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1/99",
+            "1/99"
+          ],
+          "cover_is_asserted_optimal": false,
+          "cover_mass": "398/99",
+          "girth": 4,
+          "girth_four_benchmark_improved": false,
+          "positive_labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "row_masses": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "weighted_counterexample_witness": null
+        },
+        "h": "99/100",
+        "raw_cover": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1/99",
+          "1/99"
+        ],
+        "raw_cover_mass": "398/99",
+        "retained_transition_masses": [
+          "99/100",
+          "99/100",
+          "99/100",
+          "99/100",
+          "99/100",
+          "99/100"
+        ],
+        "trace_gate_passed": false
+      },
+      "trace_three": "297/500000",
+      "trace_two": "1/5000"
+    },
+    "epsilon": "1/100",
+    "state": {
+      "P": [
+        [
+          "0",
+          "99/100",
+          "0",
+          "0",
+          "1/100",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "99/100",
+          "0",
+          "0",
+          "1/100"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "99/100",
+          "0",
+          "1/100"
+        ],
+        [
+          "99/100",
+          "0",
+          "0",
+          "0",
+          "1/100",
+          "0"
+        ],
+        [
+          "0",
+          "99/100",
+          "0",
+          "0",
+          "0",
+          "1/100"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "99/100",
+          "1/100",
+          "0"
+        ]
+      ],
+      "x": [
+        "99/100",
+        "99/100",
+        "99/100",
+        "99/100",
+        "1/100",
+        "1/100"
+      ]
+    }
+  }
+}

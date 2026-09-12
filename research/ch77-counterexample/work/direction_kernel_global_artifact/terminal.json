@@ -1,0 +1,608 @@
+{
+  "schema": "ch77-kernel-global-supervisor-v1",
+  "status": "WORKER_EXITED",
+  "frozen": {
+    "supervisor_source_sha256": "62048d210052421fc7136374909a6eb663e293464424b6e9221894e425eaec6d",
+    "worker_source_sha256": "5fa5c86bf30ec0d89cfb4a0a277faebbb850fb86d2b4adf39fb8ae8b1f5c6213",
+    "worker_protocol_sha256": "5b37349ead4e830a6c229d75f11a60fb32ff554d47e0b06e2d5b247267eba992",
+    "python_version": "3.13.2",
+    "python_executable": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
+    "python_executable_sha256": "b6019173e99ba481ce8a2852ffbf19cdaa9b7352d7e40c92bbd408d47da11b2b",
+    "sage_launcher": "/usr/local/bin/sage",
+    "sage_launcher_sha256": "9efabd3eb4d5955d119ce0d8b2c5e96d098479f126d46ccb2d3740413a9db1dc",
+    "sage_python_executable": "/Applications/SageMath-10-9.app/Contents/Frameworks/Sage.framework/Versions/10.9/local/bin/python3.14",
+    "sage_python_executable_sha256": "8613b82ac3d429b4ee02d03200da80a1a863b903b71cd54e9bbe65ae6bff3f78",
+    "expected_sage_version": "10.9",
+    "expected_sage_python_version": "3.14.3",
+    "theory_sha256": "140811cae6d4d923119a0bef0914c2bba2a7a628acf6f64f4fb4a38690cde656",
+    "acceptor_source_sha256": "9ac919440e45ce2964a43882c15f9bb68f8a538528144fe9422b704b7ca3c590",
+    "acceptor_protocol_sha256": "bd0663ce797edb8ad818063b10c8ef9dc23305ea40375b87aa0a73d677f8d27a",
+    "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+    "argv": [
+      "/usr/local/bin/sage",
+      "-python",
+      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_global.py",
+      "--output-dir",
+      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_global_artifact",
+      "--expect-source-sha256",
+      "5fa5c86bf30ec0d89cfb4a0a277faebbb850fb86d2b4adf39fb8ae8b1f5c6213",
+      "--expect-protocol-sha256",
+      "5b37349ead4e830a6c229d75f11a60fb32ff554d47e0b06e2d5b247267eba992"
+    ],
+    "environment_overrides": {
+      "DOT_SAGE": "/private/tmp/ch77-kernel-sage",
+      "UV_CACHE_DIR": "/private/tmp/ch77-uv-cache",
+      "PYTHONPYCACHEPREFIX": "/private/tmp/ch77-pycache"
+    },
+    "wall_seconds": 60.0,
+    "term_grace_seconds": 1.0,
+    "kill_reap_seconds": 2.0,
+    "restarts": 0
+  },
+  "started_monotonic": 350943.543488916,
+  "deadline_monotonic": 351003.543488916,
+  "launch_started_monotonic": 350943.544507583,
+  "launch_completed_monotonic": 350943.545436666,
+  "pid": 62439,
+  "pgid": 62439,
+  "deadline_fired": false,
+  "signals": [],
+  "process": {
+    "return_code": 0,
+    "leader_reaped": true,
+    "process_group_exists": false,
+    "terminal_poll_monotonic": 350950.635086083
+  },
+  "external_stop_requests": [],
+  "worker_lifecycle_wall_seconds": 7.091702958976384,
+  "finished_worker_utc": "2026-09-12T19:44:26.426802+00:00",
+  "supervisor_error": null,
+  "records": {
+    "files": [
+      {
+        "path": "checkpoint.json",
+        "kind": "ATOMIC_WORKER_CHECKPOINT",
+        "sha256": "b800f204a74480fdf4c5067b8c7d331606354c529eed516032d5e38c21f66551",
+        "size_bytes": 2653
+      },
+      {
+        "path": "controls.json",
+        "kind": "IMMUTABLE_WORKER_RECORD",
+        "sha256": "a08cda7b21cf690faecf1cf9031e1cf5edcc406745e079858cab0e6247b9c081",
+        "size_bytes": 15191
+      },
+      {
+        "path": "manifest.json",
+        "kind": "IMMUTABLE_WORKER_RECORD",
+        "sha256": "d9c53cfdc1764b79ecd9278f8f3a55826f4b7950f6e175a17bb7ba9e6c8b8050",
+        "size_bytes": 2911
+      },
+      {
+        "path": "oracle-0000.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "f4ea9bf4b5d38a5e6ac9d89cf77c80d2cc22476f4d168e16e8c9ec24543809eb",
+        "size_bytes": 9083
+      },
+      {
+        "path": "oracle-0001.json",
+        "kind": "IMMUTABLE_ORACLE",
+        "sha256": "7aa795bb3fa89beccab86c25c28ded8e63c828e7bfd37d551468962bc18045cd",
+        "size_bytes": 10378
+      },
+      {
+        "path": "progress.json",
+        "kind": "ATOMIC_WORKER_PROGRESS",
+        "sha256": "7d8027c19f3c89cd6f15d72e3d240aed67b54928a3750628f4d5433402e9563f",
+        "size_bytes": 522
+      },
+      {
+        "path": "runtime.json",
+        "kind": "IMMUTABLE_WORKER_RECORD",
+        "sha256": "319d0bf5568eba3de65691716ee6e57e71e0a56571c035fc4276760af2f55877",
+        "size_bytes": 463
+      },
+      {
+        "path": "stderr.log",
+        "kind": "WORKER_LOG",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_bytes": 0
+      },
+      {
+        "path": "stdout.log",
+        "kind": "WORKER_LOG",
+        "sha256": "6ae4ab38d98be77ead13e159d4099cbe4d85a86f056c89f551db829d0d280511",
+        "size_bytes": 922
+      },
+      {
+        "path": "step-0001.json",
+        "kind": "IMMUTABLE_STEP",
+        "sha256": "efefd1e474eb7a3559f1fe5df5302102bfe3e09141edcc201f513b864cdc643d",
+        "size_bytes": 1917
+      },
+      {
+        "path": "supervisor.json",
+        "kind": "IMMUTABLE_SUPERVISOR_METADATA",
+        "sha256": "a860f8113d68500dd58a3f464007d15a8e4ffcd389a9492c180733fe3d217dd7",
+        "size_bytes": 2866
+      },
+      {
+        "path": "worker-result.json",
+        "kind": "IMMUTABLE_WORKER_RECORD",
+        "sha256": "d8002b42d401d337943b681a8fd85290a527f8fb8f2fba8871eb224c61fb102e",
+        "size_bytes": 1079
+      }
+    ],
+    "checkpoint": {
+      "candidate_record": null,
+      "counts": {
+        "accepted_steps": 0,
+        "certified_oracles": 3,
+        "dyadic_cost_evaluations": 7,
+        "gradient_oracles_completed": 1,
+        "graph_evaluations": 14,
+        "kernel_evaluations": 7,
+        "lp_completed": 6,
+        "lp_started": 6,
+        "target_oracles_completed": 2
+      },
+      "current_state": {
+        "P": [
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "x": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1"
+        ]
+      },
+      "current_state_sha256": "0962e8bece5e2b59e0601e053b98ed99fc8b9977b90999be2e1f834b4f5945b3",
+      "elapsed_worker_seconds": 6.560522125044372,
+      "last_commit": {
+        "file": "step-0001.json",
+        "sha256": "efefd1e474eb7a3559f1fe5df5302102bfe3e09141edcc201f513b864cdc643d"
+      },
+      "last_complete_oracle": {
+        "file": "oracle-0001.json",
+        "sha256": "7aa795bb3fa89beccab86c25c28ded8e63c828e7bfd37d551468962bc18045cd"
+      },
+      "last_complete_step": {
+        "file": "step-0001.json",
+        "sha256": "efefd1e474eb7a3559f1fe5df5302102bfe3e09141edcc201f513b864cdc643d"
+      },
+      "phase": "finished",
+      "record_prepared_monotonic_seconds": 350950.472765583,
+      "schema": "kernel-global-v1",
+      "stop_reason": "dyadic_grid_stall"
+    },
+    "progress": {
+      "committed": false,
+      "counts": {
+        "accepted_steps": 0,
+        "certified_oracles": 3,
+        "dyadic_cost_evaluations": 7,
+        "gradient_oracles_completed": 1,
+        "graph_evaluations": 14,
+        "kernel_evaluations": 7,
+        "lp_completed": 6,
+        "lp_started": 6,
+        "target_oracles_completed": 2
+      },
+      "elapsed_worker_seconds": 6.561257958004717,
+      "oracle_index": 1,
+      "record_prepared_monotonic_seconds": 350950.473501708,
+      "schema": "kernel-global-v1",
+      "stage": "finished",
+      "stop_reason": "dyadic_grid_stall"
+    },
+    "manifest": {
+      "budget": "3",
+      "controls_share_global_limit": true,
+      "eta": "1/90",
+      "expected_python_executable_sha256": "8613b82ac3d429b4ee02d03200da80a1a863b903b71cd54e9bbe65ae6bff3f78",
+      "expected_python_version": "3.14.3",
+      "external_supervisor_required": true,
+      "gammas": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/16",
+        "1/32",
+        "1/64"
+      ],
+      "global_time_limit_seconds": 60,
+      "initial_cost_prefix": "kernel-global/20260913",
+      "initial_costs": [
+        [
+          "0",
+          "7146",
+          "51736",
+          "13698",
+          "7632",
+          "27746",
+          "43338",
+          "30243",
+          "28336",
+          "23708"
+        ],
+        [
+          "36104",
+          "0",
+          "13751",
+          "11007",
+          "64722",
+          "23023",
+          "54353",
+          "27939",
+          "40850",
+          "54888"
+        ],
+        [
+          "47361",
+          "29749",
+          "0",
+          "65232",
+          "30895",
+          "24836",
+          "60803",
+          "63466",
+          "42705",
+          "9595"
+        ],
+        [
+          "29771",
+          "31566",
+          "56515",
+          "0",
+          "51831",
+          "55209",
+          "9808",
+          "19027",
+          "13276",
+          "29858"
+        ],
+        [
+          "45948",
+          "26843",
+          "24963",
+          "39648",
+          "0",
+          "53201",
+          "26414",
+          "59724",
+          "56619",
+          "34381"
+        ],
+        [
+          "9977",
+          "57911",
+          "28562",
+          "37777",
+          "53384",
+          "0",
+          "20995",
+          "48272",
+          "50554",
+          "37856"
+        ],
+        [
+          "53445",
+          "55533",
+          "61141",
+          "1119",
+          "50940",
+          "48727",
+          "0",
+          "1629",
+          "50666",
+          "61817"
+        ],
+        [
+          "24375",
+          "36555",
+          "48583",
+          "28610",
+          "12139",
+          "35711",
+          "12233",
+          "0",
+          "9434",
+          "44844"
+        ],
+        [
+          "14188",
+          "55974",
+          "3330",
+          "17306",
+          "36333",
+          "572",
+          "10835",
+          "62759",
+          "0",
+          "63779"
+        ],
+        [
+          "422",
+          "21906",
+          "60447",
+          "63360",
+          "55254",
+          "4143",
+          "168",
+          "57638",
+          "26594",
+          "0"
+        ]
+      ],
+      "initial_costs_sha256": "83da5253ac15593998d4c9bd1a0cb23b067419dd07d4d1812dd7fb92c6c88cc9",
+      "maximum_gradient_oracles": 24,
+      "n": 10,
+      "objective_coefficients": {
+        "trace_three": 243000,
+        "trace_two": 4050
+      },
+      "oracle_optimality_certification": "exact rational primal and dual equality; no vertex assertion",
+      "protocol_sha256": "5b37349ead4e830a6c229d75f11a60fb32ff554d47e0b06e2d5b247267eba992",
+      "python_executable": "/var/tmp/sage-10.9-current/local/bin/python3",
+      "python_executable_sha256": "8613b82ac3d429b4ee02d03200da80a1a863b903b71cd54e9bbe65ae6bff3f78",
+      "python_version": "3.14.3",
+      "record_prepared_monotonic_seconds": 350943.957000166,
+      "schema": "kernel-global-v1",
+      "source_sha256": "5fa5c86bf30ec0d89cfb4a0a277faebbb850fb86d2b4adf39fb8ae8b1f5c6213",
+      "worker_started_monotonic_seconds": 350943.912241,
+      "worker_time_limit_seconds": null
+    },
+    "runtime": {
+      "expected_sage_release_date": "2026-05-04",
+      "expected_sage_version_text": "SageMath version 10.9",
+      "python_executable": "/var/tmp/sage-10.9-current/local/bin/python3",
+      "python_executable_sha256": "8613b82ac3d429b4ee02d03200da80a1a863b903b71cd54e9bbe65ae6bff3f78",
+      "python_version": "3.14.3",
+      "record_prepared_monotonic_seconds": 350949.542630166,
+      "sage_version": "SageMath version 10.9, Release Date: 2026-05-04",
+      "schema": "kernel-global-v1"
+    },
+    "worker_result": {
+      "candidate_record": null,
+      "counts": {
+        "accepted_steps": 0,
+        "certified_oracles": 3,
+        "dyadic_cost_evaluations": 7,
+        "gradient_oracles_completed": 1,
+        "graph_evaluations": 14,
+        "kernel_evaluations": 7,
+        "lp_completed": 6,
+        "lp_started": 6,
+        "target_oracles_completed": 2
+      },
+      "current_state_sha256": "0962e8bece5e2b59e0601e053b98ed99fc8b9977b90999be2e1f834b4f5945b3",
+      "elapsed_worker_seconds": 6.560815250035375,
+      "full_counterexample_goal_completed": false,
+      "last_commit": {
+        "file": "step-0001.json",
+        "sha256": "efefd1e474eb7a3559f1fe5df5302102bfe3e09141edcc201f513b864cdc643d"
+      },
+      "last_complete_oracle": {
+        "file": "oracle-0001.json",
+        "sha256": "7aa795bb3fa89beccab86c25c28ded8e63c828e7bfd37d551468962bc18045cd"
+      },
+      "last_complete_step": {
+        "file": "step-0001.json",
+        "sha256": "efefd1e474eb7a3559f1fe5df5302102bfe3e09141edcc201f513b864cdc643d"
+      },
+      "record_prepared_monotonic_seconds": 350950.473059041,
+      "schema": "kernel-global-v1",
+      "status": "worker_finished",
+      "stop_reason": "dyadic_grid_stall"
+    },
+    "worker_error": null,
+    "snapshot_errors": [],
+    "canonical_oracle_files": [
+      "oracle-0000.json",
+      "oracle-0001.json"
+    ],
+    "canonical_step_files": [
+      "step-0001.json"
+    ],
+    "observed_canonical_counts": {
+      "oracles": 2,
+      "steps": 1
+    },
+    "checkpoint_reported_step_prefix": [
+      "step-0001.json"
+    ],
+    "observed_checkpoint_step_prefix": [
+      "step-0001.json"
+    ],
+    "missing_checkpoint_step_files": [],
+    "checkpoint_transition_oracle_references": [
+      "oracle-0000.json",
+      "oracle-0001.json"
+    ],
+    "oracle_files_outside_checkpoint_transition_prefix": [],
+    "step_files_outside_checkpoint_prefix": [],
+    "worker_reported_counts": {
+      "checkpoint": {
+        "accepted_steps": 0,
+        "certified_oracles": 3,
+        "dyadic_cost_evaluations": 7,
+        "gradient_oracles_completed": 1,
+        "graph_evaluations": 14,
+        "kernel_evaluations": 7,
+        "lp_completed": 6,
+        "lp_started": 6,
+        "target_oracles_completed": 2
+      },
+      "progress": {
+        "accepted_steps": 0,
+        "certified_oracles": 3,
+        "dyadic_cost_evaluations": 7,
+        "gradient_oracles_completed": 1,
+        "graph_evaluations": 14,
+        "kernel_evaluations": 7,
+        "lp_completed": 6,
+        "lp_started": 6,
+        "target_oracles_completed": 2
+      },
+      "worker_result": {
+        "accepted_steps": 0,
+        "certified_oracles": 3,
+        "dyadic_cost_evaluations": 7,
+        "gradient_oracles_completed": 1,
+        "graph_evaluations": 14,
+        "kernel_evaluations": 7,
+        "lp_completed": 6,
+        "lp_started": 6,
+        "target_oracles_completed": 2
+      },
+      "worker_error": null
+    },
+    "worker_reported_stage": {
+      "checkpoint_phase": "finished",
+      "checkpoint_stop_reason": "dyadic_grid_stall",
+      "progress_stage": "finished",
+      "progress_oracle_index": 1,
+      "progress_lp_role": null,
+      "worker_result_stop_reason": "dyadic_grid_stall"
+    },
+    "prefix_scope": "Checkpoint-reported transition prefix only; all complete orphan oracle and step files remain archived for independent acceptance",
+    "partial_files": []
+  },
+  "child_resource": {
+    "user_cpu_seconds": 4.732104,
+    "system_cpu_seconds": 0.6916599999999999,
+    "maximum_rss_native": 306053120,
+    "rss_unit": "bytes"
+  },
+  "record_scope": "Canonical files and raw checkpoint/progress are inventoried, not mathematically accepted; temporary files are incomplete",
+  "records_observed_after_group_exit": true,
+  "deadline_semantics": "Terminate at the first scheduled observation of the deadline; raw worker status alone does not establish durable publication before the boundary",
+  "mathematical_acceptance_claim": false,
+  "finalization_scope": "Posttermination file hashing and terminal serialization only"
+}

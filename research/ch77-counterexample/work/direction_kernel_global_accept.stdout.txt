@@ -1,0 +1,1 @@
+{"status": "ACCEPTED", "verification_wall_seconds": 0.024165916023775935, "verified_target_oracles": 2, "verified_step_files": 1, "committed_accepted_steps": 0, "stop_reason": "dyadic_grid_stall", "weighted_witness_records": [], "output_sha256": "2539a5d27e649a230b800e43b315d922ed4ec43a28182289c961547fa3333dcb"}

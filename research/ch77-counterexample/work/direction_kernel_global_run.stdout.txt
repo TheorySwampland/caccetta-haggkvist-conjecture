@@ -1,0 +1,2 @@
+{"event": "launched", "pid": 62439, "pgid": 62439, "started_monotonic": 350943.543488916, "deadline_monotonic": 351003.543488916}
+{"status": "WORKER_EXITED", "return_code": 0, "leader_reaped": true, "process_group_exists": false, "deadline_fired": false, "finalization_wall_seconds": 0.002417332958430052, "terminal_sha256": "a260ca47eadcae65f7c26085584d42c241a166643a22dc3720233e7fb9e79cbc", "output_directory": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_global_artifact"}
