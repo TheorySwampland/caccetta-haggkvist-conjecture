@@ -1,0 +1,2419 @@
+{
+  "base": {
+    "adjacency": [
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "adjacency_sha256": "1a4a9fb259b3af07f27afff1e59790f4ec95ade1b3404601e20d721e65ff135f",
+    "arc_count": 5,
+    "cycle_check": {
+      "algorithms_agree": true,
+      "bfs_girth": 3,
+      "boolean_matrix_girth": 3,
+      "shortest_cycle": [
+        0,
+        1,
+        3,
+        0
+      ]
+    },
+    "dual_column_masses": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "maximum_outdegree": 2,
+    "minimum_outdegree": 1,
+    "n": 4,
+    "n_over_r": "4",
+    "ordinary_cover": {
+      "demand": 1,
+      "dual": [
+        "0",
+        "1",
+        "1",
+        "1"
+      ],
+      "lower_weight": 0,
+      "optimum": "3",
+      "primal": [
+        "1",
+        "1",
+        "0",
+        "1"
+      ]
+    },
+    "r": 1,
+    "row_masses": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "sccs": [
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "states": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "strongly_connected": true,
+    "tau_minus_girth_minus_one": "1",
+    "uniqueness": {
+      "reason": "Forced coordinates are at least one and exhaust the certified optimum; all other coordinates must be zero.",
+      "singleton_forced_vertices": [
+        0,
+        1,
+        3
+      ],
+      "unique_optimum": true
+    },
+    "verification": {
+      "algorithms_agree": true,
+      "arc_count": 5,
+      "bfs_girth": 3,
+      "bfs_shortest_cycle": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "boolean_matrix_girth": 3,
+      "canonical_adjacency_sha256": "1a4a9fb259b3af07f27afff1e59790f4ec95ade1b3404601e20d721e65ff135f",
+      "ch77_parameters_match": false,
+      "ch_threshold": 4,
+      "digon_count": 0,
+      "digons": [],
+      "is_ch77_counterexample": false,
+      "is_counterexample": false,
+      "mode": "general_ch",
+      "n": 4,
+      "no_cycle_at_or_below_ch_threshold": false,
+      "outdegree": {
+        "exactly_r": false,
+        "maximum": 2,
+        "minimum": 1
+      },
+      "positive_degree_cycle_exists": true,
+      "r": 1,
+      "raw_file_sha256": null,
+      "schema_version": 1,
+      "valid_graph": true,
+      "verdict": "not_counterexample"
+    }
+  },
+  "comparison": {
+    "aggregate": {
+      "candidate_gap": "5",
+      "control_gap": "7",
+      "delta_girth": 1,
+      "delta_girth_minus_delta_tau": 2,
+      "delta_tau": -1
+    },
+    "benchmark_improved": false,
+    "counterexample_found": false,
+    "girth_four_benchmark": "10/3",
+    "girth_four_counterexample_threshold": "3",
+    "interpretation": "Collision exclusion delays returns, but its apparent aggregate covering gain is explained by changing from three triangle supports to two four-cycle supports.",
+    "per_cyclic_support_component": {
+      "candidate_gap": "1",
+      "candidate_girth": 4,
+      "candidate_tau": "4",
+      "control_gap": "1",
+      "control_girth": 3,
+      "control_tau": "3",
+      "delta_girth": 1,
+      "delta_girth_minus_delta_tau": 0,
+      "delta_tau": 1
+    },
+    "renewal_evidence": false
+  },
+  "full_control": {
+    "adjacency": [
+      [
+        7,
+        11
+      ],
+      [
+        4,
+        6,
+        8,
+        10
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        15
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        12
+      ],
+      [
+        13
+      ],
+      [
+        7
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        3
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0
+      ],
+      [
+        1
+      ]
+    ],
+    "adjacency_sha256": "0c2ef8bb47c9a064666b18a6145ec2c28193ba6110e8e8de9e366f92b3bc6ed0",
+    "arc_count": 25,
+    "cycle_check": {
+      "algorithms_agree": true,
+      "bfs_girth": 3,
+      "boolean_matrix_girth": 3,
+      "shortest_cycle": [
+        0,
+        7,
+        13,
+        0
+      ]
+    },
+    "dual_column_masses": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "maximum_outdegree": 4,
+    "minimum_outdegree": 1,
+    "n": 16,
+    "n_over_r": "16",
+    "ordinary_cover": {
+      "demand": 1,
+      "dual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "1",
+        "1",
+        "1",
+        "0",
+        "1",
+        "1",
+        "1",
+        "0",
+        "1",
+        "1"
+      ],
+      "lower_weight": 0,
+      "optimum": "9",
+      "primal": [
+        "1",
+        "1",
+        "0",
+        "1",
+        "1",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "0",
+        "1"
+      ]
+    },
+    "positive_support": {
+      "adjacency": [
+        [
+          5
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          8
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          2
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "adjacency_sha256": "3d357d98a30f078ec3c17f14f796a7c6f3d422ea13b1d5647b6069403c678084",
+      "arc_count": 9,
+      "component_records": [
+        {
+          "adjacency": [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              0
+            ]
+          ],
+          "adjacency_sha256": "5192a8adafe3486d996b4e77aa4b84028fc4a3f8c15da3486386f568ecb6dff0",
+          "arc_count": 3,
+          "cycle_check": {
+            "algorithms_agree": true,
+            "bfs_girth": 3,
+            "boolean_matrix_girth": 3,
+            "shortest_cycle": [
+              0,
+              1,
+              2,
+              0
+            ]
+          },
+          "integer_slack": 1,
+          "maximum_outdegree": 1,
+          "minimum_outdegree": 1,
+          "n": 3,
+          "n_over_r": "3",
+          "ordinary_cover": {
+            "demand": 1,
+            "dual": [
+              "1",
+              "1",
+              "1"
+            ],
+            "lower_weight": 0,
+            "optimum": "3",
+            "primal": [
+              "1",
+              "1",
+              "1"
+            ]
+          },
+          "primitive_n": 3,
+          "primitive_r": 1,
+          "r": 1,
+          "rational_gap": "1",
+          "sccs": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "states": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "strongly_connected": true,
+          "support_vertices": [
+            0,
+            5,
+            7
+          ],
+          "verification": {
+            "algorithms_agree": true,
+            "arc_count": 3,
+            "bfs_girth": 3,
+            "bfs_shortest_cycle": [
+              0,
+              1,
+              2,
+              0
+            ],
+            "boolean_matrix_girth": 3,
+            "canonical_adjacency_sha256": "5192a8adafe3486d996b4e77aa4b84028fc4a3f8c15da3486386f568ecb6dff0",
+            "ch77_parameters_match": false,
+            "ch_threshold": 3,
+            "digon_count": 0,
+            "digons": [],
+            "is_ch77_counterexample": false,
+            "is_counterexample": false,
+            "mode": "general_ch",
+            "n": 3,
+            "no_cycle_at_or_below_ch_threshold": false,
+            "outdegree": {
+              "exactly_r": true,
+              "maximum": 1,
+              "minimum": 1
+            },
+            "positive_degree_cycle_exists": true,
+            "r": 1,
+            "raw_file_sha256": null,
+            "schema_version": 1,
+            "valid_graph": true,
+            "verdict": "not_counterexample"
+          }
+        },
+        {
+          "adjacency": [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              0
+            ]
+          ],
+          "adjacency_sha256": "5192a8adafe3486d996b4e77aa4b84028fc4a3f8c15da3486386f568ecb6dff0",
+          "arc_count": 3,
+          "cycle_check": {
+            "algorithms_agree": true,
+            "bfs_girth": 3,
+            "boolean_matrix_girth": 3,
+            "shortest_cycle": [
+              0,
+              1,
+              2,
+              0
+            ]
+          },
+          "integer_slack": 1,
+          "maximum_outdegree": 1,
+          "minimum_outdegree": 1,
+          "n": 3,
+          "n_over_r": "3",
+          "ordinary_cover": {
+            "demand": 1,
+            "dual": [
+              "1",
+              "1",
+              "1"
+            ],
+            "lower_weight": 0,
+            "optimum": "3",
+            "primal": [
+              "1",
+              "1",
+              "1"
+            ]
+          },
+          "primitive_n": 3,
+          "primitive_r": 1,
+          "r": 1,
+          "rational_gap": "1",
+          "sccs": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "states": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "strongly_connected": true,
+          "support_vertices": [
+            1,
+            3,
+            8
+          ],
+          "verification": {
+            "algorithms_agree": true,
+            "arc_count": 3,
+            "bfs_girth": 3,
+            "bfs_shortest_cycle": [
+              0,
+              1,
+              2,
+              0
+            ],
+            "boolean_matrix_girth": 3,
+            "canonical_adjacency_sha256": "5192a8adafe3486d996b4e77aa4b84028fc4a3f8c15da3486386f568ecb6dff0",
+            "ch77_parameters_match": false,
+            "ch_threshold": 3,
+            "digon_count": 0,
+            "digons": [],
+            "is_ch77_counterexample": false,
+            "is_counterexample": false,
+            "mode": "general_ch",
+            "n": 3,
+            "no_cycle_at_or_below_ch_threshold": false,
+            "outdegree": {
+              "exactly_r": true,
+              "maximum": 1,
+              "minimum": 1
+            },
+            "positive_degree_cycle_exists": true,
+            "r": 1,
+            "raw_file_sha256": null,
+            "schema_version": 1,
+            "valid_graph": true,
+            "verdict": "not_counterexample"
+          }
+        },
+        {
+          "adjacency": [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              0
+            ]
+          ],
+          "adjacency_sha256": "5192a8adafe3486d996b4e77aa4b84028fc4a3f8c15da3486386f568ecb6dff0",
+          "arc_count": 3,
+          "cycle_check": {
+            "algorithms_agree": true,
+            "bfs_girth": 3,
+            "boolean_matrix_girth": 3,
+            "shortest_cycle": [
+              0,
+              1,
+              2,
+              0
+            ]
+          },
+          "integer_slack": 1,
+          "maximum_outdegree": 1,
+          "minimum_outdegree": 1,
+          "n": 3,
+          "n_over_r": "3",
+          "ordinary_cover": {
+            "demand": 1,
+            "dual": [
+              "1",
+              "1",
+              "1"
+            ],
+            "lower_weight": 0,
+            "optimum": "3",
+            "primal": [
+              "1",
+              "1",
+              "1"
+            ]
+          },
+          "primitive_n": 3,
+          "primitive_r": 1,
+          "r": 1,
+          "rational_gap": "1",
+          "sccs": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "states": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "strongly_connected": true,
+          "support_vertices": [
+            2,
+            4,
+            6
+          ],
+          "verification": {
+            "algorithms_agree": true,
+            "arc_count": 3,
+            "bfs_girth": 3,
+            "bfs_shortest_cycle": [
+              0,
+              1,
+              2,
+              0
+            ],
+            "boolean_matrix_girth": 3,
+            "canonical_adjacency_sha256": "5192a8adafe3486d996b4e77aa4b84028fc4a3f8c15da3486386f568ecb6dff0",
+            "ch77_parameters_match": false,
+            "ch_threshold": 3,
+            "digon_count": 0,
+            "digons": [],
+            "is_ch77_counterexample": false,
+            "is_counterexample": false,
+            "mode": "general_ch",
+            "n": 3,
+            "no_cycle_at_or_below_ch_threshold": false,
+            "outdegree": {
+              "exactly_r": true,
+              "maximum": 1,
+              "minimum": 1
+            },
+            "positive_degree_cycle_exists": true,
+            "r": 1,
+            "raw_file_sha256": null,
+            "schema_version": 1,
+            "valid_graph": true,
+            "verdict": "not_counterexample"
+          }
+        }
+      ],
+      "cycle_check": {
+        "algorithms_agree": true,
+        "bfs_girth": 3,
+        "boolean_matrix_girth": 3,
+        "shortest_cycle": [
+          0,
+          5,
+          7,
+          0
+        ]
+      },
+      "maximum_outdegree": 1,
+      "minimum_outdegree": 1,
+      "n": 9,
+      "n_over_r": "9",
+      "ordinary_cover": {
+        "demand": 1,
+        "dual": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "lower_weight": 0,
+        "optimum": "9",
+        "primal": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "parent_vertices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7,
+        12,
+        13,
+        15
+      ],
+      "primitive_expansion": {
+        "integer_slack": 7,
+        "least_denominator": 1,
+        "n": 9,
+        "n_over_r": "9",
+        "positive_weight_values": [
+          "1"
+        ],
+        "r": 1,
+        "rational_gap": "7",
+        "weighted_verification": {
+          "base_n": 9,
+          "base_verification": {
+            "algorithms_agree": true,
+            "arc_count": 9,
+            "bfs_girth": 3,
+            "bfs_shortest_cycle": [
+              0,
+              5,
+              7,
+              0
+            ],
+            "boolean_matrix_girth": 3,
+            "canonical_adjacency_sha256": "3d357d98a30f078ec3c17f14f796a7c6f3d422ea13b1d5647b6069403c678084",
+            "ch77_parameters_match": false,
+            "ch_threshold": 9,
+            "digon_count": 0,
+            "digons": [],
+            "is_ch77_counterexample": false,
+            "is_counterexample": false,
+            "mode": "general_ch",
+            "n": 9,
+            "no_cycle_at_or_below_ch_threshold": false,
+            "outdegree": {
+              "exactly_r": true,
+              "maximum": 1,
+              "minimum": 1
+            },
+            "positive_degree_cycle_exists": true,
+            "r": 1,
+            "raw_file_sha256": null,
+            "schema_version": 1,
+            "valid_graph": true,
+            "verdict": "not_counterexample"
+          },
+          "capped_total_weight": 9,
+          "capped_weighted_outdegrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "capped_weights": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "expanded_n": 9,
+          "expanded_verification": {
+            "algorithms_agree": true,
+            "arc_count": 9,
+            "bfs_girth": 3,
+            "bfs_shortest_cycle": [
+              0,
+              5,
+              7,
+              0
+            ],
+            "boolean_matrix_girth": 3,
+            "canonical_adjacency_sha256": "3d357d98a30f078ec3c17f14f796a7c6f3d422ea13b1d5647b6069403c678084",
+            "ch77_parameters_match": false,
+            "ch_threshold": 9,
+            "digon_count": 0,
+            "digons": [],
+            "is_ch77_counterexample": false,
+            "is_counterexample": false,
+            "mode": "general_ch",
+            "n": 9,
+            "no_cycle_at_or_below_ch_threshold": false,
+            "outdegree": {
+              "exactly_r": true,
+              "maximum": 1,
+              "minimum": 1
+            },
+            "positive_degree_cycle_exists": true,
+            "r": 1,
+            "raw_file_sha256": null,
+            "schema_version": 1,
+            "valid_graph": true,
+            "verdict": "not_counterexample"
+          },
+          "graph": {
+            "adjacency": [
+              [
+                5
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                8
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                2
+              ],
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            "n": 9,
+            "r": 1
+          },
+          "graph_json_encoding": "UTF-8 json.dumps(graph, indent=2, sort_keys=True) followed by one newline",
+          "graph_json_sha256": "5401a9ca20712b310ae9a4366b59a5eadb7387d529f47811b78cf4b0e8c1e07a",
+          "graph_verification": {
+            "algorithms_agree": true,
+            "arc_count": 9,
+            "bfs_girth": 3,
+            "bfs_shortest_cycle": [
+              0,
+              5,
+              7,
+              0
+            ],
+            "boolean_matrix_girth": 3,
+            "canonical_adjacency_sha256": "3d357d98a30f078ec3c17f14f796a7c6f3d422ea13b1d5647b6069403c678084",
+            "ch77_parameters_match": false,
+            "ch_threshold": 9,
+            "digon_count": 0,
+            "digons": [],
+            "is_ch77_counterexample": false,
+            "is_counterexample": false,
+            "mode": "general_ch",
+            "n": 9,
+            "no_cycle_at_or_below_ch_threshold": false,
+            "outdegree": {
+              "exactly_r": true,
+              "maximum": 1,
+              "minimum": 1
+            },
+            "positive_degree_cycle_exists": true,
+            "r": 1,
+            "raw_file_sha256": "5401a9ca20712b310ae9a4366b59a5eadb7387d529f47811b78cf4b0e8c1e07a",
+            "schema_version": 1,
+            "valid_graph": true,
+            "verdict": "not_counterexample"
+          },
+          "is_ch77_counterexample": false,
+          "is_counterexample": false,
+          "is_target_counterexample": false,
+          "meets_required_girth": true,
+          "padding": {
+            "added_vertex_count": 0,
+            "reason": "already_at_target",
+            "requested": false,
+            "target_threshold": 9
+          },
+          "r": 1,
+          "required_girth": 3,
+          "satisfies_declared_model": true,
+          "schema_version": 1,
+          "target_n": 9,
+          "thinned_verification": {
+            "algorithms_agree": true,
+            "arc_count": 9,
+            "bfs_girth": 3,
+            "bfs_shortest_cycle": [
+              0,
+              5,
+              7,
+              0
+            ],
+            "boolean_matrix_girth": 3,
+            "canonical_adjacency_sha256": "3d357d98a30f078ec3c17f14f796a7c6f3d422ea13b1d5647b6069403c678084",
+            "ch77_parameters_match": false,
+            "ch_threshold": 9,
+            "digon_count": 0,
+            "digons": [],
+            "is_ch77_counterexample": false,
+            "is_counterexample": false,
+            "mode": "general_ch",
+            "n": 9,
+            "no_cycle_at_or_below_ch_threshold": false,
+            "outdegree": {
+              "exactly_r": true,
+              "maximum": 1,
+              "minimum": 1
+            },
+            "positive_degree_cycle_exists": true,
+            "r": 1,
+            "raw_file_sha256": null,
+            "schema_version": 1,
+            "valid_graph": true,
+            "verdict": "not_counterexample"
+          },
+          "valid_construction": true,
+          "verdict": "not_counterexample",
+          "weighted_input_sha256": null,
+          "weighted_outdegrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "weights": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "r": 1,
+      "sccs": [
+        [
+          0,
+          5,
+          7
+        ],
+        [
+          1,
+          3,
+          8
+        ],
+        [
+          2,
+          4,
+          6
+        ]
+      ],
+      "states": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "strongly_connected": false,
+      "verification": {
+        "algorithms_agree": true,
+        "arc_count": 9,
+        "bfs_girth": 3,
+        "bfs_shortest_cycle": [
+          0,
+          5,
+          7,
+          0
+        ],
+        "boolean_matrix_girth": 3,
+        "canonical_adjacency_sha256": "3d357d98a30f078ec3c17f14f796a7c6f3d422ea13b1d5647b6069403c678084",
+        "ch77_parameters_match": false,
+        "ch_threshold": 9,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "general_ch",
+        "n": 9,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 1,
+          "minimum": 1
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 1,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      }
+    },
+    "r": 1,
+    "row_masses": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "sccs": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "strongly_connected": true,
+    "tau_minus_girth_minus_one": "7",
+    "uniqueness": {
+      "reason": "Forced coordinates are at least one and exhaust the certified optimum; all other coordinates must be zero.",
+      "singleton_forced_vertices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7,
+        12,
+        13,
+        15
+      ],
+      "unique_optimum": true
+    },
+    "verification": {
+      "algorithms_agree": true,
+      "arc_count": 25,
+      "bfs_girth": 3,
+      "bfs_shortest_cycle": [
+        0,
+        7,
+        13,
+        0
+      ],
+      "boolean_matrix_girth": 3,
+      "canonical_adjacency_sha256": "0c2ef8bb47c9a064666b18a6145ec2c28193ba6110e8e8de9e366f92b3bc6ed0",
+      "ch77_parameters_match": false,
+      "ch_threshold": 16,
+      "digon_count": 0,
+      "digons": [],
+      "is_ch77_counterexample": false,
+      "is_counterexample": false,
+      "mode": "general_ch",
+      "n": 16,
+      "no_cycle_at_or_below_ch_threshold": false,
+      "outdegree": {
+        "exactly_r": false,
+        "maximum": 4,
+        "minimum": 1
+      },
+      "positive_degree_cycle_exists": true,
+      "r": 1,
+      "raw_file_sha256": null,
+      "schema_version": 1,
+      "valid_graph": true,
+      "verdict": "not_counterexample"
+    }
+  },
+  "raw_collision_free": {
+    "adjacency": [
+      [
+        3,
+        4,
+        6
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        7
+      ],
+      [],
+      [
+        9
+      ],
+      [
+        10
+      ],
+      [
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [],
+      [
+        2
+      ],
+      [
+        1
+      ],
+      []
+    ],
+    "adjacency_sha256": "26b9edbd0a3668dffd43b947bd8421e46c83312eb68ce4fc68370100d638e58c",
+    "arc_count": 13,
+    "cycle_check": {
+      "algorithms_agree": true,
+      "bfs_girth": 4,
+      "boolean_matrix_girth": 4,
+      "shortest_cycle": [
+        1,
+        6,
+        5,
+        10,
+        1
+      ]
+    },
+    "maximum_outdegree": 3,
+    "minimum_outdegree": 0,
+    "n": 12,
+    "ordinary_cover": {
+      "empty_rows": [
+        3,
+        8,
+        11
+      ],
+      "exact_contradiction": "Each listed row requires 0 >= 1.",
+      "status": "infeasible"
+    },
+    "parent_vertices": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14
+    ],
+    "sccs": [
+      [
+        0
+      ],
+      [
+        1,
+        5,
+        6,
+        10
+      ],
+      [
+        2,
+        4,
+        7,
+        9
+      ],
+      [
+        3
+      ],
+      [
+        8
+      ],
+      [
+        11
+      ]
+    ],
+    "states": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "strongly_connected": false
+  },
+  "reverse_base": {
+    "adjacency": [
+      [
+        3
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0
+      ],
+      [
+        1
+      ]
+    ],
+    "adjacency_sha256": "c38011122de53475091b2b6a1fe4ca5ae65b71c3d8784364a1317a06f6703206",
+    "arc_count": 5,
+    "cycle_check": {
+      "algorithms_agree": true,
+      "bfs_girth": 3,
+      "boolean_matrix_girth": 3,
+      "shortest_cycle": [
+        0,
+        3,
+        1,
+        0
+      ]
+    },
+    "dual_column_masses": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "maximum_outdegree": 2,
+    "minimum_outdegree": 1,
+    "n": 4,
+    "n_over_r": "4",
+    "ordinary_cover": {
+      "demand": 1,
+      "dual": [
+        "1",
+        "0",
+        "1",
+        "1"
+      ],
+      "lower_weight": 0,
+      "optimum": "3",
+      "primal": [
+        "1",
+        "1",
+        "0",
+        "1"
+      ]
+    },
+    "r": 1,
+    "row_masses": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "sccs": [
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "states": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "strongly_connected": true,
+    "tau_minus_girth_minus_one": "1",
+    "uniqueness": {
+      "reason": "Forced coordinates are at least one and exhaust the certified optimum; all other coordinates must be zero.",
+      "singleton_forced_vertices": [
+        0,
+        1,
+        3
+      ],
+      "unique_optimum": true
+    },
+    "verification": {
+      "algorithms_agree": true,
+      "arc_count": 5,
+      "bfs_girth": 3,
+      "bfs_shortest_cycle": [
+        0,
+        3,
+        1,
+        0
+      ],
+      "boolean_matrix_girth": 3,
+      "canonical_adjacency_sha256": "c38011122de53475091b2b6a1fe4ca5ae65b71c3d8784364a1317a06f6703206",
+      "ch77_parameters_match": false,
+      "ch_threshold": 4,
+      "digon_count": 0,
+      "digons": [],
+      "is_ch77_counterexample": false,
+      "is_counterexample": false,
+      "mode": "general_ch",
+      "n": 4,
+      "no_cycle_at_or_below_ch_threshold": false,
+      "outdegree": {
+        "exactly_r": false,
+        "maximum": 2,
+        "minimum": 1
+      },
+      "positive_degree_cycle_exists": true,
+      "r": 1,
+      "raw_file_sha256": null,
+      "schema_version": 1,
+      "valid_graph": true,
+      "verdict": "not_counterexample"
+    }
+  },
+  "schema_version": 1,
+  "scope": {
+    "candidate_control_pairs": 1,
+    "mechanism": "Two distinguishable counter-propagating agents with collision exclusion.",
+    "random_trials": 0,
+    "rule": "Construct exactly this pair, check full ordinary LPs, remove only deadlocks to the maximal viable induced core, then report support and SCC costs. Stop without renewal.",
+    "solver_calls": 0
+  },
+  "source_sha256": {
+    "direction_fresh.py": "646d9f62a930df3e4e45b4095830c967456142ad27afa87464f3491573ff9e97",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+    "verify_weighted.py": "38f530ae4194b466f9d1d84492dfefdac666d485142407cf6077bec3280fad92",
+    "weighted_verify.py": "cba6b5fe2a9a733a97a71b89ac7d341699037b5cfc5d83f0695f6505747eebb7"
+  },
+  "triangle_collision_certificate": {
+    "diagonal_vertex_in_each_triangle": [
+      [
+        0
+      ],
+      [
+        15
+      ],
+      [
+        5
+      ]
+    ],
+    "diagonal_vertices": [
+      0,
+      5,
+      10,
+      15
+    ],
+    "full_triangles": [
+      [
+        0,
+        7,
+        13,
+        0
+      ],
+      [
+        1,
+        4,
+        15,
+        1
+      ],
+      [
+        3,
+        5,
+        12,
+        3
+      ]
+    ]
+  },
+  "verified": true,
+  "viable_candidate": {
+    "adjacency": [
+      [
+        3,
+        5
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ],
+      [
+        8
+      ],
+      [
+        4
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "adjacency_sha256": "98802f91b5f387a89961bd3090255748e6fc5cb021cfd1b39eea2c308b4cfde3",
+    "all_row_equality": {
+      "contradictory_row": 0,
+      "exact_contradiction": "Rows 6 and 1 force x3 = x5 = 1, but row 0 would require x3 + x5 = 1.",
+      "feasible": false,
+      "forced_coordinates": [
+        3,
+        5
+      ],
+      "singleton_rows": [
+        6,
+        1
+      ]
+    },
+    "arc_count": 10,
+    "cycle_check": {
+      "algorithms_agree": true,
+      "bfs_girth": 4,
+      "boolean_matrix_girth": 4,
+      "shortest_cycle": [
+        1,
+        5,
+        4,
+        8,
+        1
+      ]
+    },
+    "dual_column_masses": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "maximal_induced_nonempty_row_core": true,
+    "maximum_outdegree": 2,
+    "minimum_outdegree": 1,
+    "n": 9,
+    "n_over_r": "9",
+    "ordinary_cover": {
+      "demand": 1,
+      "dual": [
+        "0",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "lower_weight": 0,
+      "optimum": "8",
+      "primal": [
+        "0",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    "positive_support": {
+      "adjacency": [
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "adjacency_sha256": "147ed13918702bebc9e81af73a9b76b4d803e9e2271a292cd84dd962893cee74",
+      "arc_count": 8,
+      "component_records": [
+        {
+          "adjacency": [
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              1
+            ],
+            [
+              0
+            ]
+          ],
+          "adjacency_sha256": "b818b430a8e1df563dd41de72349fe6f5ecee69920efb2e0816a5b4d418d4987",
+          "arc_count": 4,
+          "cycle_check": {
+            "algorithms_agree": true,
+            "bfs_girth": 4,
+            "boolean_matrix_girth": 4,
+            "shortest_cycle": [
+              0,
+              2,
+              1,
+              3,
+              0
+            ]
+          },
+          "integer_slack": 1,
+          "maximum_outdegree": 1,
+          "minimum_outdegree": 1,
+          "n": 4,
+          "n_over_r": "4",
+          "ordinary_cover": {
+            "demand": 1,
+            "dual": [
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            "lower_weight": 0,
+            "optimum": "4",
+            "primal": [
+              "1",
+              "1",
+              "1",
+              "1"
+            ]
+          },
+          "primitive_n": 4,
+          "primitive_r": 1,
+          "r": 1,
+          "rational_gap": "1",
+          "sccs": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "states": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "strongly_connected": true,
+          "support_vertices": [
+            0,
+            3,
+            4,
+            7
+          ],
+          "verification": {
+            "algorithms_agree": true,
+            "arc_count": 4,
+            "bfs_girth": 4,
+            "bfs_shortest_cycle": [
+              0,
+              2,
+              1,
+              3,
+              0
+            ],
+            "boolean_matrix_girth": 4,
+            "canonical_adjacency_sha256": "b818b430a8e1df563dd41de72349fe6f5ecee69920efb2e0816a5b4d418d4987",
+            "ch77_parameters_match": false,
+            "ch_threshold": 4,
+            "digon_count": 0,
+            "digons": [],
+            "is_ch77_counterexample": false,
+            "is_counterexample": false,
+            "mode": "general_ch",
+            "n": 4,
+            "no_cycle_at_or_below_ch_threshold": false,
+            "outdegree": {
+              "exactly_r": true,
+              "maximum": 1,
+              "minimum": 1
+            },
+            "positive_degree_cycle_exists": true,
+            "r": 1,
+            "raw_file_sha256": null,
+            "schema_version": 1,
+            "valid_graph": true,
+            "verdict": "not_counterexample"
+          }
+        },
+        {
+          "adjacency": [
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              1
+            ],
+            [
+              0
+            ]
+          ],
+          "adjacency_sha256": "b818b430a8e1df563dd41de72349fe6f5ecee69920efb2e0816a5b4d418d4987",
+          "arc_count": 4,
+          "cycle_check": {
+            "algorithms_agree": true,
+            "bfs_girth": 4,
+            "boolean_matrix_girth": 4,
+            "shortest_cycle": [
+              0,
+              2,
+              1,
+              3,
+              0
+            ]
+          },
+          "integer_slack": 1,
+          "maximum_outdegree": 1,
+          "minimum_outdegree": 1,
+          "n": 4,
+          "n_over_r": "4",
+          "ordinary_cover": {
+            "demand": 1,
+            "dual": [
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            "lower_weight": 0,
+            "optimum": "4",
+            "primal": [
+              "1",
+              "1",
+              "1",
+              "1"
+            ]
+          },
+          "primitive_n": 4,
+          "primitive_r": 1,
+          "r": 1,
+          "rational_gap": "1",
+          "sccs": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "states": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "strongly_connected": true,
+          "support_vertices": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "verification": {
+            "algorithms_agree": true,
+            "arc_count": 4,
+            "bfs_girth": 4,
+            "bfs_shortest_cycle": [
+              0,
+              2,
+              1,
+              3,
+              0
+            ],
+            "boolean_matrix_girth": 4,
+            "canonical_adjacency_sha256": "b818b430a8e1df563dd41de72349fe6f5ecee69920efb2e0816a5b4d418d4987",
+            "ch77_parameters_match": false,
+            "ch_threshold": 4,
+            "digon_count": 0,
+            "digons": [],
+            "is_ch77_counterexample": false,
+            "is_counterexample": false,
+            "mode": "general_ch",
+            "n": 4,
+            "no_cycle_at_or_below_ch_threshold": false,
+            "outdegree": {
+              "exactly_r": true,
+              "maximum": 1,
+              "minimum": 1
+            },
+            "positive_degree_cycle_exists": true,
+            "r": 1,
+            "raw_file_sha256": null,
+            "schema_version": 1,
+            "valid_graph": true,
+            "verdict": "not_counterexample"
+          }
+        }
+      ],
+      "cycle_check": {
+        "algorithms_agree": true,
+        "bfs_girth": 4,
+        "boolean_matrix_girth": 4,
+        "shortest_cycle": [
+          0,
+          4,
+          3,
+          7,
+          0
+        ]
+      },
+      "maximum_outdegree": 1,
+      "minimum_outdegree": 1,
+      "n": 8,
+      "n_over_r": "8",
+      "ordinary_cover": {
+        "demand": 1,
+        "dual": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "lower_weight": 0,
+        "optimum": "8",
+        "primal": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "parent_vertices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "primitive_expansion": {
+        "integer_slack": 5,
+        "least_denominator": 1,
+        "n": 8,
+        "n_over_r": "8",
+        "positive_weight_values": [
+          "1"
+        ],
+        "r": 1,
+        "rational_gap": "5",
+        "weighted_verification": {
+          "base_n": 8,
+          "base_verification": {
+            "algorithms_agree": true,
+            "arc_count": 8,
+            "bfs_girth": 4,
+            "bfs_shortest_cycle": [
+              0,
+              4,
+              3,
+              7,
+              0
+            ],
+            "boolean_matrix_girth": 4,
+            "canonical_adjacency_sha256": "147ed13918702bebc9e81af73a9b76b4d803e9e2271a292cd84dd962893cee74",
+            "ch77_parameters_match": false,
+            "ch_threshold": 8,
+            "digon_count": 0,
+            "digons": [],
+            "is_ch77_counterexample": false,
+            "is_counterexample": false,
+            "mode": "general_ch",
+            "n": 8,
+            "no_cycle_at_or_below_ch_threshold": false,
+            "outdegree": {
+              "exactly_r": true,
+              "maximum": 1,
+              "minimum": 1
+            },
+            "positive_degree_cycle_exists": true,
+            "r": 1,
+            "raw_file_sha256": null,
+            "schema_version": 1,
+            "valid_graph": true,
+            "verdict": "not_counterexample"
+          },
+          "capped_total_weight": 8,
+          "capped_weighted_outdegrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "capped_weights": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "expanded_n": 8,
+          "expanded_verification": {
+            "algorithms_agree": true,
+            "arc_count": 8,
+            "bfs_girth": 4,
+            "bfs_shortest_cycle": [
+              0,
+              4,
+              3,
+              7,
+              0
+            ],
+            "boolean_matrix_girth": 4,
+            "canonical_adjacency_sha256": "147ed13918702bebc9e81af73a9b76b4d803e9e2271a292cd84dd962893cee74",
+            "ch77_parameters_match": false,
+            "ch_threshold": 8,
+            "digon_count": 0,
+            "digons": [],
+            "is_ch77_counterexample": false,
+            "is_counterexample": false,
+            "mode": "general_ch",
+            "n": 8,
+            "no_cycle_at_or_below_ch_threshold": false,
+            "outdegree": {
+              "exactly_r": true,
+              "maximum": 1,
+              "minimum": 1
+            },
+            "positive_degree_cycle_exists": true,
+            "r": 1,
+            "raw_file_sha256": null,
+            "schema_version": 1,
+            "valid_graph": true,
+            "verdict": "not_counterexample"
+          },
+          "graph": {
+            "adjacency": [
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                3
+              ],
+              [
+                2
+              ],
+              [
+                1
+              ],
+              [
+                0
+              ]
+            ],
+            "n": 8,
+            "r": 1
+          },
+          "graph_json_encoding": "UTF-8 json.dumps(graph, indent=2, sort_keys=True) followed by one newline",
+          "graph_json_sha256": "f62bda2572291fe77cb37fb319752a6cc75a6d97563e6d50ee89f4ae78922a69",
+          "graph_verification": {
+            "algorithms_agree": true,
+            "arc_count": 8,
+            "bfs_girth": 4,
+            "bfs_shortest_cycle": [
+              0,
+              4,
+              3,
+              7,
+              0
+            ],
+            "boolean_matrix_girth": 4,
+            "canonical_adjacency_sha256": "147ed13918702bebc9e81af73a9b76b4d803e9e2271a292cd84dd962893cee74",
+            "ch77_parameters_match": false,
+            "ch_threshold": 8,
+            "digon_count": 0,
+            "digons": [],
+            "is_ch77_counterexample": false,
+            "is_counterexample": false,
+            "mode": "general_ch",
+            "n": 8,
+            "no_cycle_at_or_below_ch_threshold": false,
+            "outdegree": {
+              "exactly_r": true,
+              "maximum": 1,
+              "minimum": 1
+            },
+            "positive_degree_cycle_exists": true,
+            "r": 1,
+            "raw_file_sha256": "f62bda2572291fe77cb37fb319752a6cc75a6d97563e6d50ee89f4ae78922a69",
+            "schema_version": 1,
+            "valid_graph": true,
+            "verdict": "not_counterexample"
+          },
+          "is_ch77_counterexample": false,
+          "is_counterexample": false,
+          "is_target_counterexample": false,
+          "meets_required_girth": true,
+          "padding": {
+            "added_vertex_count": 0,
+            "reason": "already_at_target",
+            "requested": false,
+            "target_threshold": 8
+          },
+          "r": 1,
+          "required_girth": 4,
+          "satisfies_declared_model": true,
+          "schema_version": 1,
+          "target_n": 8,
+          "thinned_verification": {
+            "algorithms_agree": true,
+            "arc_count": 8,
+            "bfs_girth": 4,
+            "bfs_shortest_cycle": [
+              0,
+              4,
+              3,
+              7,
+              0
+            ],
+            "boolean_matrix_girth": 4,
+            "canonical_adjacency_sha256": "147ed13918702bebc9e81af73a9b76b4d803e9e2271a292cd84dd962893cee74",
+            "ch77_parameters_match": false,
+            "ch_threshold": 8,
+            "digon_count": 0,
+            "digons": [],
+            "is_ch77_counterexample": false,
+            "is_counterexample": false,
+            "mode": "general_ch",
+            "n": 8,
+            "no_cycle_at_or_below_ch_threshold": false,
+            "outdegree": {
+              "exactly_r": true,
+              "maximum": 1,
+              "minimum": 1
+            },
+            "positive_degree_cycle_exists": true,
+            "r": 1,
+            "raw_file_sha256": null,
+            "schema_version": 1,
+            "valid_graph": true,
+            "verdict": "not_counterexample"
+          },
+          "valid_construction": true,
+          "verdict": "not_counterexample",
+          "weighted_input_sha256": null,
+          "weighted_outdegrees": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "weights": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "r": 1,
+      "sccs": [
+        [
+          0,
+          3,
+          4,
+          7
+        ],
+        [
+          1,
+          2,
+          5,
+          6
+        ]
+      ],
+      "states": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "strongly_connected": false,
+      "verification": {
+        "algorithms_agree": true,
+        "arc_count": 8,
+        "bfs_girth": 4,
+        "bfs_shortest_cycle": [
+          0,
+          4,
+          3,
+          7,
+          0
+        ],
+        "boolean_matrix_girth": 4,
+        "canonical_adjacency_sha256": "147ed13918702bebc9e81af73a9b76b4d803e9e2271a292cd84dd962893cee74",
+        "ch77_parameters_match": false,
+        "ch_threshold": 8,
+        "digon_count": 0,
+        "digons": [],
+        "is_ch77_counterexample": false,
+        "is_counterexample": false,
+        "mode": "general_ch",
+        "n": 8,
+        "no_cycle_at_or_below_ch_threshold": false,
+        "outdegree": {
+          "exactly_r": true,
+          "maximum": 1,
+          "minimum": 1
+        },
+        "positive_degree_cycle_exists": true,
+        "r": 1,
+        "raw_file_sha256": null,
+        "schema_version": 1,
+        "valid_graph": true,
+        "verdict": "not_counterexample"
+      }
+    },
+    "r": 1,
+    "raw_parent_vertices": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10
+    ],
+    "row_masses": [
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "sccs": [
+      [
+        0
+      ],
+      [
+        1,
+        4,
+        5,
+        8
+      ],
+      [
+        2,
+        3,
+        6,
+        7
+      ]
+    ],
+    "sink_peeling_rounds": [
+      [
+        3,
+        8,
+        11
+      ]
+    ],
+    "states": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "strongly_connected": false,
+    "tau_minus_girth_minus_one": "5",
+    "transient_source": 0,
+    "uniqueness": {
+      "reason": "Forced coordinates are at least one and exhaust the certified optimum; all other coordinates must be zero.",
+      "singleton_forced_vertices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "unique_optimum": true
+    },
+    "verification": {
+      "algorithms_agree": true,
+      "arc_count": 10,
+      "bfs_girth": 4,
+      "bfs_shortest_cycle": [
+        1,
+        5,
+        4,
+        8,
+        1
+      ],
+      "boolean_matrix_girth": 4,
+      "canonical_adjacency_sha256": "98802f91b5f387a89961bd3090255748e6fc5cb021cfd1b39eea2c308b4cfde3",
+      "ch77_parameters_match": false,
+      "ch_threshold": 9,
+      "digon_count": 0,
+      "digons": [],
+      "is_ch77_counterexample": false,
+      "is_counterexample": false,
+      "mode": "general_ch",
+      "n": 9,
+      "no_cycle_at_or_below_ch_threshold": false,
+      "outdegree": {
+        "exactly_r": false,
+        "maximum": 2,
+        "minimum": 1
+      },
+      "positive_degree_cycle_exists": true,
+      "r": 1,
+      "raw_file_sha256": null,
+      "schema_version": 1,
+      "valid_graph": true,
+      "verdict": "not_counterexample"
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "status": "pass",
+  "scope": "One literal collision-exclusion pair, one known competitive non-circulant control, two minimum-core reductions and a necessary two-weight catalogue. No mother-conjecture counterexample or new global optimum is claimed.",
+  "root_source_review": "Read every complete note and executable source; checked exact ordinary primal/dual certificates, cycle covers and signs, contraction transport, fixed-girth versus across-girth quantifiers, finite weight bounds and literal product/support/component construction. Read the Razborov v2 primary construction and theorem statement, the St-Louis/Gendron/Hertz Theorem 6 proof, and the indexed Shen publisher bound.",
+  "root_replay": [
+    {
+      "module": "direction_core_contraction",
+      "all_mathematical_fields_match": true,
+      "all_embedded_bindings_match": true,
+      "root_replay_seconds": 0.000926
+    },
+    {
+      "module": "direction_core",
+      "all_mathematical_fields_match": true,
+      "all_embedded_bindings_match": true,
+      "root_replay_seconds": 0.010797
+    },
+    {
+      "module": "direction_core_search",
+      "all_mathematical_fields_match": true,
+      "all_embedded_bindings_match": true,
+      "root_replay_seconds": 0.472576
+    },
+    {
+      "module": "direction_extremal",
+      "all_mathematical_fields_match": true,
+      "all_embedded_bindings_match": true,
+      "root_replay_seconds": 0.025131
+    },
+    {
+      "module": "direction_fresh",
+      "all_mathematical_fields_match": true,
+      "all_embedded_bindings_match": true,
+      "root_replay_seconds": 0.002202,
+      "graph": [
+        {
+          "graph": "full_control",
+          "complete_verification_matches": true,
+          "tau": "9",
+          "girth": 3
+        },
+        {
+          "graph": "viable_candidate",
+          "complete_verification_matches": true,
+          "tau": "8",
+          "girth": 4
+        }
+      ]
+    }
+  ],
+  "additional_independent_graph_verifier": [
+    {
+      "graph": "observed_C7_1_2",
+      "independent_graph_verifier_matches": true
+    },
+    {
+      "graph": "comparison_C10_1_2_3",
+      "independent_graph_verifier_matches": true
+    },
+    {
+      "graph": "path_cycle_g4",
+      "independent_graph_verifier_matches": true
+    },
+    {
+      "graph": "path_cycle_g12",
+      "independent_graph_verifier_matches": true
+    },
+    {
+      "graph": "extremal64",
+      "independent_graph_verifier_matches": true,
+      "primary_pdf_digest_matches": true
+    }
+  ],
+  "editorial_binding_rechecked": "After the catalogue note clarified the old incumbent upper bound, all final source/note bindings were rechecked; its mathematical cases and counts did not change.",
+  "independent_review": {
+    "contraction": "Verification accepted the general proof and exact primal/dual transport; structure independently checked both controls, determinants, all 11 contracted simple cycles and the global-across-girth restriction.",
+    "cycle_cover": "Structure independently enumerated column-to-tail assignments and reproduced all 143 fixed-graph cycle covers, signed determinants and Boolean girths, and accepted the complete threshold/core proof.",
+    "two_weight_catalogue": "Row_obstruction independently rebuilt all 2330 strict cases and 336 survivors using direct subset masks, modular rank and exhaustive Hall subsets; all domain products and bindings matched. The only correction was editorial upper-bound wording.",
+    "extremal_graph": "Verification checked Razborov v2 Section 2 through Claim 2.2 and Theorem 3.1, reproduced all graph/source fields and independently computed the determinant by rational Gaussian elimination.",
+    "collision_pair": "Verification independently rebuilt the Cartesian product and both induced reductions, checked all 4095 nonempty raw subsets (six viable, all contained in the maximal core), and checked exact certificates, unique support, simple cycles, triangle collisions and equality infeasibility. Independent successor tracing confirmed three C3 versus two C4 components and no renewal evidence.",
+    "canonical_direction": "Verification accepted the first-test/renewal distinction, matched extremal reference, component confounder, minimum-core quantifiers and raw-domain limitation; an above/below reference was corrected."
+  },
+  "result": {
+    "contraction": {
+      "tau_change": "-1",
+      "girth_decrease_at_most": 1,
+      "minimum_degree_conclusion": "Both minimum degrees are at least two only for a globally minimum-order fractional counterexample over all girths.",
+      "order_consequence": "k >= 2g - 1 using the published degree-two bound; this is not a fixed-girth exclusion.",
+      "exact_control_count": 2
+    },
+    "cycle_cover": {
+      "range": "g <= k < 2g",
+      "absolute_determinant": "Number of directed Hamiltonian cycles",
+      "least_primal_denominator_divides_hamiltonian_count": true,
+      "control_graphs": 4,
+      "all_fixed_graph_cycle_covers": 143,
+      "larger_determinant_control_has_private_edges": true,
+      "count_alone_is_not_benchmark_evidence": true
+    },
+    "two_weight_catalogue": {
+      "scope": "Unrestricted minimum-order strict-threshold core whose unique optimum has exactly two values; not all graphs or all two-valued feasible covers.",
+      "girth_at_least": 4,
+      "order_at_most": 10,
+      "strict_cover_threshold": "10/3",
+      "primitive_cases": 173,
+      "proved_denominator_cases": 2760,
+      "strict_threshold_cases": 2330,
+      "surviving_spectra": 336,
+      "raw_row_assignment_sum": 1047637957449347225101,
+      "minimum_surviving_spectral_value": "13/9",
+      "realizability_certified": false,
+      "raw_domain_is_solver_work_lower_bound": false
+    },
+    "known_extremal": {
+      "n": 64,
+      "r": 21,
+      "girth": 4,
+      "tau": "64/21",
+      "determinant": -8610509061,
+      "unique_full_positive_optimum": true,
+      "outneighborhood_arc_count_histogram": {
+        "170": 16,
+        "168": 48
+      },
+      "noncirculant": true,
+      "matched_parameter_gap": "1/21",
+      "integer_slack": 1,
+      "benchmark_improved": false,
+      "containing_primary_class_is_CH_valid": true
+    },
+    "collision_pair": {
+      "full_product": {
+        "n": 16,
+        "arcs": 25,
+        "girth": 3,
+        "tau": "9"
+      },
+      "raw_collision_free": {
+        "n": 12,
+        "arcs": 13,
+        "empty_rows": 3,
+        "ordinary_cover": "infeasible"
+      },
+      "maximal_viable_core": {
+        "n": 9,
+        "arcs": 10,
+        "girth": 4,
+        "tau": "8",
+        "source_row_mass": "2",
+        "all_row_equality_feasible": false
+      },
+      "supported_component_comparison": "Three C3 components versus two C4 components; every component has gap one.",
+      "component_delta_girth": 1,
+      "component_delta_tau": 1,
+      "primitive_supported_expansions": [
+        [
+          9,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "benchmark_improved": false,
+      "renewal_evidence": false
+    }
+  },
+  "computation": {
+    "literal_candidate_control_pairs": 1,
+    "new_target_solver_calls": 0,
+    "old_solver_restarts": 0,
+    "random_graph_trials": 0,
+    "catalogue_enumerates_weight_parameters_not_graphs": true,
+    "fixed_graph_cycle_cover_enumeration_only": true
+  },
+  "counterexample": false,
+  "source_sha256": {
+    "direction.md": "3ecc0f37bac6ebde470082c48c100cff83b960a48d4a1dacd175aea258c30422",
+    "direction_composition.md": "5794fc36867c1bc45027a369375dbff20fcc14a30cfcf3ae6a47e0b90658fa5c",
+    "direction_core.json": "c3abf29982f4b57d1b7f15dfe7917559341a9b60078e1d2d68705603d3a3dbcb",
+    "direction_core.md": "b4ba24bc577cfb8a30a25cf36bd2ff27ce9e46c307c73a631c273b5c7d28312e",
+    "direction_core.py": "3039a619b95d14c3f9f2fca80d31969c6da85cffe01f26726e34f0dba329ecbb",
+    "direction_core_contraction.json": "17e1b855e0fa012e2ede722d3eb32fd97547f8a5573bc8b47fd118fb19a27c22",
+    "direction_core_contraction.md": "b168ac2878dfc55bc551b3b82a2b3fe818dcef57c6ca2b70c6d1ef1920ef4586",
+    "direction_core_contraction.py": "9eccaf70cbbbadb900af23c547a5bac0d180a39ccf8e44890779760e0e6296e9",
+    "direction_core_search.json": "6bde8133f6dff645d5d859a9d9499e54fe77201ce2ca83d6772d24c50acd15f6",
+    "direction_core_search.md": "d42225206ace0111da8d6e5d4b520c93fe63e8dad51c3e8af4737f1262330a06",
+    "direction_core_search.py": "18968e8d2f64d0dc3159a258c4e4409033101fa70e423b81d566c199fae984ea",
+    "direction_duality.md": "2c244d9ca5f9ebfc4f4e8091839e1af65cd7b66001e57f88f6511a92208760d1",
+    "direction_extremal.json": "80acd225936d7294d77b5580d8cb076ee5b05c7e2018a9e82eaddc9f4cf342b8",
+    "direction_extremal.md": "e17dd71497155fa915f2e52cc5d7441001750b18d36f6c70c787d86b3f16a2be",
+    "direction_extremal.py": "dccefb8502cc2f88d686ccf1a0adaaaa5f98382e9f14d7733a4be0c981330b8e",
+    "direction_extremal_source.pdf": "b6b48f2e48d8410ea75910504be7475537cde4e0341e88e98cc242f2a5e2220b",
+    "direction_fresh.json": "682a1158bedbd8333fd060f2de814522f59c92fcf4f2e5faec1832fe24520bb7",
+    "direction_fresh.md": "15385fd66e5efdb23f447faa7d08b008076837fb13b6374fceda238c8c58fc48",
+    "direction_fresh.py": "646d9f62a930df3e4e45b4095830c967456142ad27afa87464f3491573ff9e97",
+    "direction_joint_tight.md": "0b6543561d80636491f3b0aa388292cf064f161f48f76b7887da04bd74c8eac5",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+    "verify_weighted.py": "38f530ae4194b466f9d1d84492dfefdac666d485142407cf6077bec3280fad92",
+    "weighted_verify.py": "cba6b5fe2a9a733a97a71b89ac7d341699037b5cfc5d83f0695f6505747eebb7"
+  }
+}

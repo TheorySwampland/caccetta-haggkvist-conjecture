@@ -49,7 +49,7 @@
   "composition_control_replay_matched_except_runtime": true,
   "independent_mathematical_review": "Exact and verification agents accepted the stated scope and proofs; core degree1 and zero-support route distinctions were explicitly reviewed.",
   "source_sha256": {
-    "direction.md": "db938e6e23b49c1998efd537cae4ad98dadc276589dd0b537348e349aa86f68a",
+    "direction.md": "3ecc0f37bac6ebde470082c48c100cff83b960a48d4a1dacd175aea258c30422",
     "direction_composition.md": "5794fc36867c1bc45027a369375dbff20fcc14a30cfcf3ae6a47e0b90658fa5c",
     "direction_composition.py": "b727537325b38d815f1a60f3fc699d26c8dd090e59d5557123104bdb0b9fe5c1",
     "direction_composition_result.json": "55eed165417e608cad2c2d8787244a13ebee12b5cf6df947063d380ad7e5ee09",
@@ -84,5 +84,5 @@
     "direction_exact_test.py": "318c3c5d27b064d8a5aa5d34e5ef38ade4dff72aa1dd8f9c5d4d0848afce30db",
     "direction_exact_test_result.json": "48bf2ccfe2e9e0eaaf0cd49fde9d45df727763d7c330e6f39cae19827b7b8133"
   },
-  "documentation_review": "The current direction preserves the retired fixed families, records one free graph/continuous-cover pilot and its known C7 support without benchmark improvement, and distinguishes ceiling four, benchmark 10/3 and actual-girth counterexample acceptance. Memory and dynamics exclusions retain their exact support scope. Renewal requires competitive complete-graph evidence under a declared budget; neither numerical bounds nor a known support trigger another run."
+  "documentation_review": "Current direction separates first-test admission from renewal, accounts for support and sink components, preserves the known extremal control scope, and distinguishes fixed-girth core normalization from contraction across all girths. Earlier mathematical source records remain unchanged; the new core-direction audit binds this continuation."
 }
