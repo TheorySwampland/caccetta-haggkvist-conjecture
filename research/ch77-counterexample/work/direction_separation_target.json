@@ -1,0 +1,112 @@
+{
+  "acceptance_file": "direction_separation_target.acceptance.json",
+  "acceptance_process": {
+    "elapsed_seconds": 2.255125,
+    "external_timeout": false,
+    "pid": 94324,
+    "returncode": 0
+  },
+  "acceptance_sha256": "055544aced690418efaf00ebaa9b59c511d94f7a65bedcfa5ba40715c7426be7",
+  "all_adjacency_choices_free": true,
+  "artifacts": {
+    "direction_separation_target.acceptance.graph.json": {
+      "bytes": 254,
+      "sha256": "7c532d1e368a4eacdf92c32a12355fa3f618bfa9b03057d6a5d23d476def35c2"
+    },
+    "direction_separation_target.acceptance.json": {
+      "bytes": 12200,
+      "sha256": "055544aced690418efaf00ebaa9b59c511d94f7a65bedcfa5ba40715c7426be7"
+    },
+    "direction_separation_target.acceptance.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "direction_separation_target.acceptance.stdout.log": {
+      "bytes": 199,
+      "sha256": "ef1058be0d72898995df781debf548f69e409413893c59a642bb198f77db1dbf"
+    },
+    "direction_separation_target.acceptance.weighted.json": {
+      "bytes": 353,
+      "sha256": "c22157c7ddbfaef4bb47a3a3b91718230f4d5040e379e5a561d77689d6bfc4cd"
+    },
+    "direction_separation_target.model.json": {
+      "bytes": 161564,
+      "sha256": "c578ad9edac2bd9275d277754a1eade1f0fafc728db29d7e565cdc49aecf2a0d"
+    },
+    "direction_separation_target.raw.json": {
+      "bytes": 2774,
+      "sha256": "587001e9a42d5a347c5c23846d2d2558094589803805fbdf109b6afc42c3d4cb"
+    },
+    "direction_separation_target.solver.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "direction_separation_target.solver.stdout.log": {
+      "bytes": 6201,
+      "sha256": "7ef339e772996780f01d620a17809357d95d7b346037f29a9500321f41fc46d6"
+    }
+  },
+  "benchmark_improvement": false,
+  "competitive_benchmark": "10/3",
+  "constraints": 566,
+  "control_name": null,
+  "control_solver_calls": 0,
+  "elapsed_seconds": 32.80933,
+  "exact_model_feasible": true,
+  "exact_support_within_budget": true,
+  "expanded_order": 7,
+  "global_optimality_certified": false,
+  "incumbent_available": true,
+  "infeasibility_certified": false,
+  "is_counterexample": false,
+  "limits": {
+    "acceptance_external_seconds": 60,
+    "solver_external_seconds": 32,
+    "solver_seconds": 30
+  },
+  "model_file": "direction_separation_target.model.json",
+  "numeric_dual_bound": 1.288848263254113,
+  "numeric_gap": 0.6317576390702534,
+  "numeric_message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+  "numeric_objective": 3.5,
+  "numeric_status": 1,
+  "primitive_demand": 2,
+  "primitive_integer_weights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "rational_model_sha256": "c578ad9edac2bd9275d277754a1eade1f0fafc728db29d7e565cdc49aecf2a0d",
+  "raw_solver_file": "direction_separation_target.raw.json",
+  "raw_solver_sha256": "587001e9a42d5a347c5c23846d2d2558094589803805fbdf109b6afc42c3d4cb",
+  "restart_count": 0,
+  "role": "unseeded_joint_graph_cover_target",
+  "solver_process": {
+    "elapsed_seconds": 30.552501,
+    "external_timeout": false,
+    "pid": 94027,
+    "returncode": 0
+  },
+  "solver_seconds": 30.004945,
+  "source_sha256": {
+    "direction_joint_tight.json": "72fbf4dbea3aa2142f997f3bb663b85f6e426d064f525da2aa9b7b39c0783ca5",
+    "direction_joint_tight.md": "0b6543561d80636491f3b0aa388292cf064f161f48f76b7887da04bd74c8eac5",
+    "direction_joint_tight.py": "289155ca006fe9cc99f0d29051b639af8245c0bc20a1600711b57e5a9b3aa49d",
+    "direction_separation.py": "3d9e935c75a9e59a450e5adf019bfd29ae3aee52286f05147aed95d110f92d47",
+    "direction_separation_accept.py": "9cdb6f32c722a51a33d031b9484c7b28dd343e9e576f754ead1c1a4306ba5648",
+    "direction_separation_run.py": "111e01100d6f086a69b0c254d1dad7d08cd6ea68779c0daf5c22e834f62ea11e",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+    "verify_weighted.py": "38f530ae4194b466f9d1d84492dfefdac666d485142407cf6077bec3280fad92"
+  },
+  "status": "incumbent_graph_and_expansion_certified",
+  "support_girth": 4,
+  "support_tau": "7/2",
+  "target_solver_calls": 1,
+  "total_weight_ceiling": "4",
+  "triangle_counterexample_threshold": "3",
+  "variables": 190
+}

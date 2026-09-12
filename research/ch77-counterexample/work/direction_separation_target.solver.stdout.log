@@ -1,0 +1,124 @@
+{"phase": "milp_call", "pid": 94029, "variables": 190, "constraints": 566, "options": {"time_limit": 30.0, "mip_rel_gap": 0.0, "threads": 1, "parallel": "off", "disp": true}}
+Running HiGHS 1.12.0 (git hash: 10.9+): Copyright (c) 2025 HiGHS under MIT licence terms
+MIP has 566 rows; 190 cols; 1540 nonzeros; 90 integer variables (90 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [1e+00, 1e+00]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 4e+00]
+Presolving model
+566 rows, 190 cols, 1540 nonzeros  0s
+566 rows, 190 cols, 1540 nonzeros  0s
+Presolve reductions: rows 566(-0); columns 190(-0); nonzeros 1540(-0) - Not reduced
+
+Solving MIP model with:
+   566 rows
+   190 cols (90 binary, 0 integer, 0 implied int., 100 continuous, 0 domain fixed)
+   1540 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0   0.00%   -inf            4                  Large        0      0      0         0     0.0s
+         0       0         0   0.00%   1.111111111     4                 72.22%        0      0      0       231     0.0s
+
+Symmetry detection completed in 0.0s
+Found 9 generator(s)
+
+ L       0       0         0   0.00%   1.128258232     4                 71.79%     7037     18      0      1855     0.4s
+ B      35       3         6   0.00%   1.128258232     3.75              69.91%     7057     18      2      5746     0.5s
+
+Restarting search from the root node
+Model after restart has 551 rows, 186 cols (88 bin., 0 int., 0 impl., 98 cont., 0 dom.fix.), and 1491 nonzeros
+
+      1112       0         0   0.00%   1.168336076     3.75              68.84%        9      0      0     37268     2.6s
+      1112       0         0   0.00%   1.168336076     3.75              68.84%        9      5      5     37277     2.6s
+
+Symmetry detection completed in 0.0s
+Found 7 generator(s)
+
+ T    1749      53       259   0.02%   1.205601245     3.714285714       67.54%     5606     14   1280     44247     3.5s
+ T    1823      55       287   0.02%   1.205601245     3.5               65.55%     6477      7   1512     45025     3.6s
+
+Restarting search from the root node
+Model after restart has 525 rows, 180 cols (85 bin., 0 int., 0 impl., 95 cont., 0 dom.fix.), and 1413 nonzeros
+
+      3273       0         0   0.00%   1.21658845      3.5               65.24%        5      0      0     81391     6.0s
+      3273       0         0   0.00%   1.21658845      3.5               65.24%        5      1      0     81394     6.0s
+
+Symmetry detection completed in 0.0s
+Found 6 generator(s)
+
+
+Restarting search from the root node
+Model after restart has 513 rows, 178 cols (84 bin., 0 int., 0 impl., 94 cont., 0 dom.fix.), and 1379 nonzeros
+
+      5540       0         0   0.00%   1.228683249     3.5               64.89%        4      0      0    101964     7.4s
+      5540       0         0   0.00%   1.228683249     3.5               64.89%        4      1      0    101965     7.4s
+
+Symmetry detection completed in 0.0s
+Found 4 generator(s)
+
+
+Restarting search from the root node
+Model after restart has 501 rows, 176 cols (83 bin., 0 int., 0 impl., 93 cont., 0 dom.fix.), and 1345 nonzeros
+
+      9179       0         0   0.00%   1.261818182     3.5               63.95%        6      0      0    153140    10.4s
+      9179       0         0   0.00%   1.261818182     3.5               63.95%        6      1      0    153143    10.4s
+
+Symmetry detection completed in 0.0s
+Found 3 generator(s)
+
+     13950     455      2060   0.06%   1.270051743     3.5               63.71%     9802      9   4899    235298    15.5s
+
+Restarting search from the root node
+Model after restart has 489 rows, 174 cols (82 bin., 0 int., 0 impl., 92 cont., 0 dom.fix.), and 1311 nonzeros
+
+     15328       0         0   0.00%   1.270229971     3.5               63.71%        6      0      0    270119    17.6s
+     15328       0         0   0.00%   1.270229971     3.5               63.71%        6      1     14    270122    17.6s
+
+Symmetry detection completed in 0.0s
+Found 2 generator(s)
+
+     22930     718      3259   0.13%   1.270229971     3.5               63.71%     9500      8   8716    371530    23.0s
+
+Restarting search from the root node
+Model after restart has 489 rows, 174 cols (82 bin., 0 int., 0 impl., 92 cont., 0 dom.fix.), and 1311 nonzeros
+
+     26044       0         0   0.00%   1.270229971     3.5               63.71%        9      0      0    441589    27.3s
+     26044       0         0   0.00%   1.270229971     3.5               63.71%        9      1      9    441590    27.3s
+
+Symmetry detection completed in 0.0s
+Found 2 generator(s)
+
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+     32270     633      2663   0.06%   1.288848263     3.5               63.18%     9931      7   7544    496528    30.0s
+
+Solving report
+  Status            Time limit reached
+  Primal bound      3.5
+  Dual bound        1.28884826325
+  Gap               63.18%
+  P-D integral      19.3840006922
+  Solution status   feasible
+                    3.5 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            30.00
+  Max sub-MIP depth 6
+  Nodes             32270
+  Repair LPs        0
+  LP iterations     496528
+                    9218 (strong br.)
+                    5083 (separation)
+                    191631 (heuristics)
+{"phase": "milp_returned", "status": 1, "has_incumbent": true, "solver_seconds": 30.004945}

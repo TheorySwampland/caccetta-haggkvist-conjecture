@@ -1,0 +1,157 @@
+{
+  "verified": true,
+  "source_sha256": "8f4eeb2aac67593bccaf4e11ee4a6b3505d0ab2bfdb9944966c29a52e704b1c9",
+  "note_sha256": "9e46fe4d0bebf39b237754877705945194dd859aa42325b47ad61da90742009a",
+  "relaxation_control": {
+    "order": 10,
+    "target_girth": 4,
+    "arc_weight_product_value": "1/9",
+    "off_diagonal_potential": "11/9",
+    "exact_relaxed_optimum": "10/9",
+    "short_cycle_inequalities": [
+      {
+        "length": 2,
+        "left": "2/9",
+        "right": 1
+      },
+      {
+        "length": 3,
+        "left": "1/3",
+        "right": 2
+      }
+    ],
+    "connectivity_cuts_by_size": [
+      {
+        "subset_size": 1,
+        "each_directed_cut_value": "1"
+      },
+      {
+        "subset_size": 2,
+        "each_directed_cut_value": "16/9"
+      },
+      {
+        "subset_size": 3,
+        "each_directed_cut_value": "7/3"
+      },
+      {
+        "subset_size": 4,
+        "each_directed_cut_value": "8/3"
+      },
+      {
+        "subset_size": 5,
+        "each_directed_cut_value": "25/9"
+      },
+      {
+        "subset_size": 6,
+        "each_directed_cut_value": "8/3"
+      },
+      {
+        "subset_size": 7,
+        "each_directed_cut_value": "7/3"
+      },
+      {
+        "subset_size": 8,
+        "each_directed_cut_value": "16/9"
+      },
+      {
+        "subset_size": 9,
+        "each_directed_cut_value": "1"
+      }
+    ]
+  },
+  "fixed_graph_control": {
+    "adjacency": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1
+      ]
+    ],
+    "girth": 3,
+    "primal": [
+      "1/2",
+      "1",
+      "1",
+      "1/2"
+    ],
+    "dual": [
+      "1/2",
+      "1",
+      "1",
+      "1/2"
+    ],
+    "exact_covering_optimum": "3",
+    "primal_is_positive": true,
+    "uniqueness_claimed": false,
+    "rooted_potentials": [
+      [
+        "0",
+        "1",
+        "2",
+        "2"
+      ],
+      [
+        "2",
+        "0",
+        "1",
+        "2"
+      ],
+      [
+        "1",
+        "2",
+        "0",
+        "1"
+      ],
+      [
+        "2",
+        "1",
+        "2",
+        "0"
+      ]
+    ],
+    "least_denominator": 2,
+    "expanded_adjacency": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "expanded_order": 6,
+    "expanded_exact_outdegree": 2,
+    "rational_target_gap": "1",
+    "integer_target_slack": 2,
+    "counterexample": false,
+    "benchmark_improvement": false
+  },
+  "solver_calls": 0,
+  "target_graph_trials": 0,
+  "scope": "An exact free graph/weight formulation, a symbolic relaxation obstruction, and one fixed calibration graph; no counterexample or target infeasibility result."
+}

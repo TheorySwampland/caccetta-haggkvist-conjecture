@@ -1,0 +1,115 @@
+{
+  "acceptance_file": "direction_separation_control_circulant10.acceptance.json",
+  "acceptance_process": {
+    "elapsed_seconds": 5.067649,
+    "external_timeout": false,
+    "pid": 93178,
+    "returncode": 0
+  },
+  "acceptance_sha256": "01064742ec0a0952e5a4fc48183657128069dbcb67672b1b1395cd623a8c8f3a",
+  "all_adjacency_choices_free": false,
+  "artifacts": {
+    "direction_separation_control_circulant10.acceptance.graph.json": {
+      "bytes": 435,
+      "sha256": "67685b3a8c78a8a0dd2f3fc59a215ddaf451dd096349de85c8e5f0b2babbf3b8"
+    },
+    "direction_separation_control_circulant10.acceptance.json": {
+      "bytes": 11391,
+      "sha256": "01064742ec0a0952e5a4fc48183657128069dbcb67672b1b1395cd623a8c8f3a"
+    },
+    "direction_separation_control_circulant10.acceptance.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "direction_separation_control_circulant10.acceptance.stdout.log": {
+      "bytes": 201,
+      "sha256": "2539611ced7bf34ee370deb8e600fcaca67c0f1d2d60f515c12781920ab58eac"
+    },
+    "direction_separation_control_circulant10.acceptance.weighted.json": {
+      "bytes": 556,
+      "sha256": "b800cb18e3a1932e18b1dd95a54333a1d5caa7f37d86bbe7e1508540f2e98cab"
+    },
+    "direction_separation_control_circulant10.model.json": {
+      "bytes": 161961,
+      "sha256": "729a0ca6dd7648389e064f65026ee762f065bace1502d177c703703da367caa7"
+    },
+    "direction_separation_control_circulant10.raw.json": {
+      "bytes": 3156,
+      "sha256": "630f5255c60d0bf87d72e046d238ad0e769fa977556eb06c169c78930d2b8c15"
+    },
+    "direction_separation_control_circulant10.solver.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "direction_separation_control_circulant10.solver.stdout.log": {
+      "bytes": 2607,
+      "sha256": "c8dc9c12587e05199d3e9163e1b9bfa84dcd85e0a8fd7fdaedc5d3f683235a48"
+    }
+  },
+  "benchmark_improvement": false,
+  "competitive_benchmark": "10/3",
+  "constraints": 566,
+  "control_name": "circulant10",
+  "control_solver_calls": 1,
+  "elapsed_seconds": 5.889035,
+  "exact_model_feasible": true,
+  "exact_support_within_budget": true,
+  "expanded_order": 10,
+  "global_optimality_certified": false,
+  "incumbent_available": true,
+  "infeasibility_certified": false,
+  "is_counterexample": false,
+  "limits": {
+    "acceptance_external_seconds": 60,
+    "solver_external_seconds": 7,
+    "solver_seconds": 5
+  },
+  "model_file": "direction_separation_control_circulant10.model.json",
+  "numeric_dual_bound": 3.3333333333333335,
+  "numeric_gap": 0.0,
+  "numeric_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "numeric_objective": 3.3333333333333335,
+  "numeric_status": 0,
+  "primitive_demand": 3,
+  "primitive_integer_weights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "rational_model_sha256": "729a0ca6dd7648389e064f65026ee762f065bace1502d177c703703da367caa7",
+  "raw_solver_file": "direction_separation_control_circulant10.raw.json",
+  "raw_solver_sha256": "630f5255c60d0bf87d72e046d238ad0e769fa977556eb06c169c78930d2b8c15",
+  "restart_count": 0,
+  "role": "fixed_equality_feasible_control",
+  "solver_process": {
+    "elapsed_seconds": 0.819684,
+    "external_timeout": false,
+    "pid": 93001,
+    "returncode": 0
+  },
+  "solver_seconds": 0.009521,
+  "source_sha256": {
+    "direction_joint_tight.json": "72fbf4dbea3aa2142f997f3bb663b85f6e426d064f525da2aa9b7b39c0783ca5",
+    "direction_joint_tight.md": "0b6543561d80636491f3b0aa388292cf064f161f48f76b7887da04bd74c8eac5",
+    "direction_joint_tight.py": "289155ca006fe9cc99f0d29051b639af8245c0bc20a1600711b57e5a9b3aa49d",
+    "direction_separation.py": "3d9e935c75a9e59a450e5adf019bfd29ae3aee52286f05147aed95d110f92d47",
+    "direction_separation_accept.py": "9cdb6f32c722a51a33d031b9484c7b28dd343e9e576f754ead1c1a4306ba5648",
+    "direction_separation_run.py": "111e01100d6f086a69b0c254d1dad7d08cd6ea68779c0daf5c22e834f62ea11e",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+    "verify_weighted.py": "38f530ae4194b466f9d1d84492dfefdac666d485142407cf6077bec3280fad92"
+  },
+  "status": "incumbent_graph_and_expansion_certified",
+  "support_girth": 4,
+  "support_tau": "10/3",
+  "target_solver_calls": 0,
+  "total_weight_ceiling": "10/3",
+  "triangle_counterexample_threshold": "3",
+  "variables": 190
+}

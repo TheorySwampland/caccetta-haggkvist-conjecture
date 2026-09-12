@@ -1,0 +1,66 @@
+{
+  "status": "pass",
+  "scope": "Exact memory and source-flip exclusions in their stated scopes, a free graph/weight formulation and its weak relaxation, and an optimizer-preserving tight-row normalization over bounded order. No counterexample, global graph search exclusion or new benchmark.",
+  "root_review": "Read all four complete notes and executable sources. Independently checked line-digraph disjoint row groups and support restriction, source-flip divergence and topological firing, rooted potential equivalence and the uniform fractional witness, and the tight-row proof with its fixed-adjacency countercontrol.",
+  "root_replay": {
+    "direction_memory": {
+      "all_mathematical_fields_match": true,
+      "seconds": 0.000547
+    },
+    "direction_new_mechanism": {
+      "all_mathematical_fields_match": true,
+      "seconds": 0.000754
+    },
+    "direction_joint": {
+      "all_mathematical_fields_match": true,
+      "seconds": 0.002871
+    },
+    "direction_joint_tight": {
+      "all_mathematical_fields_match": true,
+      "seconds": 0.000517
+    }
+  },
+  "independent_review": {
+    "memory": "Heuristic accepted the complete proof and control. Review required nonempty retained support before invoking the line-digraph theorem; the final note includes that qualification and a direct asymmetry certificate.",
+    "source_flips": "Structure independently rebuilt all eight states, checked the phase signs and all 12 per-arc topological firing cycles, exact certificates, uniqueness of the optimal support and Boolean girths. Complete-component and support-deletion scope accepted.",
+    "joint_potentials": "Root independently checked both directions of the continuous-potential girth equivalence, product linearization, rational support expansion and exact relaxed optimum. This is a limitation of the relaxation, not a prediction of the discrete pilot.",
+    "tight_row_normalization": "Verification, row_obstruction and structure independently accepted the global minimum-order and extreme-point arguments, zero-source padding, optional strictly positive dual, and fixed-graph distinction. Verification reviewed the complete persisted note/source/data."
+  },
+  "result": {
+    "line_digraph": "tau(L(D))=|{v: indegree_D(v)>0}| >= girth(D)=girth(L(D)), provided the nonempty line digraph has no empty outgoing row; recompute the vertex set after every nonempty induced support restriction.",
+    "distinct_symbol_window": "Full state space has n=a!/(a-m)!, degree a-m and girth m+1; its covering optimum exceeds the counterexample threshold.",
+    "source_flip_component": "For a connected h-vertex undirected graph with h>=2, each complete acyclic-orientation source-flip component has girth h and covering optimum at least h. Arbitrary state deletion is not excluded.",
+    "joint_relaxation": "The relaxed arc/weight/potential model has exact optimum m/(m-1), even with row equality, all short-cycle edge cuts and all strong-connectivity cuts.",
+    "tight_rows": "For m>=g>=3, replacing Ax>=1 by Ax=1 preserves the global optimum and every objective threshold when all nonempty graphs on at most m vertices with girth>=g and nonempty outgoing rows are allowed, with zero-source padding to fixed order. It need not preserve any fixed graph problem.",
+    "fixed_graph_countercontrol": {
+      "initial_order": 6,
+      "initial_girth": 4,
+      "initial_tau": "5",
+      "initial_equality_infeasible": true,
+      "reduced_tau": "4",
+      "padded_order": 6
+    },
+    "counterexample_found": false,
+    "benchmark_improvement": false
+  },
+  "computation": {
+    "solver_calls_in_these_four_artifacts": 0,
+    "target_graph_searches_in_these_four_artifacts": 0
+  },
+  "source_sha256": {
+    "direction_memory.md": "2df7e17ac501d92d7827c28345165ca4b971b8bc095ba7e854820d2c64789bd2",
+    "direction_memory.py": "d33c575178a284ff5ce2eee90672d2aac161ce60571e7c2aeb892d0d7a7788cc",
+    "direction_memory.json": "8cc5a00d5c254492f1a0bd67ed17da6c73f0138d3b43f3729da0bce0d0aadfb1",
+    "direction_new_mechanism.md": "eb5357d352ced1bc9f32e12d4f52176ee79916a010845a1d7d19079c689d9af0",
+    "direction_new_mechanism.py": "e35ed545b2cf2aab0c00663eacb0bfe70c295ee6b07a18c9c363cd48ee08ef29",
+    "direction_new_mechanism.json": "922b0ce357dace35009293a5172c6d70b8a610d48aca34b7a3cea99eda284cac",
+    "direction_joint.md": "9e46fe4d0bebf39b237754877705945194dd859aa42325b47ad61da90742009a",
+    "direction_joint.py": "8f4eeb2aac67593bccaf4e11ee4a6b3505d0ab2bfdb9944966c29a52e704b1c9",
+    "direction_joint.json": "cf285e93333809bd3a50b6f0788ffa59dc4dca5e9cc18060e8ed8e0f04decc89",
+    "direction_joint_tight.md": "0b6543561d80636491f3b0aa388292cf064f161f48f76b7887da04bd74c8eac5",
+    "direction_joint_tight.py": "289155ca006fe9cc99f0d29051b639af8245c0bc20a1600711b57e5a9b3aa49d",
+    "direction_joint_tight.json": "72fbf4dbea3aa2142f997f3bb663b85f6e426d064f525da2aa9b7b39c0783ca5",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+    "weighted_verify.py": "cba6b5fe2a9a733a97a71b89ac7d341699037b5cfc5d83f0695f6505747eebb7"
+  }
+}

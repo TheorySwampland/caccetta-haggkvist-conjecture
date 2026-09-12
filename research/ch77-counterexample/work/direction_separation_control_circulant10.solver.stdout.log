@@ -1,0 +1,56 @@
+{"phase": "milp_call", "pid": 93003, "variables": 190, "constraints": 566, "options": {"time_limit": 5.0, "mip_rel_gap": 0.0, "threads": 1, "parallel": "off", "disp": true}}
+Running HiGHS 1.12.0 (git hash: 10.9+): Copyright (c) 2025 HiGHS under MIT licence terms
+MIP has 566 rows; 190 cols; 1540 nonzeros; 90 integer variables (0 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [1e+00, 1e+00]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 3e+00]
+Presolving model
+71 rows, 40 cols, 160 nonzeros  0s
+61 rows, 30 cols, 150 nonzeros  0s
+31 rows, 30 cols, 80 nonzeros  0s
+25 rows, 24 cols, 68 nonzeros  0s
+21 rows, 20 cols, 60 nonzeros  0s
+17 rows, 16 cols, 52 nonzeros  0s
+11 rows, 10 cols, 40 nonzeros  0s
+11 rows, 10 cols, 40 nonzeros  0s
+Presolve reductions: rows 11(-555); columns 10(-180); nonzeros 40(-1500) 
+
+Solving MIP model with:
+   11 rows
+   10 cols (0 binary, 0 integer, 0 implied int., 10 continuous, 0 domain fixed)
+   40 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+ T       0       0         0   0.00%   0               3.333333333      100.00%        0      0      0        10     0.0s
+         1       0         1 100.00%   3.333333333     3.333333333        0.00%        0      0      0        10     0.0s
+
+Solving report
+  Status            Optimal
+  Primal bound      3.33333333333
+  Dual bound        3.33333333333
+  Gap               0%
+  P-D integral      7.54202483222e-06
+  Solution status   feasible
+                    3.33333333333 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.01
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0
+  LP iterations     10
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+{"phase": "milp_returned", "status": 0, "has_incumbent": true, "solver_seconds": 0.009521}

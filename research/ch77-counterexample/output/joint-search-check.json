@@ -1,0 +1,234 @@
+{
+  "status": "pass",
+  "scope": "One bounded unseeded joint graph/continuous-cover optimization at girth at least four and support order at most ten, plus two fixed implementation controls. No certified global optimum or family infeasibility follows from numerical MILP bounds.",
+  "model": {
+    "variables": 190,
+    "binary_arcs": 90,
+    "continuous_weights": 10,
+    "continuous_products": 90,
+    "constraints": 566,
+    "weight_ceiling": "4",
+    "comparison_benchmark": "10/3",
+    "sufficient_girth_four_counterexample_threshold": "3",
+    "all_adjacency_free": true,
+    "positive_weights_required": false,
+    "denominator_cap": null,
+    "fixed_incidence_or_cycle_anchor": false,
+    "target_graph_warm_start": false,
+    "normalization": "Row equality preserves the global optimum through support reduction and zero-source padding, not through pointwise fixed-graph equivalence."
+  },
+  "root_source_review": "Read the complete rational model, worker/supervisor and exact acceptance source. Checked coefficient translation, all digon/triangle clauses, model scope, time-limit incumbent handling, process-group limits, exact PPL primal/dual certification, iterative induced support reduction and final exported-graph acceptance.",
+  "independent_review": "Row_obstruction and verification accepted the complete formulation and final runner/acceptance source before launch. Review corrected empty incoming dual columns, operational equality-certification status and one-way base-girth sufficiency when thinning can increase girth. Both controls passed before the one target call.",
+  "core_semantic_replay": {
+    "source_sha256": "3d9e935c75a9e59a450e5adf019bfd29ae3aee52286f05147aed95d110f92d47",
+    "model_sha256": "c578ad9edac2bd9275d277754a1eade1f0fafc728db29d7e565cdc49aecf2a0d",
+    "ceiling": "4",
+    "mathematical_fields_match": true,
+    "replay_seconds": 0.98259,
+    "full_model_assignments_checked": 59049
+  },
+  "core_semantic_scope": "All 729 oriented graphs on four labeled vertices combined with 81 half-integral weight assignments, using true products; 18 separate binary product cases. These finite controls accompany the analytic continuous-variable equivalence.",
+  "run": [
+    {
+      "run": "direction_separation_control_circulant10.json",
+      "status": "incumbent_graph_and_expansion_certified",
+      "model_regenerated_and_matched": true,
+      "all_source_and_artifact_hashes_match": true,
+      "numeric_global_bounds_certified": false,
+      "incumbent_available": true,
+      "exact_equality_and_all_primal_dual_certificates_checked": true,
+      "support_stages": 1,
+      "full_weighted_and_exported_graph_verification_matched": true,
+      "support_tau": "10/3",
+      "support_order": 10,
+      "support_girth": 4,
+      "expanded_order": 10,
+      "primitive_demand": 3,
+      "benchmark_improvement": false,
+      "counterexample": false,
+      "root_replay_seconds": 0.007364
+    },
+    {
+      "run": "direction_separation_control_nonuniform10.json",
+      "status": "incumbent_graph_and_expansion_certified",
+      "model_regenerated_and_matched": true,
+      "all_source_and_artifact_hashes_match": true,
+      "numeric_global_bounds_certified": false,
+      "incumbent_available": true,
+      "exact_equality_and_all_primal_dual_certificates_checked": true,
+      "support_stages": 2,
+      "full_weighted_and_exported_graph_verification_matched": true,
+      "support_tau": "15/4",
+      "support_order": 7,
+      "support_girth": 4,
+      "expanded_order": 15,
+      "primitive_demand": 4,
+      "benchmark_improvement": false,
+      "counterexample": false,
+      "root_replay_seconds": 0.006135
+    },
+    {
+      "run": "direction_separation_target.json",
+      "status": "incumbent_graph_and_expansion_certified",
+      "model_regenerated_and_matched": true,
+      "all_source_and_artifact_hashes_match": true,
+      "numeric_global_bounds_certified": false,
+      "incumbent_available": true,
+      "exact_equality_and_all_primal_dual_certificates_checked": true,
+      "support_stages": 2,
+      "full_weighted_and_exported_graph_verification_matched": true,
+      "support_tau": "7/2",
+      "support_order": 7,
+      "support_girth": 4,
+      "expanded_order": 7,
+      "primitive_demand": 2,
+      "benchmark_improvement": false,
+      "counterexample": false,
+      "root_replay_seconds": 0.00578
+    }
+  ],
+  "post_run_analysis_replayed_and_matched": {
+    "verified": true,
+    "solver_calls": 0,
+    "support_identification": {
+      "family": "C7(1,2)",
+      "cycle_position_to_support_vertex": [
+        0,
+        5,
+        1,
+        3,
+        2,
+        4,
+        6
+      ],
+      "cycle_position_to_original_vertex": [
+        0,
+        8,
+        2,
+        4,
+        3,
+        6,
+        9
+      ],
+      "full_adjacency_bijection_checked": true
+    },
+    "continuous_relaxation": {
+      "all_variable_values": "1/9",
+      "full_rational_rows_checked": true,
+      "objective": "10/9",
+      "exact_lower_bound": "10/9",
+      "lower_bound_reason": "Summing 1=sum_{v!=u}z_uv<=sum_{v!=u}x_v gives 10<=9 sum_v x_v.",
+      "integer_adjacency_feasible": false
+    },
+    "independent_subset_order_control": {
+      "graph": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          0
+        ]
+      ],
+      "orders_by_omitted_vertex": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "common_global_order_exists": false
+    },
+    "one_external_target_solver_call": true,
+    "external_restarts": 0,
+    "highs_internal_restarts_logged": 6,
+    "internal_restarts_are_not_additional_pilot_runs": true,
+    "source_sha256": {
+      "direction_separation_analysis.py": "7665c116076de35fd578fb963a7d5227fa7ced9172a86d5483385dac4131db53",
+      "direction_separation.py": "3d9e935c75a9e59a450e5adf019bfd29ae3aee52286f05147aed95d110f92d47",
+      "direction_separation_run.py": "111e01100d6f086a69b0c254d1dad7d08cd6ea68779c0daf5c22e834f62ea11e",
+      "direction_separation_accept.py": "9cdb6f32c722a51a33d031b9484c7b28dd343e9e576f754ead1c1a4306ba5648",
+      "direction_separation_target.json": "992639f056e76aa572a9349e5ca66bf29a0b87351acc62c19f1eab31c337f34e",
+      "direction_separation_target.acceptance.json": "055544aced690418efaf00ebaa9b59c511d94f7a65bedcfa5ba40715c7426be7",
+      "direction_separation_target.solver.stdout.log": "7ef339e772996780f01d620a17809357d95d7b346037f29a9500321f41fc46d6"
+    }
+  },
+  "installed_solver_source_check": {
+    "scipy_version": "1.17.1",
+    "milp_source": "/var/tmp/sage-10.9-current/local/lib/python3.14/site-packages/scipy/optimize/_milp.py",
+    "milp_source_sha256": "a840bc816dce9e9ca995e2c4cd8d85328c5bbe9656555e74951f798d1eb90482"
+  },
+  "computation": {
+    "target_solver_calls": 1,
+    "fixed_control_solver_calls": 2,
+    "target_solver_seconds_limit": 30,
+    "target_external_seconds_limit": 32,
+    "exact_acceptance_external_seconds_limit": 60,
+    "target_restarts": 0,
+    "root_reran_target_or_control_MILP": false
+  },
+  "source_sha256": {
+    "direction_joint_tight.json": "72fbf4dbea3aa2142f997f3bb663b85f6e426d064f525da2aa9b7b39c0783ca5",
+    "direction_joint_tight.md": "0b6543561d80636491f3b0aa388292cf064f161f48f76b7887da04bd74c8eac5",
+    "direction_joint_tight.py": "289155ca006fe9cc99f0d29051b639af8245c0bc20a1600711b57e5a9b3aa49d",
+    "direction_separation.json": "1e03be6a0fe2ca2dfe5a00024a3a76cdb016434c5997910cba85f00eb79b0031",
+    "direction_separation.md": "1f529bb1939ea4e5f89d4dcb159d46ac076cfa31d64f9b55d0a15d18b7dc6032",
+    "direction_separation.py": "3d9e935c75a9e59a450e5adf019bfd29ae3aee52286f05147aed95d110f92d47",
+    "direction_separation_accept.py": "9cdb6f32c722a51a33d031b9484c7b28dd343e9e576f754ead1c1a4306ba5648",
+    "direction_separation_analysis.json": "2890e8c9c12da7bc85e6832c58bd1f7b0a620e3c14b1d79272298269dadb2d2e",
+    "direction_separation_analysis.py": "7665c116076de35fd578fb963a7d5227fa7ced9172a86d5483385dac4131db53",
+    "direction_separation_control_circulant10.acceptance.graph.json": "67685b3a8c78a8a0dd2f3fc59a215ddaf451dd096349de85c8e5f0b2babbf3b8",
+    "direction_separation_control_circulant10.acceptance.json": "01064742ec0a0952e5a4fc48183657128069dbcb67672b1b1395cd623a8c8f3a",
+    "direction_separation_control_circulant10.acceptance.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "direction_separation_control_circulant10.acceptance.stdout.log": "2539611ced7bf34ee370deb8e600fcaca67c0f1d2d60f515c12781920ab58eac",
+    "direction_separation_control_circulant10.acceptance.weighted.json": "b800cb18e3a1932e18b1dd95a54333a1d5caa7f37d86bbe7e1508540f2e98cab",
+    "direction_separation_control_circulant10.json": "fb0636f5b7e9a1e1b2055469b7569c8eb8b3a1d3ad471919c0d2afed96f53eee",
+    "direction_separation_control_circulant10.model.json": "729a0ca6dd7648389e064f65026ee762f065bace1502d177c703703da367caa7",
+    "direction_separation_control_circulant10.raw.json": "630f5255c60d0bf87d72e046d238ad0e769fa977556eb06c169c78930d2b8c15",
+    "direction_separation_control_circulant10.solver.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "direction_separation_control_circulant10.solver.stdout.log": "c8dc9c12587e05199d3e9163e1b9bfa84dcd85e0a8fd7fdaedc5d3f683235a48",
+    "direction_separation_control_nonuniform10.acceptance.graph.json": "22282f0e881670dd16bd811175d9e85abc30a01db7b693fdba4d8f79b76a628f",
+    "direction_separation_control_nonuniform10.acceptance.json": "078995c0a8aebf44ea0d7726b20966ad81a271254ba3b2775a9be4be9af64338",
+    "direction_separation_control_nonuniform10.acceptance.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "direction_separation_control_nonuniform10.acceptance.stdout.log": "ad5aec07ce42d9b3966c3c54321bcab22d2db3f352613d6e81d41cba331fa09c",
+    "direction_separation_control_nonuniform10.acceptance.weighted.json": "ff4659932adc779757751ca25f11e076ef84224b62f6dd2fe18ffa9fae9ea887",
+    "direction_separation_control_nonuniform10.json": "d762a481a3a7f53b987fbb316a5aa2b0b113da3b662b93b8a9558572934bb5ee",
+    "direction_separation_control_nonuniform10.model.json": "4e15ffbff90c299e6ef817c378790b52f2472b91f900a5c338b66dc5806ed0bd",
+    "direction_separation_control_nonuniform10.raw.json": "3e495e47ab5298417811f409e9da484899c7c0b2bebc222c41c91d5930a4da68",
+    "direction_separation_control_nonuniform10.solver.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "direction_separation_control_nonuniform10.solver.stdout.log": "4cd09c37fdc008886c0ebebcceb108eef6c52307054e0fd71c92ac5c2f32ae3f",
+    "direction_separation_run.py": "111e01100d6f086a69b0c254d1dad7d08cd6ea68779c0daf5c22e834f62ea11e",
+    "direction_separation_target.acceptance.graph.json": "7c532d1e368a4eacdf92c32a12355fa3f618bfa9b03057d6a5d23d476def35c2",
+    "direction_separation_target.acceptance.json": "055544aced690418efaf00ebaa9b59c511d94f7a65bedcfa5ba40715c7426be7",
+    "direction_separation_target.acceptance.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "direction_separation_target.acceptance.stdout.log": "ef1058be0d72898995df781debf548f69e409413893c59a642bb198f77db1dbf",
+    "direction_separation_target.acceptance.weighted.json": "c22157c7ddbfaef4bb47a3a3b91718230f4d5040e379e5a561d77689d6bfc4cd",
+    "direction_separation_target.json": "992639f056e76aa572a9349e5ca66bf29a0b87351acc62c19f1eab31c337f34e",
+    "direction_separation_target.model.json": "c578ad9edac2bd9275d277754a1eade1f0fafc728db29d7e565cdc49aecf2a0d",
+    "direction_separation_target.raw.json": "587001e9a42d5a347c5c23846d2d2558094589803805fbdf109b6afc42c3d4cb",
+    "direction_separation_target.solver.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "direction_separation_target.solver.stdout.log": "7ef339e772996780f01d620a17809357d95d7b346037f29a9500321f41fc46d6",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+    "verify_weighted.py": "38f530ae4194b466f9d1d84492dfefdac666d485142407cf6077bec3280fad92"
+  }
+}

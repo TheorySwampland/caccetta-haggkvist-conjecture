@@ -1,0 +1,109 @@
+{
+  "verified": true,
+  "source_sha256": "d33c575178a284ff5ce2eee90672d2aac161ce60571e7c2aeb892d0d7a7788cc",
+  "edge_memory_control": {
+    "base_adjacency": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ],
+      [
+        0
+      ]
+    ],
+    "arc_states": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "line_adjacency": [
+      [
+        2,
+        3
+      ],
+      [
+        4
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        5
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "primal": [
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2",
+      "1",
+      "1"
+    ],
+    "dual": [
+      "1",
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2",
+      "1"
+    ],
+    "covering_optimum": "4",
+    "base_and_line_girth": 3,
+    "line_cycle": [
+      1,
+      4,
+      5,
+      1
+    ],
+    "is_counterexample": false
+  },
+  "full_window_parameter_gate": {
+    "alphabet_size": 18,
+    "window_length": 11,
+    "state_count": 1270312243200,
+    "outdegree": 7,
+    "girth": 12,
+    "exact_covering_optimum": "181473177600",
+    "required_covering_upper_bound": 11,
+    "passes_counterexample_gate": false,
+    "graph_materialized": false
+  },
+  "solver_calls": 0,
+  "parameter_searches": 0,
+  "scope": "One explicit line-graph control and exact formulas; no general finite-state exclusion."
+}

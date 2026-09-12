@@ -1,0 +1,12283 @@
+{
+  "all_adjacency_choices_free": false,
+  "budget": "10/3",
+  "constraints": [
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          100,
+          1
+        ],
+        [
+          91,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          100,
+          1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          100,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          91,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          101,
+          1
+        ],
+        [
+          92,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          101,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          101,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          92,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          102,
+          1
+        ],
+        [
+          93,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          102,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          102,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          93,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          103,
+          1
+        ],
+        [
+          94,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          103,
+          1
+        ],
+        [
+          3,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          103,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          94,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          104,
+          1
+        ],
+        [
+          95,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          104,
+          1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          104,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          95,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          105,
+          1
+        ],
+        [
+          96,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          105,
+          1
+        ],
+        [
+          5,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          105,
+          1
+        ],
+        [
+          5,
+          -1
+        ],
+        [
+          96,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          106,
+          1
+        ],
+        [
+          97,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          106,
+          1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          106,
+          1
+        ],
+        [
+          6,
+          -1
+        ],
+        [
+          97,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          107,
+          1
+        ],
+        [
+          98,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          107,
+          1
+        ],
+        [
+          7,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          107,
+          1
+        ],
+        [
+          7,
+          -1
+        ],
+        [
+          98,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          108,
+          1
+        ],
+        [
+          99,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          108,
+          1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          108,
+          1
+        ],
+        [
+          8,
+          -1
+        ],
+        [
+          99,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          109,
+          1
+        ],
+        [
+          90,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          109,
+          1
+        ],
+        [
+          9,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          109,
+          1
+        ],
+        [
+          9,
+          -1
+        ],
+        [
+          90,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          110,
+          1
+        ],
+        [
+          92,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          110,
+          1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          110,
+          1
+        ],
+        [
+          10,
+          -1
+        ],
+        [
+          92,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          111,
+          1
+        ],
+        [
+          93,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          111,
+          1
+        ],
+        [
+          11,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          111,
+          1
+        ],
+        [
+          11,
+          -1
+        ],
+        [
+          93,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          112,
+          1
+        ],
+        [
+          94,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          112,
+          1
+        ],
+        [
+          12,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          112,
+          1
+        ],
+        [
+          12,
+          -1
+        ],
+        [
+          94,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          113,
+          1
+        ],
+        [
+          95,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          113,
+          1
+        ],
+        [
+          13,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          113,
+          1
+        ],
+        [
+          13,
+          -1
+        ],
+        [
+          95,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          114,
+          1
+        ],
+        [
+          96,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          114,
+          1
+        ],
+        [
+          14,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          114,
+          1
+        ],
+        [
+          14,
+          -1
+        ],
+        [
+          96,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          115,
+          1
+        ],
+        [
+          97,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          115,
+          1
+        ],
+        [
+          15,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          115,
+          1
+        ],
+        [
+          15,
+          -1
+        ],
+        [
+          97,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          116,
+          1
+        ],
+        [
+          98,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          116,
+          1
+        ],
+        [
+          16,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          116,
+          1
+        ],
+        [
+          16,
+          -1
+        ],
+        [
+          98,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          117,
+          1
+        ],
+        [
+          99,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          117,
+          1
+        ],
+        [
+          17,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          117,
+          1
+        ],
+        [
+          17,
+          -1
+        ],
+        [
+          99,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          118,
+          1
+        ],
+        [
+          90,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          118,
+          1
+        ],
+        [
+          18,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          118,
+          1
+        ],
+        [
+          18,
+          -1
+        ],
+        [
+          90,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          119,
+          1
+        ],
+        [
+          91,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          119,
+          1
+        ],
+        [
+          19,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          119,
+          1
+        ],
+        [
+          19,
+          -1
+        ],
+        [
+          91,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          120,
+          1
+        ],
+        [
+          93,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          120,
+          1
+        ],
+        [
+          20,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          120,
+          1
+        ],
+        [
+          20,
+          -1
+        ],
+        [
+          93,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          121,
+          1
+        ],
+        [
+          94,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          121,
+          1
+        ],
+        [
+          21,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          121,
+          1
+        ],
+        [
+          21,
+          -1
+        ],
+        [
+          94,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          122,
+          1
+        ],
+        [
+          95,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          122,
+          1
+        ],
+        [
+          22,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          122,
+          1
+        ],
+        [
+          22,
+          -1
+        ],
+        [
+          95,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          123,
+          1
+        ],
+        [
+          96,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          123,
+          1
+        ],
+        [
+          23,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          123,
+          1
+        ],
+        [
+          23,
+          -1
+        ],
+        [
+          96,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          124,
+          1
+        ],
+        [
+          97,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          124,
+          1
+        ],
+        [
+          24,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          124,
+          1
+        ],
+        [
+          24,
+          -1
+        ],
+        [
+          97,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          125,
+          1
+        ],
+        [
+          98,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          125,
+          1
+        ],
+        [
+          25,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          125,
+          1
+        ],
+        [
+          25,
+          -1
+        ],
+        [
+          98,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          126,
+          1
+        ],
+        [
+          99,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          126,
+          1
+        ],
+        [
+          26,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          126,
+          1
+        ],
+        [
+          26,
+          -1
+        ],
+        [
+          99,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          127,
+          1
+        ],
+        [
+          90,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          127,
+          1
+        ],
+        [
+          27,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          127,
+          1
+        ],
+        [
+          27,
+          -1
+        ],
+        [
+          90,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          128,
+          1
+        ],
+        [
+          91,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          128,
+          1
+        ],
+        [
+          28,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          128,
+          1
+        ],
+        [
+          28,
+          -1
+        ],
+        [
+          91,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          129,
+          1
+        ],
+        [
+          92,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          129,
+          1
+        ],
+        [
+          29,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          129,
+          1
+        ],
+        [
+          29,
+          -1
+        ],
+        [
+          92,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          130,
+          1
+        ],
+        [
+          94,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          130,
+          1
+        ],
+        [
+          30,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          130,
+          1
+        ],
+        [
+          30,
+          -1
+        ],
+        [
+          94,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          131,
+          1
+        ],
+        [
+          95,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          131,
+          1
+        ],
+        [
+          31,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          131,
+          1
+        ],
+        [
+          31,
+          -1
+        ],
+        [
+          95,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          132,
+          1
+        ],
+        [
+          96,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          132,
+          1
+        ],
+        [
+          32,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          132,
+          1
+        ],
+        [
+          32,
+          -1
+        ],
+        [
+          96,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          133,
+          1
+        ],
+        [
+          97,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          133,
+          1
+        ],
+        [
+          33,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          133,
+          1
+        ],
+        [
+          33,
+          -1
+        ],
+        [
+          97,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          134,
+          1
+        ],
+        [
+          98,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          134,
+          1
+        ],
+        [
+          34,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          134,
+          1
+        ],
+        [
+          34,
+          -1
+        ],
+        [
+          98,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          135,
+          1
+        ],
+        [
+          99,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          135,
+          1
+        ],
+        [
+          35,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          135,
+          1
+        ],
+        [
+          35,
+          -1
+        ],
+        [
+          99,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          136,
+          1
+        ],
+        [
+          90,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          136,
+          1
+        ],
+        [
+          36,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          136,
+          1
+        ],
+        [
+          36,
+          -1
+        ],
+        [
+          90,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          137,
+          1
+        ],
+        [
+          91,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          137,
+          1
+        ],
+        [
+          37,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          137,
+          1
+        ],
+        [
+          37,
+          -1
+        ],
+        [
+          91,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          138,
+          1
+        ],
+        [
+          92,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          138,
+          1
+        ],
+        [
+          38,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          138,
+          1
+        ],
+        [
+          38,
+          -1
+        ],
+        [
+          92,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          139,
+          1
+        ],
+        [
+          93,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          139,
+          1
+        ],
+        [
+          39,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          139,
+          1
+        ],
+        [
+          39,
+          -1
+        ],
+        [
+          93,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          140,
+          1
+        ],
+        [
+          95,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          140,
+          1
+        ],
+        [
+          40,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          140,
+          1
+        ],
+        [
+          40,
+          -1
+        ],
+        [
+          95,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          141,
+          1
+        ],
+        [
+          96,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          141,
+          1
+        ],
+        [
+          41,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          141,
+          1
+        ],
+        [
+          41,
+          -1
+        ],
+        [
+          96,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          142,
+          1
+        ],
+        [
+          97,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          142,
+          1
+        ],
+        [
+          42,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          142,
+          1
+        ],
+        [
+          42,
+          -1
+        ],
+        [
+          97,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          143,
+          1
+        ],
+        [
+          98,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          143,
+          1
+        ],
+        [
+          43,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          143,
+          1
+        ],
+        [
+          43,
+          -1
+        ],
+        [
+          98,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          144,
+          1
+        ],
+        [
+          99,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          144,
+          1
+        ],
+        [
+          44,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          144,
+          1
+        ],
+        [
+          44,
+          -1
+        ],
+        [
+          99,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          145,
+          1
+        ],
+        [
+          90,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          145,
+          1
+        ],
+        [
+          45,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          145,
+          1
+        ],
+        [
+          45,
+          -1
+        ],
+        [
+          90,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          146,
+          1
+        ],
+        [
+          91,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          146,
+          1
+        ],
+        [
+          46,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          146,
+          1
+        ],
+        [
+          46,
+          -1
+        ],
+        [
+          91,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          147,
+          1
+        ],
+        [
+          92,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          147,
+          1
+        ],
+        [
+          47,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          147,
+          1
+        ],
+        [
+          47,
+          -1
+        ],
+        [
+          92,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          148,
+          1
+        ],
+        [
+          93,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          148,
+          1
+        ],
+        [
+          48,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          148,
+          1
+        ],
+        [
+          48,
+          -1
+        ],
+        [
+          93,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          149,
+          1
+        ],
+        [
+          94,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          149,
+          1
+        ],
+        [
+          49,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          149,
+          1
+        ],
+        [
+          49,
+          -1
+        ],
+        [
+          94,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          150,
+          1
+        ],
+        [
+          96,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          150,
+          1
+        ],
+        [
+          50,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          150,
+          1
+        ],
+        [
+          50,
+          -1
+        ],
+        [
+          96,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          151,
+          1
+        ],
+        [
+          97,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          151,
+          1
+        ],
+        [
+          51,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          151,
+          1
+        ],
+        [
+          51,
+          -1
+        ],
+        [
+          97,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          152,
+          1
+        ],
+        [
+          98,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          152,
+          1
+        ],
+        [
+          52,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          152,
+          1
+        ],
+        [
+          52,
+          -1
+        ],
+        [
+          98,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          153,
+          1
+        ],
+        [
+          99,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          153,
+          1
+        ],
+        [
+          53,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          153,
+          1
+        ],
+        [
+          53,
+          -1
+        ],
+        [
+          99,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          154,
+          1
+        ],
+        [
+          90,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          154,
+          1
+        ],
+        [
+          54,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          154,
+          1
+        ],
+        [
+          54,
+          -1
+        ],
+        [
+          90,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          155,
+          1
+        ],
+        [
+          91,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          155,
+          1
+        ],
+        [
+          55,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          155,
+          1
+        ],
+        [
+          55,
+          -1
+        ],
+        [
+          91,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          156,
+          1
+        ],
+        [
+          92,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          156,
+          1
+        ],
+        [
+          56,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          156,
+          1
+        ],
+        [
+          56,
+          -1
+        ],
+        [
+          92,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          157,
+          1
+        ],
+        [
+          93,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          157,
+          1
+        ],
+        [
+          57,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          157,
+          1
+        ],
+        [
+          57,
+          -1
+        ],
+        [
+          93,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          158,
+          1
+        ],
+        [
+          94,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          158,
+          1
+        ],
+        [
+          58,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          158,
+          1
+        ],
+        [
+          58,
+          -1
+        ],
+        [
+          94,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          159,
+          1
+        ],
+        [
+          95,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          159,
+          1
+        ],
+        [
+          59,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          159,
+          1
+        ],
+        [
+          59,
+          -1
+        ],
+        [
+          95,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          160,
+          1
+        ],
+        [
+          97,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          160,
+          1
+        ],
+        [
+          60,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          160,
+          1
+        ],
+        [
+          60,
+          -1
+        ],
+        [
+          97,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          161,
+          1
+        ],
+        [
+          98,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          161,
+          1
+        ],
+        [
+          61,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          161,
+          1
+        ],
+        [
+          61,
+          -1
+        ],
+        [
+          98,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          162,
+          1
+        ],
+        [
+          99,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          162,
+          1
+        ],
+        [
+          62,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          162,
+          1
+        ],
+        [
+          62,
+          -1
+        ],
+        [
+          99,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          163,
+          1
+        ],
+        [
+          90,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          163,
+          1
+        ],
+        [
+          63,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          163,
+          1
+        ],
+        [
+          63,
+          -1
+        ],
+        [
+          90,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          164,
+          1
+        ],
+        [
+          91,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          164,
+          1
+        ],
+        [
+          64,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          164,
+          1
+        ],
+        [
+          64,
+          -1
+        ],
+        [
+          91,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          165,
+          1
+        ],
+        [
+          92,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          165,
+          1
+        ],
+        [
+          65,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          165,
+          1
+        ],
+        [
+          65,
+          -1
+        ],
+        [
+          92,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          166,
+          1
+        ],
+        [
+          93,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          166,
+          1
+        ],
+        [
+          66,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          166,
+          1
+        ],
+        [
+          66,
+          -1
+        ],
+        [
+          93,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          167,
+          1
+        ],
+        [
+          94,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          167,
+          1
+        ],
+        [
+          67,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          167,
+          1
+        ],
+        [
+          67,
+          -1
+        ],
+        [
+          94,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          168,
+          1
+        ],
+        [
+          95,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          168,
+          1
+        ],
+        [
+          68,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          168,
+          1
+        ],
+        [
+          68,
+          -1
+        ],
+        [
+          95,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          169,
+          1
+        ],
+        [
+          96,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          169,
+          1
+        ],
+        [
+          69,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          169,
+          1
+        ],
+        [
+          69,
+          -1
+        ],
+        [
+          96,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          170,
+          1
+        ],
+        [
+          98,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          170,
+          1
+        ],
+        [
+          70,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          170,
+          1
+        ],
+        [
+          70,
+          -1
+        ],
+        [
+          98,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          171,
+          1
+        ],
+        [
+          99,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          171,
+          1
+        ],
+        [
+          71,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          171,
+          1
+        ],
+        [
+          71,
+          -1
+        ],
+        [
+          99,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          172,
+          1
+        ],
+        [
+          90,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          172,
+          1
+        ],
+        [
+          72,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          172,
+          1
+        ],
+        [
+          72,
+          -1
+        ],
+        [
+          90,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          173,
+          1
+        ],
+        [
+          91,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          173,
+          1
+        ],
+        [
+          73,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          173,
+          1
+        ],
+        [
+          73,
+          -1
+        ],
+        [
+          91,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          174,
+          1
+        ],
+        [
+          92,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          174,
+          1
+        ],
+        [
+          74,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          174,
+          1
+        ],
+        [
+          74,
+          -1
+        ],
+        [
+          92,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          175,
+          1
+        ],
+        [
+          93,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          175,
+          1
+        ],
+        [
+          75,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          175,
+          1
+        ],
+        [
+          75,
+          -1
+        ],
+        [
+          93,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          176,
+          1
+        ],
+        [
+          94,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          176,
+          1
+        ],
+        [
+          76,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          176,
+          1
+        ],
+        [
+          76,
+          -1
+        ],
+        [
+          94,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          177,
+          1
+        ],
+        [
+          95,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          177,
+          1
+        ],
+        [
+          77,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          177,
+          1
+        ],
+        [
+          77,
+          -1
+        ],
+        [
+          95,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          178,
+          1
+        ],
+        [
+          96,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          178,
+          1
+        ],
+        [
+          78,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          178,
+          1
+        ],
+        [
+          78,
+          -1
+        ],
+        [
+          96,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          179,
+          1
+        ],
+        [
+          97,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          179,
+          1
+        ],
+        [
+          79,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          179,
+          1
+        ],
+        [
+          79,
+          -1
+        ],
+        [
+          97,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          180,
+          1
+        ],
+        [
+          99,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          180,
+          1
+        ],
+        [
+          80,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          180,
+          1
+        ],
+        [
+          80,
+          -1
+        ],
+        [
+          99,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          181,
+          1
+        ],
+        [
+          90,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          181,
+          1
+        ],
+        [
+          81,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          181,
+          1
+        ],
+        [
+          81,
+          -1
+        ],
+        [
+          90,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          182,
+          1
+        ],
+        [
+          91,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          182,
+          1
+        ],
+        [
+          82,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          182,
+          1
+        ],
+        [
+          82,
+          -1
+        ],
+        [
+          91,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          183,
+          1
+        ],
+        [
+          92,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          183,
+          1
+        ],
+        [
+          83,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          183,
+          1
+        ],
+        [
+          83,
+          -1
+        ],
+        [
+          92,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          184,
+          1
+        ],
+        [
+          93,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          184,
+          1
+        ],
+        [
+          84,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          184,
+          1
+        ],
+        [
+          84,
+          -1
+        ],
+        [
+          93,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          185,
+          1
+        ],
+        [
+          94,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          185,
+          1
+        ],
+        [
+          85,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          185,
+          1
+        ],
+        [
+          85,
+          -1
+        ],
+        [
+          94,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          186,
+          1
+        ],
+        [
+          95,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          186,
+          1
+        ],
+        [
+          86,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          186,
+          1
+        ],
+        [
+          86,
+          -1
+        ],
+        [
+          95,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          187,
+          1
+        ],
+        [
+          96,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          187,
+          1
+        ],
+        [
+          87,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          187,
+          1
+        ],
+        [
+          87,
+          -1
+        ],
+        [
+          96,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          188,
+          1
+        ],
+        [
+          97,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          188,
+          1
+        ],
+        [
+          88,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          188,
+          1
+        ],
+        [
+          88,
+          -1
+        ],
+        [
+          97,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "product_below_weight",
+      "lower": null,
+      "terms": [
+        [
+          189,
+          1
+        ],
+        [
+          98,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_below_edge",
+      "lower": null,
+      "terms": [
+        [
+          189,
+          1
+        ],
+        [
+          89,
+          -1
+        ]
+      ],
+      "upper": "0"
+    },
+    {
+      "kind": "product_lower",
+      "lower": "-1",
+      "terms": [
+        [
+          189,
+          1
+        ],
+        [
+          89,
+          -1
+        ],
+        [
+          98,
+          -1
+        ]
+      ],
+      "upper": null
+    },
+    {
+      "kind": "weighted_row_equality",
+      "lower": "1",
+      "terms": [
+        [
+          100,
+          1
+        ],
+        [
+          101,
+          1
+        ],
+        [
+          102,
+          1
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          104,
+          1
+        ],
+        [
+          105,
+          1
+        ],
+        [
+          106,
+          1
+        ],
+        [
+          107,
+          1
+        ],
+        [
+          108,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "weighted_row_equality",
+      "lower": "1",
+      "terms": [
+        [
+          109,
+          1
+        ],
+        [
+          110,
+          1
+        ],
+        [
+          111,
+          1
+        ],
+        [
+          112,
+          1
+        ],
+        [
+          113,
+          1
+        ],
+        [
+          114,
+          1
+        ],
+        [
+          115,
+          1
+        ],
+        [
+          116,
+          1
+        ],
+        [
+          117,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "weighted_row_equality",
+      "lower": "1",
+      "terms": [
+        [
+          118,
+          1
+        ],
+        [
+          119,
+          1
+        ],
+        [
+          120,
+          1
+        ],
+        [
+          121,
+          1
+        ],
+        [
+          122,
+          1
+        ],
+        [
+          123,
+          1
+        ],
+        [
+          124,
+          1
+        ],
+        [
+          125,
+          1
+        ],
+        [
+          126,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "weighted_row_equality",
+      "lower": "1",
+      "terms": [
+        [
+          127,
+          1
+        ],
+        [
+          128,
+          1
+        ],
+        [
+          129,
+          1
+        ],
+        [
+          130,
+          1
+        ],
+        [
+          131,
+          1
+        ],
+        [
+          132,
+          1
+        ],
+        [
+          133,
+          1
+        ],
+        [
+          134,
+          1
+        ],
+        [
+          135,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "weighted_row_equality",
+      "lower": "1",
+      "terms": [
+        [
+          136,
+          1
+        ],
+        [
+          137,
+          1
+        ],
+        [
+          138,
+          1
+        ],
+        [
+          139,
+          1
+        ],
+        [
+          140,
+          1
+        ],
+        [
+          141,
+          1
+        ],
+        [
+          142,
+          1
+        ],
+        [
+          143,
+          1
+        ],
+        [
+          144,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "weighted_row_equality",
+      "lower": "1",
+      "terms": [
+        [
+          145,
+          1
+        ],
+        [
+          146,
+          1
+        ],
+        [
+          147,
+          1
+        ],
+        [
+          148,
+          1
+        ],
+        [
+          149,
+          1
+        ],
+        [
+          150,
+          1
+        ],
+        [
+          151,
+          1
+        ],
+        [
+          152,
+          1
+        ],
+        [
+          153,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "weighted_row_equality",
+      "lower": "1",
+      "terms": [
+        [
+          154,
+          1
+        ],
+        [
+          155,
+          1
+        ],
+        [
+          156,
+          1
+        ],
+        [
+          157,
+          1
+        ],
+        [
+          158,
+          1
+        ],
+        [
+          159,
+          1
+        ],
+        [
+          160,
+          1
+        ],
+        [
+          161,
+          1
+        ],
+        [
+          162,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "weighted_row_equality",
+      "lower": "1",
+      "terms": [
+        [
+          163,
+          1
+        ],
+        [
+          164,
+          1
+        ],
+        [
+          165,
+          1
+        ],
+        [
+          166,
+          1
+        ],
+        [
+          167,
+          1
+        ],
+        [
+          168,
+          1
+        ],
+        [
+          169,
+          1
+        ],
+        [
+          170,
+          1
+        ],
+        [
+          171,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "weighted_row_equality",
+      "lower": "1",
+      "terms": [
+        [
+          172,
+          1
+        ],
+        [
+          173,
+          1
+        ],
+        [
+          174,
+          1
+        ],
+        [
+          175,
+          1
+        ],
+        [
+          176,
+          1
+        ],
+        [
+          177,
+          1
+        ],
+        [
+          178,
+          1
+        ],
+        [
+          179,
+          1
+        ],
+        [
+          180,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "weighted_row_equality",
+      "lower": "1",
+      "terms": [
+        [
+          181,
+          1
+        ],
+        [
+          182,
+          1
+        ],
+        [
+          183,
+          1
+        ],
+        [
+          184,
+          1
+        ],
+        [
+          185,
+          1
+        ],
+        [
+          186,
+          1
+        ],
+        [
+          187,
+          1
+        ],
+        [
+          188,
+          1
+        ],
+        [
+          189,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          0,
+          1
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          1,
+          1
+        ],
+        [
+          18,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          2,
+          1
+        ],
+        [
+          27,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          3,
+          1
+        ],
+        [
+          36,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          4,
+          1
+        ],
+        [
+          45,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          5,
+          1
+        ],
+        [
+          54,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          6,
+          1
+        ],
+        [
+          63,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          7,
+          1
+        ],
+        [
+          72,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          8,
+          1
+        ],
+        [
+          81,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          10,
+          1
+        ],
+        [
+          19,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          11,
+          1
+        ],
+        [
+          28,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          12,
+          1
+        ],
+        [
+          37,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          13,
+          1
+        ],
+        [
+          46,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          14,
+          1
+        ],
+        [
+          55,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          15,
+          1
+        ],
+        [
+          64,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          16,
+          1
+        ],
+        [
+          73,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          17,
+          1
+        ],
+        [
+          82,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          20,
+          1
+        ],
+        [
+          29,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          21,
+          1
+        ],
+        [
+          38,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          22,
+          1
+        ],
+        [
+          47,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          23,
+          1
+        ],
+        [
+          56,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          24,
+          1
+        ],
+        [
+          65,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          25,
+          1
+        ],
+        [
+          74,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          26,
+          1
+        ],
+        [
+          83,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          30,
+          1
+        ],
+        [
+          39,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          31,
+          1
+        ],
+        [
+          48,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          32,
+          1
+        ],
+        [
+          57,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          33,
+          1
+        ],
+        [
+          66,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          34,
+          1
+        ],
+        [
+          75,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          35,
+          1
+        ],
+        [
+          84,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          40,
+          1
+        ],
+        [
+          49,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          41,
+          1
+        ],
+        [
+          58,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          42,
+          1
+        ],
+        [
+          67,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          43,
+          1
+        ],
+        [
+          76,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          44,
+          1
+        ],
+        [
+          85,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          50,
+          1
+        ],
+        [
+          59,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          51,
+          1
+        ],
+        [
+          68,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          52,
+          1
+        ],
+        [
+          77,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          53,
+          1
+        ],
+        [
+          86,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          60,
+          1
+        ],
+        [
+          69,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          61,
+          1
+        ],
+        [
+          78,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          62,
+          1
+        ],
+        [
+          87,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          70,
+          1
+        ],
+        [
+          79,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          71,
+          1
+        ],
+        [
+          88,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "digon",
+      "lower": null,
+      "terms": [
+        [
+          80,
+          1
+        ],
+        [
+          89,
+          1
+        ]
+      ],
+      "upper": "1"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          0,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          18,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          1,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          0,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          27,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          2,
+          1
+        ],
+        [
+          28,
+          1
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          0,
+          1
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          36,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          3,
+          1
+        ],
+        [
+          37,
+          1
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          0,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          45,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          4,
+          1
+        ],
+        [
+          46,
+          1
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          0,
+          1
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          54,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          5,
+          1
+        ],
+        [
+          55,
+          1
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          0,
+          1
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          63,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          6,
+          1
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          0,
+          1
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          72,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          7,
+          1
+        ],
+        [
+          73,
+          1
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          0,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          81,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          8,
+          1
+        ],
+        [
+          82,
+          1
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          1,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          27,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          2,
+          1
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          18,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          1,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          36,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          3,
+          1
+        ],
+        [
+          38,
+          1
+        ],
+        [
+          18,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          1,
+          1
+        ],
+        [
+          22,
+          1
+        ],
+        [
+          45,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          4,
+          1
+        ],
+        [
+          47,
+          1
+        ],
+        [
+          18,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          1,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          54,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          5,
+          1
+        ],
+        [
+          56,
+          1
+        ],
+        [
+          18,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          1,
+          1
+        ],
+        [
+          24,
+          1
+        ],
+        [
+          63,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          6,
+          1
+        ],
+        [
+          65,
+          1
+        ],
+        [
+          18,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          1,
+          1
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          72,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          7,
+          1
+        ],
+        [
+          74,
+          1
+        ],
+        [
+          18,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          1,
+          1
+        ],
+        [
+          26,
+          1
+        ],
+        [
+          81,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          8,
+          1
+        ],
+        [
+          83,
+          1
+        ],
+        [
+          18,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          2,
+          1
+        ],
+        [
+          30,
+          1
+        ],
+        [
+          36,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          3,
+          1
+        ],
+        [
+          39,
+          1
+        ],
+        [
+          27,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          2,
+          1
+        ],
+        [
+          31,
+          1
+        ],
+        [
+          45,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          4,
+          1
+        ],
+        [
+          48,
+          1
+        ],
+        [
+          27,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          2,
+          1
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          54,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          5,
+          1
+        ],
+        [
+          57,
+          1
+        ],
+        [
+          27,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          2,
+          1
+        ],
+        [
+          33,
+          1
+        ],
+        [
+          63,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          6,
+          1
+        ],
+        [
+          66,
+          1
+        ],
+        [
+          27,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          2,
+          1
+        ],
+        [
+          34,
+          1
+        ],
+        [
+          72,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          7,
+          1
+        ],
+        [
+          75,
+          1
+        ],
+        [
+          27,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          2,
+          1
+        ],
+        [
+          35,
+          1
+        ],
+        [
+          81,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          8,
+          1
+        ],
+        [
+          84,
+          1
+        ],
+        [
+          27,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          3,
+          1
+        ],
+        [
+          40,
+          1
+        ],
+        [
+          45,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          4,
+          1
+        ],
+        [
+          49,
+          1
+        ],
+        [
+          36,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          3,
+          1
+        ],
+        [
+          41,
+          1
+        ],
+        [
+          54,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          5,
+          1
+        ],
+        [
+          58,
+          1
+        ],
+        [
+          36,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          3,
+          1
+        ],
+        [
+          42,
+          1
+        ],
+        [
+          63,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          6,
+          1
+        ],
+        [
+          67,
+          1
+        ],
+        [
+          36,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          3,
+          1
+        ],
+        [
+          43,
+          1
+        ],
+        [
+          72,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          7,
+          1
+        ],
+        [
+          76,
+          1
+        ],
+        [
+          36,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          3,
+          1
+        ],
+        [
+          44,
+          1
+        ],
+        [
+          81,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          8,
+          1
+        ],
+        [
+          85,
+          1
+        ],
+        [
+          36,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          4,
+          1
+        ],
+        [
+          50,
+          1
+        ],
+        [
+          54,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          5,
+          1
+        ],
+        [
+          59,
+          1
+        ],
+        [
+          45,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          4,
+          1
+        ],
+        [
+          51,
+          1
+        ],
+        [
+          63,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          6,
+          1
+        ],
+        [
+          68,
+          1
+        ],
+        [
+          45,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          4,
+          1
+        ],
+        [
+          52,
+          1
+        ],
+        [
+          72,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          7,
+          1
+        ],
+        [
+          77,
+          1
+        ],
+        [
+          45,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          4,
+          1
+        ],
+        [
+          53,
+          1
+        ],
+        [
+          81,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          8,
+          1
+        ],
+        [
+          86,
+          1
+        ],
+        [
+          45,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          5,
+          1
+        ],
+        [
+          60,
+          1
+        ],
+        [
+          63,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          6,
+          1
+        ],
+        [
+          69,
+          1
+        ],
+        [
+          54,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          5,
+          1
+        ],
+        [
+          61,
+          1
+        ],
+        [
+          72,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          7,
+          1
+        ],
+        [
+          78,
+          1
+        ],
+        [
+          54,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          5,
+          1
+        ],
+        [
+          62,
+          1
+        ],
+        [
+          81,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          8,
+          1
+        ],
+        [
+          87,
+          1
+        ],
+        [
+          54,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          6,
+          1
+        ],
+        [
+          70,
+          1
+        ],
+        [
+          72,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          7,
+          1
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          63,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          6,
+          1
+        ],
+        [
+          71,
+          1
+        ],
+        [
+          81,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          8,
+          1
+        ],
+        [
+          88,
+          1
+        ],
+        [
+          63,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          7,
+          1
+        ],
+        [
+          80,
+          1
+        ],
+        [
+          81,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          8,
+          1
+        ],
+        [
+          89,
+          1
+        ],
+        [
+          72,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          10,
+          1
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          28,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          11,
+          1
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          19,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          10,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          37,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          12,
+          1
+        ],
+        [
+          38,
+          1
+        ],
+        [
+          19,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          10,
+          1
+        ],
+        [
+          22,
+          1
+        ],
+        [
+          46,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          13,
+          1
+        ],
+        [
+          47,
+          1
+        ],
+        [
+          19,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          10,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          55,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          14,
+          1
+        ],
+        [
+          56,
+          1
+        ],
+        [
+          19,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          10,
+          1
+        ],
+        [
+          24,
+          1
+        ],
+        [
+          64,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          15,
+          1
+        ],
+        [
+          65,
+          1
+        ],
+        [
+          19,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          10,
+          1
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          73,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          16,
+          1
+        ],
+        [
+          74,
+          1
+        ],
+        [
+          19,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          10,
+          1
+        ],
+        [
+          26,
+          1
+        ],
+        [
+          82,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          17,
+          1
+        ],
+        [
+          83,
+          1
+        ],
+        [
+          19,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          11,
+          1
+        ],
+        [
+          30,
+          1
+        ],
+        [
+          37,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          12,
+          1
+        ],
+        [
+          39,
+          1
+        ],
+        [
+          28,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          11,
+          1
+        ],
+        [
+          31,
+          1
+        ],
+        [
+          46,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          13,
+          1
+        ],
+        [
+          48,
+          1
+        ],
+        [
+          28,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          11,
+          1
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          55,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          14,
+          1
+        ],
+        [
+          57,
+          1
+        ],
+        [
+          28,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          11,
+          1
+        ],
+        [
+          33,
+          1
+        ],
+        [
+          64,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          15,
+          1
+        ],
+        [
+          66,
+          1
+        ],
+        [
+          28,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          11,
+          1
+        ],
+        [
+          34,
+          1
+        ],
+        [
+          73,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          16,
+          1
+        ],
+        [
+          75,
+          1
+        ],
+        [
+          28,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          11,
+          1
+        ],
+        [
+          35,
+          1
+        ],
+        [
+          82,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          17,
+          1
+        ],
+        [
+          84,
+          1
+        ],
+        [
+          28,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          12,
+          1
+        ],
+        [
+          40,
+          1
+        ],
+        [
+          46,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          13,
+          1
+        ],
+        [
+          49,
+          1
+        ],
+        [
+          37,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          12,
+          1
+        ],
+        [
+          41,
+          1
+        ],
+        [
+          55,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          14,
+          1
+        ],
+        [
+          58,
+          1
+        ],
+        [
+          37,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          12,
+          1
+        ],
+        [
+          42,
+          1
+        ],
+        [
+          64,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          15,
+          1
+        ],
+        [
+          67,
+          1
+        ],
+        [
+          37,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          12,
+          1
+        ],
+        [
+          43,
+          1
+        ],
+        [
+          73,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          16,
+          1
+        ],
+        [
+          76,
+          1
+        ],
+        [
+          37,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          12,
+          1
+        ],
+        [
+          44,
+          1
+        ],
+        [
+          82,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          17,
+          1
+        ],
+        [
+          85,
+          1
+        ],
+        [
+          37,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          13,
+          1
+        ],
+        [
+          50,
+          1
+        ],
+        [
+          55,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          14,
+          1
+        ],
+        [
+          59,
+          1
+        ],
+        [
+          46,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          13,
+          1
+        ],
+        [
+          51,
+          1
+        ],
+        [
+          64,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          15,
+          1
+        ],
+        [
+          68,
+          1
+        ],
+        [
+          46,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          13,
+          1
+        ],
+        [
+          52,
+          1
+        ],
+        [
+          73,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          16,
+          1
+        ],
+        [
+          77,
+          1
+        ],
+        [
+          46,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          13,
+          1
+        ],
+        [
+          53,
+          1
+        ],
+        [
+          82,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          17,
+          1
+        ],
+        [
+          86,
+          1
+        ],
+        [
+          46,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          14,
+          1
+        ],
+        [
+          60,
+          1
+        ],
+        [
+          64,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          15,
+          1
+        ],
+        [
+          69,
+          1
+        ],
+        [
+          55,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          14,
+          1
+        ],
+        [
+          61,
+          1
+        ],
+        [
+          73,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          16,
+          1
+        ],
+        [
+          78,
+          1
+        ],
+        [
+          55,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          14,
+          1
+        ],
+        [
+          62,
+          1
+        ],
+        [
+          82,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          17,
+          1
+        ],
+        [
+          87,
+          1
+        ],
+        [
+          55,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          15,
+          1
+        ],
+        [
+          70,
+          1
+        ],
+        [
+          73,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          16,
+          1
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          64,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          15,
+          1
+        ],
+        [
+          71,
+          1
+        ],
+        [
+          82,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          17,
+          1
+        ],
+        [
+          88,
+          1
+        ],
+        [
+          64,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          16,
+          1
+        ],
+        [
+          80,
+          1
+        ],
+        [
+          82,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          17,
+          1
+        ],
+        [
+          89,
+          1
+        ],
+        [
+          73,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          20,
+          1
+        ],
+        [
+          30,
+          1
+        ],
+        [
+          38,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          21,
+          1
+        ],
+        [
+          39,
+          1
+        ],
+        [
+          29,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          20,
+          1
+        ],
+        [
+          31,
+          1
+        ],
+        [
+          47,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          22,
+          1
+        ],
+        [
+          48,
+          1
+        ],
+        [
+          29,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          20,
+          1
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          56,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          23,
+          1
+        ],
+        [
+          57,
+          1
+        ],
+        [
+          29,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          20,
+          1
+        ],
+        [
+          33,
+          1
+        ],
+        [
+          65,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          24,
+          1
+        ],
+        [
+          66,
+          1
+        ],
+        [
+          29,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          20,
+          1
+        ],
+        [
+          34,
+          1
+        ],
+        [
+          74,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          25,
+          1
+        ],
+        [
+          75,
+          1
+        ],
+        [
+          29,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          20,
+          1
+        ],
+        [
+          35,
+          1
+        ],
+        [
+          83,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          26,
+          1
+        ],
+        [
+          84,
+          1
+        ],
+        [
+          29,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          21,
+          1
+        ],
+        [
+          40,
+          1
+        ],
+        [
+          47,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          22,
+          1
+        ],
+        [
+          49,
+          1
+        ],
+        [
+          38,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          21,
+          1
+        ],
+        [
+          41,
+          1
+        ],
+        [
+          56,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          23,
+          1
+        ],
+        [
+          58,
+          1
+        ],
+        [
+          38,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          21,
+          1
+        ],
+        [
+          42,
+          1
+        ],
+        [
+          65,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          24,
+          1
+        ],
+        [
+          67,
+          1
+        ],
+        [
+          38,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          21,
+          1
+        ],
+        [
+          43,
+          1
+        ],
+        [
+          74,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          25,
+          1
+        ],
+        [
+          76,
+          1
+        ],
+        [
+          38,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          21,
+          1
+        ],
+        [
+          44,
+          1
+        ],
+        [
+          83,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          26,
+          1
+        ],
+        [
+          85,
+          1
+        ],
+        [
+          38,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          22,
+          1
+        ],
+        [
+          50,
+          1
+        ],
+        [
+          56,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          23,
+          1
+        ],
+        [
+          59,
+          1
+        ],
+        [
+          47,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          22,
+          1
+        ],
+        [
+          51,
+          1
+        ],
+        [
+          65,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          24,
+          1
+        ],
+        [
+          68,
+          1
+        ],
+        [
+          47,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          22,
+          1
+        ],
+        [
+          52,
+          1
+        ],
+        [
+          74,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          25,
+          1
+        ],
+        [
+          77,
+          1
+        ],
+        [
+          47,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          22,
+          1
+        ],
+        [
+          53,
+          1
+        ],
+        [
+          83,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          26,
+          1
+        ],
+        [
+          86,
+          1
+        ],
+        [
+          47,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          23,
+          1
+        ],
+        [
+          60,
+          1
+        ],
+        [
+          65,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          24,
+          1
+        ],
+        [
+          69,
+          1
+        ],
+        [
+          56,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          23,
+          1
+        ],
+        [
+          61,
+          1
+        ],
+        [
+          74,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          25,
+          1
+        ],
+        [
+          78,
+          1
+        ],
+        [
+          56,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          23,
+          1
+        ],
+        [
+          62,
+          1
+        ],
+        [
+          83,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          26,
+          1
+        ],
+        [
+          87,
+          1
+        ],
+        [
+          56,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          24,
+          1
+        ],
+        [
+          70,
+          1
+        ],
+        [
+          74,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          25,
+          1
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          65,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          24,
+          1
+        ],
+        [
+          71,
+          1
+        ],
+        [
+          83,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          26,
+          1
+        ],
+        [
+          88,
+          1
+        ],
+        [
+          65,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          25,
+          1
+        ],
+        [
+          80,
+          1
+        ],
+        [
+          83,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          26,
+          1
+        ],
+        [
+          89,
+          1
+        ],
+        [
+          74,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          30,
+          1
+        ],
+        [
+          40,
+          1
+        ],
+        [
+          48,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          31,
+          1
+        ],
+        [
+          49,
+          1
+        ],
+        [
+          39,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          30,
+          1
+        ],
+        [
+          41,
+          1
+        ],
+        [
+          57,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          32,
+          1
+        ],
+        [
+          58,
+          1
+        ],
+        [
+          39,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          30,
+          1
+        ],
+        [
+          42,
+          1
+        ],
+        [
+          66,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          33,
+          1
+        ],
+        [
+          67,
+          1
+        ],
+        [
+          39,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          30,
+          1
+        ],
+        [
+          43,
+          1
+        ],
+        [
+          75,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          34,
+          1
+        ],
+        [
+          76,
+          1
+        ],
+        [
+          39,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          30,
+          1
+        ],
+        [
+          44,
+          1
+        ],
+        [
+          84,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          35,
+          1
+        ],
+        [
+          85,
+          1
+        ],
+        [
+          39,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          31,
+          1
+        ],
+        [
+          50,
+          1
+        ],
+        [
+          57,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          32,
+          1
+        ],
+        [
+          59,
+          1
+        ],
+        [
+          48,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          31,
+          1
+        ],
+        [
+          51,
+          1
+        ],
+        [
+          66,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          33,
+          1
+        ],
+        [
+          68,
+          1
+        ],
+        [
+          48,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          31,
+          1
+        ],
+        [
+          52,
+          1
+        ],
+        [
+          75,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          34,
+          1
+        ],
+        [
+          77,
+          1
+        ],
+        [
+          48,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          31,
+          1
+        ],
+        [
+          53,
+          1
+        ],
+        [
+          84,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          35,
+          1
+        ],
+        [
+          86,
+          1
+        ],
+        [
+          48,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          32,
+          1
+        ],
+        [
+          60,
+          1
+        ],
+        [
+          66,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          33,
+          1
+        ],
+        [
+          69,
+          1
+        ],
+        [
+          57,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          32,
+          1
+        ],
+        [
+          61,
+          1
+        ],
+        [
+          75,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          34,
+          1
+        ],
+        [
+          78,
+          1
+        ],
+        [
+          57,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          32,
+          1
+        ],
+        [
+          62,
+          1
+        ],
+        [
+          84,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          35,
+          1
+        ],
+        [
+          87,
+          1
+        ],
+        [
+          57,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          33,
+          1
+        ],
+        [
+          70,
+          1
+        ],
+        [
+          75,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          34,
+          1
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          66,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          33,
+          1
+        ],
+        [
+          71,
+          1
+        ],
+        [
+          84,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          35,
+          1
+        ],
+        [
+          88,
+          1
+        ],
+        [
+          66,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          34,
+          1
+        ],
+        [
+          80,
+          1
+        ],
+        [
+          84,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          35,
+          1
+        ],
+        [
+          89,
+          1
+        ],
+        [
+          75,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          40,
+          1
+        ],
+        [
+          50,
+          1
+        ],
+        [
+          58,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          41,
+          1
+        ],
+        [
+          59,
+          1
+        ],
+        [
+          49,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          40,
+          1
+        ],
+        [
+          51,
+          1
+        ],
+        [
+          67,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          42,
+          1
+        ],
+        [
+          68,
+          1
+        ],
+        [
+          49,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          40,
+          1
+        ],
+        [
+          52,
+          1
+        ],
+        [
+          76,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          43,
+          1
+        ],
+        [
+          77,
+          1
+        ],
+        [
+          49,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          40,
+          1
+        ],
+        [
+          53,
+          1
+        ],
+        [
+          85,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          44,
+          1
+        ],
+        [
+          86,
+          1
+        ],
+        [
+          49,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          41,
+          1
+        ],
+        [
+          60,
+          1
+        ],
+        [
+          67,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          42,
+          1
+        ],
+        [
+          69,
+          1
+        ],
+        [
+          58,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          41,
+          1
+        ],
+        [
+          61,
+          1
+        ],
+        [
+          76,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          43,
+          1
+        ],
+        [
+          78,
+          1
+        ],
+        [
+          58,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          41,
+          1
+        ],
+        [
+          62,
+          1
+        ],
+        [
+          85,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          44,
+          1
+        ],
+        [
+          87,
+          1
+        ],
+        [
+          58,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          42,
+          1
+        ],
+        [
+          70,
+          1
+        ],
+        [
+          76,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          43,
+          1
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          67,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          42,
+          1
+        ],
+        [
+          71,
+          1
+        ],
+        [
+          85,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          44,
+          1
+        ],
+        [
+          88,
+          1
+        ],
+        [
+          67,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          43,
+          1
+        ],
+        [
+          80,
+          1
+        ],
+        [
+          85,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          44,
+          1
+        ],
+        [
+          89,
+          1
+        ],
+        [
+          76,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          50,
+          1
+        ],
+        [
+          60,
+          1
+        ],
+        [
+          68,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          51,
+          1
+        ],
+        [
+          69,
+          1
+        ],
+        [
+          59,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          50,
+          1
+        ],
+        [
+          61,
+          1
+        ],
+        [
+          77,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          52,
+          1
+        ],
+        [
+          78,
+          1
+        ],
+        [
+          59,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          50,
+          1
+        ],
+        [
+          62,
+          1
+        ],
+        [
+          86,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          53,
+          1
+        ],
+        [
+          87,
+          1
+        ],
+        [
+          59,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          51,
+          1
+        ],
+        [
+          70,
+          1
+        ],
+        [
+          77,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          52,
+          1
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          68,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          51,
+          1
+        ],
+        [
+          71,
+          1
+        ],
+        [
+          86,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          53,
+          1
+        ],
+        [
+          88,
+          1
+        ],
+        [
+          68,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          52,
+          1
+        ],
+        [
+          80,
+          1
+        ],
+        [
+          86,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          53,
+          1
+        ],
+        [
+          89,
+          1
+        ],
+        [
+          77,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          60,
+          1
+        ],
+        [
+          70,
+          1
+        ],
+        [
+          78,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          61,
+          1
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          69,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          60,
+          1
+        ],
+        [
+          71,
+          1
+        ],
+        [
+          87,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          62,
+          1
+        ],
+        [
+          88,
+          1
+        ],
+        [
+          69,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          61,
+          1
+        ],
+        [
+          80,
+          1
+        ],
+        [
+          87,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          62,
+          1
+        ],
+        [
+          89,
+          1
+        ],
+        [
+          78,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          70,
+          1
+        ],
+        [
+          80,
+          1
+        ],
+        [
+          88,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "triangle",
+      "lower": null,
+      "terms": [
+        [
+          71,
+          1
+        ],
+        [
+          89,
+          1
+        ],
+        [
+          79,
+          1
+        ]
+      ],
+      "upper": "2"
+    },
+    {
+      "kind": "total_weight_budget",
+      "lower": null,
+      "terms": [
+        [
+          90,
+          1
+        ],
+        [
+          91,
+          1
+        ],
+        [
+          92,
+          1
+        ],
+        [
+          93,
+          1
+        ],
+        [
+          94,
+          1
+        ],
+        [
+          95,
+          1
+        ],
+        [
+          96,
+          1
+        ],
+        [
+          97,
+          1
+        ],
+        [
+          98,
+          1
+        ],
+        [
+          99,
+          1
+        ]
+      ],
+      "upper": "10/3"
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      0,
+      3,
+      2
+    ],
+    [
+      0,
+      4,
+      3
+    ],
+    [
+      0,
+      5,
+      4
+    ],
+    [
+      0,
+      6,
+      5
+    ],
+    [
+      0,
+      7,
+      6
+    ],
+    [
+      0,
+      8,
+      7
+    ],
+    [
+      0,
+      9,
+      8
+    ],
+    [
+      1,
+      0,
+      9
+    ],
+    [
+      1,
+      2,
+      10
+    ],
+    [
+      1,
+      3,
+      11
+    ],
+    [
+      1,
+      4,
+      12
+    ],
+    [
+      1,
+      5,
+      13
+    ],
+    [
+      1,
+      6,
+      14
+    ],
+    [
+      1,
+      7,
+      15
+    ],
+    [
+      1,
+      8,
+      16
+    ],
+    [
+      1,
+      9,
+      17
+    ],
+    [
+      2,
+      0,
+      18
+    ],
+    [
+      2,
+      1,
+      19
+    ],
+    [
+      2,
+      3,
+      20
+    ],
+    [
+      2,
+      4,
+      21
+    ],
+    [
+      2,
+      5,
+      22
+    ],
+    [
+      2,
+      6,
+      23
+    ],
+    [
+      2,
+      7,
+      24
+    ],
+    [
+      2,
+      8,
+      25
+    ],
+    [
+      2,
+      9,
+      26
+    ],
+    [
+      3,
+      0,
+      27
+    ],
+    [
+      3,
+      1,
+      28
+    ],
+    [
+      3,
+      2,
+      29
+    ],
+    [
+      3,
+      4,
+      30
+    ],
+    [
+      3,
+      5,
+      31
+    ],
+    [
+      3,
+      6,
+      32
+    ],
+    [
+      3,
+      7,
+      33
+    ],
+    [
+      3,
+      8,
+      34
+    ],
+    [
+      3,
+      9,
+      35
+    ],
+    [
+      4,
+      0,
+      36
+    ],
+    [
+      4,
+      1,
+      37
+    ],
+    [
+      4,
+      2,
+      38
+    ],
+    [
+      4,
+      3,
+      39
+    ],
+    [
+      4,
+      5,
+      40
+    ],
+    [
+      4,
+      6,
+      41
+    ],
+    [
+      4,
+      7,
+      42
+    ],
+    [
+      4,
+      8,
+      43
+    ],
+    [
+      4,
+      9,
+      44
+    ],
+    [
+      5,
+      0,
+      45
+    ],
+    [
+      5,
+      1,
+      46
+    ],
+    [
+      5,
+      2,
+      47
+    ],
+    [
+      5,
+      3,
+      48
+    ],
+    [
+      5,
+      4,
+      49
+    ],
+    [
+      5,
+      6,
+      50
+    ],
+    [
+      5,
+      7,
+      51
+    ],
+    [
+      5,
+      8,
+      52
+    ],
+    [
+      5,
+      9,
+      53
+    ],
+    [
+      6,
+      0,
+      54
+    ],
+    [
+      6,
+      1,
+      55
+    ],
+    [
+      6,
+      2,
+      56
+    ],
+    [
+      6,
+      3,
+      57
+    ],
+    [
+      6,
+      4,
+      58
+    ],
+    [
+      6,
+      5,
+      59
+    ],
+    [
+      6,
+      7,
+      60
+    ],
+    [
+      6,
+      8,
+      61
+    ],
+    [
+      6,
+      9,
+      62
+    ],
+    [
+      7,
+      0,
+      63
+    ],
+    [
+      7,
+      1,
+      64
+    ],
+    [
+      7,
+      2,
+      65
+    ],
+    [
+      7,
+      3,
+      66
+    ],
+    [
+      7,
+      4,
+      67
+    ],
+    [
+      7,
+      5,
+      68
+    ],
+    [
+      7,
+      6,
+      69
+    ],
+    [
+      7,
+      8,
+      70
+    ],
+    [
+      7,
+      9,
+      71
+    ],
+    [
+      8,
+      0,
+      72
+    ],
+    [
+      8,
+      1,
+      73
+    ],
+    [
+      8,
+      2,
+      74
+    ],
+    [
+      8,
+      3,
+      75
+    ],
+    [
+      8,
+      4,
+      76
+    ],
+    [
+      8,
+      5,
+      77
+    ],
+    [
+      8,
+      6,
+      78
+    ],
+    [
+      8,
+      7,
+      79
+    ],
+    [
+      8,
+      9,
+      80
+    ],
+    [
+      9,
+      0,
+      81
+    ],
+    [
+      9,
+      1,
+      82
+    ],
+    [
+      9,
+      2,
+      83
+    ],
+    [
+      9,
+      3,
+      84
+    ],
+    [
+      9,
+      4,
+      85
+    ],
+    [
+      9,
+      5,
+      86
+    ],
+    [
+      9,
+      6,
+      87
+    ],
+    [
+      9,
+      7,
+      88
+    ],
+    [
+      9,
+      8,
+      89
+    ]
+  ],
+  "fixed_control_graph": [
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      2,
+      3,
+      4
+    ],
+    [
+      3,
+      4,
+      5
+    ],
+    [
+      4,
+      5,
+      6
+    ],
+    [
+      5,
+      6,
+      7
+    ],
+    [
+      6,
+      7,
+      8
+    ],
+    [
+      7,
+      8,
+      9
+    ],
+    [
+      8,
+      9,
+      0
+    ],
+    [
+      9,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "girth_required": 4,
+  "objective": [
+    [
+      90,
+      1
+    ],
+    [
+      91,
+      1
+    ],
+    [
+      92,
+      1
+    ],
+    [
+      93,
+      1
+    ],
+    [
+      94,
+      1
+    ],
+    [
+      95,
+      1
+    ],
+    [
+      96,
+      1
+    ],
+    [
+      97,
+      1
+    ],
+    [
+      98,
+      1
+    ],
+    [
+      99,
+      1
+    ]
+  ],
+  "order": 10,
+  "products": [
+    [
+      0,
+      1,
+      100
+    ],
+    [
+      0,
+      2,
+      101
+    ],
+    [
+      0,
+      3,
+      102
+    ],
+    [
+      0,
+      4,
+      103
+    ],
+    [
+      0,
+      5,
+      104
+    ],
+    [
+      0,
+      6,
+      105
+    ],
+    [
+      0,
+      7,
+      106
+    ],
+    [
+      0,
+      8,
+      107
+    ],
+    [
+      0,
+      9,
+      108
+    ],
+    [
+      1,
+      0,
+      109
+    ],
+    [
+      1,
+      2,
+      110
+    ],
+    [
+      1,
+      3,
+      111
+    ],
+    [
+      1,
+      4,
+      112
+    ],
+    [
+      1,
+      5,
+      113
+    ],
+    [
+      1,
+      6,
+      114
+    ],
+    [
+      1,
+      7,
+      115
+    ],
+    [
+      1,
+      8,
+      116
+    ],
+    [
+      1,
+      9,
+      117
+    ],
+    [
+      2,
+      0,
+      118
+    ],
+    [
+      2,
+      1,
+      119
+    ],
+    [
+      2,
+      3,
+      120
+    ],
+    [
+      2,
+      4,
+      121
+    ],
+    [
+      2,
+      5,
+      122
+    ],
+    [
+      2,
+      6,
+      123
+    ],
+    [
+      2,
+      7,
+      124
+    ],
+    [
+      2,
+      8,
+      125
+    ],
+    [
+      2,
+      9,
+      126
+    ],
+    [
+      3,
+      0,
+      127
+    ],
+    [
+      3,
+      1,
+      128
+    ],
+    [
+      3,
+      2,
+      129
+    ],
+    [
+      3,
+      4,
+      130
+    ],
+    [
+      3,
+      5,
+      131
+    ],
+    [
+      3,
+      6,
+      132
+    ],
+    [
+      3,
+      7,
+      133
+    ],
+    [
+      3,
+      8,
+      134
+    ],
+    [
+      3,
+      9,
+      135
+    ],
+    [
+      4,
+      0,
+      136
+    ],
+    [
+      4,
+      1,
+      137
+    ],
+    [
+      4,
+      2,
+      138
+    ],
+    [
+      4,
+      3,
+      139
+    ],
+    [
+      4,
+      5,
+      140
+    ],
+    [
+      4,
+      6,
+      141
+    ],
+    [
+      4,
+      7,
+      142
+    ],
+    [
+      4,
+      8,
+      143
+    ],
+    [
+      4,
+      9,
+      144
+    ],
+    [
+      5,
+      0,
+      145
+    ],
+    [
+      5,
+      1,
+      146
+    ],
+    [
+      5,
+      2,
+      147
+    ],
+    [
+      5,
+      3,
+      148
+    ],
+    [
+      5,
+      4,
+      149
+    ],
+    [
+      5,
+      6,
+      150
+    ],
+    [
+      5,
+      7,
+      151
+    ],
+    [
+      5,
+      8,
+      152
+    ],
+    [
+      5,
+      9,
+      153
+    ],
+    [
+      6,
+      0,
+      154
+    ],
+    [
+      6,
+      1,
+      155
+    ],
+    [
+      6,
+      2,
+      156
+    ],
+    [
+      6,
+      3,
+      157
+    ],
+    [
+      6,
+      4,
+      158
+    ],
+    [
+      6,
+      5,
+      159
+    ],
+    [
+      6,
+      7,
+      160
+    ],
+    [
+      6,
+      8,
+      161
+    ],
+    [
+      6,
+      9,
+      162
+    ],
+    [
+      7,
+      0,
+      163
+    ],
+    [
+      7,
+      1,
+      164
+    ],
+    [
+      7,
+      2,
+      165
+    ],
+    [
+      7,
+      3,
+      166
+    ],
+    [
+      7,
+      4,
+      167
+    ],
+    [
+      7,
+      5,
+      168
+    ],
+    [
+      7,
+      6,
+      169
+    ],
+    [
+      7,
+      8,
+      170
+    ],
+    [
+      7,
+      9,
+      171
+    ],
+    [
+      8,
+      0,
+      172
+    ],
+    [
+      8,
+      1,
+      173
+    ],
+    [
+      8,
+      2,
+      174
+    ],
+    [
+      8,
+      3,
+      175
+    ],
+    [
+      8,
+      4,
+      176
+    ],
+    [
+      8,
+      5,
+      177
+    ],
+    [
+      8,
+      6,
+      178
+    ],
+    [
+      8,
+      7,
+      179
+    ],
+    [
+      8,
+      9,
+      180
+    ],
+    [
+      9,
+      0,
+      181
+    ],
+    [
+      9,
+      1,
+      182
+    ],
+    [
+      9,
+      2,
+      183
+    ],
+    [
+      9,
+      3,
+      184
+    ],
+    [
+      9,
+      4,
+      185
+    ],
+    [
+      9,
+      5,
+      186
+    ],
+    [
+      9,
+      6,
+      187
+    ],
+    [
+      9,
+      7,
+      188
+    ],
+    [
+      9,
+      8,
+      189
+    ]
+  ],
+  "row_normalization": "equality_optimizer_preserving_over_free_graphs_and_supports",
+  "variables": [
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_0_1",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_0_2",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_0_3",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_0_4",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_0_5",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_0_6",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_0_7",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_0_8",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_0_9",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_1_0",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_1_2",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_1_3",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_1_4",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_1_5",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_1_6",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_1_7",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_1_8",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_1_9",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_2_0",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_2_1",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_2_3",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_2_4",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_2_5",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_2_6",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_2_7",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_2_8",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_2_9",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_3_0",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_3_1",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_3_2",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_3_4",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_3_5",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_3_6",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_3_7",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_3_8",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_3_9",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_4_0",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_4_1",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_4_2",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_4_3",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_4_5",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_4_6",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_4_7",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_4_8",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_4_9",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_5_0",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_5_1",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_5_2",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_5_3",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_5_4",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_5_6",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_5_7",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_5_8",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_5_9",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_6_0",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_6_1",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_6_2",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_6_3",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_6_4",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_6_5",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_6_7",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_6_8",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_6_9",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_7_0",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_7_1",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_7_2",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_7_3",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_7_4",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_7_5",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_7_6",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_7_8",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_7_9",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_8_0",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_8_1",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_8_2",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_8_3",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_8_4",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_8_5",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_8_6",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_8_7",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_8_9",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_9_0",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_9_1",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "1",
+      "name": "E_9_2",
+      "upper": "1"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_9_3",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_9_4",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_9_5",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_9_6",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_9_7",
+      "upper": "0"
+    },
+    {
+      "kind": "binary",
+      "lower": "0",
+      "name": "E_9_8",
+      "upper": "0"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "x_0",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "x_1",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "x_2",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "x_3",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "x_4",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "x_5",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "x_6",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "x_7",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "x_8",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "x_9",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_0_1",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_0_2",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_0_3",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_0_4",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_0_5",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_0_6",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_0_7",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_0_8",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_0_9",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_1_0",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_1_2",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_1_3",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_1_4",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_1_5",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_1_6",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_1_7",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_1_8",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_1_9",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_2_0",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_2_1",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_2_3",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_2_4",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_2_5",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_2_6",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_2_7",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_2_8",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_2_9",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_3_0",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_3_1",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_3_2",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_3_4",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_3_5",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_3_6",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_3_7",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_3_8",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_3_9",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_4_0",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_4_1",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_4_2",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_4_3",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_4_5",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_4_6",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_4_7",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_4_8",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_4_9",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_5_0",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_5_1",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_5_2",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_5_3",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_5_4",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_5_6",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_5_7",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_5_8",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_5_9",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_6_0",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_6_1",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_6_2",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_6_3",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_6_4",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_6_5",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_6_7",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_6_8",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_6_9",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_7_0",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_7_1",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_7_2",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_7_3",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_7_4",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_7_5",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_7_6",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_7_8",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_7_9",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_8_0",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_8_1",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_8_2",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_8_3",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_8_4",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_8_5",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_8_6",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_8_7",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_8_9",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_9_0",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_9_1",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_9_2",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_9_3",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_9_4",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_9_5",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_9_6",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_9_7",
+      "upper": "1"
+    },
+    {
+      "kind": "continuous",
+      "lower": "0",
+      "name": "z_9_8",
+      "upper": "1"
+    }
+  ],
+  "weights": [
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+  ]
+}

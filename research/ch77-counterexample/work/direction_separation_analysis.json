@@ -1,0 +1,86 @@
+{
+  "verified": true,
+  "solver_calls": 0,
+  "support_identification": {
+    "family": "C7(1,2)",
+    "cycle_position_to_support_vertex": [
+      0,
+      5,
+      1,
+      3,
+      2,
+      4,
+      6
+    ],
+    "cycle_position_to_original_vertex": [
+      0,
+      8,
+      2,
+      4,
+      3,
+      6,
+      9
+    ],
+    "full_adjacency_bijection_checked": true
+  },
+  "continuous_relaxation": {
+    "all_variable_values": "1/9",
+    "full_rational_rows_checked": true,
+    "objective": "10/9",
+    "exact_lower_bound": "10/9",
+    "lower_bound_reason": "Summing 1=sum_{v!=u}z_uv<=sum_{v!=u}x_v gives 10<=9 sum_v x_v.",
+    "integer_adjacency_feasible": false
+  },
+  "independent_subset_order_control": {
+    "graph": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        0
+      ]
+    ],
+    "orders_by_omitted_vertex": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        3,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "common_global_order_exists": false
+  },
+  "one_external_target_solver_call": true,
+  "external_restarts": 0,
+  "highs_internal_restarts_logged": 6,
+  "internal_restarts_are_not_additional_pilot_runs": true,
+  "source_sha256": {
+    "direction_separation_analysis.py": "7665c116076de35fd578fb963a7d5227fa7ced9172a86d5483385dac4131db53",
+    "direction_separation.py": "3d9e935c75a9e59a450e5adf019bfd29ae3aee52286f05147aed95d110f92d47",
+    "direction_separation_run.py": "111e01100d6f086a69b0c254d1dad7d08cd6ea68779c0daf5c22e834f62ea11e",
+    "direction_separation_accept.py": "9cdb6f32c722a51a33d031b9484c7b28dd343e9e576f754ead1c1a4306ba5648",
+    "direction_separation_target.json": "992639f056e76aa572a9349e5ca66bf29a0b87351acc62c19f1eab31c337f34e",
+    "direction_separation_target.acceptance.json": "055544aced690418efaf00ebaa9b59c511d94f7a65bedcfa5ba40715c7426be7",
+    "direction_separation_target.solver.stdout.log": "7ef339e772996780f01d620a17809357d95d7b346037f29a9500321f41fc46d6"
+  }
+}

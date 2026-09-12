@@ -49,7 +49,7 @@
   "composition_control_replay_matched_except_runtime": true,
   "independent_mathematical_review": "Exact and verification agents accepted the stated scope and proofs; core degree1 and zero-support route distinctions were explicitly reviewed.",
   "source_sha256": {
-    "direction.md": "82779a3febbc7bd0e85a45f3c6fa8c672514a404210ec31397f936c8a96ba4cc",
+    "direction.md": "db938e6e23b49c1998efd537cae4ad98dadc276589dd0b537348e349aa86f68a",
     "direction_composition.md": "5794fc36867c1bc45027a369375dbff20fcc14a30cfcf3ae6a47e0b90658fa5c",
     "direction_composition.py": "b727537325b38d815f1a60f3fc699d26c8dd090e59d5557123104bdb0b9fe5c1",
     "direction_composition_result.json": "55eed165417e608cad2c2d8787244a13ebee12b5cf6df947063d380ad7e5ee09",
@@ -84,5 +84,5 @@
     "direction_exact_test.py": "318c3c5d27b064d8a5aa5d34e5ef38ade4dff72aa1dd8f9c5d4d0848afce30db",
     "direction_exact_test_result.json": "48bf2ccfe2e9e0eaaf0cd49fde9d45df727763d7c330e6f39cae19827b7b8133"
   },
-  "documentation_review": "Current direction retires the complete fixed projective family after its universal girth<=11 proof, bound by port-family-check.json. The direct cut proof, shared exception and multihead/R0 capacities, all profile coverage, and independent checks are distinguished from historical relaxations. The separate regular bipartite mechanism is bound by bipartite-orientation-check.json, with support/regularity limits explicit. No counterexample, benchmark advance, automatic neighboring variant or old solver restart is asserted."
+  "documentation_review": "The current direction preserves the retired fixed families, records one free graph/continuous-cover pilot and its known C7 support without benchmark improvement, and distinguishes ceiling four, benchmark 10/3 and actual-girth counterexample acceptance. Memory and dynamics exclusions retain their exact support scope. Renewal requires competitive complete-graph evidence under a declared budget; neither numerical bounds nor a known support trigger another run."
 }
