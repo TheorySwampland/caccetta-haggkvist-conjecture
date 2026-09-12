@@ -1,0 +1,28 @@
+{
+  "status": "complete",
+  "phase": "prepare",
+  "command": [
+    "uv",
+    "run",
+    "--with",
+    "python-sat==1.9.dev15",
+    "--with",
+    "six==1.17.0",
+    "python",
+    "work/direction_tiling_selector.py",
+    "prepare"
+  ],
+  "external_wall_limit_seconds": 30,
+  "automatic_restart": false,
+  "source_sha256": {
+    "direction_tiling_setup.py": "c2ad8b70595d0d2a4643ac169bd0fa88ffe831070da5e9bbc800194a3367b7e3",
+    "direction_tiling_setup.md": "19d566456f9ef2bf3f9c70dca73519ef785d382fa08bda8d60ea14c8efd8bc83",
+    "direction_tiling_protocol.md": "d6effbe185cdb8c2df7c127f0b4c10baa5d66a7bc1340e9ac7e03711816b3351",
+    "direction_tiling_selector.py": "04d40fb6565023cb9f99ad117d13f300950b4b5801a36754bb1f03aaea064c51"
+  },
+  "pid": 92180,
+  "external_timeout": false,
+  "returncode": 0,
+  "wall_seconds": 0.237173,
+  "log_sha256": "d60210c5883341769de5ddba4abe417255811d898938aeb1ee65bfb9835b73aa"
+}

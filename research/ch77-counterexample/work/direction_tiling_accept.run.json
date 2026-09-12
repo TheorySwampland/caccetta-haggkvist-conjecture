@@ -1,0 +1,33 @@
+{
+  "automatic_restart": false,
+  "command": [
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_tiling_accept.py",
+    "--worker",
+    "--deadline",
+    "309748.860096791"
+  ],
+  "counterexample": false,
+  "external_seconds_limit": 45,
+  "external_timeout": false,
+  "input_sha256": "bf42c12f6e420f346705f3bdb15ba670f45d4a9e825139b6af3fd3dd8f840f05",
+  "launcher_run_sha256": "9ffb3fdb263d9322215193f625188e72ffbd23b514720a0b1ffb305ca3174518",
+  "log_sha256": "49887f46097612512ae29f8e702ec6ef0d0fc0fdd6c8806bb0aeb06bee94d11d",
+  "process_pid": 93637,
+  "result_sha256": "6e423f6b7d0fd75f047a520c73a3cfbe880a7d59a5c4a5b286db7f63c8e7b405",
+  "returncode": 0,
+  "source_sha256": {
+    "direction_tiling_accept.py": "5d388c228ca965bf697d7ef924e156accf4c0283fc849e2462077a7b4a80b96b",
+    "direction_tiling_launch.py": "cbd9f0ef3b1d5f06bd956aadc50008aa2e8bec18ce68cab36ae1aea1736d0691",
+    "direction_tiling_protocol.md": "d6effbe185cdb8c2df7c127f0b4c10baa5d66a7bc1340e9ac7e03711816b3351",
+    "direction_tiling_selector.py": "04d40fb6565023cb9f99ad117d13f300950b4b5801a36754bb1f03aaea064c51",
+    "fractional_search.py": "911945e8975858936a5175aa077250384fb68e664d5f5f1e0757c56587ce3c38",
+    "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
+    "verify_weighted.py": "38f530ae4194b466f9d1d84492dfefdac666d485142407cf6077bec3280fad92",
+    "weighted_probe.py": "ccab1ea63c7dddda9d64760579e617ce487edcb0b9bb540428245a62ecfb92db",
+    "weighted_verify.py": "cba6b5fe2a9a733a97a71b89ac7d341699037b5cfc5d83f0695f6505747eebb7"
+  },
+  "status": "complete",
+  "token_sha256": "9bdc1cfd1c56ff6ec3e13cd69aa69b3e03d1e36728aea99db3925e5fc00f315e",
+  "wall_seconds": 0.072283
+}

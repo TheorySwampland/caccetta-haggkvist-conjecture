@@ -176,7 +176,7 @@
   },
   "counterexample": false,
   "source_sha256": {
-    "direction.md": "5cbe77c506ff8753b1b0962af88ea4dec7f2e8a7ec83853862649c76c274df77",
+    "direction.md": "3b068a79dbab8567f6a72c55f68d1e343429930924ac9ff7312911da28682ac3",
     "direction_composition.md": "5794fc36867c1bc45027a369375dbff20fcc14a30cfcf3ae6a47e0b90658fa5c",
     "direction_core.json": "c3abf29982f4b57d1b7f15dfe7917559341a9b60078e1d2d68705603d3a3dbcb",
     "direction_core.md": "b4ba24bc577cfb8a30a25cf36bd2ff27ce9e46c307c73a631c273b5c7d28312e",
@@ -233,5 +233,13 @@
     "historical_mathematical_results_unchanged": true,
     "new_continuation_audit": "affine-cayley-check.json",
     "scope": "The new affine quarantine exclusion and Cayley induced-support theorem and controls belong to the separate continuation audit. Earlier mathematical results, execution records and review attributions are unchanged."
+  },
+  "tiling_documentation_continuation": {
+    "recorded_on": "2026-09-12",
+    "refreshed_bindings": [
+      "direction.md"
+    ],
+    "new_continuation_audit": "tiling-direction-check.json",
+    "scope": "Exact-tiling theorems, the fixed selector and its completed graph/support acceptance belong to the separate continuation audit. Earlier mathematical results, execution records and review attributions remain unchanged."
   }
 }

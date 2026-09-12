@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_tiling_selector.py", line 22, in <module>
+    from pysat.card import CardEnc, EncType
+ModuleNotFoundError: No module named 'pysat'

@@ -1,0 +1,26 @@
+{
+  "clause_count": 8577,
+  "preparation_sha256": "e93f72634809fb2931b0c2e79a78147cc19c36e9f4d1a9349448d4cda2f565c2",
+  "seconds": 0.139298,
+  "semantic_counts": {
+    "all_clauses": 8577,
+    "cardinality_clauses": 3836,
+    "pair_closed_walk_2": 649,
+    "pair_closed_walk_3": 1172,
+    "pair_considered": 4753,
+    "pair_forbidden": 2445,
+    "pair_packing_collision": 624,
+    "semantic_clauses": 4741,
+    "single_closed_walk_1": 6,
+    "single_closed_walk_2": 20,
+    "single_closed_walk_3": 20,
+    "single_considered": 144,
+    "single_forbidden": 46,
+    "single_surviving": 98,
+    "triple_closed_walk_3": 2250,
+    "triple_considered": 17090,
+    "triple_skipped_by_pair": 135006
+  },
+  "status": "prepared_for_independent_review",
+  "variables": 2062
+}

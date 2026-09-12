@@ -535,14 +535,14 @@
     "weighted_verify.py": "cba6b5fe2a9a733a97a71b89ac7d341699037b5cfc5d83f0695f6505747eebb7",
     "fractional_search.py": "911945e8975858936a5175aa077250384fb68e664d5f5f1e0757c56587ce3c38",
     "weighted_probe.py": "ccab1ea63c7dddda9d64760579e617ce487edcb0b9bb540428245a62ecfb92db",
-    "direction.md": "5cbe77c506ff8753b1b0962af88ea4dec7f2e8a7ec83853862649c76c274df77",
+    "direction.md": "3b068a79dbab8567f6a72c55f68d1e343429930924ac9ff7312911da28682ac3",
     "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
-    "../README.md": "9278821cdb3a6fff476fa88d1c386fcf4f12a917b8009102d19afb4d13bc2191",
-    "../output/report.md": "4057ca50b1b36bfe159b82a02eb8f57b3d488da3efaf08ea888972261a6f08c9",
-    "../output/core-direction-check.json": "62ccd582faf3b785441d13d8c27c3e70569be0b5590b126bae8a3ed8d8f6ada3",
-    "../output/direction-check.json": "bd83ccf6dccaf0942cc250780fc0b3c8156d1eb955f7015a7e4f2004956a78f5",
-    "../output/spectrum-direction-check.json": "31d308aff8131cb1939870b706540588b2ef26d1c365477da28ebc7d1db51b74",
-    "../output/realization-direction-check.json": "0e7e7973cdeaaf91ac17b3851abf56b14cf5d5ae776a58e7f0131f1c03e94056"
+    "../README.md": "42fac188bc29ddaa94e1dde60d66d224bbebbaa68a3ef19b498bcacafc012155",
+    "../output/report.md": "df3add0a05aa6ef2e9e0df4a0fd56ce4e37a91cc054831960759ce6eebd8510a",
+    "../output/core-direction-check.json": "a9d8f87e78a265c8d90dabd6ffa1cea90924e3c4df2c0fb9bf75d89cc04b724c",
+    "../output/direction-check.json": "ef93bbdb219e7284ab74cb216a9511f0bcfdb93c58fca267e04cd34d7bdaecdf",
+    "../output/spectrum-direction-check.json": "4aa1ee6d238502be6259b4bcd237887986a1d608b482291efbf04233c4c5ff1a",
+    "../output/realization-direction-check.json": "deeed9799debd0357ea9dff0a44640322ce0cde77b3e4bff4b06839e16d6ac1e"
   },
   "integrity": {
     "fixed_inputs": 8,
@@ -574,5 +574,19 @@
     "historical_mathematical_results_unchanged": true,
     "new_continuation_audit": "affine-cayley-check.json",
     "scope": "The new affine quarantine exclusion and Cayley induced-support theorem and controls belong to the separate continuation audit. Earlier mathematical results, execution records and review attributions are unchanged."
+  },
+  "tiling_documentation_continuation": {
+    "recorded_on": "2026-09-12",
+    "refreshed_bindings": [
+      "direction.md",
+      "../README.md",
+      "../output/report.md",
+      "../output/core-direction-check.json",
+      "../output/direction-check.json",
+      "../output/spectrum-direction-check.json",
+      "../output/realization-direction-check.json"
+    ],
+    "new_continuation_audit": "tiling-direction-check.json",
+    "scope": "Exact-tiling theorems, the fixed selector and its completed graph/support acceptance belong to the separate continuation audit. Earlier mathematical results, execution records and review attributions remain unchanged."
   }
 }

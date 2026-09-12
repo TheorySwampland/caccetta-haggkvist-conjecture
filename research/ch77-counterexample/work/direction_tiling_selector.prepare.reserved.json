@@ -1,0 +1,11 @@
+{
+  "automatic_restart": false,
+  "operation": "prepare",
+  "source_sha256": {
+    "pyproject.toml": "804006b15b700d48f7221cce456bd7ab32b58d80010197284a4b11ee278edc25",
+    "uv.lock": "b23a102483d97adfa068129f2e45cecd690f33af4b90a4ab2aecdbbf2ffbbef3",
+    "work/direction_tiling_protocol.md": "d6effbe185cdb8c2df7c127f0b4c10baa5d66a7bc1340e9ac7e03711816b3351",
+    "work/direction_tiling_selector.py": "04d40fb6565023cb9f99ad117d13f300950b4b5801a36754bb1f03aaea064c51",
+    "work/verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  }
+}

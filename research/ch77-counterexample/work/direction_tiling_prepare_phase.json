@@ -1,0 +1,23 @@
+{
+  "status": "child_failure",
+  "phase": "prepare",
+  "command": [
+    "uv",
+    "run",
+    "python",
+    "work/direction_tiling_selector.py",
+    "prepare"
+  ],
+  "external_wall_limit_seconds": 30,
+  "automatic_restart": false,
+  "source_sha256": {
+    "direction_tiling_phase.py": "bb8374350f92ec17135bca7cec1f68fab9ee784f3636d217abffdd73941d6ab4",
+    "direction_tiling_protocol.md": "d6effbe185cdb8c2df7c127f0b4c10baa5d66a7bc1340e9ac7e03711816b3351",
+    "direction_tiling_selector.py": "04d40fb6565023cb9f99ad117d13f300950b4b5801a36754bb1f03aaea064c51"
+  },
+  "pid": 91420,
+  "external_timeout": false,
+  "returncode": 1,
+  "wall_seconds": 0.076303,
+  "log_sha256": "114a7b56a4952f234004fd03fd3af6402ff6785a43b330bf95dc4f54a478d699"
+}

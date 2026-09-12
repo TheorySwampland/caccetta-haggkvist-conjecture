@@ -1,0 +1,32 @@
+{
+  "artifact_sha256": {
+    "direction_tiling_selector.cnf": "ded8154f963fcb553d78e7ef0b865f84b28cb84395f637831d3f2232cf2b1125"
+  },
+  "automatic_restart": false,
+  "counterexample": false,
+  "exclusion_certified": false,
+  "independent_review_sha256": "971102b2028b7963a4abfcbb296ac9829b58ea0bcf3f162058728bf6569438ef",
+  "maximum_actual_search_trials": 1,
+  "original_launch_sha256": "7fb23683cec3c3fed5d31319758a8043d74f355a0800579e18291e61fa2d6e40",
+  "original_process_invocations": 1,
+  "preparation_sha256": "e93f72634809fb2931b0c2e79a78147cc19c36e9f4d1a9349448d4cda2f565c2",
+  "prior_launch_started_search": false,
+  "process_invocations_total": 1,
+  "proof_checker_binary_sha256": "f58f63b0f76945d4c4c9ff6e87afaf870f579e67c0f7cca589492df8fc7ebd47",
+  "schema_version": 1,
+  "solver_binary_sha256": "601c9fa8ba5d09fd81bb00c89b3e54832f138bccc3422bd8652e8cda4d74d1fa",
+  "source_sha256": {
+    "pyproject.toml": "804006b15b700d48f7221cce456bd7ab32b58d80010197284a4b11ee278edc25",
+    "uv.lock": "b23a102483d97adfa068129f2e45cecd690f33af4b90a4ab2aecdbbf2ffbbef3",
+    "work/direction_tiling_independent.py": "4d01b3a0b4ed7ffea09624942c2334e1e35413bc8b99b3e75fe1063cac5c1e9b",
+    "work/direction_tiling_launch.md": "5d9aa1a65724302b7a7a43148f1c320e2107889f1f068f3ae108645bc49bea65",
+    "work/direction_tiling_launch.py": "cbd9f0ef3b1d5f06bd956aadc50008aa2e8bec18ce68cab36ae1aea1736d0691",
+    "work/direction_tiling_protocol.md": "d6effbe185cdb8c2df7c127f0b4c10baa5d66a7bc1340e9ac7e03711816b3351",
+    "work/direction_tiling_selector.py": "04d40fb6565023cb9f99ad117d13f300950b4b5801a36754bb1f03aaea064c51",
+    "work/direction_tiling_support.md": "39b7b8c46a6266bae4370301bf1829e10bb2e6a3f13f8377f60e78013346384b",
+    "work/direction_vuza144.md": "1b636e90ed0dffa5b0bf3c3ff60991fe2b43e4f4725820153c0772e18e869935",
+    "work/verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
+  },
+  "status": "reserved",
+  "target_solver_calls": 0
+}

@@ -1146,12 +1146,12 @@
     "verify.py": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc",
     "weighted_verify.py": "cba6b5fe2a9a733a97a71b89ac7d341699037b5cfc5d83f0695f6505747eebb7",
     "verify_weighted.py": "38f530ae4194b466f9d1d84492dfefdac666d485142407cf6077bec3280fad92",
-    "direction.md": "5cbe77c506ff8753b1b0962af88ea4dec7f2e8a7ec83853862649c76c274df77",
-    "../README.md": "9278821cdb3a6fff476fa88d1c386fcf4f12a917b8009102d19afb4d13bc2191",
+    "direction.md": "3b068a79dbab8567f6a72c55f68d1e343429930924ac9ff7312911da28682ac3",
+    "../README.md": "42fac188bc29ddaa94e1dde60d66d224bbebbaa68a3ef19b498bcacafc012155",
     "../ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
-    "../output/report.md": "4057ca50b1b36bfe159b82a02eb8f57b3d488da3efaf08ea888972261a6f08c9",
-    "../output/core-direction-check.json": "62ccd582faf3b785441d13d8c27c3e70569be0b5590b126bae8a3ed8d8f6ada3",
-    "../output/direction-check.json": "bd83ccf6dccaf0942cc250780fc0b3c8156d1eb955f7015a7e4f2004956a78f5"
+    "../output/report.md": "df3add0a05aa6ef2e9e0df4a0fd56ce4e37a91cc054831960759ce6eebd8510a",
+    "../output/core-direction-check.json": "a9d8f87e78a265c8d90dabd6ffa1cea90924e3c4df2c0fb9bf75d89cc04b724c",
+    "../output/direction-check.json": "ef93bbdb219e7284ab74cb216a9511f0bcfdb93c58fca267e04cd34d7bdaecdf"
   },
   "realization_documentation_continuation": {
     "previous_document_bindings": {
@@ -1191,5 +1191,17 @@
     "historical_mathematical_results_unchanged": true,
     "new_continuation_audit": "affine-cayley-check.json",
     "scope": "The new affine quarantine exclusion and Cayley induced-support theorem and controls belong to the separate continuation audit. Earlier mathematical results, execution records and review attributions are unchanged."
+  },
+  "tiling_documentation_continuation": {
+    "recorded_on": "2026-09-12",
+    "refreshed_bindings": [
+      "direction.md",
+      "../README.md",
+      "../output/report.md",
+      "../output/core-direction-check.json",
+      "../output/direction-check.json"
+    ],
+    "new_continuation_audit": "tiling-direction-check.json",
+    "scope": "Exact-tiling theorems, the fixed selector and its completed graph/support acceptance belong to the separate continuation audit. Earlier mathematical results, execution records and review attributions remain unchanged."
   }
 }

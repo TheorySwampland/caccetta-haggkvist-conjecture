@@ -1,0 +1,50 @@
+{
+  "automatic_restart": false,
+  "cardinality_clause_count": 3836,
+  "cardinality_method": "Reproduce the source-reviewed PySAT CardEnc.equals bound 7 seqcounter block with primary variables 1..144 and top_id 144; this block check shares the library",
+  "control": {
+    "degree": 6,
+    "floyd_girth": 4,
+    "n": 24,
+    "ordinary_cover_optimum": "4",
+    "uniform_primal_dual_verified": true
+  },
+  "dimacs_sha256": "ded8154f963fcb553d78e7ef0b865f84b28cb84395f637831d3f2232cf2b1125",
+  "minimal_obstruction_count_by_size": {
+    "1": 46,
+    "2": 2445,
+    "3": 2250
+  },
+  "packing_collision_pairs": 1008,
+  "preparation_sha256": "e93f72634809fb2931b0c2e79a78147cc19c36e9f4d1a9349448d4cda2f565c2",
+  "pysat_version": "1.9.dev15",
+  "raw_obstruction_count_by_size": {
+    "1": 46,
+    "2": 4037,
+    "3": 66870
+  },
+  "reference": {
+    "degree": 7,
+    "floyd_girth": 4,
+    "n": 24,
+    "ordinary_cover_optimum": "24/7",
+    "uniform_primal_dual_verified": true
+  },
+  "schema_version": 1,
+  "seconds": 0.281874,
+  "semantic_clause_count": 4741,
+  "semantic_method": "Available labels q-p+K on every actual vertex loop, digon and oriented triangle; inclusion minimization after all repeated-color cases",
+  "source_sha256": {
+    "work/direction_tiling_independent.py": "4d01b3a0b4ed7ffea09624942c2334e1e35413bc8b99b3e75fe1063cac5c1e9b",
+    "work/direction_tiling_protocol.md": "d6effbe185cdb8c2df7c127f0b4c10baa5d66a7bc1340e9ac7e03711816b3351",
+    "work/direction_tiling_selector.py": "04d40fb6565023cb9f99ad117d13f300950b4b5801a36754bb1f03aaea064c51",
+    "work/direction_tiling_support.md": "39b7b8c46a6266bae4370301bf1829e10bb2e6a3f13f8377f60e78013346384b",
+    "work/direction_vuza144.md": "1b636e90ed0dffa5b0bf3c3ff60991fe2b43e4f4725820153c0772e18e869935"
+  },
+  "target_solver_calls": 0,
+  "tiling_representations": 144,
+  "triangle_color_choices": 874368,
+  "variable_count": 2062,
+  "verified_permutations": 144,
+  "verified_preparation": true
+}
