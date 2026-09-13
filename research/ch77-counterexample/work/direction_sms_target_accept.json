@@ -1,0 +1,1923 @@
+{
+  "acceptance_seconds_before_serialization": 0.17024679097812623,
+  "acceptor_sha256": "cd527f9076369dd1f57d622cf39b570ac51c80979aacb0b5640e3dc527b1060e",
+  "artifact_sha256": {
+    "base.cnf": "6977370f59d5bf08467c7ab1e7c4fab637765171cd1fb22904d2d7dbdc88bf8b",
+    "bindings.json": "d3f6ba44ac8988f906aa60875dcae91c6210a2943666a1ad29754410f65da36b",
+    "manifest.json": "3990f6edf4f1384d01168e26bc34d54582d80bbb69c991565f25900ec1ae5f1f",
+    "progress.json": "3bc23b4939f8e1687899e36149405b0caea7bf83df69187998bb47134ce72d3f",
+    "result.json": "842a5a210489a04fa67091ee2582e562ce35285153f77e021cdf2098405e2944",
+    "round_000.cut.cnf": "aa3a40562c84dc38b972d44300708b6ecd8556f0769b5d560746c4d68daec338",
+    "round_000.json": "834700a9682bad86a036e6f611ab213e6c4565f63fd03819f04491a8c98d080b",
+    "round_000.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_000.stdout": "e20c12402f0c4d929df1ff30f634796bd3159f2fac03b0c1a498ce6292463010",
+    "round_000.witness.json": "86ec80d448e13011e2f2b84aff97265363c3a7d2ebf4c85f841584919c703e94",
+    "round_001.cut.cnf": "e2c197acab81498e49f2117b3b0a7e8aa920d588935ef2bd1112f1155b8b1309",
+    "round_001.json": "a8aa24e67b606883463d97f8526292707001bded84a7b1dc2d975b3a35b5c53d",
+    "round_001.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_001.stdout": "f85afeb0574d952b437ee6b3cdfac942a23956463dd77e174f9355ec9c1e847f",
+    "round_001.witness.json": "c3884b471d0ddee2d3e02a3f71cd7ea909fcaba04df42703ca6773db592b3405",
+    "round_002.cut.cnf": "e15387519b0d6e3220a42021ad047f70741dc77e7a69fea8a3870eee919013d4",
+    "round_002.json": "f964fe4a01570a0d7eb88a3d581be2b90b85a819673924da253909fa2ec63bfc",
+    "round_002.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_002.stdout": "6ae4569bed353bb5d68f8efdad3cf4421e600036de2f8e06900d1cf994bfdcf6",
+    "round_002.witness.json": "370c3f002d046cf8b6420315a5959eeb8143863321a94ad322b2d0cb61e5abd5",
+    "round_003.cut.cnf": "946befbd63ab327a09451ae2c826dfb8c506a76d98f2d0cb6f913999f309a6ec",
+    "round_003.json": "091c6eb9953171edc96b6afd5d6afdfbf5aadc567456b8c67a24de8c2e6eca43",
+    "round_003.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_003.stdout": "926efc2a5520c02795ab1a874e82f747afd39d6bc5b77babdef64deffb053dec",
+    "round_003.witness.json": "50d360d68e952b104e0d83b8be745ce801fb99cbb538a70777e98c725637ccc8",
+    "round_004.cut.cnf": "cbb28cf46d0c34dee941579a50ba7a2ff2c29c4e3866817bacc6720bff2657b0",
+    "round_004.json": "c39ff88da3ce7ff30071f5bbb895ba55c8d1c603a21774e1682541f4e48d79a2",
+    "round_004.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_004.stdout": "c475b6313171e5b846e846b2314978c30bd9002cd6b1498cac829236f2300236",
+    "round_004.witness.json": "983a357a2c1808a54dbbf55f78462c830f1740a544c00a23e2d508ec09ce3564",
+    "round_005.cut.cnf": "7f6be3d12faa1ecac2cdb845f8f14ec09ad53212933be7815384d1ec1fe76470",
+    "round_005.json": "53968bc06d36a7cd90c95aed6cefc32512696672ede27358ad615e6a239e86f0",
+    "round_005.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_005.stdout": "842fda4f5bffafa8fe3259d29be06a10225fb6159c3b4f35157f8f1f784b8cb2",
+    "round_005.witness.json": "3d505576df209d18e4c9320a5505e4d867d8af3a4d7baf538212adc023c5944c",
+    "round_006.cut.cnf": "245dae468172d78a813054258b30c282e0fcfb1fe9496a12b50d75608731461a",
+    "round_006.json": "c66f76265406c14fbbca347ab19a26ec303b8ee2015644fb3e131fbe95076973",
+    "round_006.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_006.stdout": "9a8e531cdf1539b3fc46321a5e0ae7aabb8dc00609880ebf188e7b00a17e7b69",
+    "round_006.witness.json": "ba4c65ce16aeee1880f1e784366cc3274aac174f42d398380bc1a191865d14ba",
+    "round_007.cut.cnf": "fd3398d00d8e093acc73402f25720da2ad38675851ac9f5f310124144343dc20",
+    "round_007.json": "54c941743edd3e952ea26887b690842d6fa24f94739d2c10b7e350e205c00109",
+    "round_007.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_007.stdout": "b1dc68e8003cac5e2d277c32ac57e2c3947135a3b091344697bd476554c5cfa9",
+    "round_007.witness.json": "a90d38520fdb63bab88b99175adaf68d9ace076b7fc583ed2d17220d4f5bb6fa",
+    "round_008.cut.cnf": "319da67be79b14257e6dcadc80240daee73b3ec9b1e8dcf15e194ba81197bdc0",
+    "round_008.json": "5997150f16991c62e85ee447dae91eed06c01e554640ab8076ca93e15e023d7f",
+    "round_008.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_008.stdout": "8aad6e55e3a85a5f88e3cac609742c58d768607478249c805bfe3c91e8f5b0a7",
+    "round_008.witness.json": "e2fbf3f675eccd05f1875a9aeb870fb72bb5e35699e4fede70d55f913e8d3c3f",
+    "round_009.cut.cnf": "fbe88969eed05fbe4959bc137f9c85c1c173c922ca784be2290b2adcab6633aa",
+    "round_009.json": "d777d6f9fc8041867e95281623ba2708c2042772b468317dc26b8420be486617",
+    "round_009.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_009.stdout": "042ffeeb654a19d6a875c519e233e9a2ef5c62b9b00667495e6863a3b37713d1",
+    "round_009.witness.json": "d9543a01b417358dcb59dbc327b3580b8318f718caf971b654b7b2bcb0dc36c0",
+    "round_010.cut.cnf": "29a3ba2caa19c815b0d6de3e5529b4c9a657f3327bb6e62629a8428974245fb3",
+    "round_010.json": "30fb3e3501fbd958379f5f2e565b099616f1904032baf133001a51677a883938",
+    "round_010.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_010.stdout": "948d706b635bb53d678e3bf52c36b39fa6710ca7d8972fc7c6270e421ec3482b",
+    "round_010.witness.json": "3bf4d3322a86a4805d8b2aba277a2c1fd3c1d07a6bcd333a75fb3a00d0cdfba5",
+    "round_011.cut.cnf": "2e3fb0f99bf4ca36faa03473695026ea09e929a96fd9bfe4697fb9e5e88b852b",
+    "round_011.json": "7dc08a9b8c4fcaeb25c1b6952558c8aff3bc62cd375690b01cc3765588996b1d",
+    "round_011.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_011.stdout": "ba08dbf3b0d6e00dbd850ee1b3abab6592b19e85882e168d0ae5f53206910386",
+    "round_011.witness.json": "6ba48e17d31fa48bd1f15709c295b2425fad11b0421abde2264a797b014ac72d",
+    "round_012.cut.cnf": "905ecfd36bac95414f42688bf7489bb666f47674f56a0abcd074e97ed8daa0d6",
+    "round_012.json": "6aac035f31e9e6da07c078a115adf235e0a73b722d2c2960acd9f590366bb081",
+    "round_012.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_012.stdout": "d9eee427c46f4ad261cad40297f3102d80903f6fefc94c197feb9404959937a9",
+    "round_012.witness.json": "71b5264bc829cdaa34ba05871f93b7128158eed117edc16b5c42cde7cdd93c3d",
+    "round_013.cut.cnf": "db3eadfc42c4515ab3f33d65adcf6df32a718adba0e71bc1e438618bab4d634f",
+    "round_013.json": "6571b78eb0e1de576b6ec69286562a9c8ce4b3e490f027eb5342ce2c40a794fe",
+    "round_013.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_013.stdout": "6a5635ea924130f783fdc0f83cb4c50aad7a7e178cf1e7922eff9169e06e8945",
+    "round_013.witness.json": "30ce6b0e0f64d49a21b37f9bbfe2a97300e3941a69e96ef2bf59d2d6f10240b6",
+    "round_014.cut.cnf": "feb8082aadf96b153deecf38c827aac6ea5150c4a982214d073ce495e38d2bc0",
+    "round_014.json": "b613e110bf604142f8da92c2f76622d2b0bf0ec1093659233ee6012ffe7d5e0e",
+    "round_014.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_014.stdout": "230be720853c3b9c1c6169f36298efd2600362b39cd04e78406f103bd613eba4",
+    "round_014.witness.json": "2c81d4d4068e2b76453aef68f9c8426d4672b22eab88c0afafa01d5ad1496bc2",
+    "round_015.cut.cnf": "7e4f5f02380fc66caf383a66c0535e646a069c8a4e1052002e2e011fc3655025",
+    "round_015.json": "db28eed05c57b2f8cd4a5ddce6d955e96ce971beeaa7cbb6ca98a94dcf6d890b",
+    "round_015.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_015.stdout": "f185c26114aeddf2f07b8c8ec8d2d14bb1a231e8d49cd5225c5f175f3b10ea88",
+    "round_015.witness.json": "52b85cfa43c5864de45d27abdfbb2c3a0d8a41ff94587d26a721ee1777cad89a",
+    "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout.log": "9b64d063e9491f75638bcf3925925ade3eda0c4c9c93584098c90fde7794d7d4",
+    "supervisor.json": "3425bc3a5009372b354c4b9ce31339a794ec0a44f12db362fbfcdb62e93bd5ca",
+    "terminal.json": "464b39291cada35548f78807c1c1bb03422f5d809968e5def34df911f01e57ad"
+  },
+  "binary_sha256": "3c1b16413fe8e244122852f74ba0f8ccce3162340ae4ee7d54492a7d2fa64b66",
+  "compact_counterexample_certificates": [],
+  "compact_counterexample_verified": false,
+  "control": null,
+  "control_passed": false,
+  "counts_from_saved_rounds": {
+    "completed_pairs": 16,
+    "cuts_completed": 16,
+    "lp_calls_started": 32,
+    "sat_calls_started": 16
+  },
+  "expanded_graph_materialized": false,
+  "global_exclusion_verified": false,
+  "independently_checked": {
+    "SAT_models": 16,
+    "complete_cnfs": 16,
+    "complete_saved_graphs": 16,
+    "equal_primal_dual_pairs": 16,
+    "feasible_duals": 16,
+    "feasible_primals": 16,
+    "historical_suites_replayed": 0,
+    "solver_or_optimizer_calls": 0,
+    "sound_dual_cuts": 16,
+    "symmetry_witnesses": 4238,
+    "weighted_column_assignments": 4848
+  },
+  "inherited_control": {
+    "binding": {
+      "bytes": 10773,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_control_accept.json",
+      "sha256": "e58d0ac436cbe219b4c43581b5e02ad5280bc55e8b22bc11cf7b5375a68574c6"
+    },
+    "historical_mathematical_checks_replayed": 0,
+    "status": "ACCEPTED_CONTROL_REUSED"
+  },
+  "mode": "target",
+  "progress_round_checkpoint_lag": false,
+  "python_version": "3.13.2",
+  "resource": {
+    "artifact_bytes_before_terminal": 1095174,
+    "byte_cap": 33554432,
+    "cap_observation": null,
+    "lifecycle_overshoot_seconds": 0,
+    "maximum_observed_bytes": 1095174,
+    "supervisor_error": null,
+    "supervisor_status": "WORKER_EXITED",
+    "work_allowance_seconds": 60.0,
+    "worker_lifecycle_seconds": 4.654659541964065,
+    "worker_return_code": 0
+  },
+  "rounds": [
+    {
+      "candidate": {
+        "closed_cover_gate": false,
+        "compact_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "feasible_primal_passes_closed_cover_gate": false,
+      "full_cover_optimum": "5",
+      "graph_arc_count": 11,
+      "graph_checked": true,
+      "graph_girth": 5,
+      "matching_pair_checked": true,
+      "native_return_code": 10,
+      "positive_support": {
+        "adjacency": [
+          [
+            4
+          ],
+          [
+            3
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 5,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 1,
+        "expanded_order": 5,
+        "girth": 5,
+        "labels": [
+          4,
+          5,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 1,
+        "mass": "5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 0,
+      "solver_status": "SATISFIABLE",
+      "symmetry": {
+        "canonical_preservation_verified": true,
+        "complete_json": true,
+        "final_target_minimality_proved": false,
+        "records_checked": 278
+      },
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "closed_cover_gate": false,
+        "compact_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "feasible_primal_passes_closed_cover_gate": false,
+      "full_cover_optimum": "5",
+      "graph_arc_count": 15,
+      "graph_checked": true,
+      "graph_girth": 5,
+      "matching_pair_checked": true,
+      "native_return_code": 10,
+      "positive_support": {
+        "adjacency": [
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            4
+          ],
+          [
+            1
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 5,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 1,
+        "expanded_order": 5,
+        "girth": 5,
+        "labels": [
+          1,
+          3,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 1,
+        "mass": "5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 1,
+      "solver_status": "SATISFIABLE",
+      "symmetry": {
+        "canonical_preservation_verified": true,
+        "complete_json": true,
+        "final_target_minimality_proved": false,
+        "records_checked": 300
+      },
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "closed_cover_gate": false,
+        "compact_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "feasible_primal_passes_closed_cover_gate": false,
+      "full_cover_optimum": "6",
+      "graph_arc_count": 16,
+      "graph_checked": true,
+      "graph_girth": 5,
+      "matching_pair_checked": true,
+      "native_return_code": 10,
+      "positive_support": {
+        "adjacency": [
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            4
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            3
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 6,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 1,
+        "expanded_order": 6,
+        "girth": 5,
+        "labels": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          9
+        ],
+        "least_denominator": 1,
+        "mass": "6",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 2,
+      "solver_status": "SATISFIABLE",
+      "symmetry": {
+        "canonical_preservation_verified": true,
+        "complete_json": true,
+        "final_target_minimality_proved": false,
+        "records_checked": 93
+      },
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "closed_cover_gate": false,
+        "compact_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "feasible_primal_passes_closed_cover_gate": false,
+      "full_cover_optimum": "5",
+      "graph_arc_count": 25,
+      "graph_checked": true,
+      "graph_girth": 5,
+      "matching_pair_checked": true,
+      "native_return_code": 10,
+      "positive_support": {
+        "adjacency": [
+          [
+            4
+          ],
+          [
+            3
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 5,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 1,
+        "expanded_order": 5,
+        "girth": 5,
+        "labels": [
+          0,
+          1,
+          4,
+          8,
+          9
+        ],
+        "least_denominator": 1,
+        "mass": "5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 3,
+      "solver_status": "SATISFIABLE",
+      "symmetry": {
+        "canonical_preservation_verified": true,
+        "complete_json": true,
+        "final_target_minimality_proved": false,
+        "records_checked": 285
+      },
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "closed_cover_gate": false,
+        "compact_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "feasible_primal_passes_closed_cover_gate": false,
+      "full_cover_optimum": "5",
+      "graph_arc_count": 32,
+      "graph_checked": true,
+      "graph_girth": 5,
+      "matching_pair_checked": true,
+      "native_return_code": 10,
+      "positive_support": {
+        "adjacency": [
+          [
+            4
+          ],
+          [
+            3
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 5,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 1,
+        "expanded_order": 5,
+        "girth": 5,
+        "labels": [
+          0,
+          1,
+          2,
+          8,
+          9
+        ],
+        "least_denominator": 1,
+        "mass": "5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 4,
+      "solver_status": "SATISFIABLE",
+      "symmetry": {
+        "canonical_preservation_verified": true,
+        "complete_json": true,
+        "final_target_minimality_proved": false,
+        "records_checked": 467
+      },
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "closed_cover_gate": false,
+        "compact_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "feasible_primal_passes_closed_cover_gate": false,
+      "full_cover_optimum": "5",
+      "graph_arc_count": 18,
+      "graph_checked": true,
+      "graph_girth": 5,
+      "matching_pair_checked": true,
+      "native_return_code": 10,
+      "positive_support": {
+        "adjacency": [
+          [
+            4
+          ],
+          [
+            3
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 5,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 1,
+        "expanded_order": 5,
+        "girth": 5,
+        "labels": [
+          0,
+          2,
+          4,
+          8,
+          9
+        ],
+        "least_denominator": 1,
+        "mass": "5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 5,
+      "solver_status": "SATISFIABLE",
+      "symmetry": {
+        "canonical_preservation_verified": true,
+        "complete_json": true,
+        "final_target_minimality_proved": false,
+        "records_checked": 117
+      },
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "closed_cover_gate": false,
+        "compact_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "feasible_primal_passes_closed_cover_gate": false,
+      "full_cover_optimum": "5",
+      "graph_arc_count": 22,
+      "graph_checked": true,
+      "graph_girth": 5,
+      "matching_pair_checked": true,
+      "native_return_code": 10,
+      "positive_support": {
+        "adjacency": [
+          [
+            4
+          ],
+          [
+            3
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 5,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 1,
+        "expanded_order": 5,
+        "girth": 5,
+        "labels": [
+          0,
+          2,
+          5,
+          8,
+          9
+        ],
+        "least_denominator": 1,
+        "mass": "5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 6,
+      "solver_status": "SATISFIABLE",
+      "symmetry": {
+        "canonical_preservation_verified": true,
+        "complete_json": true,
+        "final_target_minimality_proved": false,
+        "records_checked": 213
+      },
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "closed_cover_gate": false,
+        "compact_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "feasible_primal_passes_closed_cover_gate": false,
+      "full_cover_optimum": "5",
+      "graph_arc_count": 19,
+      "graph_checked": true,
+      "graph_girth": 5,
+      "matching_pair_checked": true,
+      "native_return_code": 10,
+      "positive_support": {
+        "adjacency": [
+          [
+            4
+          ],
+          [
+            3
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 5,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 1,
+        "expanded_order": 5,
+        "girth": 5,
+        "labels": [
+          0,
+          1,
+          6,
+          7,
+          9
+        ],
+        "least_denominator": 1,
+        "mass": "5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 7,
+      "solver_status": "SATISFIABLE",
+      "symmetry": {
+        "canonical_preservation_verified": true,
+        "complete_json": true,
+        "final_target_minimality_proved": false,
+        "records_checked": 131
+      },
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "closed_cover_gate": false,
+        "compact_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "feasible_primal_passes_closed_cover_gate": false,
+      "full_cover_optimum": "6",
+      "graph_arc_count": 20,
+      "graph_checked": true,
+      "graph_girth": 5,
+      "matching_pair_checked": true,
+      "native_return_code": 10,
+      "positive_support": {
+        "adjacency": [
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            4
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 6,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 1,
+        "expanded_order": 6,
+        "girth": 5,
+        "labels": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          9
+        ],
+        "least_denominator": 1,
+        "mass": "6",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 8,
+      "solver_status": "SATISFIABLE",
+      "symmetry": {
+        "canonical_preservation_verified": true,
+        "complete_json": true,
+        "final_target_minimality_proved": false,
+        "records_checked": 289
+      },
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "closed_cover_gate": false,
+        "compact_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "feasible_primal_passes_closed_cover_gate": false,
+      "full_cover_optimum": "5",
+      "graph_arc_count": 21,
+      "graph_checked": true,
+      "graph_girth": 5,
+      "matching_pair_checked": true,
+      "native_return_code": 10,
+      "positive_support": {
+        "adjacency": [
+          [
+            4
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 5,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 1,
+        "expanded_order": 5,
+        "girth": 5,
+        "labels": [
+          0,
+          4,
+          6,
+          8,
+          9
+        ],
+        "least_denominator": 1,
+        "mass": "5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 9,
+      "solver_status": "SATISFIABLE",
+      "symmetry": {
+        "canonical_preservation_verified": true,
+        "complete_json": true,
+        "final_target_minimality_proved": false,
+        "records_checked": 161
+      },
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "closed_cover_gate": false,
+        "compact_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "feasible_primal_passes_closed_cover_gate": false,
+      "full_cover_optimum": "5",
+      "graph_arc_count": 20,
+      "graph_checked": true,
+      "graph_girth": 5,
+      "matching_pair_checked": true,
+      "native_return_code": 10,
+      "positive_support": {
+        "adjacency": [
+          [
+            4
+          ],
+          [
+            3
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 5,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 1,
+        "expanded_order": 5,
+        "girth": 5,
+        "labels": [
+          1,
+          2,
+          5,
+          6,
+          9
+        ],
+        "least_denominator": 1,
+        "mass": "5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 10,
+      "solver_status": "SATISFIABLE",
+      "symmetry": {
+        "canonical_preservation_verified": true,
+        "complete_json": true,
+        "final_target_minimality_proved": false,
+        "records_checked": 282
+      },
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "closed_cover_gate": false,
+        "compact_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "feasible_primal_passes_closed_cover_gate": false,
+      "full_cover_optimum": "5",
+      "graph_arc_count": 20,
+      "graph_checked": true,
+      "graph_girth": 5,
+      "matching_pair_checked": true,
+      "native_return_code": 10,
+      "positive_support": {
+        "adjacency": [
+          [
+            4
+          ],
+          [
+            3
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 5,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 1,
+        "expanded_order": 5,
+        "girth": 5,
+        "labels": [
+          0,
+          3,
+          4,
+          6,
+          9
+        ],
+        "least_denominator": 1,
+        "mass": "5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 11,
+      "solver_status": "SATISFIABLE",
+      "symmetry": {
+        "canonical_preservation_verified": true,
+        "complete_json": true,
+        "final_target_minimality_proved": false,
+        "records_checked": 621
+      },
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "closed_cover_gate": false,
+        "compact_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "feasible_primal_passes_closed_cover_gate": false,
+      "full_cover_optimum": "5",
+      "graph_arc_count": 17,
+      "graph_checked": true,
+      "graph_girth": 5,
+      "matching_pair_checked": true,
+      "native_return_code": 10,
+      "positive_support": {
+        "adjacency": [
+          [
+            4
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 5,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 1,
+        "expanded_order": 5,
+        "girth": 5,
+        "labels": [
+          0,
+          3,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 1,
+        "mass": "5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 12,
+      "solver_status": "SATISFIABLE",
+      "symmetry": {
+        "canonical_preservation_verified": true,
+        "complete_json": true,
+        "final_target_minimality_proved": false,
+        "records_checked": 239
+      },
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "closed_cover_gate": false,
+        "compact_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "feasible_primal_passes_closed_cover_gate": false,
+      "full_cover_optimum": "5",
+      "graph_arc_count": 24,
+      "graph_checked": true,
+      "graph_girth": 5,
+      "matching_pair_checked": true,
+      "native_return_code": 10,
+      "positive_support": {
+        "adjacency": [
+          [
+            4
+          ],
+          [
+            3
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 5,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 1,
+        "expanded_order": 5,
+        "girth": 5,
+        "labels": [
+          1,
+          2,
+          4,
+          8,
+          9
+        ],
+        "least_denominator": 1,
+        "mass": "5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 13,
+      "solver_status": "SATISFIABLE",
+      "symmetry": {
+        "canonical_preservation_verified": true,
+        "complete_json": true,
+        "final_target_minimality_proved": false,
+        "records_checked": 497
+      },
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "closed_cover_gate": false,
+        "compact_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "feasible_primal_passes_closed_cover_gate": false,
+      "full_cover_optimum": "7",
+      "graph_arc_count": 17,
+      "graph_checked": true,
+      "graph_girth": 5,
+      "matching_pair_checked": true,
+      "native_return_code": 10,
+      "positive_support": {
+        "adjacency": [
+          [
+            5
+          ],
+          [
+            4
+          ],
+          [
+            3
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 7,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 1,
+        "expanded_order": 7,
+        "girth": 6,
+        "labels": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          9
+        ],
+        "least_denominator": 1,
+        "mass": "7",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 14,
+      "solver_status": "SATISFIABLE",
+      "symmetry": {
+        "canonical_preservation_verified": true,
+        "complete_json": true,
+        "final_target_minimality_proved": false,
+        "records_checked": 79
+      },
+      "worker_stage": "cut_complete"
+    },
+    {
+      "candidate": {
+        "closed_cover_gate": false,
+        "compact_counterexample": false
+      },
+      "cut_checked": true,
+      "dual_certificate_checked": true,
+      "feasible_primal_passes_closed_cover_gate": false,
+      "full_cover_optimum": "5",
+      "graph_arc_count": 28,
+      "graph_checked": true,
+      "graph_girth": 5,
+      "matching_pair_checked": true,
+      "native_return_code": 10,
+      "positive_support": {
+        "adjacency": [
+          [
+            4
+          ],
+          [
+            3
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "compact_counterexample": false,
+        "expanded_CH_ceiling": 5,
+        "expanded_graph_materialized": false,
+        "expanded_minimum_outdegree": 1,
+        "expanded_order": 5,
+        "girth": 5,
+        "labels": [
+          0,
+          1,
+          3,
+          8,
+          9
+        ],
+        "least_denominator": 1,
+        "mass": "5",
+        "mass_threshold_counterexample": false,
+        "multiplicities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "support_cover_optimality_claimed": false,
+        "weight_gcd": 1,
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "primal_certificate_checked": true,
+      "round": 15,
+      "solver_status": "SATISFIABLE",
+      "symmetry": {
+        "canonical_preservation_verified": true,
+        "complete_json": true,
+        "final_target_minimality_proved": false,
+        "records_checked": 186
+      },
+      "worker_stage": "cut_complete"
+    }
+  ],
+  "schema": "ch77-sms-acceptance-v1",
+  "scope": "Complete saved evidence only. Every checked symmetry witness preserves all strip minima; only the four-vertex control proves complete canonical orbit coverage. Target UNSAT and all unfinished work remain unverified as exclusions. For a compact witness, final complete graph export and independent validation remain required.",
+  "solver_UNSAT_proof_checked": false,
+  "source_bindings": {
+    "baseline_commit": "e4615c217c6399e9f9c0d66c2b4edcb7f8a8b839",
+    "inputs": [
+      {
+        "bytes": 10773,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_control_accept.json",
+        "sha256": "e58d0ac436cbe219b4c43581b5e02ad5280bc55e8b22bc11cf7b5375a68574c6"
+      }
+    ],
+    "limits": {
+      "control": {
+        "byte_cap": 8388608,
+        "wall_seconds": 30.0
+      },
+      "target": {
+        "byte_cap": 33554432,
+        "wall_seconds": 60.0
+      }
+    },
+    "schema": "ch77-sms-freeze-v1",
+    "sms_binary": "/private/tmp/ch77-sms-build.chuU62/prefix/bin/smsg",
+    "sources": [
+      {
+        "bytes": 20320,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_worker.py",
+        "sha256": "b0c8fb293cfcd9e588a9007555f84736757d778db2d7b4575257111a3f91a7ea"
+      },
+      {
+        "bytes": 9394,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_run.py",
+        "sha256": "ce4dea34592f1b3820d52cc50619e574b4d1a3a3fac696fe0a1258b4a62ad90e"
+      },
+      {
+        "bytes": 59239,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_accept.py",
+        "sha256": "cd527f9076369dd1f57d622cf39b570ac51c80979aacb0b5640e3dc527b1060e"
+      },
+      {
+        "bytes": 13679,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms.md",
+        "sha256": "947eb84a977a40d0ec19f760070aabcc3659579fac0f29eaa2a63bc67e79e974"
+      },
+      {
+        "bytes": 5442,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_build.md",
+        "sha256": "9f636c108847b1a46138e7c542842566f89bc4abf69e24ce21ebccbc5225687b"
+      },
+      {
+        "bytes": 121338,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_build.json",
+        "sha256": "89d911926fb4d8b341f7588a7fd6d0417020ce7af8ae665287366217f39868f7"
+      },
+      {
+        "bytes": 18558,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_global_run.py",
+        "sha256": "62048d210052421fc7136374909a6eb663e293464424b6e9221894e425eaec6d"
+      }
+    ],
+    "target": {
+      "cover_max": "4",
+      "girth_min": 5,
+      "max_rounds": 16,
+      "n": 10
+    },
+    "tools": [
+      {
+        "bytes": 1349208,
+        "path": "/private/tmp/ch77-sms-build.chuU62/prefix/bin/smsg",
+        "sha256": "3c1b16413fe8e244122852f74ba0f8ccce3162340ae4ee7d54492a7d2fa64b66"
+      },
+      {
+        "bytes": 1358,
+        "path": "/usr/local/bin/sage",
+        "sha256": "9efabd3eb4d5955d119ce0d8b2c5e96d098479f126d46ccb2d3740413a9db1dc"
+      },
+      {
+        "bytes": 5032304,
+        "path": "/var/tmp/sage-10.9-current/local/bin/python3",
+        "sha256": "8613b82ac3d429b4ee02d03200da80a1a863b903b71cd54e9bbe65ae6bff3f78"
+      },
+      {
+        "bytes": 495624,
+        "path": "/private/tmp/ch77-sms-build.chuU62/prefix/lib/libboost_graph.dylib",
+        "sha256": "16b5edfd34d0bfb61253edbf10561999611962693f26c79c6493d6bee5c54e13"
+      },
+      {
+        "bytes": 376288,
+        "path": "/private/tmp/ch77-sms-build.chuU62/prefix/lib/libboost_program_options.dylib",
+        "sha256": "2d228e5c48873e3a503a57584adfade7ca4a90bf7f89e33ecec3a19388d4bd1c"
+      }
+    ]
+  },
+  "status": "CHECKED_SAVED_EVIDENCE",
+  "target_canonical_minimality_independently_proved": false,
+  "target_orbit_distinctness_independently_proved": false,
+  "transient_removal_checkpoint_lags": [],
+  "worker_reported_result": {
+    "artifact_inventory": {
+      "base.cnf": {
+        "bytes": 26200,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/base.cnf",
+        "sha256": "6977370f59d5bf08467c7ab1e7c4fab637765171cd1fb22904d2d7dbdc88bf8b"
+      },
+      "bindings.json": {
+        "bytes": 3465,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/bindings.json",
+        "sha256": "d3f6ba44ac8988f906aa60875dcae91c6210a2943666a1ad29754410f65da36b"
+      },
+      "manifest.json": {
+        "bytes": 92532,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/manifest.json",
+        "sha256": "3990f6edf4f1384d01168e26bc34d54582d80bbb69c991565f25900ec1ae5f1f"
+      },
+      "progress.json": {
+        "bytes": 210,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/progress.json",
+        "sha256": "3bc23b4939f8e1687899e36149405b0caea7bf83df69187998bb47134ce72d3f"
+      },
+      "round_000.cut.cnf": {
+        "bytes": 800,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_000.cut.cnf",
+        "sha256": "aa3a40562c84dc38b972d44300708b6ecd8556f0769b5d560746c4d68daec338"
+      },
+      "round_000.json": {
+        "bytes": 14616,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_000.json",
+        "sha256": "834700a9682bad86a036e6f611ab213e6c4565f63fd03819f04491a8c98d080b"
+      },
+      "round_000.stderr": {
+        "bytes": 0,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_000.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "round_000.stdout": {
+        "bytes": 586,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_000.stdout",
+        "sha256": "e20c12402f0c4d929df1ff30f634796bd3159f2fac03b0c1a498ce6292463010"
+      },
+      "round_000.witness.json": {
+        "bytes": 41518,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_000.witness.json",
+        "sha256": "86ec80d448e13011e2f2b84aff97265363c3a7d2ebf4c85f841584919c703e94"
+      },
+      "round_001.cut.cnf": {
+        "bytes": 850,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_001.cut.cnf",
+        "sha256": "e2c197acab81498e49f2117b3b0a7e8aa920d588935ef2bd1112f1155b8b1309"
+      },
+      "round_001.json": {
+        "bytes": 14888,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_001.json",
+        "sha256": "a8aa24e67b606883463d97f8526292707001bded84a7b1dc2d975b3a35b5c53d"
+      },
+      "round_001.stderr": {
+        "bytes": 0,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_001.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "round_001.stdout": {
+        "bytes": 646,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_001.stdout",
+        "sha256": "f85afeb0574d952b437ee6b3cdfac942a23956463dd77e174f9355ec9c1e847f"
+      },
+      "round_001.witness.json": {
+        "bytes": 45633,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_001.witness.json",
+        "sha256": "c3884b471d0ddee2d3e02a3f71cd7ea909fcaba04df42703ca6773db592b3405"
+      },
+      "round_002.cut.cnf": {
+        "bytes": 1153,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_002.cut.cnf",
+        "sha256": "e15387519b0d6e3220a42021ad047f70741dc77e7a69fea8a3870eee919013d4"
+      },
+      "round_002.json": {
+        "bytes": 16822,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_002.json",
+        "sha256": "f964fe4a01570a0d7eb88a3d581be2b90b85a819673924da253909fa2ec63bfc"
+      },
+      "round_002.stderr": {
+        "bytes": 0,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_002.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "round_002.stdout": {
+        "bytes": 698,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_002.stdout",
+        "sha256": "6ae4569bed353bb5d68f8efdad3cf4421e600036de2f8e06900d1cf994bfdcf6"
+      },
+      "round_002.witness.json": {
+        "bytes": 11706,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_002.witness.json",
+        "sha256": "370c3f002d046cf8b6420315a5959eeb8143863321a94ad322b2d0cb61e5abd5"
+      },
+      "round_003.cut.cnf": {
+        "bytes": 818,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_003.cut.cnf",
+        "sha256": "946befbd63ab327a09451ae2c826dfb8c506a76d98f2d0cb6f913999f309a6ec"
+      },
+      "round_003.json": {
+        "bytes": 15315,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_003.json",
+        "sha256": "091c6eb9953171edc96b6afd5d6afdfbf5aadc567456b8c67a24de8c2e6eca43"
+      },
+      "round_003.stderr": {
+        "bytes": 0,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_003.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "round_003.stdout": {
+        "bytes": 794,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_003.stdout",
+        "sha256": "926efc2a5520c02795ab1a874e82f747afd39d6bc5b77babdef64deffb053dec"
+      },
+      "round_003.witness.json": {
+        "bytes": 43110,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_003.witness.json",
+        "sha256": "50d360d68e952b104e0d83b8be745ce801fb99cbb538a70777e98c725637ccc8"
+      },
+      "round_004.cut.cnf": {
+        "bytes": 818,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_004.cut.cnf",
+        "sha256": "cbb28cf46d0c34dee941579a50ba7a2ff2c29c4e3866817bacc6720bff2657b0"
+      },
+      "round_004.json": {
+        "bytes": 15594,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_004.json",
+        "sha256": "c39ff88da3ce7ff30071f5bbb895ba55c8d1c603a21774e1682541f4e48d79a2"
+      },
+      "round_004.stderr": {
+        "bytes": 0,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_004.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "round_004.stdout": {
+        "bytes": 878,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_004.stdout",
+        "sha256": "c475b6313171e5b846e846b2314978c30bd9002cd6b1498cac829236f2300236"
+      },
+      "round_004.witness.json": {
+        "bytes": 78453,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_004.witness.json",
+        "sha256": "983a357a2c1808a54dbbf55f78462c830f1740a544c00a23e2d508ec09ce3564"
+      },
+      "round_005.cut.cnf": {
+        "bytes": 850,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_005.cut.cnf",
+        "sha256": "7f6be3d12faa1ecac2cdb845f8f14ec09ad53212933be7815384d1ec1fe76470"
+      },
+      "round_005.json": {
+        "bytes": 15427,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_005.json",
+        "sha256": "53968bc06d36a7cd90c95aed6cefc32512696672ede27358ad615e6a239e86f0"
+      },
+      "round_005.stderr": {
+        "bytes": 0,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_005.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "round_005.stdout": {
+        "bytes": 857,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_005.stdout",
+        "sha256": "842fda4f5bffafa8fe3259d29be06a10225fb6159c3b4f35157f8f1f784b8cb2"
+      },
+      "round_005.witness.json": {
+        "bytes": 17529,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_005.witness.json",
+        "sha256": "3d505576df209d18e4c9320a5505e4d867d8af3a4d7baf538212adc023c5944c"
+      },
+      "round_006.cut.cnf": {
+        "bytes": 818,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_006.cut.cnf",
+        "sha256": "245dae468172d78a813054258b30c282e0fcfb1fe9496a12b50d75608731461a"
+      },
+      "round_006.json": {
+        "bytes": 15603,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_006.json",
+        "sha256": "c66f76265406c14fbbca347ab19a26ec303b8ee2015644fb3e131fbe95076973"
+      },
+      "round_006.stderr": {
+        "bytes": 0,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_006.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "round_006.stdout": {
+        "bytes": 926,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_006.stdout",
+        "sha256": "9a8e531cdf1539b3fc46321a5e0ae7aabb8dc00609880ebf188e7b00a17e7b69"
+      },
+      "round_006.witness.json": {
+        "bytes": 28163,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_006.witness.json",
+        "sha256": "ba4c65ce16aeee1880f1e784366cc3274aac174f42d398380bc1a191865d14ba"
+      },
+      "round_007.cut.cnf": {
+        "bytes": 818,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_007.cut.cnf",
+        "sha256": "fd3398d00d8e093acc73402f25720da2ad38675851ac9f5f310124144343dc20"
+      },
+      "round_007.json": {
+        "bytes": 15650,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_007.json",
+        "sha256": "54c941743edd3e952ea26887b690842d6fa24f94739d2c10b7e350e205c00109"
+      },
+      "round_007.stderr": {
+        "bytes": 0,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_007.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "round_007.stdout": {
+        "bytes": 960,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_007.stdout",
+        "sha256": "b1dc68e8003cac5e2d277c32ac57e2c3947135a3b091344697bd476554c5cfa9"
+      },
+      "round_007.witness.json": {
+        "bytes": 17577,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_007.witness.json",
+        "sha256": "a90d38520fdb63bab88b99175adaf68d9ace076b7fc583ed2d17220d4f5bb6fa"
+      },
+      "round_008.cut.cnf": {
+        "bytes": 1113,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_008.cut.cnf",
+        "sha256": "319da67be79b14257e6dcadc80240daee73b3ec9b1e8dcf15e194ba81197bdc0"
+      },
+      "round_008.json": {
+        "bytes": 17592,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_008.json",
+        "sha256": "5997150f16991c62e85ee447dae91eed06c01e554640ab8076ca93e15e023d7f"
+      },
+      "round_008.stderr": {
+        "bytes": 0,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_008.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "round_008.stdout": {
+        "bytes": 1014,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_008.stdout",
+        "sha256": "8aad6e55e3a85a5f88e3cac609742c58d768607478249c805bfe3c91e8f5b0a7"
+      },
+      "round_008.witness.json": {
+        "bytes": 44114,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_008.witness.json",
+        "sha256": "e2fbf3f675eccd05f1875a9aeb870fb72bb5e35699e4fede70d55f913e8d3c3f"
+      },
+      "round_009.cut.cnf": {
+        "bytes": 818,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_009.cut.cnf",
+        "sha256": "fbe88969eed05fbe4959bc137f9c85c1c173c922ca784be2290b2adcab6633aa"
+      },
+      "round_009.json": {
+        "bytes": 15936,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_009.json",
+        "sha256": "d777d6f9fc8041867e95281623ba2708c2042772b468317dc26b8420be486617"
+      },
+      "round_009.stderr": {
+        "bytes": 0,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_009.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "round_009.stdout": {
+        "bytes": 1068,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_009.stdout",
+        "sha256": "042ffeeb654a19d6a875c519e233e9a2ef5c62b9b00667495e6863a3b37713d1"
+      },
+      "round_009.witness.json": {
+        "bytes": 27661,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_009.witness.json",
+        "sha256": "d9543a01b417358dcb59dbc327b3580b8318f718caf971b654b7b2bcb0dc36c0"
+      },
+      "round_010.cut.cnf": {
+        "bytes": 850,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_010.cut.cnf",
+        "sha256": "29a3ba2caa19c815b0d6de3e5529b4c9a657f3327bb6e62629a8428974245fb3"
+      },
+      "round_010.json": {
+        "bytes": 16075,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_010.json",
+        "sha256": "30fb3e3501fbd958379f5f2e565b099616f1904032baf133001a51677a883938"
+      },
+      "round_010.stderr": {
+        "bytes": 0,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_010.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "round_010.stdout": {
+        "bytes": 1113,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_010.stdout",
+        "sha256": "948d706b635bb53d678e3bf52c36b39fa6710ca7d8972fc7c6270e421ec3482b"
+      },
+      "round_010.witness.json": {
+        "bytes": 42564,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_010.witness.json",
+        "sha256": "3bf4d3322a86a4805d8b2aba277a2c1fd3c1d07a6bcd333a75fb3a00d0cdfba5"
+      },
+      "round_011.cut.cnf": {
+        "bytes": 818,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_011.cut.cnf",
+        "sha256": "2e3fb0f99bf4ca36faa03473695026ea09e929a96fd9bfe4697fb9e5e88b852b"
+      },
+      "round_011.json": {
+        "bytes": 16149,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_011.json",
+        "sha256": "7dc08a9b8c4fcaeb25c1b6952558c8aff3bc62cd375690b01cc3765588996b1d"
+      },
+      "round_011.stderr": {
+        "bytes": 0,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_011.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "round_011.stdout": {
+        "bytes": 1157,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_011.stdout",
+        "sha256": "ba08dbf3b0d6e00dbd850ee1b3abab6592b19e85882e168d0ae5f53206910386"
+      },
+      "round_011.witness.json": {
+        "bytes": 105251,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_011.witness.json",
+        "sha256": "6ba48e17d31fa48bd1f15709c295b2425fad11b0421abde2264a797b014ac72d"
+      },
+      "round_012.cut.cnf": {
+        "bytes": 818,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_012.cut.cnf",
+        "sha256": "905ecfd36bac95414f42688bf7489bb666f47674f56a0abcd074e97ed8daa0d6"
+      },
+      "round_012.json": {
+        "bytes": 16203,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_012.json",
+        "sha256": "6aac035f31e9e6da07c078a115adf235e0a73b722d2c2960acd9f590366bb081"
+      },
+      "round_012.stderr": {
+        "bytes": 0,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_012.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "round_012.stdout": {
+        "bytes": 1196,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_012.stdout",
+        "sha256": "d9eee427c46f4ad261cad40297f3102d80903f6fefc94c197feb9404959937a9"
+      },
+      "round_012.witness.json": {
+        "bytes": 35511,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_012.witness.json",
+        "sha256": "71b5264bc829cdaa34ba05871f93b7128158eed117edc16b5c42cde7cdd93c3d"
+      },
+      "round_013.cut.cnf": {
+        "bytes": 850,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_013.cut.cnf",
+        "sha256": "db3eadfc42c4515ab3f33d65adcf6df32a718adba0e71bc1e438618bab4d634f"
+      },
+      "round_013.json": {
+        "bytes": 16523,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_013.json",
+        "sha256": "6571b78eb0e1de576b6ec69286562a9c8ce4b3e490f027eb5342ce2c40a794fe"
+      },
+      "round_013.stderr": {
+        "bytes": 0,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_013.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "round_013.stdout": {
+        "bytes": 1280,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_013.stdout",
+        "sha256": "6a5635ea924130f783fdc0f83cb4c50aad7a7e178cf1e7922eff9169e06e8945"
+      },
+      "round_013.witness.json": {
+        "bytes": 82377,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_013.witness.json",
+        "sha256": "30ce6b0e0f64d49a21b37f9bbfe2a97300e3941a69e96ef2bf59d2d6f10240b6"
+      },
+      "round_014.cut.cnf": {
+        "bytes": 1456,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_014.cut.cnf",
+        "sha256": "feb8082aadf96b153deecf38c827aac6ea5150c4a982214d073ce495e38d2bc0"
+      },
+      "round_014.json": {
+        "bytes": 20221,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_014.json",
+        "sha256": "b613e110bf604142f8da92c2f76622d2b0bf0ec1093659233ee6012ffe7d5e0e"
+      },
+      "round_014.stderr": {
+        "bytes": 0,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_014.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "round_014.stdout": {
+        "bytes": 1292,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_014.stdout",
+        "sha256": "230be720853c3b9c1c6169f36298efd2600362b39cd04e78406f103bd613eba4"
+      },
+      "round_014.witness.json": {
+        "bytes": 9714,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_014.witness.json",
+        "sha256": "2c81d4d4068e2b76453aef68f9c8426d4672b22eab88c0afafa01d5ad1496bc2"
+      },
+      "round_015.cut.cnf": {
+        "bytes": 818,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_015.cut.cnf",
+        "sha256": "7e4f5f02380fc66caf383a66c0535e646a069c8a4e1052002e2e011fc3655025"
+      },
+      "round_015.json": {
+        "bytes": 16813,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_015.json",
+        "sha256": "db28eed05c57b2f8cd4a5ddce6d955e96ce971beeaa7cbb6ca98a94dcf6d890b"
+      },
+      "round_015.stderr": {
+        "bytes": 0,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_015.stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "round_015.stdout": {
+        "bytes": 1398,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_015.stdout",
+        "sha256": "f185c26114aeddf2f07b8c8ec8d2d14bb1a231e8d49cd5225c5f175f3b10ea88"
+      },
+      "round_015.witness.json": {
+        "bytes": 24997,
+        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_015.witness.json",
+        "sha256": "52b85cfa43c5864de45d27abdfbb2c3a0d8a41ff94587d26a721ee1777cad89a"
+      }
+    },
+    "completed_pairs": 16,
+    "cuts_completed": 16,
+    "elapsed_seconds": 4.5234890839783475,
+    "error": null,
+    "global_exclusion_certified": false,
+    "lp_calls_started": 32,
+    "mode": "target",
+    "sat_calls_started": 16,
+    "schema": "ch77-sms-worker-result-v1",
+    "status": "ROUND_LIMIT"
+  },
+  "worker_sha256": "b0c8fb293cfcd9e588a9007555f84736757d778db2d7b4575257111a3f91a7ea"
+}

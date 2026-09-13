@@ -1,0 +1,1213 @@
+{
+  "candidate": {
+    "closed_cover_gate": false,
+    "compact_counterexample": false
+  },
+  "cnf": {
+    "bytes": 39654,
+    "clauses": 2281,
+    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_015.input.cnf",
+    "sha256": "c05c746547c77e36e7261ebce1cf7d193df59070b461467208ebdbf6a38ed112",
+    "storage": "reconstruct_from_base_and_prior_deltas",
+    "transient_removed": true,
+    "variables": 240
+  },
+  "cut": {
+    "D": 1,
+    "a": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "clauses": [
+      [
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250
+      ],
+      [
+        -241,
+        28,
+        73,
+        82
+      ],
+      [
+        -241,
+        10,
+        73,
+        82
+      ],
+      [
+        -241,
+        10,
+        28,
+        82
+      ],
+      [
+        -241,
+        10,
+        28,
+        73
+      ],
+      [
+        -242,
+        29,
+        74,
+        83
+      ],
+      [
+        -242,
+        1,
+        74,
+        83
+      ],
+      [
+        -242,
+        1,
+        29,
+        83
+      ],
+      [
+        -242,
+        1,
+        29,
+        74
+      ],
+      [
+        -243,
+        11,
+        30,
+        75,
+        84
+      ],
+      [
+        -243,
+        2,
+        30,
+        75,
+        84
+      ],
+      [
+        -243,
+        2,
+        11,
+        75,
+        84
+      ],
+      [
+        -243,
+        2,
+        11,
+        30,
+        84
+      ],
+      [
+        -243,
+        2,
+        11,
+        30,
+        75
+      ],
+      [
+        -244,
+        12,
+        76,
+        85
+      ],
+      [
+        -244,
+        3,
+        76,
+        85
+      ],
+      [
+        -244,
+        3,
+        12,
+        85
+      ],
+      [
+        -244,
+        3,
+        12,
+        76
+      ],
+      [
+        -245,
+        13,
+        31,
+        77,
+        86
+      ],
+      [
+        -245,
+        4,
+        31,
+        77,
+        86
+      ],
+      [
+        -245,
+        4,
+        13,
+        77,
+        86
+      ],
+      [
+        -245,
+        4,
+        13,
+        31,
+        86
+      ],
+      [
+        -245,
+        4,
+        13,
+        31,
+        77
+      ],
+      [
+        -246,
+        14,
+        32,
+        78,
+        87
+      ],
+      [
+        -246,
+        5,
+        32,
+        78,
+        87
+      ],
+      [
+        -246,
+        5,
+        14,
+        78,
+        87
+      ],
+      [
+        -246,
+        5,
+        14,
+        32,
+        87
+      ],
+      [
+        -246,
+        5,
+        14,
+        32,
+        78
+      ],
+      [
+        -247,
+        15,
+        33,
+        79,
+        88
+      ],
+      [
+        -247,
+        6,
+        33,
+        79,
+        88
+      ],
+      [
+        -247,
+        6,
+        15,
+        79,
+        88
+      ],
+      [
+        -247,
+        6,
+        15,
+        33,
+        88
+      ],
+      [
+        -247,
+        6,
+        15,
+        33,
+        79
+      ],
+      [
+        -248,
+        16,
+        34,
+        80,
+        89
+      ],
+      [
+        -248,
+        7,
+        34,
+        80,
+        89
+      ],
+      [
+        -248,
+        7,
+        16,
+        80,
+        89
+      ],
+      [
+        -248,
+        7,
+        16,
+        34,
+        89
+      ],
+      [
+        -248,
+        7,
+        16,
+        34,
+        80
+      ],
+      [
+        -249,
+        17,
+        35,
+        90
+      ],
+      [
+        -249,
+        8,
+        35,
+        90
+      ],
+      [
+        -249,
+        8,
+        17,
+        90
+      ],
+      [
+        -249,
+        8,
+        17,
+        35
+      ],
+      [
+        -250,
+        18,
+        36,
+        81
+      ],
+      [
+        -250,
+        9,
+        36,
+        81
+      ],
+      [
+        -250,
+        9,
+        18,
+        81
+      ],
+      [
+        -250,
+        9,
+        18,
+        36
+      ]
+    ],
+    "columns": [
+      {
+        "arc_variables": [
+          10,
+          28,
+          73,
+          82
+        ],
+        "column": 0,
+        "maximal_bad_masks": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "owners": [
+          1,
+          3,
+          8,
+          9
+        ],
+        "selector": 241,
+        "weights": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "arc_variables": [
+          1,
+          29,
+          74,
+          83
+        ],
+        "column": 1,
+        "maximal_bad_masks": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "owners": [
+          0,
+          3,
+          8,
+          9
+        ],
+        "selector": 242,
+        "weights": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "arc_variables": [
+          2,
+          11,
+          30,
+          75,
+          84
+        ],
+        "column": 2,
+        "maximal_bad_masks": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "owners": [
+          0,
+          1,
+          3,
+          8,
+          9
+        ],
+        "selector": 243,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "arc_variables": [
+          3,
+          12,
+          76,
+          85
+        ],
+        "column": 3,
+        "maximal_bad_masks": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "owners": [
+          0,
+          1,
+          8,
+          9
+        ],
+        "selector": 244,
+        "weights": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "arc_variables": [
+          4,
+          13,
+          31,
+          77,
+          86
+        ],
+        "column": 4,
+        "maximal_bad_masks": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "owners": [
+          0,
+          1,
+          3,
+          8,
+          9
+        ],
+        "selector": 245,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "arc_variables": [
+          5,
+          14,
+          32,
+          78,
+          87
+        ],
+        "column": 5,
+        "maximal_bad_masks": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "owners": [
+          0,
+          1,
+          3,
+          8,
+          9
+        ],
+        "selector": 246,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "arc_variables": [
+          6,
+          15,
+          33,
+          79,
+          88
+        ],
+        "column": 6,
+        "maximal_bad_masks": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "owners": [
+          0,
+          1,
+          3,
+          8,
+          9
+        ],
+        "selector": 247,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "arc_variables": [
+          7,
+          16,
+          34,
+          80,
+          89
+        ],
+        "column": 7,
+        "maximal_bad_masks": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "owners": [
+          0,
+          1,
+          3,
+          8,
+          9
+        ],
+        "selector": 248,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "arc_variables": [
+          8,
+          17,
+          35,
+          90
+        ],
+        "column": 8,
+        "maximal_bad_masks": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "owners": [
+          0,
+          1,
+          3,
+          9
+        ],
+        "selector": 249,
+        "weights": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "arc_variables": [
+          9,
+          18,
+          36,
+          81
+        ],
+        "column": 9,
+        "maximal_bad_masks": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "owners": [
+          0,
+          1,
+          3,
+          8
+        ],
+        "selector": 250,
+        "weights": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "delta_cnf": {
+      "bytes": 818,
+      "clauses": 46,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_015.cut.cnf",
+      "sha256": "7e4f5f02380fc66caf383a66c0535e646a069c8a4e1052002e2e011fc3655025",
+      "variables": 250
+    },
+    "dual_mass": "5",
+    "normalization_gcd": 1,
+    "selectors": [
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250
+    ]
+  },
+  "graph": {
+    "adjacency": [
+      [
+        9
+      ],
+      [
+        8
+      ],
+      [
+        3,
+        8,
+        9
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        1,
+        9
+      ],
+      [
+        0,
+        1,
+        3,
+        8
+      ],
+      [
+        0,
+        1,
+        3,
+        7,
+        8,
+        9
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      [
+        0
+      ],
+      [
+        3
+      ]
+    ],
+    "adjacency_sha256": "85dba00dac42a6e9b5ed1ded3bf519d3049c853ac9ff8d75b52d3d1f2de91046",
+    "girth": 5,
+    "indegree": [
+      5,
+      5,
+      0,
+      5,
+      1,
+      1,
+      0,
+      1,
+      5,
+      5
+    ],
+    "outdegree": [
+      1,
+      1,
+      3,
+      1,
+      3,
+      4,
+      6,
+      7,
+      1,
+      1
+    ],
+    "shortest_cycle": [
+      0,
+      9,
+      3,
+      1,
+      8
+    ]
+  },
+  "lp": {
+    "dual": [
+      "1",
+      "1",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "1"
+    ],
+    "dual_column_loads": [
+      "1",
+      "1",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "1"
+    ],
+    "dual_objective": "5",
+    "dual_seconds": 0.0019086669781245291,
+    "dual_status": "EXACT_CERTIFICATE",
+    "optimum": "5",
+    "primal": [
+      "1",
+      "1",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "1"
+    ],
+    "primal_objective": "5",
+    "primal_row_loads": [
+      "1",
+      "1",
+      "3",
+      "1",
+      "3",
+      "4",
+      "5",
+      "5",
+      "1",
+      "1"
+    ],
+    "primal_seconds": 0.002465084020514041,
+    "primal_status": "EXACT_CERTIFICATE"
+  },
+  "mode": "target",
+  "round": 15,
+  "sat": {
+    "assignment": [
+      -1,
+      -2,
+      -3,
+      -4,
+      -5,
+      -6,
+      -7,
+      -8,
+      9,
+      -10,
+      -11,
+      -12,
+      -13,
+      -14,
+      -15,
+      -16,
+      17,
+      -18,
+      -19,
+      -20,
+      21,
+      -22,
+      -23,
+      -24,
+      -25,
+      26,
+      27,
+      -28,
+      29,
+      -30,
+      -31,
+      -32,
+      -33,
+      -34,
+      -35,
+      -36,
+      37,
+      38,
+      -39,
+      -40,
+      -41,
+      -42,
+      -43,
+      -44,
+      45,
+      46,
+      47,
+      -48,
+      49,
+      -50,
+      -51,
+      -52,
+      53,
+      -54,
+      55,
+      56,
+      -57,
+      58,
+      -59,
+      -60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      -66,
+      67,
+      68,
+      69,
+      -70,
+      71,
+      72,
+      73,
+      -74,
+      -75,
+      -76,
+      -77,
+      -78,
+      -79,
+      -80,
+      -81,
+      -82,
+      -83,
+      -84,
+      85,
+      -86,
+      -87,
+      -88,
+      -89,
+      -90,
+      -91,
+      92,
+      -93,
+      -94,
+      -95,
+      -96,
+      -97,
+      -98,
+      -99,
+      -100,
+      -101,
+      102,
+      -103,
+      -104,
+      -105,
+      -106,
+      -107,
+      -108,
+      -109,
+      -110,
+      -111,
+      112,
+      -113,
+      -114,
+      -115,
+      -116,
+      -117,
+      -118,
+      -119,
+      -120,
+      121,
+      -122,
+      -123,
+      -124,
+      -125,
+      -126,
+      -127,
+      -128,
+      -129,
+      -130,
+      -131,
+      -132,
+      -133,
+      134,
+      -135,
+      -136,
+      -137,
+      -138,
+      -139,
+      -140,
+      -141,
+      142,
+      -143,
+      -144,
+      -145,
+      -146,
+      -147,
+      -148,
+      -149,
+      -150,
+      151,
+      -152,
+      -153,
+      -154,
+      -155,
+      -156,
+      -157,
+      -158,
+      -159,
+      -160,
+      161,
+      -162,
+      -163,
+      -164,
+      -165,
+      -166,
+      -167,
+      -168,
+      -169,
+      -170,
+      171,
+      -172,
+      -173,
+      -174,
+      -175,
+      -176,
+      -177,
+      -178,
+      -179,
+      -180,
+      -181,
+      182,
+      -183,
+      -184,
+      -185,
+      -186,
+      -187,
+      -188,
+      -189,
+      -190,
+      -191,
+      192,
+      -193,
+      -194,
+      -195,
+      -196,
+      -197,
+      -198,
+      -199,
+      -200,
+      -201,
+      202,
+      -203,
+      -204,
+      -205,
+      -206,
+      -207,
+      -208,
+      -209,
+      -210,
+      -211,
+      212,
+      -213,
+      -214,
+      -215,
+      -216,
+      -217,
+      -218,
+      -219,
+      -220,
+      -221,
+      222,
+      -223,
+      -224,
+      -225,
+      -226,
+      -227,
+      -228,
+      -229,
+      -230,
+      -231,
+      -232,
+      -233,
+      234,
+      -235,
+      -236,
+      -237,
+      -238,
+      -239,
+      -240
+    ],
+    "command": [
+      "/private/tmp/ch77-sms-build.chuU62/prefix/bin/smsg",
+      "--vertices",
+      "10",
+      "--directed",
+      "--dimacs",
+      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_015.input.cnf",
+      "--cutoff",
+      "0",
+      "--sym-break-clauses",
+      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_015.witness.json"
+    ],
+    "finished_monotonic": 366508.194243333,
+    "native_graphs": [
+      [
+        [
+          9
+        ],
+        [
+          8
+        ],
+        [
+          3,
+          8,
+          9
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          1,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          8
+        ],
+        [
+          0,
+          1,
+          3,
+          7,
+          8,
+          9
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5,
+          8,
+          9
+        ],
+        [
+          0
+        ],
+        [
+          3
+        ]
+      ]
+    ],
+    "original_clauses_checked": 2281,
+    "pid": 16989,
+    "returncode": 10,
+    "seconds": 0.01886650000233203,
+    "started_monotonic": 366508.175376833,
+    "status": "SATISFIABLE",
+    "stderr": {
+      "bytes": 0,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_015.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout": {
+      "bytes": 1398,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_015.stdout",
+      "sha256": "f185c26114aeddf2f07b8c8ec8d2d14bb1a231e8d49cd5225c5f175f3b10ea88"
+    },
+    "symmetry_clauses_checked": 186,
+    "witness": {
+      "bytes": 24997,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_target_artifact/round_015.witness.json",
+      "sha256": "52b85cfa43c5864de45d27abdfbb2c3a0d8a41ff94587d26a721ee1777cad89a"
+    },
+    "witness_records": 186
+  },
+  "stage": "cut_complete",
+  "support": {
+    "adjacency": [
+      [
+        4
+      ],
+      [
+        3
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ],
+      [
+        2
+      ]
+    ],
+    "adjacency_sha256": "e9f6139b1e94d0e7e0986c9c1d3a322c004be092e52d52510d4779cb50278626",
+    "girth": 5,
+    "indegree": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "labels": [
+      0,
+      1,
+      3,
+      8,
+      9
+    ],
+    "mass": "5",
+    "optimality_claimed": false,
+    "outdegree": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "primitive_expansion": {
+      "ceiling": 5,
+      "counterexample": false,
+      "denominator": 1,
+      "expanded_order": 5,
+      "integer_weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "minimum_outdegree": 1,
+      "ratio": "5",
+      "weight_gcd": 1
+    },
+    "shortest_cycle": [
+      0,
+      4,
+      2,
+      1,
+      3
+    ],
+    "weights": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ]
+  }
+}

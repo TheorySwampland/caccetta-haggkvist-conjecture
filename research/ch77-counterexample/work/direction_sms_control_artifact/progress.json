@@ -1,0 +1,10 @@
+{
+  "completed_pairs": 0,
+  "cuts_completed": 0,
+  "elapsed_seconds": 0.48667299997759983,
+  "lp_calls_started": 0,
+  "mode": "control",
+  "round": 0,
+  "sat_calls_started": 1,
+  "stage": "worker_finished"
+}

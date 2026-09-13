@@ -1,0 +1,41 @@
+{
+  "schema": "ch77-sms-supervisor-v1",
+  "mode": "control",
+  "started_monotonic": 366456.366016583,
+  "deadline_monotonic": 366486.366016583,
+  "wall_seconds": 30.0,
+  "byte_cap": 8388608,
+  "argv": [
+    "/usr/local/bin/sage",
+    "-python",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_worker.py",
+    "--mode",
+    "control",
+    "--binary",
+    "/private/tmp/ch77-sms-build.chuU62/prefix/bin/smsg",
+    "--out",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_control_artifact",
+    "--wall-seconds",
+    "30.0",
+    "--byte-cap",
+    "8388608",
+    "--supervisor-start-monotonic",
+    "366456.366016583",
+    "--bindings",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_control_artifact/bindings.json"
+  ],
+  "freeze_sha256": "a4d595b4707c677f7d26b64bfc37df8765baf8a19996816e6f86bb03ef7070f7",
+  "environment": {
+    "DOT_SAGE": "/private/tmp/ch77-kernel-sage",
+    "UV_CACHE_DIR": "/private/tmp/ch77-uv-cache",
+    "PYTHONPYCACHEPREFIX": "/private/tmp/ch77-pycache",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "python_version": "3.13.2",
+  "executable": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
+  "executable_sha256": "b6019173e99ba481ce8a2852ffbf19cdaa9b7352d7e40c92bbd408d47da11b2b",
+  "restarts": 0,
+  "wall_scope": "Binding validation, Sage startup, worker and all descendants",
+  "byte_scope": "All artifact files including transient CNF, sampled while live"
+}

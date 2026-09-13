@@ -1,0 +1,92 @@
+{
+  "baseline_commit": "e4615c217c6399e9f9c0d66c2b4edcb7f8a8b839",
+  "inputs": [
+    {
+      "bytes": 10773,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_control_accept.json",
+      "sha256": "e58d0ac436cbe219b4c43581b5e02ad5280bc55e8b22bc11cf7b5375a68574c6"
+    }
+  ],
+  "limits": {
+    "control": {
+      "byte_cap": 8388608,
+      "wall_seconds": 30.0
+    },
+    "target": {
+      "byte_cap": 33554432,
+      "wall_seconds": 60.0
+    }
+  },
+  "schema": "ch77-sms-freeze-v1",
+  "sms_binary": "/private/tmp/ch77-sms-build.chuU62/prefix/bin/smsg",
+  "sources": [
+    {
+      "bytes": 20320,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_worker.py",
+      "sha256": "b0c8fb293cfcd9e588a9007555f84736757d778db2d7b4575257111a3f91a7ea"
+    },
+    {
+      "bytes": 9394,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_run.py",
+      "sha256": "ce4dea34592f1b3820d52cc50619e574b4d1a3a3fac696fe0a1258b4a62ad90e"
+    },
+    {
+      "bytes": 59239,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_accept.py",
+      "sha256": "cd527f9076369dd1f57d622cf39b570ac51c80979aacb0b5640e3dc527b1060e"
+    },
+    {
+      "bytes": 13679,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms.md",
+      "sha256": "947eb84a977a40d0ec19f760070aabcc3659579fac0f29eaa2a63bc67e79e974"
+    },
+    {
+      "bytes": 5442,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_build.md",
+      "sha256": "9f636c108847b1a46138e7c542842566f89bc4abf69e24ce21ebccbc5225687b"
+    },
+    {
+      "bytes": 121338,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_build.json",
+      "sha256": "89d911926fb4d8b341f7588a7fd6d0417020ce7af8ae665287366217f39868f7"
+    },
+    {
+      "bytes": 18558,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_global_run.py",
+      "sha256": "62048d210052421fc7136374909a6eb663e293464424b6e9221894e425eaec6d"
+    }
+  ],
+  "target": {
+    "cover_max": "4",
+    "girth_min": 5,
+    "max_rounds": 16,
+    "n": 10
+  },
+  "tools": [
+    {
+      "bytes": 1349208,
+      "path": "/private/tmp/ch77-sms-build.chuU62/prefix/bin/smsg",
+      "sha256": "3c1b16413fe8e244122852f74ba0f8ccce3162340ae4ee7d54492a7d2fa64b66"
+    },
+    {
+      "bytes": 1358,
+      "path": "/usr/local/bin/sage",
+      "sha256": "9efabd3eb4d5955d119ce0d8b2c5e96d098479f126d46ccb2d3740413a9db1dc"
+    },
+    {
+      "bytes": 5032304,
+      "path": "/var/tmp/sage-10.9-current/local/bin/python3",
+      "sha256": "8613b82ac3d429b4ee02d03200da80a1a863b903b71cd54e9bbe65ae6bff3f78"
+    },
+    {
+      "bytes": 495624,
+      "path": "/private/tmp/ch77-sms-build.chuU62/prefix/lib/libboost_graph.dylib",
+      "sha256": "16b5edfd34d0bfb61253edbf10561999611962693f26c79c6493d6bee5c54e13"
+    },
+    {
+      "bytes": 376288,
+      "path": "/private/tmp/ch77-sms-build.chuU62/prefix/lib/libboost_program_options.dylib",
+      "sha256": "2d228e5c48873e3a503a57584adfade7ca4a90bf7f89e33ecec3a19388d4bd1c"
+    }
+  ]
+}

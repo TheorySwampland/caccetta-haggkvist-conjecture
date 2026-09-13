@@ -1,0 +1,10 @@
+{
+  "completed_pairs": 16,
+  "cuts_completed": 16,
+  "elapsed_seconds": 4.511265499982983,
+  "lp_calls_started": 32,
+  "mode": "target",
+  "round": 15,
+  "sat_calls_started": 16,
+  "stage": "worker_finished"
+}

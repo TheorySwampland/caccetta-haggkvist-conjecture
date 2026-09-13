@@ -1,0 +1,50 @@
+{
+  "artifact_sha256": {
+    "base.cnf": "d90a8ef98e87399a54a9bea6bb5b5b185713553dd1ca7693bb3dc3a8cfbd5cc3",
+    "bindings.json": "a4d595b4707c677f7d26b64bfc37df8765baf8a19996816e6f86bb03ef7070f7",
+    "manifest.json": "843bccc35ab5ee16c4033f7a617287fa1d24cd5eebbccbe3e83914bad2518166",
+    "progress.json": "5070a811d4dc5c345b1305fd3c78333e9cc311b8bd218084a8b743552e5ce2e9",
+    "result.json": "2a99e630b9cf5c3701f7ad3e4869ed81ea348de3e197cd464e445d6212e0aec1",
+    "round_000.json": "09f05a9af3da72e18173db42123cf6fec226bb005e950a68b24a78c6b894ac52",
+    "round_000.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "round_000.stdout": "781de163be786ac93ca4d867491b3c5909f7defff9279db663556d84980638a3",
+    "round_000.witness.json": "850d2d2f558ff4af4e5a5bb4bd5bbec1d0d08f0c63ec5ae6959b100f3e07c51e",
+    "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout.log": "8c4047a7a68119f2a30d81a531f433c2e21bf6f62619d2893698d1f70010919d",
+    "supervisor.json": "0f175e22929d6c841d46f38b674c1db419d3d82c94c648e2d71977b7e6420beb"
+  },
+  "artifact_size_bytes": {
+    "base.cnf": 11,
+    "bindings.json": 3200,
+    "manifest.json": 5478,
+    "progress.json": 208,
+    "result.json": 2659,
+    "round_000.json": 39209,
+    "round_000.stderr": 0,
+    "round_000.stdout": 8471,
+    "round_000.witness.json": 6845,
+    "stderr.log": 0,
+    "stdout.log": 119,
+    "supervisor.json": 1666
+  },
+  "cap_observation": null,
+  "deadline_monotonic": 366486.366016583,
+  "external_stop_requests": [],
+  "finalization_scope": "Posttermination hashing and terminal serialization only",
+  "limit_semantics": "First scheduled observation; cleanup may exceed deadline",
+  "mathematical_acceptance_claim": false,
+  "maximum_observed_bytes": 67866,
+  "mode": "control",
+  "process": {
+    "leader_reaped": true,
+    "process_group_exists": false,
+    "return_code": 0,
+    "terminal_poll_monotonic": 366456.878691458
+  },
+  "schema": "ch77-sms-supervisor-v1",
+  "signals": [],
+  "started_monotonic": 366456.366016583,
+  "status": "WORKER_EXITED",
+  "supervisor_error": null,
+  "worker_lifecycle_wall_seconds": 0.5126948750112206
+}
