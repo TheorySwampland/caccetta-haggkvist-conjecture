@@ -1,0 +1,43 @@
+{
+  "schema": "ch77-sms-thirteen-supervisor-v1",
+  "mode": "target",
+  "started_monotonic": 372681.956298791,
+  "deadline_monotonic": 372741.956298791,
+  "wall_seconds": 60.0,
+  "byte_cap": 33554432,
+  "argv": [
+    "/usr/local/bin/sage",
+    "-python",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_thirteen.py",
+    "--mode",
+    "target",
+    "--binary",
+    "/private/tmp/ch77-sms-build.chuU62/prefix/bin/smsg",
+    "--out",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_thirteen_artifact",
+    "--wall-seconds",
+    "60.0",
+    "--byte-cap",
+    "33554432",
+    "--supervisor-start-monotonic",
+    "372681.956298791",
+    "--bindings",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_thirteen_artifact/bindings.json",
+    "--control-acceptance",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_control_accept.json"
+  ],
+  "freeze_sha256": "6664ebd65dbbcb75ab25f84097c6bf0a06c5fdba3609c94255f1c4402e2709b5",
+  "environment": {
+    "DOT_SAGE": "/private/tmp/ch77-kernel-sage",
+    "UV_CACHE_DIR": "/private/tmp/ch77-uv-cache",
+    "PYTHONPYCACHEPREFIX": "/private/tmp/ch77-pycache",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "python_version": "3.13.2",
+  "executable": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
+  "executable_sha256": "b6019173e99ba481ce8a2852ffbf19cdaa9b7352d7e40c92bbd408d47da11b2b",
+  "restarts": 0,
+  "wall_scope": "Binding validation, Sage startup, worker and all descendants",
+  "byte_scope": "All artifact files including transient CNF, sampled while live"
+}
