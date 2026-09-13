@@ -1,0 +1,54 @@
+{
+  "cnf": {
+    "bytes": 124748,
+    "clauses": 6115,
+    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_packing_artifact/round_023.input.cnf",
+    "sha256": "0dbf6223042292c85ce1fd0b405567ed3163c27769e8648ebf0a603fee926105",
+    "storage": "reconstruct_from_base_and_prior_deltas",
+    "transient_removed": true,
+    "variables": 725
+  },
+  "mode": "target",
+  "round": 23,
+  "sat": {
+    "assignment": [],
+    "command": [
+      "/private/tmp/ch77-sms-build.chuU62/prefix/bin/smsg",
+      "--vertices",
+      "10",
+      "--directed",
+      "--dimacs",
+      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_packing_artifact/round_023.input.cnf",
+      "--cutoff",
+      "0",
+      "--sym-break-clauses",
+      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_packing_artifact/round_023.witness.json"
+    ],
+    "finished_monotonic": 368812.315252708,
+    "native_graphs": [],
+    "original_clauses_checked": 0,
+    "pid": 30200,
+    "returncode": 20,
+    "seconds": 1.278174874954857,
+    "started_monotonic": 368811.037077833,
+    "status": "UNSATISFIABLE",
+    "stderr": {
+      "bytes": 0,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_packing_artifact/round_023.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout": {
+      "bytes": 168,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_packing_artifact/round_023.stdout",
+      "sha256": "2e5a7f8ce669fe3e86f4a787bc3d7770da2e4563fd0270a134f6e8a5db9ee03a"
+    },
+    "symmetry_clauses_checked": 0,
+    "witness": {
+      "bytes": 102729,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_packing_artifact/round_023.witness.json",
+      "sha256": "1f7f67cf5eb92ad571d6aa5a4a4d590767ecbf6102593ad083ea3a75a2e2f7e0"
+    },
+    "witness_records": 706
+  },
+  "stage": "input_released"
+}

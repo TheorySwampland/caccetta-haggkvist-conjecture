@@ -1,0 +1,8 @@
+Maximal depth: 281
+Average depth: 18.163699
+Statistics for MinimalityChecker:
+	Calls: 2214
+	Time in seconds: 0.0592
+	Added clauses: 706
+Result: 20
+Total time: 1.265930
