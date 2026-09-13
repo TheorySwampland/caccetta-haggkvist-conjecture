@@ -1,0 +1,11 @@
+{
+  "artifact_bytes": 279190,
+  "deadline_monotonic": 370893.253146541,
+  "elapsed_seconds": 0.13692187500419095,
+  "error": null,
+  "finished_monotonic": 370863.390068416,
+  "schema": "ch77-sms-proof-preparation-v1",
+  "started_monotonic": 370863.253146541,
+  "status": "COMPLETE",
+  "wall_seconds": 30.0
+}

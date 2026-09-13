@@ -1,0 +1,48 @@
+{
+  "cadical_resolved_path": "/opt/homebrew/Cellar/cadical/3.0.1/bin/cadical",
+  "cadical_version_from_installed_receipt": "3.0.1",
+  "contract": {
+    "generation": "cadical <input.cnf> <proof.drat>; default binary DRAT; require normalreturn20 and standalone s UNSATISFIABLE.",
+    "interface_observation": "Installed README and static strings from exact installed executables, read independently; neither executable invoked for inspection.",
+    "matching_full_source_trees_available": false,
+    "verification": "drat-trim <input.cnf> <proof.drat>; default backward UNSAT checking; require normalreturn0 and standalone s VERIFIED."
+  },
+  "drat_trim_source_commit_from_install_record": "2e3b2dc0ecf938addbd779d42877b6ed69d9a985",
+  "installed_metadata": [
+    {
+      "bytes": 2938,
+      "content": "[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)\n\n\nCaDiCaL Simplified Satisfiability Solver\n===============================================================================\n\nThe goal of the development of CaDiCaL was to obtain a CDCL solver,\nwhich is easy to understand and change, while at the same time not being\nmuch slower than other state-of-the-art CDCL solvers.\n\nOriginally we wanted to also radically simplify the design and internal data\nstructures, but that goal was only achieved partially, at least for instance\ncompared to Lingeling.\n\nHowever, the code is much better documented and CaDiCaL actually became in\ngeneral faster than Lingeling even though it is missing some preprocessors\n(mostly parity and cardinality constraint reasoning), which would be crucial\nto solve certain instances.\n\nUse `./configure && make` to configure and build `cadical` and the library\n`libcadical.a` in the default `build` sub-directory.  The header file of\nthe library is [`src/cadical.hpp`](src/cadical.hpp) and includes an example\nfor API usage.\n  \nSee [`BUILD.md`](BUILD.md) for options and more details related to the build\nprocess and [`test/README.md`](test/README.md) for testing the library and\nthe solver.  Since release 1.5.1 we have a [`NEWS.md`](NEWS.md) file.\nYou might also want to check out [`CONTRIBUTING.md`](CONTRIBUTING.md) on\nif you want to contribute.\n\nThe solver has the following usage `cadical [ dimacs [ proof ] ]`.\nSee `cadical -h` for more options.\n\nIf you want to cite CaDiCaL please use as reference our CaDiCaL 2.0 tool\npaper which appeared at CAV'24:\n\n<p>\n<a\nhref=\"https://cca.informatik.uni-freiburg.de/papers/BiereFallerFazekasFleuryFroleyksPollitt-CAV24.pdf\">CaDiCaL\n2.0</a>\n<br>\n<a href=\"https://cca.informatik.uni-freiburg.de/biere\">Armin Biere</a>,\n<a href=\"https://cca.informatik.uni-freiburg.de/fallert\">Tobias Faller</a>,\n<a href=\"https://kfazekas.github.io\">Katalin Fazekas</a>,\n<a href=\"https://cca.informatik.uni-freiburg.de/fleury\">Mathias Fleury</a>,\n<a href=\"https://fmv.jku.at/froleyks\">Nils Froleyks</a> and\n<a href=\"https://cca.informatik.uni-freiburg.de/pollittf\">Florian Pollitt</a>\n<br>\n<i>\nProc.&nbsp;Computer Aidded Verification - 26th Intl.&nbsp;Conf.&nbsp;(CAV'24)</i>\n<br>\nLecture Notes in Computer Science (LNCS)\n<br>\nvol.&nbsp;14681,\npages 133-152,\nSpringer 2024\n<br>\n[ <a href=\"https://cca.informatik.uni-freiburg.de/papers/BiereFallerFazekasFleuryFroleyksPollitt-CAV24.pdf\">paper</a>\n| <a href=\"https://cca.informatik.uni-freiburg.de/papers/BiereFallerFazekasFleuryFroleyksPollitt-CAV24.bib\">bibtex</a>\n| <a href=\"https://cca.informatik.uni-freiburg.de/papers/BiereFallerFazekasFleuryFroleyksPollitt-CAV24-Springer.pdf\">official</a>\n| <a href=\"https://zenodo.org/records/10943125\">artifact</a>\n| <a href=\"https://github.com/arminbiere/cadical\">github</a>\n| <a href=\"https://doi.org/10.1007/978-3-031-37703-7\">doi</a>\n]\n</p>\n",
+      "path": "/opt/homebrew/Cellar/cadical/3.0.1/README.md",
+      "sha256": "1ff3d39f6f313c08104a76356423abda615c0a1c062ddeb7f7460d03ec1f0d95"
+    },
+    {
+      "bytes": 924,
+      "content": "{\n  \"homebrew_version\": \"6.0.11-147-gef74286\",\n  \"used_options\": [],\n  \"unused_options\": [],\n  \"built_as_bottle\": true,\n  \"poured_from_bottle\": true,\n  \"loaded_from_api\": true,\n  \"loaded_from_internal_api\": true,\n  \"installed_on_request\": true,\n  \"changed_files\": [],\n  \"time\": 1788594608,\n  \"source_modified_time\": 1784475655,\n  \"compiler\": \"clang\",\n  \"aliases\": [],\n  \"runtime_dependencies\": [],\n  \"source\": {\n    \"spec\": \"stable\",\n    \"versions\": {\n      \"stable\": \"3.0.1\",\n      \"head\": null,\n      \"version_scheme\": 0,\n      \"compatibility_version\": null\n    },\n    \"path\": \"/Users/Reiko/Library/Caches/Homebrew/api/internal/packages.arm64_tahoe.jws.json\",\n    \"tap_git_head\": null,\n    \"tap\": \"homebrew/core\"\n  },\n  \"arch\": \"arm64\",\n  \"built_on\": {\n    \"os\": \"Macintosh\",\n    \"os_version\": \"macOS 26\",\n    \"cpu_family\": \"dunno\",\n    \"xcode\": \"26.4\",\n    \"clt\": \"26.4.0.0.1774242506\",\n    \"preferred_perl\": \"5.34\"\n  }\n}",
+      "path": "/opt/homebrew/Cellar/cadical/3.0.1/INSTALL_RECEIPT.json",
+      "sha256": "9732fb6c776d5365652afb7292840a00b58959e16015c645649e06955ff2fd73"
+    },
+    {
+      "bytes": 163,
+      "content": "source: https://github.com/marijnheule/drat-trim\ncommit: 2e3b2dc0ecf938addbd779d42877b6ed69d9a985\nbuild: make drat-trim (Apple clang, arm64)\ninstalled: 2026-09-05\n",
+      "path": "/Users/Reiko/.local/share/drat-trim/INSTALL.txt",
+      "sha256": "e248ffa6b65b26e1471d31f0a6984f75deb39569a2779c7f4eb5b04e06d52ff0"
+    }
+  ],
+  "schema": "ch77-sms-proof-tool-provenance-v1",
+  "scope": {
+    "downloads_or_builds": 0,
+    "solver_or_checker_or_control_invocations": 0
+  },
+  "tools": [
+    {
+      "bytes": 1250184,
+      "path": "/opt/homebrew/bin/cadical",
+      "sha256": "601c9fa8ba5d09fd81bb00c89b3e54832f138bccc3422bd8652e8cda4d74d1fa"
+    },
+    {
+      "bytes": 70120,
+      "path": "/Users/Reiko/.local/bin/drat-trim",
+      "sha256": "f58f63b0f76945d4c4c9ff6e87afaf870f579e67c0f7cca589492df8fc7ebd47"
+    }
+  ]
+}
