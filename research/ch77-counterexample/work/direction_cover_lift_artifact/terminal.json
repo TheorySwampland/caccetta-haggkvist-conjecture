@@ -1,0 +1,47 @@
+{
+  "artifact_sha256": {
+    "bindings.json": "7e32a3299db06dc69426610f7bd1dcac4ae44bde3403b813cd9523f69f7d3dd3",
+    "control_model.json": "fb84c2a30e9ecc81f62ed6c41c21228e761820e29989906b3e2c7706f890d1e4",
+    "controls.json": "50edf8f5d4551c596313d172c2b33f1dbee51fcbe6256c044e215185c6de52fb",
+    "manifest.json": "ec44f169d8ec8284ae7f7409de8871333424aa776a708c146c63cd01fe446307",
+    "model.json": "b66423605ca2302621c9de9e85ee93662384389bfc990357c78c01a0adb6324f",
+    "progress.json": "689e258b8704f8ad4d9d3a07f6cb4a4cdf0779053382b2cf49584e35cf716b67",
+    "raw.json": "76333ae3b4a0ac71b01a2537c5c2842a70ac786b74285ce0115edfd59ca31ba5",
+    "result.json": "79f4808bcc593397941a84e7a0dbbeccb5fc78e992d77c39151ff588f125a2e1",
+    "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout.log": "9c4fcacf61bccc03d267f56b5ae449627cd2fdd7c7f0d55009e4de2d3f87b0a7",
+    "supervisor.json": "30b72333306d3f670bde88e6f3ceaab768d695dc08884a5beab172bcf5dddacd"
+  },
+  "artifact_size_bytes": {
+    "bindings.json": 4697,
+    "control_model.json": 3732298,
+    "controls.json": 104163,
+    "manifest.json": 8619,
+    "model.json": 3732304,
+    "progress.json": 157,
+    "raw.json": 845,
+    "result.json": 2389,
+    "stderr.log": 0,
+    "stdout.log": 2883,
+    "supervisor.json": 1647
+  },
+  "cap_observation": null,
+  "deadline_monotonic": 376824.583979375,
+  "external_stop_requests": [],
+  "finalization_scope": "Posttermination hashing and terminal serialization only",
+  "limit_semantics": "First scheduled observation; cleanup may exceed deadline",
+  "mathematical_acceptance_claim": false,
+  "maximum_observed_bytes": 7590002,
+  "process": {
+    "leader_reaped": true,
+    "process_group_exists": false,
+    "return_code": 0,
+    "terminal_poll_monotonic": 376812.159451833
+  },
+  "schema": "ch77-cover-lift-supervisor-v1",
+  "signals": [],
+  "started_monotonic": 376764.583979375,
+  "status": "WORKER_EXITED",
+  "supervisor_error": null,
+  "worker_lifecycle_wall_seconds": 47.5754957079771
+}

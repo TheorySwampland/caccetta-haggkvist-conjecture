@@ -1,0 +1,49 @@
+{
+  "artifact_inventory": {
+    "bindings.json": {
+      "bytes": 4697,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_lift_artifact/bindings.json",
+      "sha256": "7e32a3299db06dc69426610f7bd1dcac4ae44bde3403b813cd9523f69f7d3dd3"
+    },
+    "control_model.json": {
+      "bytes": 3732298,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_lift_artifact/control_model.json",
+      "sha256": "fb84c2a30e9ecc81f62ed6c41c21228e761820e29989906b3e2c7706f890d1e4"
+    },
+    "controls.json": {
+      "bytes": 104163,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_lift_artifact/controls.json",
+      "sha256": "50edf8f5d4551c596313d172c2b33f1dbee51fcbe6256c044e215185c6de52fb"
+    },
+    "manifest.json": {
+      "bytes": 8619,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_lift_artifact/manifest.json",
+      "sha256": "ec44f169d8ec8284ae7f7409de8871333424aa776a708c146c63cd01fe446307"
+    },
+    "model.json": {
+      "bytes": 3732304,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_lift_artifact/model.json",
+      "sha256": "b66423605ca2302621c9de9e85ee93662384389bfc990357c78c01a0adb6324f"
+    },
+    "progress.json": {
+      "bytes": 157,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_lift_artifact/progress.json",
+      "sha256": "689e258b8704f8ad4d9d3a07f6cb4a4cdf0779053382b2cf49584e35cf716b67"
+    },
+    "raw.json": {
+      "bytes": 845,
+      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_lift_artifact/raw.json",
+      "sha256": "76333ae3b4a0ac71b01a2537c5c2842a70ac786b74285ce0115edfd59ca31ba5"
+    }
+  },
+  "counterexample_certified": false,
+  "elapsed_seconds": 47.51574645796791,
+  "error": null,
+  "global_optimality_certified": false,
+  "infeasibility_certified": false,
+  "lp_calls_started": 0,
+  "schema": "ch77-cover-lift-worker-result-v1",
+  "solver_calls_returned": 1,
+  "solver_calls_started": 1,
+  "status": "SOLVER_RETURNED"
+}

@@ -1,0 +1,60 @@
+{
+  "files": [
+    {
+      "bytes": 1358,
+      "path": "/usr/local/bin/sage",
+      "sha256": "9efabd3eb4d5955d119ce0d8b2c5e96d098479f126d46ccb2d3740413a9db1dc"
+    },
+    {
+      "bytes": 5032304,
+      "path": "/var/tmp/sage-10.9-current/local/bin/python3",
+      "sha256": "8613b82ac3d429b4ee02d03200da80a1a863b903b71cd54e9bbe65ae6bff3f78"
+    },
+    {
+      "bytes": 15241,
+      "path": "/var/tmp/sage-10.9-current/local/lib/python3.14/site-packages/scipy/optimize/_milp.py",
+      "sha256": "a840bc816dce9e9ca995e2c4cd8d85328c5bbe9656555e74951f798d1eb90482"
+    },
+    {
+      "bytes": 11294,
+      "path": "/var/tmp/sage-10.9-current/local/lib/python3.14/site-packages/scipy/optimize/_highspy/_highs_wrapper.py",
+      "sha256": "c15a943a0985bf716d84b93719d0b2f572e698373655ab0258614b4b2ab67303"
+    },
+    {
+      "bytes": 3676352,
+      "path": "/var/tmp/sage-10.9-current/local/lib/python3.14/site-packages/scipy/optimize/_highspy/_core.cpython-314-darwin.so",
+      "sha256": "f13b03a95a345a05582870730c5b1964c8a299428fbac780d316cca604e5583a"
+    },
+    {
+      "bytes": 300400,
+      "path": "/var/tmp/sage-10.9-current/local/lib/python3.14/site-packages/scipy/optimize/_highspy/_highs_options.cpython-314-darwin.so",
+      "sha256": "56e38848306ef809f5389bfb4d300d3dc8a7e59ab89edba2694156c6c9aef995"
+    },
+    {
+      "bytes": 8699,
+      "path": "/var/tmp/sage-10.9-current/local/lib/python3.14/site-packages/scipy-1.17.1.dist-info/METADATA",
+      "sha256": "1d0a8a19a3144ca6b9a582f0ba5241dbe0f8f5841247bcb6f3241db2ebb86e93"
+    }
+  ],
+  "highs_runtime_version": "To be recorded by selected worker; not inferred from previous execution.",
+  "historical_evidence_modified": false,
+  "inspection_method": "Read local installed source and distribution metadata; otool -L on bound HiGHS core. No interpreter, solver, control or optimization probe.",
+  "schema": "ch77-cover-lift-installed-tools-v1",
+  "scipy_distribution_version": "1.17.1",
+  "source_observations": {
+    "complete_dependency_tree_claimed": false,
+    "core_linked_libraries": [
+      "/usr/lib/libc++.1.dylib",
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "milp_extra_options": "Local _milp.py lines 140-153 warn then forward extra threads/parallel options verbatim.",
+    "parallel_option": "Local _highs_wrapper.py lines 153-163 require bool, convert False to off, and warn/ignore a string value.",
+    "selected_options": {
+      "disp": true,
+      "mip_rel_gap": 0.0,
+      "parallel": false,
+      "threads": 1,
+      "time_limit": 45.0
+    }
+  }
+}

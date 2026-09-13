@@ -1,0 +1,27 @@
+{
+  "finished_monotonic": 376812.029273208,
+  "fun": null,
+  "global_optimality_certified": false,
+  "infeasibility_certified": false,
+  "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+  "mip_dual_bound": null,
+  "mip_gap": null,
+  "mip_node_count": null,
+  "model": {
+    "bytes": 3732304,
+    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_lift_artifact/model.json",
+    "sha256": "b66423605ca2302621c9de9e85ee93662384389bfc990357c78c01a0adb6324f"
+  },
+  "options": {
+    "disp": true,
+    "mip_rel_gap": 0.0,
+    "parallel": false,
+    "threads": 1,
+    "time_limit": 45.0
+  },
+  "solver_seconds": 45.01155487500364,
+  "started_monotonic": 376767.017718333,
+  "status": 1,
+  "success": false,
+  "x": null
+}
