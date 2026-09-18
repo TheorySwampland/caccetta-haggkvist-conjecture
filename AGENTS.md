@@ -33,3 +33,4 @@ For other non-exploration tasks, read `AGENTS2.md`; exploration tasks and their 
 
 * Lean
     * Manage toolchains with `elan`.
+    * Share large local dependencies via `lake` overrides to save space.
