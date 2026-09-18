@@ -16,12 +16,6 @@ For other non-exploration tasks, read `AGENTS2.md`; exploration tasks and their 
 
 ## Convention
 
-* Naming
-    * Prefer singular forms for section headings, file and directory names.
-
-* Chat output
-    * Surround display math blocks with blank lines for rendering compatibility.
-
 * LaTeX
     * Prefer `pdfLaTeX` with `-synctex=1 -output-directory=.aux`.
 
