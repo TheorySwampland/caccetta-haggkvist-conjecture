@@ -16,4 +16,4 @@
 ### ch77-counterexample
 
 * `Program`: Caccetta–Häggkvist 猜想完整反例研究，以 CH77 分支为起点。
-* `Status`: 已初始化，尚未启动。见[研究入口](research/ch77-counterexample/ENTRY.md)。
+* `Status`: 首轮因额度限制停止，后续待评估（2026-09-22 核验，goal 仍为 usage_limited）。已有构造族分析与搜索阶段成果，完整反例目标未解决；工作区 direction_partial_cycle 程序及产物不作为完整反例交付。见[研究入口](research/ch77-counterexample/ENTRY.md)。
