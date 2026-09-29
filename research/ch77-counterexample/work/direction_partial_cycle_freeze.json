@@ -1,0 +1,43 @@
+{
+  "baseline": "b7585210cdb47769fe61b7b072b6a7ba6b7584d8",
+  "binary": "/private/tmp/ch77-partial-cycle-build.2azd3vvn/partial-cycle",
+  "encoder": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/sat_search.py",
+  "pre_execution_review": "PASS",
+  "protocol_sha256": "28dd1ef1a5032772011b20c047b7b6f72f754a7abefed94f47be906bc578a63c",
+  "reviewers": [
+    "/root",
+    "/root/allocation_review"
+  ],
+  "sources": {
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/ENTRY.md": "cfdd413b45ad5b16635ae15794dc7a914c4ffe17e96b61fae00e1a652d1a0947",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/MATH-TOOL.md": "3e360a5cfe9e39027ffbbebdc595d33af1886288a58b378e2c66c4a4141c92b1",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/input/statement.md": "028b34f17e3f5a910a84aa485ab1f208d5edf5883ed46f42105ce23f09251d9c",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/output/containment-return-check.json": "1165ec10784d4acfd22cc2b57aa74d9506f744da8f80a67cca5fcf48bbd9b0d6",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_incremental_order_result.md": "9ce7305a3e8a8880703c87531c76da6df9c7630494e2891c07b805a14692fa63",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_partial_cycle.cpp": "977b19f0a36c871852817ed50d0f16c55f7ae2a29aeb98479056604dd837e7de",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_partial_cycle_accept.py": "c6a4396d6d6aedb4facab265460958c65163f0a1662cb91a0e7167cee23fbbdb",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_partial_cycle_build.json": "6e7e7243469d98dd5cd710d677fe952108413c77803cdf51686bd3b14a371023",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_partial_cycle_run.md": "28dd1ef1a5032772011b20c047b7b6f72f754a7abefed94f47be906bc578a63c",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_partial_cycle_run.py": "afcc55d9e2669e0141ac8b0b838e55f96e0b88fd230ce7d8666ec67cd9828829",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_return_result.md": "da16ebbb1e12dad2d5795e1f4d471d5431bc5ccbaecfdd1e3d779aed8457dbc6",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms.md": "947eb84a977a40d0ec19f760070aabcc3659579fac0f29eaa2a63bc67e79e974",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_build.json": "89d911926fb4d8b341f7588a7fd6d0417020ce7af8ae665287366217f39868f7",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/partial_owner_search.md": "da1696d7457a91acc1529ebceb74371eb4b9557c7f91667f9c9e4e3a60d776fe",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/sat-note.md": "2da75a7aebe035a7f5f7597233e735355a543fc1e68d211c76a289c19cbc2ab0",
+    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/sat_search.py": "1f4fb1f3df63581a1dbe287eab7f0ce2b457d3a59162bf83ec615dbedc659d42",
+    "/private/tmp/ch77-partial-cycle-build.2azd3vvn/partial-cycle": "935d7c787a55e5a3cbe7ec93d1ad2417c36ab24ca33417ae64b39aea169094d8",
+    "/private/tmp/ch77-sms-build.chuU62/build-sms/src/libsms.a": "c98d5718fc65c874c05672d7b07a4c53b3f011669a4a7548f4bae18383acc3fa",
+    "/private/tmp/ch77-sms-build.chuU62/prefix/lib/libboost_graph.dylib": "16b5edfd34d0bfb61253edbf10561999611962693f26c79c6493d6bee5c54e13",
+    "/private/tmp/ch77-sms-build.chuU62/prefix/lib/libboost_program_options.dylib": "2d228e5c48873e3a503a57584adfade7ca4a90bf7f89e33ecec3a19388d4bd1c",
+    "/private/tmp/ch77-sms-build.chuU62/source/sms/cadical_sms/build/libcadical.a": "d68c2b7b37ca1d10d895468bb89bdae5964920ff65f08df0928dd3a2ea87f9a7",
+    "/private/tmp/ch77-sms-build.chuU62/source/sms/src/cadical.hpp": "ecc5979568104357f84d7cf87b8702cf5656ba5afddd978de75437cd1e41b088",
+    "/private/tmp/ch77-sms-build.chuU62/source/sms/src/graph.cpp": "6f3596112b60103827694012939f296cc4f5316949e6d660a483b39203f424dd",
+    "/private/tmp/ch77-sms-build.chuU62/source/sms/src/graph.hpp": "3df9881df819640d8de5c987aee19a059968b7149ee9696ebb51201d9825aa17",
+    "/private/tmp/ch77-sms-build.chuU62/source/sms/src/graphChecker.hpp": "5346bc6e6341467afe1c35c439461a0aa5cbf35d05898d29d9c3b34e97a5505a",
+    "/private/tmp/ch77-sms-build.chuU62/source/sms/src/graphPropagators/efx.cpp": "e6c34af6705daca99e90e6803c46b9c994a52819d37b1af68ebe3112ffb65213",
+    "/private/tmp/ch77-sms-build.chuU62/source/sms/src/minimalityCheck.hpp": "caf09a4198a9645df76bc7f9f8585b41ff9a8aa389ca89cec2c6445d3060bdca",
+    "/private/tmp/ch77-sms-build.chuU62/source/sms/src/sms.cpp": "7f198618313f967508c72d1d878dd9d467ab3b362bc7ac7eb9af8a9f8b8a2053",
+    "/private/tmp/ch77-sms-build.chuU62/source/sms/src/sms.hpp": "1cf1a11e35a72b1aff0da8663699e6580ed574208be1966f9d90c8ed202659e2",
+    "/private/tmp/ch77-sms-build.chuU62/source/sms/src/useful.h": "a3c9c01172eb80c8b79fb136e1b38aed5c74666e9d4f1b7ebfe1d4f3fddeb66d"
+  }
+}

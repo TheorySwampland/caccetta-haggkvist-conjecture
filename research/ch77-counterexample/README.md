@@ -2,11 +2,11 @@
 
 The objective is a complete counterexample to the Caccetta–Häggkvist conjecture. CH77 is the preferred starting point, not a restriction on the research: 77 vertices, exact outdegree seven and directed girth at least twelve. See [ENTRY.md](ENTRY.md) and the [exact acceptance condition](input/statement.md).
 
-**The exploration is active. No counterexample or new extremal benchmark has been established.** Restricted exclusions do not settle the full problem; historical UNKNOWN results remain UNKNOWN.
+**Batch 2 is complete as a research run. No counterexample or new extremal benchmark has been established.** Restricted exclusions do not settle the full problem; historical UNKNOWN results remain UNKNOWN.
 
-## Current direction
+## Last research direction
 
-Owner's direction reassessment now leads to a complete construction window outside the thirteen-vertex girth-five representation. The [containment/reset source](work/direction_containment_return.md) allows an arbitrary family of memory states: atoms enter containing memories, memories grow by inclusion, and resets go to absent atoms. Its actual states and all outgoing demands are analyzed before any computation is selected.
+Owner's direction reassessment led to a complete construction window outside the thirteen-vertex girth-five representation. The [containment/reset source](work/direction_containment_return.md) allows an arbitrary family of memory states: atoms enter containing memories, memories grow by inclusion, and resets go to absent atoms. Its actual states and all outgoing demands are analyzed before any computation is selected.
 
 The source's shared histories do not lower its full covering optimum. Every nonmaximal memory can be removed from the covering problem by transferring its weight to a containing maximal memory; the reverse extension preserves every original row. The result is an oriented complete bipartite graph with cover at least four. Every nonempty sinkless induced support has actual girth four, so this whole source and its complete positive expansions are excluded from the counterexample gate. General arc deletion has a narrower recorded scope.
 
@@ -18,10 +18,11 @@ Both developments receive independent proof review and run no mathematical progr
 
 | Record | Purpose |
 | --- | --- |
-| [Direction](work/direction.md) | Current allocation, renewal policy and historical construction checkpoints |
+| [Partial-cycle attempt](work/direction_partial_cycle_result.md) | Accepted controls, incomplete target run after the reason-log limit, and preserved raw artifacts |
+| [Direction](work/direction.md) | Last allocation, renewal policy and historical construction checkpoints |
 | [Assessment](output/report.md) | Reviewed results, exclusions, unresolved search outcomes and limitations |
 | [Log](work/log.md) | Coordination, source checks, corrections and batch history |
-| [Latest batch record](output/containment-return-check.json) | Exact maximal-memory covering reduction and complete containment/reset source scope |
+| [Latest reviewed batch record](output/containment-return-check.json) | Exact maximal-memory covering reduction and complete containment/reset source scope |
 | [Full-budget record](output/full-budget-check.json) | Complete budget-projection limitation and a binary neighborhood compatibility condition |
 | [Integer-cover record](output/integer-cover-check.json) | Integer multiplicity deficit, complete covering projections, and binary syndrome return bounds |
 | [Optimality record](output/cover-optimality-check.json) | Optimality-coupling assessment, unique positive fractional control, and nonbacktracking induced-support expansion exclusion |

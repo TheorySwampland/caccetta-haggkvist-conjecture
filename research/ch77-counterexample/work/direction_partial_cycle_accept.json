@@ -1,0 +1,293 @@
+{
+  "acceptance_wall_seconds": 0.2547596250078641,
+  "accepted": false,
+  "acceptor_path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_partial_cycle_accept.py",
+  "acceptor_sha256": "c6a4396d6d6aedb4facab265460958c65163f0a1662cb91a0e7167cee23fbbdb",
+  "archive": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_partial_cycle_artifact",
+  "baseline": "b7585210cdb47769fe61b7b072b6a7ba6b7584d8",
+  "classification": "INCOMPLETE",
+  "control_phase_wall_seconds": 0.42761212500045076,
+  "inventory_sha256": "01d1b991f085cdd0d8d63560da15659b5f06a58fa911f25853e5cee6e0a61195",
+  "native_controls": {
+    "fixed11": {
+      "calls": 1,
+      "command": [
+        "/private/tmp/ch77-partial-cycle-build.2azd3vvn/partial-cycle",
+        "solve",
+        "11",
+        "11",
+        "1",
+        "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_partial_cycle_artifact/controls/fixed11/input.cnf",
+        "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_partial_cycle_artifact/controls/fixed11/reasons.jsonl",
+        "10"
+      ],
+      "directory": "controls/fixed11",
+      "duplicate_reason_clauses": 0,
+      "expected_control_result_verified": true,
+      "graph": null,
+      "input_cnf": {
+        "bytes": 10355,
+        "clauses": 891,
+        "literals": 2024,
+        "sha256": "02ca0fbe3e393fcc139e3fd2e5c4bafba3b3fc2f822e99380bd01894237cb684",
+        "variables": 319
+      },
+      "load_wall": 0.000595833,
+      "model_count": 0,
+      "native_callback_state_independently_replayed": false,
+      "outcome": "EXPECTED_CONTROL_UNSAT",
+      "preparation_seconds": 0.0009276670170947909,
+      "reason_clauses_universally_verified": true,
+      "reason_count": 1,
+      "reason_kind": {
+        "conflict": 1
+      },
+      "reason_length": {
+        "11": 1
+      },
+      "reasons_with_assigned_less_than_total": 0,
+      "record_sha256": "c4310ab66893a88cfe8877523adebbf4605ffd85536a8214f9c44b0e076c25d3",
+      "runtime_measurements": "instrumented, not independently reconstructed",
+      "solve_wall": 0.000115666,
+      "solve_wall_allowance": 10,
+      "solve_wall_overshoot": 0.0,
+      "status": 20,
+      "target_unsat_exclusion_verified": false,
+      "wall_seconds": 0.05759504099842161
+    },
+    "fixed12": {
+      "calls": 2,
+      "command": [
+        "/private/tmp/ch77-partial-cycle-build.2azd3vvn/partial-cycle",
+        "solve",
+        "12",
+        "11",
+        "1",
+        "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_partial_cycle_artifact/controls/fixed12/input.cnf",
+        "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_partial_cycle_artifact/controls/fixed12/reasons.jsonl",
+        "10"
+      ],
+      "directory": "controls/fixed12",
+      "duplicate_reason_clauses": 0,
+      "expected_control_result_verified": true,
+      "graph": {
+        "adjacency": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ],
+          [
+            10
+          ],
+          [
+            11
+          ],
+          [
+            0
+          ]
+        ],
+        "adjacency_sha256": "b767bc6da5315584b4ce26e523e0e2dc5ace58333c42ac8d90048a64c0a3197e",
+        "exact_outdegree": 1,
+        "forbidden_through": 11,
+        "girth_bfs": 12,
+        "girth_boolean": 12,
+        "indegree_constrained": false,
+        "n": 12,
+        "observed_indegree_max": 1,
+        "observed_indegree_min": 1
+      },
+      "input_cnf": {
+        "bytes": 12628,
+        "clauses": 1074,
+        "literals": 2448,
+        "sha256": "263fae9cf7392b8a24732fe09970dbf614321db75b6d9403059d860846d235f5",
+        "variables": 384
+      },
+      "load_wall": 0.000641375,
+      "model_count": 1,
+      "native_callback_state_independently_replayed": false,
+      "outcome": "SAT_VERIFIED",
+      "preparation_seconds": 0.0010916669853031635,
+      "reason_clauses_universally_verified": true,
+      "reason_count": 0,
+      "reason_kind": {},
+      "reason_length": {},
+      "reasons_with_assigned_less_than_total": 0,
+      "record_sha256": "3504e7d5d273deb3b37bd7dee721f214458a8f826e4318243aa849c4537cc83f",
+      "runtime_measurements": "instrumented, not independently reconstructed",
+      "solve_wall": 8.0166e-05,
+      "solve_wall_allowance": 10,
+      "solve_wall_overshoot": 0.0,
+      "status": 10,
+      "target_unsat_exclusion_verified": false,
+      "wall_seconds": 0.05783316702581942
+    },
+    "free4": {
+      "calls": 26,
+      "command": [
+        "/private/tmp/ch77-partial-cycle-build.2azd3vvn/partial-cycle",
+        "solve",
+        "4",
+        "4",
+        "1",
+        "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_partial_cycle_artifact/controls/free4/input.cnf",
+        "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_partial_cycle_artifact/controls/free4/reasons.jsonl",
+        "10"
+      ],
+      "directory": "controls/free4",
+      "duplicate_reason_clauses": 0,
+      "expected_control_result_verified": true,
+      "graph": null,
+      "input_cnf": {
+        "bytes": 765,
+        "clauses": 74,
+        "literals": 164,
+        "sha256": "9e2a5392b4b36504b7af678ed94ecaa2a7d5f90add2c6267a2b1037a46fdbf78",
+        "variables": 32
+      },
+      "load_wall": 0.000395666,
+      "model_count": 0,
+      "native_callback_state_independently_replayed": false,
+      "outcome": "EXPECTED_CONTROL_UNSAT",
+      "preparation_seconds": 0.0010567909921519458,
+      "reason_clauses_universally_verified": true,
+      "reason_count": 14,
+      "reason_kind": {
+        "conflict": 10,
+        "unit": 4
+      },
+      "reason_length": {
+        "3": 8,
+        "4": 6
+      },
+      "reasons_with_assigned_less_than_total": 5,
+      "record_sha256": "8508104ea8d2e556ff5e741b8402a17345a1a2d4ff39b014619c931c3e7f35c1",
+      "runtime_measurements": "instrumented, not independently reconstructed",
+      "solve_wall": 0.000474333,
+      "solve_wall_allowance": 10,
+      "solve_wall_overshoot": 0.0,
+      "status": 20,
+      "target_unsat_exclusion_verified": false,
+      "wall_seconds": 0.0571403750218451
+    },
+    "free5": {
+      "calls": 31,
+      "command": [
+        "/private/tmp/ch77-partial-cycle-build.2azd3vvn/partial-cycle",
+        "solve",
+        "5",
+        "4",
+        "1",
+        "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_partial_cycle_artifact/controls/free5/input.cnf",
+        "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_partial_cycle_artifact/controls/free5/reasons.jsonl",
+        "10"
+      ],
+      "directory": "controls/free5",
+      "duplicate_reason_clauses": 0,
+      "expected_control_result_verified": true,
+      "graph": {
+        "adjacency": [
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "adjacency_sha256": "41f3d4b634683f78582444a221a7d0a4f8601f019d12978c89c72afd42380892",
+        "exact_outdegree": 1,
+        "forbidden_through": 4,
+        "girth_bfs": 5,
+        "girth_boolean": 5,
+        "indegree_constrained": false,
+        "n": 5,
+        "observed_indegree_max": 1,
+        "observed_indegree_min": 1
+      },
+      "input_cnf": {
+        "bytes": 1351,
+        "clauses": 130,
+        "literals": 300,
+        "sha256": "c042abb93e22900ebb2be4c3cdcdacb96a4a818363522bc1a65f79fcea1f14d7",
+        "variables": 55
+      },
+      "load_wall": 0.000230584,
+      "model_count": 1,
+      "native_callback_state_independently_replayed": false,
+      "outcome": "SAT_VERIFIED",
+      "preparation_seconds": 0.00024479097919538617,
+      "reason_clauses_universally_verified": true,
+      "reason_count": 14,
+      "reason_kind": {
+        "conflict": 7,
+        "unit": 7
+      },
+      "reason_length": {
+        "3": 8,
+        "4": 6
+      },
+      "reasons_with_assigned_less_than_total": 7,
+      "record_sha256": "cbb768eaeac8f9d3b08ead4dbce8657d452a5d012aa68e19b9cfa74f03b3dbff",
+      "runtime_measurements": "instrumented, not independently reconstructed",
+      "solve_wall": 0.000441417,
+      "solve_wall_allowance": 10,
+      "solve_wall_overshoot": 0.0,
+      "status": 10,
+      "target_unsat_exclusion_verified": false,
+      "wall_seconds": 0.05756458395626396
+    }
+  },
+  "phase": "final",
+  "pure_controls": {
+    "boundary_cases": 6,
+    "cases": 13752,
+    "complete_partial_assignments_checked": true,
+    "exhaustive_cases": 13746,
+    "oracle": "independent canonical simple-cycle enumeration",
+    "reason_kind": {
+      "conflict": 10918,
+      "none": 2243,
+      "unit": 591
+    },
+    "reason_length": {
+      "11": 2,
+      "2": 9480,
+      "3": 1915,
+      "4": 112
+    }
+  },
+  "reason": "target sequence has no completed aggregate receipt",
+  "worker_or_encoder_imported": false
+}
