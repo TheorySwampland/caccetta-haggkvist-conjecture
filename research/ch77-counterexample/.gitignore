@@ -1,2 +1,5 @@
+# Dependency
 .uv-cache/
+
+# Project artifact
 .search-tmp/
