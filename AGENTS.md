@@ -1,18 +1,18 @@
 # Repository Guide
 
-Repository for AI mathematical-physics exploration.
+Repository for AI research.
 
-## Research Unit
+## Exploration Task
 
-**Research unit** `research/<unit>/` is the workspace for one **exploration task**.
+Each **exploration task** works in one **research unit** `research/<unit>/`.
 
-* Its architecture and content follow the needs of that exploration. A useful starting point is `ENTRY.md` as the exploration entry, `README.md` for orientation, `input/` for input material, `work/` for the evolving investigation, and `output/` for canonical result.
+* Its entry is `ENTRY.md`, and its architecture follows the needs of the exploration, for example `input/`, `work/` and `output/`.
 
 * Exploration tasks must not modify this `AGENTS.md`.
 
 ## Other Task
 
-For other non-exploration tasks, read `AGENTS2.md`; exploration tasks and their subagents should not read it.
+For other tasks, read `AGENTS2.md`; exploration tasks and their subagents should not read it.
 
 ## Convention
 
