@@ -26,11 +26,11 @@ Lean 项目的 mathlib 依赖需在具体项目内配置。
 | Lean / Lake | 由 [elan](https://lean-lang.org/install/manual/) 管理工具链；项目可通过 `lean-toolchain` 指定版本。 |
 | CaDiCaL | 由 [Homebrew](https://formulae.brew.sh/formula/cadical) 管理，使用 `cadical` 命令。 |
 | Sage / GAP / Singular | 使用 [macOS 应用发行版](https://github.com/3-manifolds/Sage_macOS/releases/tag/v10.9.1) 的 `sage` 命令；GAP 和 Singular 随应用提供。 |
-| NumericalSgps | 由 [GAP PackageManager](https://gap-packages.github.io/PackageManager/doc/chap2_mj.html) 管理，安装于 `~/Library/Preferences/GAP/pkg/`，通过 Sage 的 `libgap` 加载。 |
+| NumericalSgps | 由 [GAP PackageManager](https://gap-packages.github.io/PackageManager/doc/chap2_mj.html) 管理，安装于 `$HOME/Library/Preferences/GAP/pkg/`，通过 Sage 的 `libgap` 加载。 |
 | 下载依赖 wget | 由 [Homebrew](https://formulae.brew.sh/formula/wget) 管理，供 GAP 包管理器按默认机制调用。 |
-| DRAT-trim | 使用 [官方源码](https://github.com/marijnheule/drat-trim) 的 Makefile 编译，执行文件位于 `~/.local/bin/drat-trim`；许可证和源码提交号位于 `~/.local/share/drat-trim/`。 |
+| DRAT-trim | 使用 [官方源码](https://github.com/marijnheule/drat-trim) 的 Makefile 编译，执行文件位于 `$HOME/.local/bin/drat-trim`；许可证和源码提交号位于 `$HOME/.local/share/drat-trim/`。 |
 
 ## 默认环境与限制
 
-* zsh 中的 `PYTHONPYCACHEPREFIX` 默认设为 `~/.sage/pycache`，由 `~/.zshenv` 配置；该设置也会被此 shell 启动的其他 Python 程序继承。
+* zsh 中的 `PYTHONPYCACHEPREFIX` 默认设为 `$HOME/.sage/pycache`，由 `$HOME/.zshenv` 配置；该设置也会被此 shell 启动的其他 Python 程序继承。
 * GAP 包管理器按默认顺序优先使用 Homebrew 提供的 `/opt/homebrew/bin/wget` 下载，包信息下载与校验可用。Sage 自带 curl 缺少 `libnghttp2.14.dylib`，仍不适合直接调用。
