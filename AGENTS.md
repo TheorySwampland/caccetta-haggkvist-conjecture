@@ -17,7 +17,7 @@ For other tasks, read `AGENTS2.md`; exploration tasks and their subagents should
 ## Convention
 
 * LaTeX
-    * Prefer `pdfLaTeX` with `-synctex=1 -output-directory=.aux`.
+    * Prefer `latexmk` for its default configuration.
 
 * Python
     * Use `uv` for dependencies and `uv run <command>` for execution.
