@@ -6,7 +6,7 @@
 
 | 工具                         | 本机入口                                                   | 类别与用途                       |
 | -------------------------- | ------------------------------------------------------ | --------------------------- |
-| Wolfram Language / Wolfram | `$HOME/Project/Home/LocalEnv/bin/WolframKernel` | 计算代数；符号运算、精确矩阵、方程求解、组合与数值计算 |
+| Wolfram Language / Wolfram | `$HOME/.local/bin/WolframKernel` | 计算代数；符号运算、精确矩阵、方程求解、组合与数值计算 |
 | Lean                       | `$HOME/.elan/bin/lean`                          | 形式化证明；定理、引理及计算证书的形式化核验      |
 | Lake                       | `$HOME/.elan/bin/lake`                          | Lean 项目的构建和依赖管理             |
 | CaDiCaL                    | `/opt/homebrew/bin/cadical`                            | SAT 求解器；求解布尔约束与输出无解证明       |
@@ -22,7 +22,7 @@ Lean 项目的 mathlib 依赖需在具体项目内配置。
 
 | 工具 | 安装与执行方式 |
 | --- | --- |
-| Wolfram | 应用位于 `/Applications/Wolfram.app`，LocalEnv 的 `WolframKernel` 链接直接指向应用内核。 |
+| Wolfram | 应用位于 `/Applications/Wolfram.app`；`$HOME/.local/bin/WolframKernel` 是指向应用内核的链接，由 `$HOME/.config/.script/entry.toml` 管理。 |
 | Lean / Lake | 由 [elan](https://lean-lang.org/install/manual/) 管理工具链；项目可通过 `lean-toolchain` 指定版本。 |
 | CaDiCaL | 由 [Homebrew](https://formulae.brew.sh/formula/cadical) 管理，使用 `cadical` 命令。 |
 | Sage / GAP / Singular | 使用 [macOS 应用发行版](https://github.com/3-manifolds/Sage_macOS/releases/tag/v10.9.1) 的 `sage` 命令；GAP 和 Singular 随应用提供。 |
