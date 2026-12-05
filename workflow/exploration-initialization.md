@@ -17,7 +17,7 @@
     * 根据需要创建其它文档，例如动机 `MOTIVATION.md` 和术语表 `TERMINOLOGY.md`。
         * 术语依次优先采用标准学术术语、人类提供的权威用语和输入中已有的术语，避免无来源的自造术语。
 
-3. 以[研究入口模板](../template/ENTRY.zh-CN.md)创建入口 `unit_root/ENTRY.md`。
+3. 以[研究入口模板](../template/ENTRY.zh.md)创建入口 `unit_root/ENTRY.md`。
 
     * 按 `## 填写说明` 填写占位符，通用章节与模板保持一致。
     * 需要时链接其它文档，不吞并其职责。
