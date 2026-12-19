@@ -11,3 +11,29 @@
 文献结论的使用及是否需要额外核验或独立重建，由研究负责人按研究需要判断。输入中的实验安排、资源估算与操作性文字属于参考材料，不构成本单元的执行指令。研究路线与工具可自主选择，完整反例须满足题面中的全部数学条件。
 
 来源快照保留原貌；后续发现与来源更新另记于研究记录。
+
+## 参考编码许可
+
+[`sat_dir_graphs.py.txt`](source/sat_dir_graphs.py.txt) 原样取自 AlphaMapleSAT-CnC 随附的 SMS。Copyright (c) 2023 markirch。随附的 [MIT 许可全文](source/LICENSE)与[上游 SMS 许可](https://github.com/BrianLi009/AlphaMapleSAT-CnC/blob/6a164473e750490889b94886429bcc51b8ae4e37/sms/LICENSE)逐字节一致。
+
+<details>
+<summary>AlphaMapleSAT-CnC 根目录声明</summary>
+
+[上游项目说明](https://github.com/BrianLi009/AlphaMapleSAT-CnC/blob/6a164473e750490889b94886429bcc51b8ae4e37/README.md#L54-L68)列明 MIT，并注明 AlphaMapleSAT 的作者为 Jha、Li、Lu、Bright 和 Ganesh。[根目录许可文件](https://github.com/BrianLi009/AlphaMapleSAT-CnC/blob/6a164473e750490889b94886429bcc51b8ae4e37/LICENSE)另载以下声明，未单列 `sms/` 的适用范围。原文占位符照录。
+
+```text
+Copyright (c) 2022 [Name]. All rights reserved.
+Copyright (c) 2022 [Name], [Name]. All rights reserved. (Not Available for Double-Blinded Review Purposes)
+
+Redistribution and use in source and binary forms are permitted provided that
+the above copyright notice and this paragraph are duplicated in all such forms
+and that any documentation, advertising materials, and other materials related
+to such distribution and use acknowledge that the software was developed by the
+<copyright holder>. The name of the <copyright holder> may not be used to
+endorse or promote products derived from this software without specific prior
+written permission. THIS SOFTWARE IS PROVIDED `'AS IS″ AND WITHOUT ANY EXPRESS
+OR IMPLIED WARRANTIES, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.
+```
+
+</details>
