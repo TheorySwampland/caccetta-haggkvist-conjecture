@@ -15,7 +15,7 @@ Razborov describes equal-leaf-count trees with some branches flat and others spl
 
 > “These in particular lead to extremal examples that do not possess a vertex-transitive group of automorphisms.”
 
-The location is Section 2, printed page 6 of [arXiv:1107.2247v2](https://arxiv.org/pdf/1107.2247v2). The instance below takes both inner branching factors to be four. The [downloaded primary PDF](direction_extremal_source.pdf) is hash-bound in the record.
+The location is Section 2, printed page 6 of [arXiv:1107.2247v2](https://arxiv.org/pdf/1107.2247v2). The instance below takes both inner branching factors to be four. The [downloaded primary PDF](../README.md) is hash-bound in the record.
 
 The paper's Claim 2.2 and Theorem 3.1, printed page 7, place this construction inside a forbidden-induced-subgraph class for which the triangle case of CH is proved. Thus choosing another tree inside the same construction is not an escape mechanism. The finite parameters and nontransitivity certificate below are checked directly.
 

@@ -6,7 +6,7 @@ This is a transcription and structural-control record. It supplies no counterexa
 
 ## Primary location and quantifier
 
-The source is Razborov, [arXiv:1107.2247v2](https://arxiv.org/pdf/1107.2247v2), Figure 1 on printed page 3, and Claim 2.2 and Theorem 3.1 on printed page 7. Both complete pages and a five-times-scale crop of Figure 1 were visually inspected from the [saved primary PDF](direction_extremal_source.pdf); its hash is bound in the result.
+The source is Razborov, [arXiv:1107.2247v2](https://arxiv.org/pdf/1107.2247v2), Figure 1 on printed page 3, and Claim 2.2 and Theorem 3.1 on printed page 7. Both complete pages and a five-times-scale crop of Figure 1 were visually inspected from the [saved primary PDF](../README.md); its hash is bound in the result.
 
 Theorem 3.1 assumes an oriented graph with no directed triangle and no induced copy of **any of the three patterns**. It concludes that some outdegree is at most \((n-1)/3\). All three absences are simultaneous hypotheses. The theorem does not supply three separate one-pattern exclusions. Claim 2.2 states that all three are absent from the paper's extremal construction.
 

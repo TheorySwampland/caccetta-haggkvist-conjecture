@@ -66,7 +66,7 @@ The theorem uses \(\alpha=1/2\) and \(k=2\), giving girth at most four, attained
 
 The exclusion covers the regular bipartite graphs themselves, and every strictly positive rational vertex-weight expansion of such a graph: positivity preserves girth and its total cover mass is at least \(\tau(G)\ge g(G)\). It does not exclude arbitrary zero-weight support deletion, which can destroy regularity and raise girth, or general irregular orientations. Those operations are not selected as follow-up mechanisms. No result for all bipartite digraphs at arbitrary girth is claimed.
 
-[direction_external_mechanism.py](direction_external_mechanism.py) and [direction_external_mechanism.json](direction_external_mechanism.json) retain the complete adjacency, uniform exact primal and dual, degree checks, BFS and Boolean-power verification, full weight check, cycle witnesses, nontransitivity invariant and strict parameter substitution. The diagnostic took approximately 0.0011 seconds. The [downloaded primary PDF](direction_external_mechanism.pdf) is bound by SHA-256 with the checker and existing verification helpers.
+[direction_external_mechanism.py](direction_external_mechanism.py) and [direction_external_mechanism.json](direction_external_mechanism.json) retain the complete adjacency, uniform exact primal and dual, degree checks, BFS and Boolean-power verification, full weight check, cycle witnesses, nontransitivity invariant and strict parameter substitution. The diagnostic took approximately 0.0011 seconds. The [downloaded primary PDF](../README.md) is bound by SHA-256 with the checker and existing verification helpers.
 
 Reproduce the exact control from the research unit with:
 

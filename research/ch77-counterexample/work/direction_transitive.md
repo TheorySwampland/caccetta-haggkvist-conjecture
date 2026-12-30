@@ -10,7 +10,7 @@ Andrzej Grzesik, *On the Caccetta–Häggkvist Conjecture with a Forbidden Trans
 
 > every oriented graph on \(n\) vertices without \(\vec C_3\) and \(T_5\) has \(\delta^+\le\frac5{16}n\).
 
-Here an oriented graph is finite, loopless, simple, and has no opposing arcs; \(T_5\) is the complete acyclic orientation on five vertices. The saved eight-page publisher PDF is dated May 5, 2017, with submission February 18, 2016 and acceptance April 21, 2017. The displayed theorem and its hypotheses were checked in extracted text and in the page image. Its published proof uses a flag-algebra certificate; this record applies the published theorem and does not independently replay that certificate. [Publisher PDF, Theorem 6](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v24i2p19/pdf), [saved version](direction_transitive_source.pdf).
+Here an oriented graph is finite, loopless, simple, and has no opposing arcs; \(T_5\) is the complete acyclic orientation on five vertices. The saved eight-page publisher PDF is dated May 5, 2017, with submission February 18, 2016 and acceptance April 21, 2017. The displayed theorem and its hypotheses were checked in extracted text and in the page image. Its published proof uses a flag-algebra certificate; this record applies the published theorem and does not independently replay that certificate. [Publisher PDF, Theorem 6](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v24i2p19/pdf), [saved version](../README.md).
 
 The saved PDF has SHA-256 `1323152475ccd8328199f9a8381c2e684b866512a66c6df71fc1694ae8eba012`. The statement used here is the proved \(T_5\) case, not the paper's larger conjectural hierarchy.
 
