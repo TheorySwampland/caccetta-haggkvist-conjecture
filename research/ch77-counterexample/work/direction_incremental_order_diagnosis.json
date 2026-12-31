@@ -26,7 +26,7 @@
     "4": 32
   },
   "input_checkpoint_sha256": "35783787a95b8f450357d8668f22d35692e60704572d2fd3f78a05d191b52906",
-  "input_manifest_sha256": "4401a7c59f7d7da0011a49058c853ea6704b17878ec9ad0255192f95d9e07ecd",
+  "input_manifest_sha256": "60f8bc16e5a75bf6b20c5ef5b77c226fd0778a6ae2db4531842ef0daf5005c8e",
   "input_model_sha256": {
     "model-0001.json.gz": "2d334b06167e5d654e5c060671fbe5a7fe2e56e86856f6ef9ef34505215a9e21",
     "model-0002.json.gz": "000d763841408621ef2d6912bc649141aa7da7ba66f1ce0f61a1e8fff04840af",

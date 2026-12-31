@@ -22,7 +22,7 @@
     "--solver-seconds",
     "45.0"
   ],
-  "freeze_sha256": "1e2afb19c01e948eb7383b2e4e62250855c8acd722d335e37519ec862832d8be",
+  "freeze_sha256": "ae070a52eec2873ce82aba5dcd0cdd539422807247e2d6200bb6bbb18ef08e29",
   "environment": {
     "DOT_SAGE": "/private/tmp/ch77-kernel-sage",
     "UV_CACHE_DIR": "/private/tmp/ch77-uv-cache",

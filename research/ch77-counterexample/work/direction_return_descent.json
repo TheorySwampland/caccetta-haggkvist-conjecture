@@ -2,8 +2,8 @@
   "schema": "ch77-return-descent-v1",
   "status": "MOVE_LIMIT",
   "frozen": {
-    "source_sha256": "ce00497e435f12ba02bbccc8e7edc0f6edfe15b87a69bc73d1b9390ad268a43a",
-    "protocol_sha256": "bf7ceb862dbf2ba29dbf4b176de3cbd0df7c2e3bbb451af176b44518f436fb37",
+    "source_sha256": "58254318542569d13e9173e8d4a8c5727d6fc925073f29683700b94bb1201f0c",
+    "protocol_sha256": "52a433c2b772a368ee1d0aacc096ad9ef8e9e6dcfd1efcaa6bb4013f03484502",
     "input_model": {
       "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_incremental_complete_artifact/target/model-0032.json.gz",
       "gzip_sha256": "910300dcbf106309780477af8f7915cecab437de7dbefbf97f737e94b3e2c0b9",
@@ -11,7 +11,7 @@
     },
     "predecessor_acceptance": {
       "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_incremental_complete_accept.json",
-      "sha256": "87d19f5cb6d0d1d92b191aee8e83143f8e8241e2124a190314c89bf2df0d5a88"
+      "sha256": "6403c69bc0b822255b2cc5a1a47d3632e3da5c227700a3c5efcd8de94cbcfc9b"
     },
     "K": 11,
     "trace_lengths": [

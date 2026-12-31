@@ -22,10 +22,10 @@
     "control12/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "control12/stdout.log": "609819b58cefd103bd236ada6989faf86e9ef4d40a4e3da5123b92aeb059e255",
     "control12/wrapper.json": "e06de83ceacd7c0617e3d02b9f3defc6ef6fd7609055bfba70a11be45a16444b",
-    "frozen.json": "bb025cc60e2ed88d68dff1dd04152b73e6c080757f1e5d0594d9d5ff84c731cb",
-    "frozen.protocol.md": "19c49185ec0586dd8d46a17e43ff32ea3f83946370968ca066bdbe08e2801791",
+    "frozen.json": "8086793babd50b45e2d9c5fb1d953b1804a4fcee42e9031d05c484ab8e890a71",
+    "frozen.protocol.md": "40e55fb825458f3955aebf2e2512a14981ade4ace0efe3be362a9995bde6e595",
     "frozen.source.py": "1e9eea9cd916d221b447e40a840b84247eee0ba08e5e418f80c7a2e4cd95035e",
-    "manifest.json": "4401a7c59f7d7da0011a49058c853ea6704b17878ec9ad0255192f95d9e07ecd",
+    "manifest.json": "60f8bc16e5a75bf6b20c5ef5b77c226fd0778a6ae2db4531842ef0daf5005c8e",
     "target/block-0001.json": "2c72b9e8a1a29a5a8f3140adc29ca6c4f9e9cc803d307f690315df6c818c489c",
     "target/block-0002.json": "d0fd4086ae80eb42e4d99463b99a1687da771ffbca010322ce64334f33d5bf8b",
     "target/block-0003.json": "a7adeee346cf0dc97b130ef983a3a330dc24941bec28dc9119dc0969b88a683d",
@@ -319,7 +319,7 @@
   "candidate_models": [],
   "elapsed_seconds": 5.604790165962186,
   "finished_utc": "2026-09-12T15:56:02.639811+00:00",
-  "frozen_sha256": "bb025cc60e2ed88d68dff1dd04152b73e6c080757f1e5d0594d9d5ff84c731cb",
+  "frozen_sha256": "8086793babd50b45e2d9c5fb1d953b1804a4fcee42e9031d05c484ab8e890a71",
   "generator_imported": false,
   "generator_source_sha256": "1e9eea9cd916d221b447e40a840b84247eee0ba08e5e418f80c7a2e4cd95035e",
   "instance": {
@@ -3314,8 +3314,8 @@
     }
   },
   "limit_seconds": 60,
-  "manifest_sha256": "4401a7c59f7d7da0011a49058c853ea6704b17878ec9ad0255192f95d9e07ecd",
-  "protocol_sha256": "19c49185ec0586dd8d46a17e43ff32ea3f83946370968ca066bdbe08e2801791",
+  "manifest_sha256": "60f8bc16e5a75bf6b20c5ef5b77c226fd0778a6ae2db4531842ef0daf5005c8e",
+  "protocol_sha256": "40e55fb825458f3955aebf2e2512a14981ade4ace0efe3be362a9995bde6e595",
   "python": "3.13.2",
   "research_verdict": "UNKNOWN",
   "runtime_sources": [

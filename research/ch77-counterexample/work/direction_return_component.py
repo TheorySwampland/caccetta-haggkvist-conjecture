@@ -18,8 +18,8 @@ import time
 
 
 HERE = Path(__file__).resolve().parent
-RESULT_SHA = "96eb310e599a1c28b914474ac0a5273b8db1eca85a8bbb6334bfe8604728cd9d"
-ACCEPTANCE_SHA = "4d26ebf4e32310e5aaae09dfb4348274c31efac7ced6af4e44b4e1e38c66d0dd"
+RESULT_SHA = "dd2bffeae14fd6eede17a47f100dfc84cad066e514edc4927664ad055bb92bea"
+ACCEPTANCE_SHA = "fd9808822c4c33687de0c6c508c7af7166c0e93d9d54bd2c204d6dc206ddd550"
 VERIFIER_SHA = "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
 
 

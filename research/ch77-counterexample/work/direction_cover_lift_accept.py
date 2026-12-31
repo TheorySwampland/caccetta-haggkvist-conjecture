@@ -42,7 +42,7 @@ TARGET = {"n": N, "girth_min": 5, "cover_max": str(BUDGET)}
 LIMITS = {"wall_seconds": 60.0, "byte_cap": MAX_BYTES, "solver_seconds": 45.0}
 OPTIONS = {"time_limit": 45.0, "mip_rel_gap": 0.0, "threads": 1, "parallel": False, "disp": True}
 INPUT_HASHES = {"direction_sms_proof_accept.json": "1ba999a26c93874df5879e6d21185ca6dd46a054d40eb1e04437493c3d6fd922",
-                "sms-thirteen-check.json": "f4bfd8fd8624fc67353ec816d33a9954ca6755328b091619edb426afefa11c28"}
+                "sms-thirteen-check.json": "65a6e9feadd2c922e700b3fe2ff91c408cd6a13ea45d224381b8a3660e700469"}
 SUPERVISING_CHILD = False
 PARENT_SIGNALS = []
 

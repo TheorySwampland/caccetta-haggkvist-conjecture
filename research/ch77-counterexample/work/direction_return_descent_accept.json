@@ -5,8 +5,8 @@
   "exact_row_optima_checked": 9856,
   "finished_utc": "2026-09-12T16:35:11.471957+00:00",
   "generator_imported": false,
-  "generator_record_sha256": "fff31b540c64dc19405d691adc0571ebba00c2825d686a47f8fc209af55512b4",
-  "generator_source_sha256": "ce00497e435f12ba02bbccc8e7edc0f6edfe15b87a69bc73d1b9390ad268a43a",
+  "generator_record_sha256": "1de73f278ae2ed5dac1ba3b0713ef1fff08ce620dca69a52c0c1fc257b4140e5",
+  "generator_source_sha256": "58254318542569d13e9173e8d4a8c5727d6fc925073f29683700b94bb1201f0c",
   "girth_histogram": {
     "4": 56,
     "5": 46,
@@ -17,8 +17,8 @@
   "limit_seconds": 60,
   "pending_metadata": null,
   "pending_scope": "Phase/count chronology only; partial proposal values are not saved and are not claimed verified.",
-  "predecessor_acceptance_sha256": "87d19f5cb6d0d1d92b191aee8e83143f8e8241e2124a190314c89bf2df0d5a88",
-  "protocol_sha256": "bf7ceb862dbf2ba29dbf4b176de3cbd0df7c2e3bbb451af176b44518f436fb37",
+  "predecessor_acceptance_sha256": "6403c69bc0b822255b2cc5a1a47d3632e3da5c227700a3c5efcd8de94cbcfc9b",
+  "protocol_sha256": "52a433c2b772a368ee1d0aacc096ad9ef8e9e6dcfd1efcaa6bb4013f03484502",
   "python": "3.13.2",
   "recorded_computation_wall_seconds": 4.060654291999526,
   "research_verdict": "UNKNOWN",
@@ -250,7 +250,7 @@
   },
   "single_row_minimum_certified": false,
   "solver_calls": 0,
-  "source_sha256": "bf547644c54dac5427f5695781b9e0476756a1a507593a825bc849e82532cde1",
+  "source_sha256": "fe82e4a5774073d71e6c2ca9adcbf15569382fc1ccd74fdc195093af73b4552b",
   "started_utc": "2026-09-12T16:35:07.971460+00:00",
   "states": [
     {

@@ -1,6 +1,6 @@
 {
-  "acceptance_sha256": "4d26ebf4e32310e5aaae09dfb4348274c31efac7ced6af4e44b4e1e38c66d0dd",
-  "acceptance_source_sha256": "47f169c18ea24b4f8e3a8c188d6ea6ec32aae07ef0d51df0a8119cf89dd42267",
+  "acceptance_sha256": "fd9808822c4c33687de0c6c508c7af7166c0e93d9d54bd2c204d6dc206ddd550",
+  "acceptance_source_sha256": "79d164c21bd92f3b24fd8cac20deea43f47b12a0b1d1b304c057e1b43aac1547",
   "acyclic_component_vertex_labels": [
     2,
     8,
@@ -1195,10 +1195,10 @@
   "limit_seconds": 60,
   "optimizer_calls": 0,
   "python": "3.13.2",
-  "result_sha256": "96eb310e599a1c28b914474ac0a5273b8db1eca85a8bbb6334bfe8604728cd9d",
+  "result_sha256": "dd2bffeae14fd6eede17a47f100dfc84cad066e514edc4927664ad055bb92bea",
   "scope": "Every strongly connected component of the one final graph; no other support, graph, or LP search.",
   "solver_calls": 0,
-  "source_sha256": "a6f33422f0829d73d282c4e1f41729b96e2624167371882466fcfbe2745f6d2b",
+  "source_sha256": "945f35ebdddc590f9a734f130958e82abae5639193951030268c201f5c7d73d8",
   "status": "VERIFIED_COMPONENT_EXTRACTION",
   "verifier_sha256": "239c66021ca73a0dfe71f0f6399b6f5f7aad8fc625183bfde834a68df9e123dc"
 }
