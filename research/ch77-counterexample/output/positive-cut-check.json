@@ -133,7 +133,7 @@
     "generation": {
       "fixed_domain": "Literal H3(4), one explicit 300-edge complement, one two-module regularization, one outer C4 product, and one fixed two-clone permutation deletion. No parameter search or optimizer.",
       "command": "uv run python research/ch77-counterexample/work/direction_positive_cut_lex.py",
-      "cwd": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture",
+      "cwd": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture",
       "python_version": "3.14.6",
       "python_implementation": "CPython",
       "source_sha256": "461988afe7d208be6fc1315ce0cdbf87f4a34f50b599ccd56bccb853796af49a",
@@ -150,10 +150,10 @@
   "independent_acceptance": {
     "status": "ACCEPTED",
     "command": "uv run --python 3.13.2 python work/direction_positive_cut_accept.py",
-    "cwd": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample",
+    "cwd": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample",
     "python_version": "3.13.2",
     "source_sha256": "de0e8020ee6d6b344c9b40964cfd3066042094a1e5acd00483a711806d563004",
-    "compact_input_sha256": "d50fff7f069cffb312ba4d16e0a98c87a727da878374e9704fe9f07335cb1aea",
+    "compact_input_sha256": "8dab99057306c360b895d6b85c4df3eca14000d285624ec7bab15079000da7f4",
     "generator_source_sha256": "461988afe7d208be6fc1315ce0cdbf87f4a34f50b599ccd56bccb853796af49a",
     "generator_imported": false,
     "limit_seconds": 60,
@@ -286,9 +286,9 @@
     "direction_balance_transfer.md": "3aa51701a8a017e107a020bec6d82bedb80708b231243a2dc4d317fff6ce389c",
     "direction_core.md": "b4ba24bc577cfb8a30a25cf36bd2ff27ce9e46c307c73a631c273b5c7d28312e",
     "direction_construction_proposal.md": "df30b6c6c155d9c1ce1b03982b4b497230e220bdf1d70f8bc08a63a8dcc44c4e",
-    "direction_positive_cut_accept.json": "5d3cbdbc2c4a30c8b34dd70c0154b04be08edb226cd094de1d11967df845c145",
+    "direction_positive_cut_accept.json": "a702b02475ee8d7b709dc8fb304425f0957eb330621b64b575d480e76a44f44a",
     "direction_positive_cut_accept.py": "de0e8020ee6d6b344c9b40964cfd3066042094a1e5acd00483a711806d563004",
-    "direction_positive_cut_lex.json": "d50fff7f069cffb312ba4d16e0a98c87a727da878374e9704fe9f07335cb1aea",
+    "direction_positive_cut_lex.json": "8dab99057306c360b895d6b85c4df3eca14000d285624ec7bab15079000da7f4",
     "direction_positive_cut_lex.md": "888da3cef4dc7d5ce0b4d27926d68cae9ef1e6465f0fc27eeb85cf7371daba23",
     "direction_positive_cut_lex.py": "461988afe7d208be6fc1315ce0cdbf87f4a34f50b599ccd56bccb853796af49a",
     "direction_positive_cut_unique.md": "4d0f4da1a41e4c375b1c657ac8b2cb5da8bf0dc3043026a7ebfb0848ef4ba7a6"

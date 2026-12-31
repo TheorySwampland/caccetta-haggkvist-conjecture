@@ -70,8 +70,8 @@
         "-q",
         "-t",
         "3",
-        "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/regular_small_7_2_4.cnf",
-        "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/regular_small_7_2_4.drat"
+        "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/regular_small_7_2_4.cnf",
+        "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/regular_small_7_2_4.drat"
       ],
       "solver_returncode": 20,
       "solver_seconds": 0.012105,
@@ -146,8 +146,8 @@
         "-q",
         "-t",
         "3",
-        "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/regular_small_9_2_5.cnf",
-        "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/regular_small_9_2_5.drat"
+        "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/regular_small_9_2_5.cnf",
+        "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/regular_small_9_2_5.drat"
       ],
       "solver_returncode": 20,
       "solver_seconds": 0.043699,
@@ -223,8 +223,8 @@
         "-q",
         "-t",
         "3",
-        "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/regular_small_10_3_4.cnf",
-        "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/regular_small_10_3_4.drat"
+        "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/regular_small_10_3_4.cnf",
+        "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/regular_small_10_3_4.drat"
       ],
       "stop_reason": "external_wall_time_limit",
       "solver_seconds": 3.008456,

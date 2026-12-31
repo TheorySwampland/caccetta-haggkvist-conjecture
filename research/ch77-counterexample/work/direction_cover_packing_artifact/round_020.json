@@ -8,7 +8,7 @@
   "cnf": {
     "bytes": 104953,
     "clauses": 3904,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_020.cnf",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_020.cnf",
     "sha256": "b981640042fcc09d95f454e65a7af31094517a404f8bb59d42a9244dd58fd632",
     "variables": 650
   },
@@ -1643,7 +1643,7 @@
     ],
     "command": [
       "/opt/homebrew/bin/cadical",
-      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_020.cnf"
+      "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_020.cnf"
     ],
     "finished_monotonic": 357575.239782666,
     "pid": 85506,
@@ -1653,13 +1653,13 @@
     "status": "SATISFIABLE",
     "stderr": {
       "bytes": 0,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_020.sat.stderr",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_020.sat.stderr",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "stdout": {
-      "bytes": 7415,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_020.sat.stdout",
-      "sha256": "ef876dfd19e83a10c9613e680035fef80339b84bf04bc3dcbd5a8b5bb6feb043"
+      "bytes": 7427,
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_020.sat.stdout",
+      "sha256": "ee043500c2e88eb6f1265087403ded9768ac586c5e9f926a650d70867770d93e"
     }
   },
   "stage": "cut_complete",

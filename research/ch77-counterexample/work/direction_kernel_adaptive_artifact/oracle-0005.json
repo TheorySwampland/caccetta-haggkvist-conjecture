@@ -756,7 +756,7 @@
   "kind": "gradient",
   "previous_commit": {
     "file": "step-0004.json",
-    "sha256": "50e1bab6648993be032c548e635d0019586af8ea0db83b6b4d1f7cbd190a7ed2"
+    "sha256": "1cf9add18dea49ca3ec19d13375cc9db7d896a41c11c00b2c846d664d22e7da4"
   },
   "record_prepared_monotonic_seconds": 353159.139808916,
   "returned_state_sha256": "43a735d1c544d672f4f002d3ff3bd4b80f1de35bb8a77294c43029700260d5c0",

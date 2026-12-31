@@ -21,7 +21,7 @@ Every kernel row and cap remains free in each new oracle. Caps retain the solver
 
 The correction reads the accepted initial kernel \(P\) from `oracle-0000.json` and its already accepted first gradient oracle \(Q\) from `oracle-0001.json`. It copies those two files byte for byte into the new artifact directory under the names `reused-oracle-0000.json` and `reused-oracle-0001.json`. The old controls, initial solve and first oracle solve are not repeated. Their immutable [acceptance](direction_kernel_global_accept.json), original first-step record and worker result bind this reuse.
 
-The pinned predecessor acceptance hash is `2539a5d27e649a230b800e43b315d922ed4ec43a28182289c961547fa3333dcb`. The reused oracle hashes are respectively `f4ea9bf4b5d38a5e6ac9d89cf77c80d2cc22476f4d168e16e8c9ec24543809eb` and `7aa795bb3fa89beccab86c25c28ded8e63c828e7bfd37d551468962bc18045cd`. The step-analysis hash is `b97c5b4f0c01e42d84b0a0f6375a3c385bc32a255eb2359f2c7d41c5077099c2`. The worker lists and checks every other source and predecessor hash in its literal binding table before importing the original helper module.
+The pinned predecessor acceptance hash is `295d2c0cb856204fe7a7a24851ba8fcbdf367d90d7de7d6a539932e59a67e971`. The reused oracle hashes are respectively `f4ea9bf4b5d38a5e6ac9d89cf77c80d2cc22476f4d168e16e8c9ec24543809eb` and `7aa795bb3fa89beccab86c25c28ded8e63c828e7bfd37d551468962bc18045cd`. The step-analysis hash is `b97c5b4f0c01e42d84b0a0f6375a3c385bc32a255eb2359f2c7d41c5077099c2`. The worker lists and checks every other source and predecessor hash in its literal binding table before importing the original helper module.
 
 ## Additional candidate
 

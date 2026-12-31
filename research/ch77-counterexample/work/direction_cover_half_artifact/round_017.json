@@ -8,7 +8,7 @@
   "cnf": {
     "bytes": 420733,
     "clauses": 15734,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_017.cnf",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_017.cnf",
     "sha256": "213c3a6e2129c274b86db33d98d7fa91f2df27bd404a46e7210eff572dc12837",
     "variables": 1625
   },
@@ -5652,7 +5652,7 @@
     ],
     "command": [
       "/opt/homebrew/bin/cadical",
-      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_017.cnf"
+      "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_017.cnf"
     ],
     "finished_monotonic": 359110.0462355,
     "pid": 91617,
@@ -5662,13 +5662,13 @@
     "status": "SATISFIABLE",
     "stderr": {
       "bytes": 0,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_017.sat.stderr",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_017.sat.stderr",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "stdout": {
-      "bytes": 21988,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_017.sat.stdout",
-      "sha256": "e3eea6c3d57def163e73e6af58ff02f9fcaf7f470d367ed335f1becda62b7a8c"
+      "bytes": 22000,
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_017.sat.stdout",
+      "sha256": "8cb2cff9f77bd159bc1df809ade7e31f2c4f8be1d2209cc938e63cd00ac8f5fb"
     }
   },
   "stage": "cut_complete",

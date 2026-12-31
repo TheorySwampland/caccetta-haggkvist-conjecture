@@ -20,7 +20,7 @@
       "-q",
       "-t",
       "10",
-      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_tiling_selector.cnf",
+      "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_tiling_selector.cnf",
       "/dev/fd/3"
     ],
     "external_seconds_limit": 12,

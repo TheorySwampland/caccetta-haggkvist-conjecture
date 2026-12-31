@@ -2,12 +2,12 @@
   "schema": "ch77-kernel-adaptive-supervisor-v1",
   "status": "WORKER_EXITED",
   "frozen": {
-    "supervisor_source_sha256": "954aad1e0eced106cc616e2f459891284ef5babd0b1528d93d061e27dfc3c07b",
+    "supervisor_source_sha256": "8fdce1ee8f517d62d85c68fbc6e841be033b060996d28fb20799bf21afc8540c",
     "supervisor_primitives_sha256": "62048d210052421fc7136374909a6eb663e293464424b6e9221894e425eaec6d",
-    "worker_source_sha256": "f64616782d03097c0107db0ab3f8756e05636fb210e24cf551ba29407f883e65",
-    "worker_protocol_sha256": "29d000d012f85e8a0801ce74156389974591f50c171d7d876417d019197acbe8",
+    "worker_source_sha256": "980031734fc6217123c63271fc2a7591cfa14b5a008c9263af5929dfc978c346",
+    "worker_protocol_sha256": "83a9aabf8a28748a4ec949e9d1b9d00ebc92a68a8c1bdf5de32ee6494e78b9f1",
     "python_version": "3.13.2",
-    "python_executable": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
+    "python_executable": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
     "python_executable_sha256": "b6019173e99ba481ce8a2852ffbf19cdaa9b7352d7e40c92bbd408d47da11b2b",
     "sage_launcher": "/usr/local/bin/sage",
     "sage_launcher_sha256": "9efabd3eb4d5955d119ce0d8b2c5e96d098479f126d46ccb2d3740413a9db1dc",
@@ -17,14 +17,14 @@
     "expected_sage_python_version": "3.14.3",
     "theory_sha256": "140811cae6d4d923119a0bef0914c2bba2a7a628acf6f64f4fb4a38690cde656",
     "step_theory_sha256": "b97c5b4f0c01e42d84b0a0f6375a3c385bc32a255eb2359f2c7d41c5077099c2",
-    "acceptor_source_sha256": "45c0ae79eea456db6b7f1dabb4bc34648d0ab5023468a0a17e1d18a140ebdacc",
+    "acceptor_source_sha256": "e4159e80895c1bf94fc8cf0e8abdfc2a5343c5875a35eb3ae8d002d040197d70",
     "acceptor_protocol_sha256": "aacacb5ae42bde125756d4cc3af1c2eb4f240f7d0ee2ffcbc66488062a963aec",
     "predecessor": {
       "acceptance": {
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_global_accept.json",
-        "sha256": "2539a5d27e649a230b800e43b315d922ed4ec43a28182289c961547fa3333dcb"
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_global_accept.json",
+        "sha256": "295d2c0cb856204fe7a7a24851ba8fcbdf367d90d7de7d6a539932e59a67e971"
       },
-      "artifact_directory": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_global_artifact",
+      "artifact_directory": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_global_artifact",
       "artifact_sha256": {
         "checkpoint.json": "b800f204a74480fdf4c5067b8c7d331606354c529eed516032d5e38c21f66551",
         "controls.json": "a08cda7b21cf690faecf1cf9031e1cf5edcc406745e079858cab0e6247b9c081",
@@ -36,8 +36,8 @@
         "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "stdout.log": "6ae4ab38d98be77ead13e159d4099cbe4d85a86f056c89f551db829d0d280511",
         "step-0001.json": "efefd1e474eb7a3559f1fe5df5302102bfe3e09141edcc201f513b864cdc643d",
-        "supervisor.json": "a860f8113d68500dd58a3f464007d15a8e4ffcd389a9492c180733fe3d217dd7",
-        "terminal.json": "a260ca47eadcae65f7c26085584d42c241a166643a22dc3720233e7fb9e79cbc",
+        "supervisor.json": "abab83cbaae73e190aac7c41a13f3a9e00d48efe78fdb3c0929e9c5e8d83539e",
+        "terminal.json": "4c4e7285b995d63409257c85cb6dfe1bd86bc682356f6a8520073e885874b0c8",
         "worker-result.json": "d8002b42d401d337943b681a8fd85290a527f8fb8f2fba8871eb224c61fb102e"
       },
       "source_bindings": {
@@ -67,13 +67,13 @@
     "argv": [
       "/usr/local/bin/sage",
       "-python",
-      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_adaptive.py",
+      "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_adaptive.py",
       "--output-dir",
-      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_adaptive_artifact",
+      "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_adaptive_artifact",
       "--expect-source-sha256",
-      "f64616782d03097c0107db0ab3f8756e05636fb210e24cf551ba29407f883e65",
+      "980031734fc6217123c63271fc2a7591cfa14b5a008c9263af5929dfc978c346",
       "--expect-protocol-sha256",
-      "29d000d012f85e8a0801ce74156389974591f50c171d7d876417d019197acbe8"
+      "83a9aabf8a28748a4ec949e9d1b9d00ebc92a68a8c1bdf5de32ee6494e78b9f1"
     ],
     "environment_overrides": {
       "DOT_SAGE": "/private/tmp/ch77-kernel-sage",
@@ -108,151 +108,151 @@
       {
         "path": "checkpoint.json",
         "kind": "ATOMIC_WORKER_CHECKPOINT",
-        "sha256": "2fd4a4c5a46354ec926466f0d86f283593128e0c5542f2d2484528a6887eab0b",
+        "sha256": "cab2d9766294c865f0666999d2372c0cf082eef110f24313c897e29aa8bafda0",
         "size_bytes": 5360
       },
       {
         "path": "manifest.json",
         "kind": "IMMUTABLE_WORKER_RECORD",
-        "sha256": "851638d9f21829eb5b4bddf2a782c8c68208a8f01afe87b943bf051364cb8573",
+        "sha256": "79c0412ff41ebd79b6231b78487b088f9cfea96b7c91d2d8a1def738e9073d28",
         "size_bytes": 3057
       },
       {
         "path": "oracle-0002.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "5a25931ecf66fb49af05fa7b66f623f00b68972580229e39ea3297b04f1afdff",
+        "sha256": "a48be1efd10c9c140c79e095548cda90e1963580f5ba86cd06962d7617cb2f1c",
         "size_bytes": 11523
       },
       {
         "path": "oracle-0003.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "594f4c4e1ad0788d4df46fcf4a5ca25c26debdaf180a043a2398793f6524f74b",
+        "sha256": "f86fb956a85039c01cf2cc2a66e19e3f2a4aa922a0750ce46d841e5253007485",
         "size_bytes": 11702
       },
       {
         "path": "oracle-0004.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "d1cfc3db93416be9e4112453b45d92137ab67f92161600c3cc132d42f76cbce6",
+        "sha256": "2e46f588c2355670a596d1aba017a6c97b4758a9d16b112b93059e604a86a8c8",
         "size_bytes": 12972
       },
       {
         "path": "oracle-0005.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "9cf8beacfae47573b45da5a6ccbdba511c351024412f1f11cb068b97d90a86eb",
+        "sha256": "06e0f5b1aa121bd0928a8add914de9c573bab87bd869f399fdf25f7c1f4fd2c0",
         "size_bytes": 12668
       },
       {
         "path": "oracle-0006.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "a541b6428f398c1d140851f3b36b0b298d533f9d819b650bcad51a78aa9c62f7",
+        "sha256": "44a4ee851909303efce8fa79dae1902f7d806913c484c6d1b4ad4f7e3e9bac5d",
         "size_bytes": 13335
       },
       {
         "path": "oracle-0007.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "da8c43dcb535920287fba84fb691d01cd09b26c768c8474958bfd405e6d1df8f",
+        "sha256": "963519aeae60958b10066b8ce579d6b00e9d03cb11dc200ad2fb3e5e9684a2e7",
         "size_bytes": 13079
       },
       {
         "path": "oracle-0008.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "b29669849bccc032f513e9ffa4abf4c2e2fc335bad561ae27a5e058985475e01",
+        "sha256": "89cd6b91301a7d77e25a91b86cdef40a17616018556da19e60086ea5c12d3229",
         "size_bytes": 13938
       },
       {
         "path": "oracle-0009.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "d9585e0adbecd0d9df884dd91607361f3bb880da53f5e018bd6280826b7c6d16",
+        "sha256": "3ed185f7e0a4677fba4e47573fe87335437f9d941836aaa36758507a0af4b4e4",
         "size_bytes": 13800
       },
       {
         "path": "oracle-0010.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "5575a7f8a95e20dffa0fc198e5ab47f39e49df49a09c0d208416ec3510d3f0d4",
+        "sha256": "c62946d27f15656066d452cd14d05b00c7af73a4f7cce25d9d58700e3d6bf412",
         "size_bytes": 14670
       },
       {
         "path": "oracle-0011.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "0502abe7ffacd1b62c2f5bf11d76d62d82353af82584dded5f85f16530688ce5",
+        "sha256": "7f3c24320c6140c47c321c7137ba4e2957e0569c987f7e0f5446f844aedf87ee",
         "size_bytes": 14534
       },
       {
         "path": "oracle-0012.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "460a77256b26a007ca186155deb61369a4dfaecc27983fd28d9583ebfbb3a30c",
+        "sha256": "94b26320f7ca07228b3ed545285b7f7fe1781eb3ad4fcc5113d392be240ef3f1",
         "size_bytes": 15460
       },
       {
         "path": "oracle-0013.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "40b783ba38858848a74341f082bf8e977f0d6f7d0613dc90f0fa5115e519fb7d",
+        "sha256": "80e64605028f5bb6d8d3bee783d738c8265a49274fafe566f05e098f3d3ee537",
         "size_bytes": 15255
       },
       {
         "path": "oracle-0014.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "c066e47a69673e7b5404e207b8c8953d9167b2d4cceee1ebef1def4694436ae9",
+        "sha256": "61117e13625f1a85af9b7e4469c19a3d6bea96732543ec7535d89fd6050e66b1",
         "size_bytes": 16194
       },
       {
         "path": "oracle-0015.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "af4cccba673691c1e570e88915d132a66aa7553aaa63df2a3f161cbe4010918a",
+        "sha256": "318519ba7f2efe3adfd4ea55924a44115f0152ce67683cef59b3210f928c8801",
         "size_bytes": 16024
       },
       {
         "path": "oracle-0016.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "de6d82a1142afdf792e2b2880ceae7920cbb28e5bd98cb9cf7ed0591446cf172",
+        "sha256": "2c5cdaf3f69648050c280bf4207ab717778c60673814cfcd49bfa49eafd5ed4e",
         "size_bytes": 16925
       },
       {
         "path": "oracle-0017.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "f10c51fee4c7cf24d57b90da45e715a4ed48f8fbfd5e1e9f38e2c7788d8ef0c7",
+        "sha256": "3831897fcfa1fa161ffaf0e2dad1d7f16aa44df556f8ff77ea4fa7607ae94cd9",
         "size_bytes": 16854
       },
       {
         "path": "oracle-0018.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "a002d608a4de3113178bd1343c161afd7a7e43023fc332ba4b6027d9fabdfc8a",
+        "sha256": "d45bcf318b1b2f0d096f89fc275ddad8f99acf88c79a0a53b0f166536106726f",
         "size_bytes": 17893
       },
       {
         "path": "oracle-0019.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "cd0508ffc2377dade37b8ed56226889ae45becbd2b19a790e1674d71a88cf0d1",
+        "sha256": "7e93cb8b3d594c19acf1dc81a57a21ff5fb1587e5b882e3c4a4fc2ab551866d4",
         "size_bytes": 17779
       },
       {
         "path": "oracle-0020.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "02125c87f8260c05eca7d17743d92dcb851118c1c5f75b1ef87774d1818ed7b9",
+        "sha256": "16912f14a7a37b461aeeeeac88a05b818150c4de48dc536b2d85745271b9f00f",
         "size_bytes": 18840
       },
       {
         "path": "oracle-0021.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "2602a4cf4646f9512e0f45abd5c9706111b5466cc53865d585eb7fe1847407a8",
+        "sha256": "aff1305840fd187182da7abe2da8ff36f2e7f4dc7399861cf0f6afa4db67e3bd",
         "size_bytes": 18701
       },
       {
         "path": "oracle-0022.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "32f8ae1aad5a4ceebc3c785cdad288dbe2933e97c7d1d8674ad38b8322f5753d",
+        "sha256": "e9d309df01b6fbad3def284d9ccc320e79c2e4bf571f2fe3615cc2f2dc429cda",
         "size_bytes": 19798
       },
       {
         "path": "oracle-0023.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "2a41cd0c8995cf444546f2e77c9df8236e0a71cb5d24e54a208c0375a0cc35c4",
+        "sha256": "c88b7b3e5a055ac23a84f18aa96d652551fa0c7b17626abe68ff8f73ced726e0",
         "size_bytes": 19644
       },
       {
         "path": "oracle-0024.json",
         "kind": "IMMUTABLE_ORACLE",
-        "sha256": "57b64e8f456ffd684e40be1cdb4433b1268a8a00ee8aa6484e15ed53e6e1728b",
+        "sha256": "763148ae2a7db090ff67b6995dfc03f0123b6c54ada252544a481799282202d5",
         "size_bytes": 20774
       },
       {
@@ -264,7 +264,7 @@
       {
         "path": "reuse.json",
         "kind": "IMMUTABLE_WORKER_RECORD",
-        "sha256": "77f6f5788590b32214fd2a9f86ddd7ba7fffbfb8eeab8688c0e56047af753018",
+        "sha256": "401af2c79b12b848bf1d8248c3314d0e81067864b83472e262d26035c7a85dcf",
         "size_bytes": 2857
       },
       {
@@ -294,163 +294,163 @@
       {
         "path": "stdout.log",
         "kind": "WORKER_LOG",
-        "sha256": "8616de3b56f26a6e576d341e6dffeb9198a49d19bab71b39433b56c2d3e36dcf",
+        "sha256": "bce7ecf0d21bd0a306010303c0bc0eaeabd3355dde4ae2e78a16897973819fb0",
         "size_bytes": 1363
       },
       {
         "path": "step-0001.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "3c729b1075e9aff53ba76e1530e013e18165650d92cad4dd8d2b30306134b52c",
+        "sha256": "307cb866a91163ff64e007bab40dd9b444b199558c2ff662184a58d15010ce48",
         "size_bytes": 8093
       },
       {
         "path": "step-0002.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "6ce9d0f875679deba921e17b4e875a9b63abbd7f70c9156673b40d9cc74d6aeb",
+        "sha256": "fe3eeca26699805afd27c67265009d9fe2dd500f9ea44f698984d3c911789ca7",
         "size_bytes": 8746
       },
       {
         "path": "step-0003.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "e7b841da1be64036a3f3488de330fa01b3e8aa3cf100d6494affc13665136c4c",
+        "sha256": "76c2c86dd5c632648f8a338793fd75e5f70b73c41d4a4b34f9b710dcec9707d4",
         "size_bytes": 9316
       },
       {
         "path": "step-0004.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "50e1bab6648993be032c548e635d0019586af8ea0db83b6b4d1f7cbd190a7ed2",
+        "sha256": "1cf9add18dea49ca3ec19d13375cc9db7d896a41c11c00b2c846d664d22e7da4",
         "size_bytes": 9998
       },
       {
         "path": "step-0005.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "cfaf1bc407419c60038deb094b8200baf55b3ba3726cb2d7fa0e9908297cf9e2",
+        "sha256": "95ddd254df3082a25c7982b8a051fe57b7b905fcf4221fd7c3334cfedf9b9bc7",
         "size_bytes": 10211
       },
       {
         "path": "step-0006.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "647f98b21c9317ed8aa9ca2737a20cece3f199e7705bf6d48974b4eb2db9321e",
+        "sha256": "83c8b04ee205fd64ff85705b47db2d790948f30e13cddec5da9f814cca18428b",
         "size_bytes": 10446
       },
       {
         "path": "step-0007.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "8f164df8bf1f323244f5bcd3b1fbc7e5500cb5db08500de68020b139098d8fa3",
+        "sha256": "ab2a82e937a06181640e55ea1f2313133ab56c1bba78b597899b17ffc914e947",
         "size_bytes": 10779
       },
       {
         "path": "step-0008.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "6d63d236e4c162e85b1eddc51cc35280b564c42b86c7de72c8ce50e8e57c1e8b",
+        "sha256": "6d84ac74989d5deeae63b2964649136348d8447e98654d3864a0a64ed80c9801",
         "size_bytes": 11164
       },
       {
         "path": "step-0009.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "9c92a6b258b68f98ce3a8a031aa454f8c66c3f6d12cce400db216567dd0868f6",
+        "sha256": "6ffd78d7be859a80ec2a33b58f1772e648f1c18ff4430f5b755b6163a4ae81f5",
         "size_bytes": 11540
       },
       {
         "path": "step-0010.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "0f51cbf1ad2e3074036d80cda8378d8925d14bfd042db0f8ab07bb8a39642fb9",
+        "sha256": "d5286ac3f5309ca2063c1eac97b5679e9929e8859f5c1dd3ca11272368753f74",
         "size_bytes": 11939
       },
       {
         "path": "step-0011.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "987f23859b2ce8352e678036bb70dfdbe9ee6564429d0ec4267d8262698409ae",
+        "sha256": "71f72d4173d27660541b532e32a236117112927a3c925640d132ed88b7b87201",
         "size_bytes": 12389
       },
       {
         "path": "step-0012.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "32b731536dd1ac775af2186ac4a74d1011ea85a165950cc5baa25eb4318b3a78",
+        "sha256": "c5eece9454ac33db1380836bdac5bda61306ae1a7f201288abbf5bb6e3d10553",
         "size_bytes": 12714
       },
       {
         "path": "step-0013.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "8d5fec1106a945637fb0446d5d2b6d97cc6cefa246f9aaca5dd6f44b3350be32",
+        "sha256": "25945e844a19092677a598bdc2723f46d2a15807e00f49d2e778628c830ef675",
         "size_bytes": 13145
       },
       {
         "path": "step-0014.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "0d7a55f08c08d40ae9662bb73e034ed0fdf78a36d71af11ae4c7a607b5f41c87",
+        "sha256": "2e9c5ae6524a0b5345796e6837ffbaced228ae3d3e5cf5057cf4f25f22b26969",
         "size_bytes": 13543
       },
       {
         "path": "step-0015.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "8d00a8b51438253c3ce80367925a87ef355cbcb893f5983c25358acfb4312811",
+        "sha256": "463d1f699720e1ce4235b26a3d6c93efedf83b4e97ff14603013827a9d6f9d52",
         "size_bytes": 13916
       },
       {
         "path": "step-0016.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "f4a65ddcfdd499690c2f58d7e1b35ede530ea0177bbe7a3e20389ddb85386d12",
+        "sha256": "129e33e549121a65688b4d91056fec2179daa9a6c9eb90c1688842580dc74049",
         "size_bytes": 14334
       },
       {
         "path": "step-0017.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "6306e989742e663902699168525181f8fcc98c72691272dce6d60e5f66228976",
+        "sha256": "f2a0dff54261abf3c81fd7a327f168b7a6464305548874948ec2e49c3fd478d2",
         "size_bytes": 14811
       },
       {
         "path": "step-0018.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "a52a6cb4419130a7be2bbc21888bf27f5c7b496b93c2c8b9b51a7ed6aefefb77",
+        "sha256": "0897269ca47bb2c3de9e2779262a1e5c03af269b3cadc6c73551596041a34509",
         "size_bytes": 15343
       },
       {
         "path": "step-0019.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "0767f8b1100a62a3deee6e4a4a328d7aed148575c39fc7000e1839f687f5a1c8",
+        "sha256": "50ac1860d8a475e207cb262106aba4a949a9c4a5025ba215cfb2bca22e09aa36",
         "size_bytes": 15826
       },
       {
         "path": "step-0020.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "6ba4c65dd456b650bc71c9a45741731a917f9e453b86718355b4cd970b4b7471",
+        "sha256": "8ee1aab054f8f5c78c332532cb40ac7c24ec1a228d90acaf2322b3e0e38ccb46",
         "size_bytes": 16310
       },
       {
         "path": "step-0021.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "92807ea2f182ffba08c4ad86e278de24144036719a958c4411cccf1842139fb8",
+        "sha256": "e0f7040d445ac3fd9386cf7a94e6ab23eb58ff7a5d895ae7af54915148780936",
         "size_bytes": 16825
       },
       {
         "path": "step-0022.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "87ca121c84965c6fcf46268129abcb19b09b1a6499f684ca3dab976dbcd347b0",
+        "sha256": "64d49add07a32edc6ce6512db1c2784fbe5f71c0392ff9578c97f4569f2af6d8",
         "size_bytes": 17322
       },
       {
         "path": "step-0023.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "46592be7344df26e769ea56a6c8432328ebeeb50582cd19de5b77ad125b5b12d",
+        "sha256": "f764a41ee54c06be120e36415572b7ebbd3a00dcb7f957aaaf82e00d91364f14",
         "size_bytes": 17853
       },
       {
         "path": "step-0024.json",
         "kind": "IMMUTABLE_STEP",
-        "sha256": "efb39acbfa981cf72073cd763555af6a28b5e19d7e02376836a2ee13fbca6cc2",
+        "sha256": "b63f19f1642b85572289ca3f62f1b2748461d364f686fa94ff7cb9372dfebe3d",
         "size_bytes": 18322
       },
       {
         "path": "supervisor.json",
         "kind": "IMMUTABLE_SUPERVISOR_METADATA",
-        "sha256": "7240a95da576454c32ecce88292ab47b26318d8f119ecaaf9046a554bfe4efce",
-        "size_bytes": 6110
+        "sha256": "23c60e20ccc6a74026fbca481c38eb723a2b3ca252700e27b5ac97ee34901255",
+        "size_bytes": 6146
       },
       {
         "path": "worker-result.json",
         "kind": "IMMUTABLE_WORKER_RECORD",
-        "sha256": "3d68709911f9f0034cfc27970acc3ad9bad5d2fc879d7805d1f94206fe9d3856",
+        "sha256": "31894b259b85da389fc51f7442457465548053534ce9206bcc1c676824c02585",
         "size_bytes": 1579
       }
     ],
@@ -623,15 +623,15 @@
       "elapsed_worker_seconds": 11.404616874991916,
       "last_commit": {
         "file": "step-0024.json",
-        "sha256": "efb39acbfa981cf72073cd763555af6a28b5e19d7e02376836a2ee13fbca6cc2"
+        "sha256": "b63f19f1642b85572289ca3f62f1b2748461d364f686fa94ff7cb9372dfebe3d"
       },
       "last_complete_oracle": {
         "file": "oracle-0024.json",
-        "sha256": "57b64e8f456ffd684e40be1cdb4433b1268a8a00ee8aa6484e15ed53e6e1728b"
+        "sha256": "763148ae2a7db090ff67b6995dfc03f0123b6c54ada252544a481799282202d5"
       },
       "last_complete_step": {
         "file": "step-0024.json",
-        "sha256": "efb39acbfa981cf72073cd763555af6a28b5e19d7e02376836a2ee13fbca6cc2"
+        "sha256": "b63f19f1642b85572289ca3f62f1b2748461d364f686fa94ff7cb9372dfebe3d"
       },
       "phase": "finished",
       "record_prepared_monotonic_seconds": 353166.461548083,
@@ -727,7 +727,7 @@
         "1/32",
         "1/64"
       ],
-      "protocol_sha256": "29d000d012f85e8a0801ce74156389974591f50c171d7d876417d019197acbe8",
+      "protocol_sha256": "83a9aabf8a28748a4ec949e9d1b9d00ebc92a68a8c1bdf5de32ee6494e78b9f1",
       "python_executable": "/var/tmp/sage-10.9-current/local/bin/python3",
       "python_executable_sha256": "8613b82ac3d429b4ee02d03200da80a1a863b903b71cd54e9bbe65ae6bff3f78",
       "python_version": "3.14.3",
@@ -737,7 +737,7 @@
       "source_bindings": {
         "direction_kernel_global.md": "5b37349ead4e830a6c229d75f11a60fb32ff554d47e0b06e2d5b247267eba992",
         "direction_kernel_global.py": "5fa5c86bf30ec0d89cfb4a0a277faebbb850fb86d2b4adf39fb8ae8b1f5c6213",
-        "direction_kernel_global_accept.json": "2539a5d27e649a230b800e43b315d922ed4ec43a28182289c961547fa3333dcb",
+        "direction_kernel_global_accept.json": "295d2c0cb856204fe7a7a24851ba8fcbdf367d90d7de7d6a539932e59a67e971",
         "direction_kernel_global_artifact/oracle-0000.json": "f4ea9bf4b5d38a5e6ac9d89cf77c80d2cc22476f4d168e16e8c9ec24543809eb",
         "direction_kernel_global_artifact/oracle-0001.json": "7aa795bb3fa89beccab86c25c28ded8e63c828e7bfd37d551468962bc18045cd",
         "direction_kernel_global_artifact/step-0001.json": "efefd1e474eb7a3559f1fe5df5302102bfe3e09141edcc201f513b864cdc643d",
@@ -745,7 +745,7 @@
         "direction_kernel_rounding.md": "140811cae6d4d923119a0bef0914c2bba2a7a628acf6f64f4fb4a38690cde656",
         "direction_kernel_step.md": "b97c5b4f0c01e42d84b0a0f6375a3c385bc32a255eb2359f2c7d41c5077099c2"
       },
-      "source_sha256": "f64616782d03097c0107db0ab3f8756e05636fb210e24cf551ba29407f883e65",
+      "source_sha256": "980031734fc6217123c63271fc2a7591cfa14b5a008c9263af5929dfc978c346",
       "worker_started_monotonic_seconds": 353155.056925583
     },
     "runtime": {
@@ -826,7 +826,7 @@
       "initial_state_sha256": "0962e8bece5e2b59e0601e053b98ed99fc8b9977b90999be2e1f834b4f5945b3",
       "predecessor_acceptance": {
         "file": "direction_kernel_global_accept.json",
-        "sha256": "2539a5d27e649a230b800e43b315d922ed4ec43a28182289c961547fa3333dcb",
+        "sha256": "295d2c0cb856204fe7a7a24851ba8fcbdf367d90d7de7d6a539932e59a67e971",
         "status": "ACCEPTED"
       },
       "record_prepared_monotonic_seconds": 353157.481723458,
@@ -834,7 +834,7 @@
       "source_bindings": {
         "direction_kernel_global.md": "5b37349ead4e830a6c229d75f11a60fb32ff554d47e0b06e2d5b247267eba992",
         "direction_kernel_global.py": "5fa5c86bf30ec0d89cfb4a0a277faebbb850fb86d2b4adf39fb8ae8b1f5c6213",
-        "direction_kernel_global_accept.json": "2539a5d27e649a230b800e43b315d922ed4ec43a28182289c961547fa3333dcb",
+        "direction_kernel_global_accept.json": "295d2c0cb856204fe7a7a24851ba8fcbdf367d90d7de7d6a539932e59a67e971",
         "direction_kernel_global_artifact/oracle-0000.json": "f4ea9bf4b5d38a5e6ac9d89cf77c80d2cc22476f4d168e16e8c9ec24543809eb",
         "direction_kernel_global_artifact/oracle-0001.json": "7aa795bb3fa89beccab86c25c28ded8e63c828e7bfd37d551468962bc18045cd",
         "direction_kernel_global_artifact/step-0001.json": "efefd1e474eb7a3559f1fe5df5302102bfe3e09141edcc201f513b864cdc643d",
@@ -877,15 +877,15 @@
       "full_counterexample_goal_completed": false,
       "last_commit": {
         "file": "step-0024.json",
-        "sha256": "efb39acbfa981cf72073cd763555af6a28b5e19d7e02376836a2ee13fbca6cc2"
+        "sha256": "b63f19f1642b85572289ca3f62f1b2748461d364f686fa94ff7cb9372dfebe3d"
       },
       "last_complete_oracle": {
         "file": "oracle-0024.json",
-        "sha256": "57b64e8f456ffd684e40be1cdb4433b1268a8a00ee8aa6484e15ed53e6e1728b"
+        "sha256": "763148ae2a7db090ff67b6995dfc03f0123b6c54ada252544a481799282202d5"
       },
       "last_complete_step": {
         "file": "step-0024.json",
-        "sha256": "efb39acbfa981cf72073cd763555af6a28b5e19d7e02376836a2ee13fbca6cc2"
+        "sha256": "b63f19f1642b85572289ca3f62f1b2748461d364f686fa94ff7cb9372dfebe3d"
       },
       "record_prepared_monotonic_seconds": 353166.46196325,
       "schema": "kernel-adaptive-v1",

@@ -31,7 +31,7 @@ The driver terminates with `VERIFIED_FIXED_CNF`. Both native processes return no
 | Whole driver through posttermination inventory | 1.6205140000092797 seconds | Separate stages above |
 | Saved-evidence acceptance before serialization | 0.06793025002116337 seconds | 120 seconds including serialization |
 
-There is exactly one generation call, one proof-checker call and one separate acceptance invocation. The acceptor itself invokes no solver or checker. Its status is `CHECKED_SAVED_EVIDENCE`, with both `verified_fixed_cnf` and the original ten-vertex gate exclusion true. Receipt SHA-256 is `2daa31e77a92f78cbc4a6079ac6205639e18168da8c7781615f23433d0c6cf58`; the [driver terminal](direction_sms_proof_artifact/terminal.json) has SHA-256 `ca2a54f6356a16e9e6a2c96b7f486dd1a2e6a36fd4df93b88b06b55fe3f0c5f8`.
+There is exactly one generation call, one proof-checker call and one separate acceptance invocation. The acceptor itself invokes no solver or checker. Its status is `CHECKED_SAVED_EVIDENCE`, with both `verified_fixed_cnf` and the original ten-vertex gate exclusion true. Receipt SHA-256 is `1ba999a26c93874df5879e6d21185ca6dd46a054d40eb1e04437493c3d6fd922`; the [driver terminal](direction_sms_proof_artifact/terminal.json) has SHA-256 `3fb03b143fb5eb91e918019d0aea33ccb7c1e0477eb73f56c201d0a2ad790dbb`.
 
 The new archive contains 13 files and 3,209,314 bytes including its terminal record. Generation and checking observe maxima of 3,192,697 and 3,197,114 bytes respectively under the cumulative 32 MiB allowance. Phase and terminal bookkeeping add bytes after the corresponding live observations; the final actual size is reported separately. No historical archive or audit is modified.
 

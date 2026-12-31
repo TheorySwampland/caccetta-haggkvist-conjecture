@@ -127,27 +127,27 @@
   "parent_observed_seconds_from_ready": 0.041236708,
   "artifacts": {
     "model_text": {
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control_gain.model.pbtxt",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control_gain.model.pbtxt",
       "sha256": "e4a7523b83188eb3cc6f8d8188f4075f866dbc34b0ea16dead11374a76aeab12",
       "bytes": 564052
     },
     "model_binary": {
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control_gain.model.pb",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control_gain.model.pb",
       "sha256": "58b75b17d77f4f09a8207d0b5df747265d3fa6e6bf8241ccded19d36b1340bac",
       "bytes": 114019
     },
     "model_manifest": {
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control_gain.model.json",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control_gain.model.json",
       "sha256": "d2b17a62db3b364748530f78b4f68a9a75063638e5338a26d7f9878e98c7a07a",
       "bytes": 370359
     },
     "response_text": {
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control_gain.response.pbtxt",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control_gain.response.pbtxt",
       "sha256": "b1999157bd6ef05b649ca9dc2dfd28f987196d48dc17c6839c29270e50f5933d",
       "bytes": 84
     },
     "response_binary": {
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control_gain.response.pb",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_switch_synthesis_control_gain.response.pb",
       "sha256": "45e821b60ec9a3a888c63750b3f4e6c2adf557da4e5caa5cd5667a1b38d7ee5d",
       "bytes": 21
     }

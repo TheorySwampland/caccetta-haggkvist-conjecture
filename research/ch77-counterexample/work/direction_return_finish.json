@@ -2,20 +2,20 @@
   "schema": "ch77-return-finish-v1",
   "status": "ROW_LOCAL_MINIMUM",
   "frozen": {
-    "source_sha256": "5f2abbdb879d6782e839a9ee43b67d1d9fb7136b75e26c36c6624c10b0478119",
-    "protocol_sha256": "6956fcae1700f564afbd26758494a9f10c5abd8c972e07d7744974c5bb15b342",
-    "engine_sha256": "47f5f9eefbc723a6eb9a5f8fa02826c1dc2ae99a136c2dbb42dabf300c5b17c1",
-    "engine_protocol_sha256": "8486410a314dac22e35be00b2f3e17112a4b745882e348bbb981f5071ea4b303",
+    "source_sha256": "abbed57081fff3cc435609a569cad2f2126ee25a787fcc1db6424275a05346f9",
+    "protocol_sha256": "b0361a98276c2f304bc2830fcf0b73155915c62d15864c2af7111bf43fb78bb9",
+    "engine_sha256": "ce00497e435f12ba02bbccc8e7edc0f6edfe15b87a69bc73d1b9390ad268a43a",
+    "engine_protocol_sha256": "bf7ceb862dbf2ba29dbf4b176de3cbd0df7c2e3bbb451af176b44518f436fb37",
     "predecessor_result": {
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_return_descent.json",
-      "sha256": "2660814debe0eba2bb5a1a1a7006098cafc3dd51e8f10e95d91125cf787b8651",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_return_descent.json",
+      "sha256": "fff31b540c64dc19405d691adc0571ebba00c2825d686a47f8fc209af55512b4",
       "state_index": 128,
       "adjacency_sha256": "01c9eb88954ff9a705442c5158a7e702b12f96098ebd51dfcb6f368e1e3a2361"
     },
     "predecessor_acceptance": {
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_return_descent_accept.json",
-      "sha256": "9b6805fc2140617883ea7194ee0ee97cf5167578f108bf9069e8bf38f5bc2b66",
-      "source_sha256": "68607e0fbedc13b8d88f2bda10c47cafe846dfaf8ead7bd8441304d2453217c1"
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_return_descent_accept.json",
+      "sha256": "6e716ef620840732284e1747a6df10eb98b413164598dae341f1fad630bbc0ac",
+      "source_sha256": "bf547644c54dac5427f5695781b9e0476756a1a507593a825bc849e82532cde1"
     },
     "K": 11,
     "n": 77,
@@ -35,7 +35,7 @@
     "max_accepted_moves": 1024,
     "wall_seconds": 60,
     "python_version": "3.13.2",
-    "python_executable": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
+    "python_executable": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
     "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
     "solver_calls": 0,
     "restarts": 0,
@@ -47,8 +47,8 @@
   "started_utc": "2026-09-12T16:42:31.189032+00:00",
   "controls": {
     "status": "ACCEPTED_PREDECESSOR",
-    "result_sha256": "2660814debe0eba2bb5a1a1a7006098cafc3dd51e8f10e95d91125cf787b8651",
-    "acceptance_sha256": "9b6805fc2140617883ea7194ee0ee97cf5167578f108bf9069e8bf38f5bc2b66"
+    "result_sha256": "fff31b540c64dc19405d691adc0571ebba00c2825d686a47f8fc209af55512b4",
+    "acceptance_sha256": "6e716ef620840732284e1747a6df10eb98b413164598dae341f1fad630bbc0ac"
   },
   "target": {
     "states": [

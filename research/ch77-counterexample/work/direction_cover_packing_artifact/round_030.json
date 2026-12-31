@@ -8,7 +8,7 @@
   "cnf": {
     "bytes": 126485,
     "clauses": 4952,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_030.cnf",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_030.cnf",
     "sha256": "58602cfe206ebd580495a6994dde3207d07b594dc12d8b8a8917edf031930044",
     "variables": 750
   },
@@ -2504,7 +2504,7 @@
     ],
     "command": [
       "/opt/homebrew/bin/cadical",
-      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_030.cnf"
+      "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_030.cnf"
     ],
     "finished_monotonic": 357575.493244875,
     "pid": 85516,
@@ -2514,13 +2514,13 @@
     "status": "SATISFIABLE",
     "stderr": {
       "bytes": 0,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_030.sat.stderr",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_030.sat.stderr",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "stdout": {
-      "bytes": 7643,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_030.sat.stdout",
-      "sha256": "3d58a4f9865f722e82efe227375d3503d0dffa25e87397159132f973cafbb237"
+      "bytes": 7655,
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_030.sat.stdout",
+      "sha256": "90af01fd97a4ef731c0878f98ef13a3535325348b1a1e6e9418bdb18caa19ae8"
     }
   },
   "stage": "cut_complete",

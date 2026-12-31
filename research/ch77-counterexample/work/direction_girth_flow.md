@@ -16,11 +16,11 @@ The method remains local to the selected graph and row count. The earlier [gate 
 
 The sole initial adjacency is local state 60 of `direction_return_exchange_finish.json`, SHA-256 `0c042256de7404e00249bd320256d03f50434751a002dcc6cb4cc99e83c7d7aa`. The source verifies these immutable dependencies before launch:
 
-* Input result: `9d314d37e28b17da7da6623e936d62b3d1c6b4a363a3bf1ad41b4e4537198dea`.
-* Input acceptance: `026b8eecab84b61c2c3e8fe3cddb392e43d499a7cd26471d7aaf09f75528d75f`.
-* Prior generator source: `f6cb3c0eaccb56a6879da4440b2aed0c64fb59b002f84c6fdea51fd097f42006`.
-* Prior generator protocol: `ba12979dc88e2bd29d116c150e59f0d33dcb43fb825e52df6b5e45b555d18d39`.
-* Prior acceptor source: `cae6a48369715821fb9d92529efe83ca32821dd73b496b71cf49cb12b97f82a6`.
+* Input result: `99cf44a1ac7afb45f39a0f422682c023c5001ea9bb9d0557b132f93df9dbb7f5`.
+* Input acceptance: `bbdb8bfdef140497b823f33cb9c8f10688b949a7e0adfbb4dbd68c3f02d6da6d`.
+* Prior generator source: `5e8042ff4ec2e05bcec604a37d17757551cd9c61b12923de11ddf14bc575b847`.
+* Prior generator protocol: `9bfaa79801a07920916ec8d002e14de986615dbb2d048f584d80c808e48748cf`.
+* Prior acceptor source: `a4deef253c06505c88f8acd7fb7866835a680eebb7e74f80d72f5bf9fcf1a9f8`.
 * New theorem: `da73c3d8544132293b503893e3b1cecbb8f5a892917ee0b3118e958539c7f832`.
 
 The new source and protocol report their own byte hashes at launch. The generator does not bind or import the new acceptor, so there is no circular source-hash dependency. Python version, executable path and executable-byte hash are retained. No prior generator is imported, and no old artifact is modified.

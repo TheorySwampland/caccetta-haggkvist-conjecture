@@ -41,8 +41,8 @@ BASELINE = "2dbf1082ed90d60d0c4cc52fdc378c690680bbf5"
 TARGET = {"n": N, "girth_min": 5, "cover_max": str(BUDGET)}
 LIMITS = {"wall_seconds": 60.0, "byte_cap": MAX_BYTES, "solver_seconds": 45.0}
 OPTIONS = {"time_limit": 45.0, "mip_rel_gap": 0.0, "threads": 1, "parallel": False, "disp": True}
-INPUT_HASHES = {"direction_sms_proof_accept.json": "2daa31e77a92f78cbc4a6079ac6205639e18168da8c7781615f23433d0c6cf58",
-                "sms-thirteen-check.json": "04d806f28ce1467ebeb82c69a34efb0c90c5ef498c473c24acc4bb1f8a0ffb91"}
+INPUT_HASHES = {"direction_sms_proof_accept.json": "1ba999a26c93874df5879e6d21185ca6dd46a054d40eb1e04437493c3d6fd922",
+                "sms-thirteen-check.json": "f4bfd8fd8624fc67353ec816d33a9954ca6755328b091619edb426afefa11c28"}
 SUPERVISING_CHILD = False
 PARENT_SIGNALS = []
 

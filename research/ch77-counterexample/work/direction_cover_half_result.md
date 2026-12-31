@@ -20,7 +20,7 @@ Round 54, the attempted fifty-fifth round, contains only `{round:54, stage:"cnf_
 
 The artifact inventory contains no `.tmp` or `.part` suffix. That filename observation does not make round 54 complete. Progress and round records agree on 54 SAT calls, 108 LP calls and 54 pairs/cuts, with no atomic-checkpoint lag. The 54th cut is saved but has not received a subsequent solver query.
 
-There are 226 artifact files totaling 33,723,900 bytes including the 29,044-byte terminal record. All 54 solver stderr files and the worker stderr are empty. The first queried CNF has 1,455 variables and 9,370 clauses; the last queried one has 1,985 variables and 29,398 clauses. Terminal SHA-256: `e26c42f4c24da4a226d9af00a1d7d05d4c6144e2dfe8a3269038afd582ff05ca`.
+There are 226 artifact files totaling 33,723,900 bytes including the 29,044-byte terminal record. All 54 solver stderr files and the worker stderr are empty. The first queried CNF has 1,455 variables and 9,370 clauses; the last queried one has 1,985 variables and 29,398 clauses. Terminal SHA-256: `9d3aa532466376a2d3144bd0329e947acc433266667082844235a4de5e8dce4f`.
 
 ## Independent acceptance
 
@@ -28,7 +28,7 @@ The sole [independent acceptance](direction_cover_half_accept.json), execution s
 
 All 70,080 local auxiliary assignments passed: 2,880 for pair conjunctions, 23,040 for pair-intersection disjunctions, 13,440 for triple conjunctions with independently derived pair values, and 30,720 for triple-intersection disjunctions. Every saved graph also passed direct checks of all 210 four-owner intersections and all 3,900 half-integral column-load conditions. The 540 learned weighted columns passed 276,480 local truth assignments. All actual full/support girths agree between BFS and Boolean powers, and the compact expansion parameters pass exact arithmetic.
 
-The acceptance record measures `2.351713874959387` seconds before output serialization. Its own 120-second alarm covered exclusive output writing as well; that metric is not a complete wall-time measurement. Acceptance SHA-256: `65191e73d14440b2fbc2d182030d56c4613dd684dea0be75eb135dfa980d3c93`.
+The acceptance record measures `2.351713874959387` seconds before output serialization. Its own 120-second alarm covered exclusive output writing as well; that metric is not a complete wall-time measurement. Acceptance SHA-256: `07c52a86cb9e4562d9b677fb17a3def658bfbf1df6e43a88b044c1f06284b65f`.
 
 Root fully read the worker, supervisor, combined protocol, acceptor and acceptance protocol before the freeze. Independent source and mathematical reviews passed. The four manifest maps and exact OR-clause literal ordering were aligned before execution. All nine frozen source and three tool bindings remained unchanged afterward; the [binding record](direction_cover_half_artifact/bindings.json) retains their bytes and identities. No preflight model, research-source import, solver or separate control execution occurred.
 

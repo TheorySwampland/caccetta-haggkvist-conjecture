@@ -92,7 +92,7 @@
           "dimacs_bytes": 739980,
           "dimacs_sha256": "9aae1c3ade60a973d9a21087541641f5bb17e7a6f9c4445e42ff9c9c9a99befd",
           "cardinality_encoding": "PySAT sequential counter",
-          "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_square.cnf",
+          "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_square.cnf",
           "reconstruct": "Run the same source/environment with --mode target --prepare-only"
         },
         "limit": {
@@ -136,7 +136,7 @@
           "dimacs_bytes": 736594,
           "dimacs_sha256": "41feb473d98c0615e6b372919cf22b2ee59f57b2280c34ed4aaef2f8b7ea83e9",
           "cardinality_encoding": "PySAT sequential counter",
-          "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_square.control6.cnf",
+          "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_square.control6.cnf",
           "reconstruct": "Run the same source/environment with --mode control6 --prepare-only"
         },
         "limit": {
@@ -180,7 +180,7 @@
           "dimacs_bytes": 743040,
           "dimacs_sha256": "a883b2ee6996ee199c5973bc152ebbdfe7caa6f25b70bb3c101a6f2ffd15ecd3",
           "cardinality_encoding": "PySAT sequential counter",
-          "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_square.control7.cnf",
+          "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_square.control7.cnf",
           "reconstruct": "Run the same source/environment with --mode control7 --prepare-only"
         },
         "limit": {
@@ -336,7 +336,7 @@
       "cap_seconds": 60,
       "cap_type": "Soft assertion at matrix multiplication and graph inspection boundaries; not an external deadline.",
       "command": "uv run python work/direction_switch.py",
-      "cwd": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample",
+      "cwd": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample",
       "interpreter_version": null,
       "interpreter_provenance": "Not observed or saved at execution; no inference from project pin.",
       "checker_sha256": "16708aa7b1869ee7887a0d07c8060b11ac6a0feeed73a8eb2300ba4f4544523d",
@@ -387,14 +387,14 @@
     "direction_square.md": "0974c60d5e2e36f857e6635a6f5a92ca4b9b105685246cb3ce20eb94cea3a78b",
     "direction_square.py": "2d5ce3b190ddfd97d2623f9cd69377291f78abf230beea7dc91e1ae771795f32",
     "direction_square.cnf": "9aae1c3ade60a973d9a21087541641f5bb17e7a6f9c4445e42ff9c9c9a99befd",
-    "direction_square.json": "0022a1db583ff5296c56bb36ec1ca78d75082ca462957e88c1d4ca4b95394b60",
+    "direction_square.json": "886d726154c8833652441f136395ca4f583df6e9748523eca63f57e0903d3cbc",
     "direction_square.control6.cnf": "41feb473d98c0615e6b372919cf22b2ee59f57b2280c34ed4aaef2f8b7ea83e9",
-    "direction_square.control6.json": "7386b29b404f7dab330b409a60d774e23fd38f519b5db2dcfc2ddfedcdf9c6a8",
+    "direction_square.control6.json": "36baaf24d1955de0ed10e05bb7ecf9f5d650714c20e3d1c69dcbdf781ed182b0",
     "direction_square.control6.model.json": "71dd90d874eb0a71c513b1daf0a0043bfa155038bb74d2963f9a871c7facf95f",
     "direction_square.control7.cnf": "a883b2ee6996ee199c5973bc152ebbdfe7caa6f25b70bb3c101a6f2ffd15ecd3",
-    "direction_square.control7.json": "a3e005ff72bbf794ce5093061bd3cba7ae8927f1d8233fe0f9f8e52b5d53270c",
+    "direction_square.control7.json": "45815b42e9b4c63ecdcf33e673370907cbc91aff51029b9d577f9cdcc3d19747",
     "direction_square_accept.py": "58227520410f4a7244a216704a990ec398bf2c4787c461b5ae888fb1cdf81ec8",
-    "direction_square_accept.json": "4a5b2120652faff867500a901c10ae8f5a1549a43ca01e5174749f55e88f54da",
+    "direction_square_accept.json": "903d832bd27b41f5f3f8c13091a0c86ef1426bb7d21fae1950ad54ffacb6aa00",
     "direction_square_result.md": "e5cffcf041aff5dc9329ac32d9413bf106fc0a58d405d02856b1a10ef74787ac",
     "direction_switch.md": "f62cee1447c48f96e539f4c40a1ed1cff860e9af4274e538924e29d2c826f400",
     "direction_switch.py": "16708aa7b1869ee7887a0d07c8060b11ac6a0feeed73a8eb2300ba4f4544523d",

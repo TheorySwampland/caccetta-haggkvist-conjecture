@@ -15,7 +15,7 @@ import time
 
 
 HERE = Path(__file__).resolve().parent
-RECEIPT_SHA = "b7dd62b88de77b167a3f1535182a84638efd40a38700be690777626c6f1fa639"
+RECEIPT_SHA = "a7c8e6f82ee591b792ad78b6cde63bb322f75fca015f98f7fde85db882c8cfe1"
 
 
 def require(condition, message):

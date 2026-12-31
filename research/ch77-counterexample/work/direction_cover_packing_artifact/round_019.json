@@ -8,7 +8,7 @@
   "cnf": {
     "bytes": 101924,
     "clauses": 3760,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_019.cnf",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_019.cnf",
     "sha256": "eb48ce4a4ed051955e272a449486bbffe7c289c0a823c20ade10d2696a99fb7a",
     "variables": 640
   },
@@ -2395,7 +2395,7 @@
     ],
     "command": [
       "/opt/homebrew/bin/cadical",
-      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_019.cnf"
+      "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_019.cnf"
     ],
     "finished_monotonic": 357575.214896125,
     "pid": 85505,
@@ -2405,13 +2405,13 @@
     "status": "SATISFIABLE",
     "stderr": {
       "bytes": 0,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_019.sat.stderr",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_019.sat.stderr",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "stdout": {
-      "bytes": 7211,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_019.sat.stdout",
-      "sha256": "31b5e3baedcfbe31d854bcc9dcb53d69f1bd5b8f79f612b1b0c7bd49067fb4b8"
+      "bytes": 7223,
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_019.sat.stdout",
+      "sha256": "3a231fd68112fdcca176f3956b5cb3775a513d0955051d82bbd72e6d5dbc2f47"
     }
   },
   "stage": "cut_complete",

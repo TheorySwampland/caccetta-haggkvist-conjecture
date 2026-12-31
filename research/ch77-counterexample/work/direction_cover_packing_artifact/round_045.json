@@ -8,7 +8,7 @@
   "cnf": {
     "bytes": 154454,
     "clauses": 6326,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_045.cnf",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_045.cnf",
     "sha256": "815a9dcafc96582fd8b3b6e7dac579fcbf10bfd7e2bc8efe42803585be6c443c",
     "variables": 900
   },
@@ -3143,7 +3143,7 @@
     ],
     "command": [
       "/opt/homebrew/bin/cadical",
-      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_045.cnf"
+      "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_045.cnf"
     ],
     "finished_monotonic": 357575.897868583,
     "pid": 85533,
@@ -3153,13 +3153,13 @@
     "status": "SATISFIABLE",
     "stderr": {
       "bytes": 0,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_045.sat.stderr",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_045.sat.stderr",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "stdout": {
-      "bytes": 8639,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_045.sat.stdout",
-      "sha256": "2dc710f77ae5bacbc76b4f0afaa32096eb31581c9487f2afb1a3cef38ab15118"
+      "bytes": 8651,
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_045.sat.stdout",
+      "sha256": "cc0844d621b77e01780313541252a0f407e7341220483e67222a2b5e5ea5799e"
     }
   },
   "stage": "cut_complete",

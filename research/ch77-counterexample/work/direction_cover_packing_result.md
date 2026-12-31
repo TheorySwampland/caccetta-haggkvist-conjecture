@@ -10,7 +10,7 @@ The worker used one fresh CaDiCaL process per complete master and two exact PPL 
 
 The 265-file archive occupies 11,043,609 bytes including `terminal.json`; all 65 stderr files are empty. The first queried CNF has 450 variables and 1,585 clauses; the last has 1,080 variables and 8,759 clauses. The final cut is saved but was not queried. All 64 native solver statuses are SAT; there is no solver UNSAT claim to interpret.
 
-The supervisor's terminal SHA-256 is `db3fac4e235ef5d10d8694b6f1fdb2ba18a75d65380e0891ae2d60cf255c0669`. The nine frozen source and three tool bindings are in [bindings.json](direction_cover_packing_artifact/bindings.json). They were checked before launch, during worker entry and during acceptance, and remained unchanged afterward. Root fully read the selected source and protocol before the freeze. Independent static review accepted the shared-AND semantics, every count and offset, unchanged cleanup and the qualified rejecting-dual observation. No separate preflight model, control, solver or research-source import preceded the run.
+The supervisor's terminal SHA-256 is `816177644c13aecb86441fd43f85bb3e350f65bdc921016d9ef03c5e5bf3d02c`. The nine frozen source and three tool bindings are in [bindings.json](direction_cover_packing_artifact/bindings.json). They were checked before launch, during worker entry and during acceptance, and remained unchanged afterward. Root fully read the selected source and protocol before the freeze. Independent static review accepted the shared-AND semantics, every count and offset, unchanged cleanup and the qualified rejecting-dual observation. No separate preflight model, control, solver or research-source import preceded the run.
 
 ## Independent acceptance
 
@@ -18,7 +18,7 @@ The sole [independent acceptance](direction_cover_packing_accept.json) returned 
 
 The new initialization received 2,880 truth assignments across all 360 conjunction definitions, the eight recorded template assignments, and both complete 450-literal padded controls. Direct neighborhood-intersection checks cover all 210 four-owner subsets of every saved target graph, separately from the auxiliary CNF. The 640 newly learned weighted columns received 83,632 local truth assignments; the predecessor's old fixture suite was not replayed.
 
-The recorded acceptance time before output serialization is `0.6967667079879902` seconds. Its separate 120-second alarm remained active through exclusive output writing; the recorded metric is not the complete acceptance wall time. Acceptance SHA-256: `0ce117a0fcc3ca47eeac0ad380600b529be1a2da5f97c25c07d34f3a5808776d`.
+The recorded acceptance time before output serialization is `0.6967667079879902` seconds. Its separate 120-second alarm remained active through exclusive output writing; the recorded metric is not the complete acceptance wall time. Acceptance SHA-256: `1991376b568f1213a132c782294ed72c0765f385f074a79152f21631d313d637`.
 
 ## Exact outcome
 

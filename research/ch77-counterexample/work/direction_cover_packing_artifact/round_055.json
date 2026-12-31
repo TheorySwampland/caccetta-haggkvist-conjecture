@@ -8,7 +8,7 @@
   "cnf": {
     "bytes": 186511,
     "clauses": 7796,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_055.cnf",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_055.cnf",
     "sha256": "aba19cb90ad50e19bf8b22a6514905794f2d6037cbf98c739dcbd0a7a1ea3966",
     "variables": 1000
   },
@@ -2288,7 +2288,7 @@
     ],
     "command": [
       "/opt/homebrew/bin/cadical",
-      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_055.cnf"
+      "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_055.cnf"
     ],
     "finished_monotonic": 357576.193339,
     "pid": 85543,
@@ -2298,13 +2298,13 @@
     "status": "SATISFIABLE",
     "stderr": {
       "bytes": 0,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_055.sat.stderr",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_055.sat.stderr",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "stdout": {
-      "bytes": 9372,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_055.sat.stdout",
-      "sha256": "bf31af42c6a54d6d6d5912ed827e7129de5efb8434844bfda435dd673d1d03df"
+      "bytes": 9384,
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_055.sat.stdout",
+      "sha256": "551e3fd91e6aade21ae2ecc579e6dbcc0af23563d025a385687bed09d0bcc83b"
     }
   },
   "stage": "cut_complete",

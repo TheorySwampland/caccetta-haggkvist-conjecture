@@ -8,7 +8,7 @@
   "cnf": {
     "bytes": 192966,
     "clauses": 8091,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_058.cnf",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_058.cnf",
     "sha256": "b69510fbbebd81ff7b9369c82c915ae0eb972a7a8a0c9881310cfb6c59e567c8",
     "variables": 1030
   },
@@ -2971,7 +2971,7 @@
     ],
     "command": [
       "/opt/homebrew/bin/cadical",
-      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_058.cnf"
+      "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_058.cnf"
     ],
     "finished_monotonic": 357576.285088166,
     "pid": 85546,
@@ -2981,13 +2981,13 @@
     "status": "SATISFIABLE",
     "stderr": {
       "bytes": 0,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_058.sat.stderr",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_058.sat.stderr",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "stdout": {
-      "bytes": 9184,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_058.sat.stdout",
-      "sha256": "0a89d2c0cf91b2c6bbf7642cb07d505ed0a093b699ce8a2867a88bcd37690bff"
+      "bytes": 9196,
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_058.sat.stdout",
+      "sha256": "29458b15f7fe1f8ebaefd58a374993ccf0f5ffc05dc9ccacda2c6565b2b194fa"
     }
   },
   "stage": "cut_complete",

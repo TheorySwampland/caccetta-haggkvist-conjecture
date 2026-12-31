@@ -8,7 +8,7 @@
   "cnf": {
     "bytes": 5704,
     "clauses": 406,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_003.cnf",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_003.cnf",
     "sha256": "7582073694d39f0fb57cadb4f598f7afbea757f24595c92ba8131bd54916f620",
     "variables": 120
   },
@@ -775,7 +775,7 @@
     ],
     "command": [
       "/opt/homebrew/bin/cadical",
-      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_003.cnf"
+      "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_003.cnf"
     ],
     "finished_monotonic": 355535.652571083,
     "pid": 78547,
@@ -785,13 +785,13 @@
     "status": "SATISFIABLE",
     "stderr": {
       "bytes": 0,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_003.sat.stderr",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_003.sat.stderr",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "stdout": {
-      "bytes": 4514,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_003.sat.stdout",
-      "sha256": "a94e2ac0262f7b5ee0d59bab8b53d884ae4e5d19c943bbc3bdd8554e8118c2e6"
+      "bytes": 4526,
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_003.sat.stdout",
+      "sha256": "d2f79ec12b1cc37902ae06b6549b6246409c03edcb4da3cf36ebab08d96c5fca"
     }
   },
   "stage": "cut_complete",

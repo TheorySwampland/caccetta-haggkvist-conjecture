@@ -16,7 +16,7 @@
   "scc_algorithm": "Kosaraju two-pass DFS",
   "source_and_artifact_sha256": {
     "direction_rectangle.accept.run.json": "aeb84e753369488e30495d0af50c196cafa2d8f753974ffadd831196e3d9b8f5",
-    "direction_rectangle.acceptance.json": "67786d3f8f243dfb7d84a94b6f9032a21ed9648bdcfac9def956cd6c37c54fa5",
+    "direction_rectangle.acceptance.json": "c9ad38d1e27c0f76679e8b552a5f5c9b1a8657fc8a1147a3881e496e330eb3fb",
     "direction_rectangle.graph.json": "f04905b3f5c2ad2cc05d1c6bb1b769a0979666eca4c8b1dbb7f73aafe732155f",
     "direction_rectangle.model.json": "dde67cd311afaba3e65ab538e8898fba76e9e0368f4c160b48d4180a043ff550",
     "direction_rectangle.raw.json": "8f7b483f7080e11f6478328a12c9b70643d77df66ff941d521441f39f80ef45c",

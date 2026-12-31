@@ -1514,8 +1514,8 @@
     "-q",
     "-t",
     "30",
-    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_realization_target.cnf",
-    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_realization_target.drat"
+    "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_realization_target.cnf",
+    "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_realization_target.drat"
   ],
   "solver_seconds_limit": 30,
   "external_seconds_limit": 32,

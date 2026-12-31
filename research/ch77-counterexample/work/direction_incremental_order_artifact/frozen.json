@@ -2,7 +2,7 @@
   "schema": "ch77-incremental-order-v1",
   "frozen_utc": "2026-09-12T15:49:44.234484+00:00",
   "source_sha256": "1e9eea9cd916d221b447e40a840b84247eee0ba08e5e418f80c7a2e4cd95035e",
-  "protocol_sha256": "f228f32f4546696b865458802c54a6643d3055e2793aae19a8c5b97c47c7c5cf",
+  "protocol_sha256": "19c49185ec0586dd8d46a17e43ff32ea3f83946370968ca066bdbe08e2801791",
   "python_version": "3.13.2",
   "python_executable": "/private/tmp/ch77-uv-cache/builds-v0/.tmpyrzOHL/bin/python",
   "python_sat_version": "1.9.dev15",

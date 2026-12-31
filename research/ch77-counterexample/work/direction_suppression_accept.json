@@ -6,7 +6,7 @@
   "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
   "source_sha256": "da6a41e5a8457baa0868fb5016a8794c909997cbd54e67d6b75349cb40ad6675",
   "command": "uv run --python 3.13.2 python work/direction_suppression_accept.py",
-  "cwd": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample",
+  "cwd": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample",
   "limit_seconds": 60,
   "optimizer_calls": 0,
   "generator_imports": 0,

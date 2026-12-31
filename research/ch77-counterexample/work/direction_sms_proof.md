@@ -8,7 +8,7 @@ One ordinary CaDiCaL invocation will attempt a DRAT refutation of the exact fina
 
 ## Fixed input
 
-The mathematical provenance input is [the immutable packing acceptance](direction_sms_packing_accept.json), SHA-256 `115354b6ac698aa3b096903b799654a9f681038ac7031c064db1dab1ec83fc52`. It accepted all 23 saved graph/certificate pairs, 23 rational cuts, 24 supplied formulas and all completed symmetry witnesses. The new driver and acceptor hash-check its complete 129-file archive and frozen source/tool/input bindings, including the nested old four-vertex receipt provenance. They do not rerun the old acceptance, native enumeration, graph search or LP optimization.
+The mathematical provenance input is [the immutable packing acceptance](direction_sms_packing_accept.json), SHA-256 `f7fb6e4bab316a5a213ba3938e48d26abf140c93bf009e44441b58ca35a99652`. It accepted all 23 saved graph/certificate pairs, 23 rational cuts, 24 supplied formulas and all completed symmetry witnesses. The new driver and acceptor hash-check its complete 129-file archive and frozen source/tool/input bindings, including the nested old four-vertex receipt provenance. They do not rerun the old acceptance, native enumeration, graph search or LP optimization.
 
 Reconstruct the final supplied formula by concatenating, in order, the retained base and the 23 retained cut deltas. Its exact dimensions are 725 variables and 6,115 clauses; its serialized bytes have length 124,748 and SHA-256 `0dbf6223042292c85ce1fd0b405567ed3163c27769e8648ebf0a603fee926105`. These are the query-23 bytes already independently accepted; the transient original file was intentionally removed after publication.
 

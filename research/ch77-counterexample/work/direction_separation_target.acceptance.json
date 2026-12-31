@@ -528,7 +528,7 @@
       "ch_threshold": 4,
       "digon_count": 0,
       "digons": [],
-      "input_file": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_separation_target.acceptance.graph.json",
+      "input_file": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_separation_target.acceptance.graph.json",
       "is_ch77_counterexample": false,
       "is_counterexample": false,
       "mode": "general_ch",

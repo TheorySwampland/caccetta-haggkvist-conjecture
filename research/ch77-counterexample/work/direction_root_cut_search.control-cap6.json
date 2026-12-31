@@ -75,7 +75,7 @@
     "maximum_resident_set_size_unit": "bytes on macOS, kibibytes on Linux"
   },
   "raw_drat": {
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_root_cut_search.control-cap6.drat",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_root_cut_search.control-cap6.drat",
     "bytes": 12288,
     "sha256": "a725cb0e1fab61e59873e3332906522949d58b2d04af6a78261e1f5cc42ffe8b",
     "format": "binary DRAT emitted by CaDiCaL195; partial and unflushed if interrupted",
@@ -92,7 +92,7 @@
     "returncode": 0,
     "wall_seconds": 0.04869287501787767,
     "log": {
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_root_cut_search.control-cap6.proof.log",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_root_cut_search.control-cap6.proof.log",
       "bytes": 13230,
       "sha256": "1ca4a80d01e890fea5e31acd68ebc85f51b197cf4ee6f83b40f4daf7c62ecd37"
     }

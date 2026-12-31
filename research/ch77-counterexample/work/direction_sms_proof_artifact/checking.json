@@ -3,20 +3,20 @@
   "cap_observation": null,
   "command": [
     "/Users/Reiko/.local/bin/drat-trim",
-    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_proof_artifact/input.cnf",
-    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_proof_artifact/proof.drat"
+    "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_proof_artifact/input.cnf",
+    "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_proof_artifact/proof.drat"
   ],
   "deadline_monotonic": 370984.218446125,
   "error": null,
   "finished_monotonic": 370864.868508083,
   "input_after": {
     "bytes": 156750,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_proof_artifact/input.cnf",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_proof_artifact/input.cnf",
     "sha256": "0c4c126d627f047502f05d6a75efa273d7a96bfd1e631b66faee979644110eb2"
   },
   "input_before": {
     "bytes": 156750,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_proof_artifact/input.cnf",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_proof_artifact/input.cnf",
     "sha256": "0c4c126d627f047502f05d6a75efa273d7a96bfd1e631b66faee979644110eb2"
   },
   "input_unchanged": true,
@@ -38,12 +38,12 @@
   },
   "proof_after": {
     "bytes": 2896388,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_proof_artifact/proof.drat",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_proof_artifact/proof.drat",
     "sha256": "13fded65e88dcef997dd4978b286928541adf9e01ff100385d501598474073f8"
   },
   "proof_before": {
     "bytes": 2896388,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_proof_artifact/proof.drat",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_proof_artifact/proof.drat",
     "sha256": "13fded65e88dcef997dd4978b286928541adf9e01ff100385d501598474073f8"
   },
   "proof_unchanged": true,
@@ -55,12 +55,12 @@
   "status": "NORMAL_RETURN",
   "stderr": {
     "bytes": 0,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_proof_artifact/checking.stderr",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_proof_artifact/checking.stderr",
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   "stdout": {
     "bytes": 456,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_proof_artifact/checking.stdout",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_sms_proof_artifact/checking.stdout",
     "sha256": "460933df3002920740068fae25d87cd1db12d063129997037b76a55688c70af3"
   },
   "term_grace_seconds": 1.0,

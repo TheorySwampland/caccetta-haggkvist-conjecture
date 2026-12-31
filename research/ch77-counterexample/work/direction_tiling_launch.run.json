@@ -4,7 +4,7 @@
     "direction_tiling_launch.acceptance.json": "811e50a3e50aadaf617f34bd74e975370bede4a26732b4145146f91bcb9f16b5",
     "direction_tiling_launch.candidate.json": "bf42c12f6e420f346705f3bdb15ba670f45d4a9e825139b6af3fd3dd8f840f05",
     "direction_tiling_launch.drat": "431dd0b39452eb60228492c68b2e7a3cf01274dec49785076191c00fa3b04b4b",
-    "direction_tiling_launch.run.reserved.json": "3edabeddf68d69bdc8c596826e91bf7128d63f719f61bccc354ec5af55935bb9",
+    "direction_tiling_launch.run.reserved.json": "bc57a250b9f8d53a83e02f5b25cc7ed541575a1392c0f716d6f972ff3899fe9c",
     "direction_tiling_launch.solver.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "direction_tiling_launch.solver.stdout": "42fb693fafb6a01358deef74898a45e606ba4e9393229cf3a6196978b37a9b6a",
     "direction_tiling_selector.cnf": "ded8154f963fcb553d78e7ef0b865f84b28cb84395f637831d3f2232cf2b1125"
@@ -15,7 +15,7 @@
   "independent_review_sha256": "971102b2028b7963a4abfcbb296ac9829b58ea0bcf3f162058728bf6569438ef",
   "maximum_actual_search_trials": 1,
   "ordinary_cover_optimum": "24/7",
-  "original_launch_sha256": "7fb23683cec3c3fed5d31319758a8043d74f355a0800579e18291e61fa2d6e40",
+  "original_launch_sha256": "7ce61dc095900f9f80721cfecf83875472d9ac3b17255bf8f25748ae5c889723",
   "original_process_invocations": 1,
   "preparation_sha256": "e93f72634809fb2931b0c2e79a78147cc19c36e9f4d1a9349448d4cda2f565c2",
   "prior_launch_started_search": false,
@@ -37,8 +37,8 @@
       "-q",
       "-t",
       "10",
-      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_tiling_selector.cnf",
-      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_tiling_launch.drat"
+      "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_tiling_selector.cnf",
+      "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_tiling_launch.drat"
     ],
     "external_seconds_limit": 12,
     "external_timeout": false,

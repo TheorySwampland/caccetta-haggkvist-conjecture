@@ -47,7 +47,7 @@
     "dimacs_bytes": 743040,
     "dimacs_sha256": "a883b2ee6996ee199c5973bc152ebbdfe7caa6f25b70bb3c101a6f2ffd15ecd3",
     "cardinality_encoding": "PySAT sequential counter",
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_square.control7.cnf",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_square.control7.cnf",
     "reconstruct": "Run the same source/environment with --mode control7 --prepare-only"
   },
   "limit": {

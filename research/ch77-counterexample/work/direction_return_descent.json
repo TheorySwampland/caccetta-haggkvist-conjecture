@@ -2,16 +2,16 @@
   "schema": "ch77-return-descent-v1",
   "status": "MOVE_LIMIT",
   "frozen": {
-    "source_sha256": "47f5f9eefbc723a6eb9a5f8fa02826c1dc2ae99a136c2dbb42dabf300c5b17c1",
-    "protocol_sha256": "8486410a314dac22e35be00b2f3e17112a4b745882e348bbb981f5071ea4b303",
+    "source_sha256": "ce00497e435f12ba02bbccc8e7edc0f6edfe15b87a69bc73d1b9390ad268a43a",
+    "protocol_sha256": "bf7ceb862dbf2ba29dbf4b176de3cbd0df7c2e3bbb451af176b44518f436fb37",
     "input_model": {
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_incremental_complete_artifact/target/model-0032.json.gz",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_incremental_complete_artifact/target/model-0032.json.gz",
       "gzip_sha256": "910300dcbf106309780477af8f7915cecab437de7dbefbf97f737e94b3e2c0b9",
       "adjacency_sha256": "1395b46b52e88a970b8c042432c73a6002dea60982d84a448c0b12337f54d36c"
     },
     "predecessor_acceptance": {
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_incremental_complete_accept.json",
-      "sha256": "83c154475f5b616868c98cf730deac6945323d5a3110cd4c282942960e882117"
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_incremental_complete_accept.json",
+      "sha256": "87d19f5cb6d0d1d92b191aee8e83143f8e8241e2124a190314c89bf2df0d5a88"
     },
     "K": 11,
     "trace_lengths": [
@@ -31,7 +31,7 @@
     "max_accepted_moves": 128,
     "wall_seconds": 60,
     "python_version": "3.13.2",
-    "python_executable": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
+    "python_executable": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
     "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
     "solver_calls": 0,
     "restarts": 0,

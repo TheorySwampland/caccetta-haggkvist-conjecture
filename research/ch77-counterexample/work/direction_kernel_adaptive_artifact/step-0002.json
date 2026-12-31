@@ -454,12 +454,12 @@
   "input_state_sha256": "46ed75edde4fb07f0b4fa77b9f4e333352920f1f09234f3d1228b474cea564c0",
   "oracle": {
     "file": "oracle-0002.json",
-    "sha256": "5a25931ecf66fb49af05fa7b66f623f00b68972580229e39ea3297b04f1afdff"
+    "sha256": "a48be1efd10c9c140c79e095548cda90e1963580f5ba86cd06962d7617cb2f1c"
   },
   "oracle_gap": "16858094625/2097152",
   "previous_commit": {
     "file": "step-0001.json",
-    "sha256": "3c729b1075e9aff53ba76e1530e013e18165650d92cad4dd8d2b30306134b52c"
+    "sha256": "307cb866a91163ff64e007bab40dd9b444b199558c2ff662184a58d15010ce48"
   },
   "record_prepared_monotonic_seconds": 353158.00846075,
   "schema": "kernel-adaptive-v1"

@@ -8,7 +8,7 @@
   "cnf": {
     "bytes": 199322,
     "clauses": 8375,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_060.cnf",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_060.cnf",
     "sha256": "229ea5bc1b98ea12566722c28ed2ca781ee3e1bbc5b317b83567858f9f0ff72d",
     "variables": 1050
   },
@@ -3009,7 +3009,7 @@
     ],
     "command": [
       "/opt/homebrew/bin/cadical",
-      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_060.cnf"
+      "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_060.cnf"
     ],
     "finished_monotonic": 357576.354602833,
     "pid": 85548,
@@ -3019,13 +3019,13 @@
     "status": "SATISFIABLE",
     "stderr": {
       "bytes": 0,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_060.sat.stderr",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_060.sat.stderr",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "stdout": {
-      "bytes": 9732,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_060.sat.stdout",
-      "sha256": "6bc8d3d2fbbf203024d5f27f2d4980831723b56b0659b66ced5560249fb13cb7"
+      "bytes": 9744,
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_060.sat.stdout",
+      "sha256": "6a6330f4ffd5ab29bb0ed751c048105134cff3ab79f4f815c6e26e9c3e448420"
     }
   },
   "stage": "cut_complete",

@@ -167,15 +167,15 @@
   "elapsed_worker_seconds": 11.404616874991916,
   "last_commit": {
     "file": "step-0024.json",
-    "sha256": "efb39acbfa981cf72073cd763555af6a28b5e19d7e02376836a2ee13fbca6cc2"
+    "sha256": "b63f19f1642b85572289ca3f62f1b2748461d364f686fa94ff7cb9372dfebe3d"
   },
   "last_complete_oracle": {
     "file": "oracle-0024.json",
-    "sha256": "57b64e8f456ffd684e40be1cdb4433b1268a8a00ee8aa6484e15ed53e6e1728b"
+    "sha256": "763148ae2a7db090ff67b6995dfc03f0123b6c54ada252544a481799282202d5"
   },
   "last_complete_step": {
     "file": "step-0024.json",
-    "sha256": "efb39acbfa981cf72073cd763555af6a28b5e19d7e02376836a2ee13fbca6cc2"
+    "sha256": "b63f19f1642b85572289ca3f62f1b2748461d364f686fa94ff7cb9372dfebe3d"
   },
   "phase": "finished",
   "record_prepared_monotonic_seconds": 353166.461548083,

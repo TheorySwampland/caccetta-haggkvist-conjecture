@@ -8,7 +8,7 @@
   "cnf": {
     "bytes": 4564,
     "clauses": 332,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_001.cnf",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_001.cnf",
     "sha256": "54509f832723873f5b9a01224c77ac2625242c4f011efea5c7ae59c04ffd61b5",
     "variables": 100
   },
@@ -729,7 +729,7 @@
     ],
     "command": [
       "/opt/homebrew/bin/cadical",
-      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_001.cnf"
+      "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_001.cnf"
     ],
     "finished_monotonic": 355535.62123175,
     "pid": 78545,
@@ -739,13 +739,13 @@
     "status": "SATISFIABLE",
     "stderr": {
       "bytes": 0,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_001.sat.stderr",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_001.sat.stderr",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "stdout": {
-      "bytes": 4143,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_001.sat.stdout",
-      "sha256": "eab546b336c8fa9d78b906ee16113bc8f54e62a6c72025e92693dfbef811af00"
+      "bytes": 4155,
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_001.sat.stdout",
+      "sha256": "be2cf62c5359d2ecab3f69c2ce8c4467f401e2c40477e2457d7281f18a9d3751"
     }
   },
   "stage": "cut_complete",

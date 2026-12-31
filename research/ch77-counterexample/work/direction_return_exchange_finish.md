@@ -19,8 +19,8 @@ The driver verifies the following immutable files before importing the original 
 * [Engine](direction_return_exchange_run.py): `330cf2ea36f072b458dcdb1569dad4d90b977f47e6bf2c6feb7d8cc45116fd50`.
 * [Original protocol](direction_return_exchange_run.md): `37d06c1afc9c87d0f15c2369e1e5b8ec7514830919131e35172b4b14d296e65b`.
 * [Theory](direction_return_exchange.md): `6101891ab1395abe2a349adf32d366d45bbd5a606d41df69957633c3f4ab1591`.
-* [Predecessor result](direction_return_exchange_run.json): `9a85c153f540be51a00098406361af333059b6180f2ee720a2a7b80d541500b0`.
-* [Predecessor acceptance](direction_return_exchange_accept.json): `2d918ed7ffa2d302b3ebc76cea7c36618aed7cee692a003b99b0b261e0f1e43a`.
+* [Predecessor result](direction_return_exchange_run.json): `9ab30ea1852e2fb9dbd60a22ee18ddc6186250a3eb2bb09d0fec3b67651a400b`.
+* [Predecessor acceptance](direction_return_exchange_accept.json): `94500604f86853ab97f6641ee9ee59923db690a02ab140e29e7e82c5244a8423`.
 * [Original acceptor source](direction_return_exchange_accept.py): `354a091e669323b8d32f0fae961792490105dc143543ee14419c1dc1db49e33b`.
 
 The import uses `importlib`. The only in-memory engine override is `engine.MAX_MOVES = 341`; all mathematical routines and the constants \(n=77,r=7,K=11\) remain unchanged. The driver calls `engine.descend` once. It never invokes the matching constructor or semantic controls. Their accepted predecessor records are referenced directly, with no new control or construction duration claimed.

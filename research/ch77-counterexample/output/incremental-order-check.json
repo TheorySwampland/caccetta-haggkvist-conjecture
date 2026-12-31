@@ -127,7 +127,7 @@
         "status": "ACCEPTED"
       },
       "comparison": {
-        "acceptance_sha256": "83c154475f5b616868c98cf730deac6945323d5a3110cd4c282942960e882117",
+        "acceptance_sha256": "87d19f5cb6d0d1d92b191aee8e83143f8e8241e2124a190314c89bf2df0d5a88",
         "artifact_files_checked": 312,
         "assignment_clause_checks": 12064820,
         "blocks": 248,
@@ -179,7 +179,7 @@
       "created_utc": "2026-09-12T16:00:48.062194+00:00",
       "finished_utc": "2026-09-12T16:00:55.946425+00:00",
       "frozen_record": "direction_incremental_complete_artifact/frozen.json",
-      "frozen_record_sha256": "a94f9a5ee1437edd616492da21b6de65bedbf484cf33847b79b4fbe959b6428c",
+      "frozen_record_sha256": "8553260f8b36bc5b80fd619a914d130cce7a0d5635fca42c1c845c35a7ab4b26",
       "instance": {
         "control11": {
           "checked_input_refutation_units": 305,
@@ -303,9 +303,9 @@
       },
       "manifest": "direction_incremental_complete_artifact/manifest.json",
       "protocol": "direction_incremental_complete.md",
-      "protocol_sha256": "ad29c287e1bcba2a5f058acdc0316e52d18c7f575139b55c54d479d0660dd079",
+      "protocol_sha256": "1e8d14a300214a7b1b456d8265a20e9ddd1181107ea6f43223bad3b4e2a73430",
       "source": "direction_incremental_complete.py",
-      "source_sha256": "d0739c92f3cd2422c1ee9d87808f3ae3fed60ea9b1495cf286fc6461d235fd09"
+      "source_sha256": "334c28b2380276404d2dfedba985ab019d6d50d4f70aa9e0d33f851ac8c9ad8e"
     },
     "order": {
       "acceptance": {
@@ -330,7 +330,7 @@
         "status": "ACCEPTED"
       },
       "comparison": {
-        "acceptance_sha256": "c946d72f25889d9f29003871b7e062422f9bb99d14bbe3c001109733b8bad910",
+        "acceptance_sha256": "36afbbc6f6b5a9a0d8674236fcc2b6950528fa7be31e38914933ca95370cbcc6",
         "artifact_files_checked": 312,
         "assignment_clause_checks": 12042378,
         "blocks": 248,
@@ -387,7 +387,7 @@
       "created_utc": "2026-09-12T15:49:44.761308+00:00",
       "finished_utc": "2026-09-12T15:49:53.929828+00:00",
       "frozen_record": "direction_incremental_order_artifact/frozen.json",
-      "frozen_record_sha256": "473bc8324600370ddcf01fbf34909239f076c8df4a0e82178a8541347d482882",
+      "frozen_record_sha256": "bb025cc60e2ed88d68dff1dd04152b73e6c080757f1e5d0594d9d5ff84c731cb",
       "instance": {
         "control11": {
           "checked_input_refutation_units": 305,
@@ -508,7 +508,7 @@
       },
       "manifest": "direction_incremental_order_artifact/manifest.json",
       "protocol": "direction_incremental_order.md",
-      "protocol_sha256": "f228f32f4546696b865458802c54a6643d3055e2793aae19a8c5b97c47c7c5cf",
+      "protocol_sha256": "19c49185ec0586dd8d46a17e43ff32ea3f83946370968ca066bdbe08e2801791",
       "source": "direction_incremental_order.py",
       "source_sha256": "1e9eea9cd916d221b447e40a840b84247eee0ba08e5e418f80c7a2e4cd95035e"
     }
@@ -530,11 +530,11 @@
     "direction.md": "f8d0e7c454719ace1d5ede24dd28f40c865b7885f7cee5d701976b6b60647879",
     "direction_dag_suppression.md": "146316a3b61796f8e9dc45f21a3cfba926f438aa0873ce4313191d83ee7dbb83",
     "direction_exact.md": "dd96e36cfe4df95f8556cadb584e8f94ec3ad36532e231b95e043c299bb538c8",
-    "direction_incremental_comparison.json": "5abfd5cd36e146f6a543d68f56f882d56f1761cccb7ef2c912fa519a9ec5cbcd",
+    "direction_incremental_comparison.json": "b45c2c46392b80f0a0a2d1243464a8b2f77c150a742a28f07d257702916a609c",
     "direction_incremental_comparison.py": "e041b249b781b68890b2a61d3b4b95d685123dca235ccfd2cb28a8b114b7c856",
-    "direction_incremental_complete.md": "ad29c287e1bcba2a5f058acdc0316e52d18c7f575139b55c54d479d0660dd079",
-    "direction_incremental_complete.py": "d0739c92f3cd2422c1ee9d87808f3ae3fed60ea9b1495cf286fc6461d235fd09",
-    "direction_incremental_complete_accept.json": "83c154475f5b616868c98cf730deac6945323d5a3110cd4c282942960e882117",
+    "direction_incremental_complete.md": "fbe1b673e61ef890370d51e59c1e97612ae63f9bfb42620b37eec9c3e5f0d40d",
+    "direction_incremental_complete.py": "334c28b2380276404d2dfedba985ab019d6d50d4f70aa9e0d33f851ac8c9ad8e",
+    "direction_incremental_complete_accept.json": "87d19f5cb6d0d1d92b191aee8e83143f8e8241e2124a190314c89bf2df0d5a88",
     "direction_incremental_complete_accept.py": "0f0c72cd502f8fcec2ab103df3fcb590a78daf7c818131ef7b57f3f445e72a8f",
     "direction_incremental_complete_artifact/control11/checkpoint.json": "ee5539a55b68ad20838a7ed115c7a86135ccb197abda33188520dd7f577a63ee",
     "direction_incremental_complete_artifact/control11/encoding.json": "930779ba7d6ec7126181db68300bfec7d78f8c3dff1ff14b776c2118072b9402",
@@ -555,10 +555,10 @@
     "direction_incremental_complete_artifact/control12/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "direction_incremental_complete_artifact/control12/stdout.log": "27fa1b6329c480476dc69e14e44a200680a3f638da188ded34f20eaa9e47d4d6",
     "direction_incremental_complete_artifact/control12/wrapper.json": "972cfb8b9096880414bc73e1229d19fc140902ff7dec67e5db31a8beb9625f29",
-    "direction_incremental_complete_artifact/frozen.json": "a94f9a5ee1437edd616492da21b6de65bedbf484cf33847b79b4fbe959b6428c",
-    "direction_incremental_complete_artifact/frozen.protocol.md": "ad29c287e1bcba2a5f058acdc0316e52d18c7f575139b55c54d479d0660dd079",
-    "direction_incremental_complete_artifact/frozen.source.py": "d0739c92f3cd2422c1ee9d87808f3ae3fed60ea9b1495cf286fc6461d235fd09",
-    "direction_incremental_complete_artifact/manifest.json": "b3e6a4b24907d21b2efcc2491b881c57e478b10a509d9e0ac9caa8d66bf69089",
+    "direction_incremental_complete_artifact/frozen.json": "8553260f8b36bc5b80fd619a914d130cce7a0d5635fca42c1c845c35a7ab4b26",
+    "direction_incremental_complete_artifact/frozen.protocol.md": "1e8d14a300214a7b1b456d8265a20e9ddd1181107ea6f43223bad3b4e2a73430",
+    "direction_incremental_complete_artifact/frozen.source.py": "334c28b2380276404d2dfedba985ab019d6d50d4f70aa9e0d33f851ac8c9ad8e",
+    "direction_incremental_complete_artifact/manifest.json": "5b265a61b2de298c976d269e14f52ae8b7b6143ca8e5b22317e1cad5c07c63e8",
     "direction_incremental_complete_artifact/target/block-0001.json": "e42ab4a1e9eaea1d50a03038078d22fd8360792cb45527ac1ca2b0ea68138f56",
     "direction_incremental_complete_artifact/target/block-0002.json": "0ae00de4fa1d42bb03daf056e2d0914dda06c7802aa1313323a9973f4a6d8153",
     "direction_incremental_complete_artifact/target/block-0003.json": "0e962bd60133f72955fc2c855f6104766b95f440015f4c412d3a940201e038fb",
@@ -850,7 +850,7 @@
     "direction_incremental_complete_artifact/target/wrapper.json": "befe98d686e0472b420499614472ddc61bd86d32cad7a6e9ad4c4b8c15c3427e",
     "direction_incremental_order.md": "f228f32f4546696b865458802c54a6643d3055e2793aae19a8c5b97c47c7c5cf",
     "direction_incremental_order.py": "1e9eea9cd916d221b447e40a840b84247eee0ba08e5e418f80c7a2e4cd95035e",
-    "direction_incremental_order_accept.json": "c946d72f25889d9f29003871b7e062422f9bb99d14bbe3c001109733b8bad910",
+    "direction_incremental_order_accept.json": "36afbbc6f6b5a9a0d8674236fcc2b6950528fa7be31e38914933ca95370cbcc6",
     "direction_incremental_order_accept.py": "937c49a4036e2f2d76be8e7a78ea74f9145c23de6ba432af540b64788b312d4f",
     "direction_incremental_order_artifact/control11/checkpoint.json": "02525374c3bad3bf577fdb40c4c62d5ef379a7771d88d3f67c8e2a3576dc7ead",
     "direction_incremental_order_artifact/control11/encoding.json": "1c39e1b64e9e7909053a04b85380ce7677c3140801dbdaf991b3b23fec1d165f",
@@ -871,10 +871,10 @@
     "direction_incremental_order_artifact/control12/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "direction_incremental_order_artifact/control12/stdout.log": "609819b58cefd103bd236ada6989faf86e9ef4d40a4e3da5123b92aeb059e255",
     "direction_incremental_order_artifact/control12/wrapper.json": "e06de83ceacd7c0617e3d02b9f3defc6ef6fd7609055bfba70a11be45a16444b",
-    "direction_incremental_order_artifact/frozen.json": "473bc8324600370ddcf01fbf34909239f076c8df4a0e82178a8541347d482882",
-    "direction_incremental_order_artifact/frozen.protocol.md": "f228f32f4546696b865458802c54a6643d3055e2793aae19a8c5b97c47c7c5cf",
+    "direction_incremental_order_artifact/frozen.json": "bb025cc60e2ed88d68dff1dd04152b73e6c080757f1e5d0594d9d5ff84c731cb",
+    "direction_incremental_order_artifact/frozen.protocol.md": "19c49185ec0586dd8d46a17e43ff32ea3f83946370968ca066bdbe08e2801791",
     "direction_incremental_order_artifact/frozen.source.py": "1e9eea9cd916d221b447e40a840b84247eee0ba08e5e418f80c7a2e4cd95035e",
-    "direction_incremental_order_artifact/manifest.json": "a808fe8c92e88a726b9f1d98d0e394eee91a12789ee51c57486e60fc056437fa",
+    "direction_incremental_order_artifact/manifest.json": "4401a7c59f7d7da0011a49058c853ea6704b17878ec9ad0255192f95d9e07ecd",
     "direction_incremental_order_artifact/target/block-0001.json": "2c72b9e8a1a29a5a8f3140adc29ca6c4f9e9cc803d307f690315df6c818c489c",
     "direction_incremental_order_artifact/target/block-0002.json": "d0fd4086ae80eb42e4d99463b99a1687da771ffbca010322ce64334f33d5bf8b",
     "direction_incremental_order_artifact/target/block-0003.json": "a7adeee346cf0dc97b130ef983a3a330dc24941bec28dc9119dc0969b88a683d",
@@ -1164,7 +1164,7 @@
     "direction_incremental_order_artifact/target/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "direction_incremental_order_artifact/target/stdout.log": "1d588e256a91cb461c9bb4277973540feaef63b2434fca79e7f7142b5224a5c1",
     "direction_incremental_order_artifact/target/wrapper.json": "f347daca79cea8288d6d0717ebc3759de7b833a30d891da5ed52c1017bc64c86",
-    "direction_incremental_order_diagnosis.json": "e4b9ff20d3a06fe9031019983b341d6a2513d1f3d914456b56f94672979947f2",
+    "direction_incremental_order_diagnosis.json": "f41d9025bd23fd94f1c24507b1857895786a31395d8c620decd497ab6073e6ee",
     "direction_incremental_order_diagnosis.py": "5eab48c18f5354e4a91246fb84a78855eaab484d671063efdd7acaad7cf3980c",
     "direction_incremental_order_result.md": "9ce7305a3e8a8880703c87531c76da6df9c7630494e2891c07b805a14692fa63",
     "direction_incremental_order_review.md": "9fcd9e4e60b2c7a8d1cc527277fe6dda0a5245867b795d142e41c82b407d3203",

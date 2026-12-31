@@ -2,7 +2,7 @@
   "date": "2026-09-12",
   "fixed_domain": "Literal H3(4), one explicit 300-edge complement, one two-module regularization, one outer C4 product, and one fixed two-clone permutation deletion. No parameter search or optimizer.",
   "command": "uv run python research/ch77-counterexample/work/direction_positive_cut_lex.py",
-  "cwd": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture",
+  "cwd": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture",
   "python_version": "3.14.6",
   "python_implementation": "CPython",
   "source_sha256": "461988afe7d208be6fc1315ce0cdbf87f4a34f50b599ccd56bccb853796af49a",

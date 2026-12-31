@@ -377,7 +377,7 @@
   "binary_format_source": "https://github.com/marijnheule/drat-trim/blob/2e3b2dc0ecf938addbd779d42877b6ed69d9a985/README.md#binary-drat-format",
   "source_sha256": {
     "direction_realization_trace.py": "e3dfcf31427ef5511283c66d36e4b8c1a50c76240ca9233918f3f00508753d9d",
-    "direction_realization_target.json": "845ad084f89ea24b883e330dc8f114556e94018eb3610f32f49828efea32e390",
+    "direction_realization_target.json": "97d0dd7917f9d42a4ad0dcf70adde3129ff063545aa0495b4dccaa9a6dc83f4a",
     "direction_realization.py": "6ccfc39bf1fff5ac7bf1066cbd24790f04dea35238697894a0ccf27f5ee91dbe"
   },
   "original_artifact_sha256": {

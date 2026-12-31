@@ -8,7 +8,7 @@
   "cnf": {
     "bytes": 18588,
     "clauses": 1229,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_025.cnf",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_025.cnf",
     "sha256": "c6dd5a4db29dfa7b3750a651a9bb2e68bc6f543a0f99ce31f039896bd6a7a104",
     "variables": 340
   },
@@ -996,7 +996,7 @@
     ],
     "command": [
       "/opt/homebrew/bin/cadical",
-      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_025.cnf"
+      "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_025.cnf"
     ],
     "finished_monotonic": 355536.010490416,
     "pid": 78580,
@@ -1006,13 +1006,13 @@
     "status": "SATISFIABLE",
     "stderr": {
       "bytes": 0,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_025.sat.stderr",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_025.sat.stderr",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "stdout": {
-      "bytes": 5571,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_025.sat.stdout",
-      "sha256": "4819ae3eec0059790bf8788da00b2ee22ec81b26f93e9f00e123c47167dec8d6"
+      "bytes": 5583,
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_dual_artifact/round_025.sat.stdout",
+      "sha256": "3597cbf07469b1682ee4472e8c8022b57297c60ce0062843f9ff72017496c01b"
     }
   },
   "stage": "cut_complete",

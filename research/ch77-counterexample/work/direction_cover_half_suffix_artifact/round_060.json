@@ -8,7 +8,7 @@
   "cnf": {
     "bytes": 801100,
     "clauses": 32095,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix_artifact/round_060.cnf",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix_artifact/round_060.cnf",
     "sha256": "d9c7398bb394b49a60b42f1e22865d8dfddec29414614a670a045db83ca08f4b",
     "variables": 2055
   },
@@ -5746,7 +5746,7 @@
     ],
     "command": [
       "/opt/homebrew/bin/cadical",
-      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix_artifact/round_060.cnf"
+      "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix_artifact/round_060.cnf"
     ],
     "finished_monotonic": 361807.719796208,
     "pid": 1673,
@@ -5756,13 +5756,13 @@
     "status": "SATISFIABLE",
     "stderr": {
       "bytes": 0,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix_artifact/round_060.sat.stderr",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix_artifact/round_060.sat.stderr",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "stdout": {
-      "bytes": 22263,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix_artifact/round_060.sat.stdout",
-      "sha256": "b52589a011fe7cac4e4ae77e881629454c87dc139c38ee21a377e294e0c1d839"
+      "bytes": 22275,
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix_artifact/round_060.sat.stdout",
+      "sha256": "9d57766903de3762280b4b2f3e44c3ffc104eb70095c283e8c335ba977eef0ff"
     }
   },
   "stage": "cut_complete",

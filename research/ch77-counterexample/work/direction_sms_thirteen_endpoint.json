@@ -1942,10 +1942,10 @@
   "last_cut_queried_by_native": false,
   "literal_canonicality_claimed": false,
   "native_symmetry_clauses_included": false,
-  "receipt_sha256": "b7dd62b88de77b167a3f1535182a84638efd40a38700be690777626c6f1fa639",
+  "receipt_sha256": "a7c8e6f82ee591b792ad78b6cde63bb322f75fca015f98f7fde85db882c8cfe1",
   "schema": "ch77-sms-thirteen-literal-endpoint-v1",
   "scope": "One model of the reconstructed necessary-condition formula, including its unqueried last cut. It is not a target-cover certificate or a model of a native symmetry augmentation.",
-  "script_sha256": "c761e21183c7646b83285547a625e7d0b2697376adf69796cad395c9dbd050d6",
+  "script_sha256": "84fa2ff206a7d49f0bfc53a16e61e5b268417f78529e2e8e314311bc84a9d308",
   "seconds_before_serialization": 0.07338708295719698,
   "selected_overloads": [
     {

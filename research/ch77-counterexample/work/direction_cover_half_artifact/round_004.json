@@ -8,7 +8,7 @@
   "cnf": {
     "bytes": 308394,
     "clauses": 10894,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_004.cnf",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_004.cnf",
     "sha256": "9dea2085dff3ddbb30352c46e7d3bef8466cae3dc72c71fef75df9c0df08a692",
     "variables": 1495
   },
@@ -5522,7 +5522,7 @@
     ],
     "command": [
       "/opt/homebrew/bin/cadical",
-      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_004.cnf"
+      "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_004.cnf"
     ],
     "finished_monotonic": 359105.075079083,
     "pid": 91588,
@@ -5532,13 +5532,13 @@
     "status": "SATISFIABLE",
     "stderr": {
       "bytes": 0,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_004.sat.stderr",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_004.sat.stderr",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "stdout": {
-      "bytes": 13308,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_004.sat.stdout",
-      "sha256": "7bbadcbcbf8c6567ba113beeca0bf96b436fea7cc8f3f13b5c4b23420301edd1"
+      "bytes": 13320,
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_004.sat.stdout",
+      "sha256": "3bcac7b00ba692f564ba7c7426887914cd20fb3642a801ab1582cefe2af56de3"
     }
   },
   "stage": "cut_complete",

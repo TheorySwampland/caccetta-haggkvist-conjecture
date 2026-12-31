@@ -8,12 +8,12 @@
   "source_and_report_sha256": {
     "regular_small.md": "0f9792cac0002556417ecce9d5e001f04cd682187e887b537ff3bfc694ecdf78",
     "regular_small.py": "883aa2b0da189d01a0afe916d724225e7f2dc32f44405d399ca652526dc382de",
-    "regular_small_search.json": "8e47b9d96308de8106b66ae5a86b1eebeb3a2558d766f483f5237eeb6804efd7",
+    "regular_small_search.json": "44fc899a1e3798cfc00fe58fb1e0c44e68463b22c1ef55a87986df42da38343e",
     "regular_small_split.py": "3508ff9a3fa98f1af9619d9b856db5d2e20507444885eef79a5608ebef1d12de",
-    "regular_small_split_search.json": "dbece5a77e4932cb4f677ed15e20d98108b4376d1b0f072b8b53e6f98aa70a64",
-    "regular_small_verification.json": "dc492dc7da630772a3a90d7cf7fff6f814dce590b3be8a7a8a6143950850a479",
+    "regular_small_split_search.json": "a7e8ce471b8a8f72756a3a46ce10b9c95de61f7aa98e924afeb2420495a4195d",
+    "regular_small_verification.json": "f6db79caff8be11a8198390683fd78a01dc1f2a6747f40d9e223d6a9c7790b77",
     "regular_small_verify.py": "6e9d62ae81ab7cc3fd6ddc237cc625cea7eda4873310e24435461b4427930a28"
   },
   "status": "pass",
-  "verification_sha256": "dc492dc7da630772a3a90d7cf7fff6f814dce590b3be8a7a8a6143950850a479"
+  "verification_sha256": "f6db79caff8be11a8198390683fd78a01dc1f2a6747f40d9e223d6a9c7790b77"
 }

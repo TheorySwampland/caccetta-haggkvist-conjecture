@@ -1,6 +1,6 @@
 {
   "acceptance_record": "direction_girth_flow_accept.json",
-  "acceptance_record_sha256": "8c7672b869b5367a2375380c31d871d9e563f8622a8028329b2e5c34d9bbeaa8",
+  "acceptance_record_sha256": "c5652c2237c6af2b191a25a01473662fd4ddac1a32e25d0aa3e6e3084fe7f196",
   "actual_girth": 5,
   "adjacency": [
     [
@@ -702,5 +702,5 @@
   "n": 77,
   "r": 7,
   "source_record": "direction_girth_flow.json",
-  "source_record_sha256": "82a41d3e705ed9e3d53723c7644616593f443824203963a7d10cbe10dcdebe5c"
+  "source_record_sha256": "9e1625faffd9eb57714c0d5bc2039a8c5f5cf398540fbf8ccd073ef89155d089"
 }

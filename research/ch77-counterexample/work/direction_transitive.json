@@ -2689,10 +2689,10 @@
     ]
   },
   "source_sha256": {
-    "direction_transitive.md": "fe00efab8eb390e54e75654f723185b7608e07d7a00928c1980953d15a08ed63",
+    "direction_transitive.md": "8e61cadf96cf53dde2a29e2091f26d386eba6e9e87b2461ffc21025f918ca338",
     "direction_transitive.py": "d9ef2da94289b0e82a589ae52f62f295ee723382a56ed87ac7965aacd3879c8d",
     "direction_transitive_source.pdf": "1323152475ccd8328199f9a8381c2e684b866512a66c6df71fc1694ae8eba012",
-    "direction_extremal.md": "e17dd71497155fa915f2e52cc5d7441001750b18d36f6c70c787d86b3f16a2be",
+    "direction_extremal.md": "ae889de40aa390c95b8d3582dc8379e82b295bacdd4f8dc0a9b5255cf13971dd",
     "direction_extremal.py": "dccefb8502cc2f88d686ccf1a0adaaaa5f98382e9f14d7733a4be0c981330b8e",
     "direction_extremal.json": "80acd225936d7294d77b5580d8cb076ee5b05c7e2018a9e82eaddc9f4cf342b8",
     "direction_extremal_source.pdf": "b6b48f2e48d8410ea75910504be7475537cde4e0341e88e98cc242f2a5e2220b",

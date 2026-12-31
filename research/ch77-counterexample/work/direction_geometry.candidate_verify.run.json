@@ -1,12 +1,12 @@
 {
   "command": [
-    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
+    "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
     "work/verify.py",
     "work/direction_geometry.search.graph.json",
     "--output",
     "work/direction_geometry.search.verify.json"
   ],
-  "cwd": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample",
+  "cwd": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample",
   "elapsed_seconds": 0.03729275002842769,
   "external_timeout": false,
   "external_timeout_seconds": 15,

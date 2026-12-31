@@ -1,11 +1,11 @@
 {
   "schema": "ch77-incremental-complete-v1",
   "frozen_utc": "2026-09-12T16:00:47.574636+00:00",
-  "source_sha256": "d0739c92f3cd2422c1ee9d87808f3ae3fed60ea9b1495cf286fc6461d235fd09",
+  "source_sha256": "334c28b2380276404d2dfedba985ab019d6d50d4f70aa9e0d33f851ac8c9ad8e",
   "predecessor_source_sha256": "1e9eea9cd916d221b447e40a840b84247eee0ba08e5e418f80c7a2e4cd95035e",
   "correction_diagnosis": {
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_incremental_order_diagnosis.json",
-    "sha256": "e4b9ff20d3a06fe9031019983b341d6a2513d1f3d914456b56f94672979947f2"
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_incremental_order_diagnosis.json",
+    "sha256": "f41d9025bd23fd94f1c24507b1857895786a31395d8c620decd497ab6073e6ee"
   },
   "sole_search_change": "Direct clauses for each reported short witness outside every selected order block",
   "selector_changed": false,
@@ -15,7 +15,7 @@
     "control12": "e11e375be448c34d0a89e846da08051fe5c594ad38b1bb8597185d11836cd5fd",
     "target": "752ce0c2facccd1e039d378ad2b0f84027c83b04b0e6b0cb1d88d647d07e3b13"
   },
-  "protocol_sha256": "ad29c287e1bcba2a5f058acdc0316e52d18c7f575139b55c54d479d0660dd079",
+  "protocol_sha256": "1e8d14a300214a7b1b456d8265a20e9ddd1181107ea6f43223bad3b4e2a73430",
   "python_version": "3.13.2",
   "python_executable": "/private/tmp/ch77-uv-cache/builds-v0/.tmpAE7i0Q/bin/python",
   "python_sat_version": "1.9.dev15",

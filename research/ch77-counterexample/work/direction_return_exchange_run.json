@@ -37,7 +37,7 @@
     "max_accepted_moves": 512,
     "wall_seconds": 60,
     "python_version": "3.13.2",
-    "python_executable": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
+    "python_executable": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
     "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
     "python_executable_sha256": "b6019173e99ba481ce8a2852ffbf19cdaa9b7352d7e40c92bbd408d47da11b2b",
     "solver_calls": 0,

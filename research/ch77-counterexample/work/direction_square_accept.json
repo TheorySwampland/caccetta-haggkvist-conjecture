@@ -52281,8 +52281,8 @@
       "sha256": "41feb473d98c0615e6b372919cf22b2ee59f57b2280c34ed4aaef2f8b7ea83e9"
     },
     "direction_square.control6.json": {
-      "bytes": 17253,
-      "sha256": "7386b29b404f7dab330b409a60d774e23fd38f519b5db2dcfc2ddfedcdf9c6a8"
+      "bytes": 17265,
+      "sha256": "36baaf24d1955de0ed10e05bb7ecf9f5d650714c20e3d1c69dcbdf781ed182b0"
     },
     "direction_square.control6.model.json": {
       "bytes": 88007,
@@ -52293,12 +52293,12 @@
       "sha256": "a883b2ee6996ee199c5973bc152ebbdfe7caa6f25b70bb3c101a6f2ffd15ecd3"
     },
     "direction_square.control7.json": {
-      "bytes": 8747,
-      "sha256": "a3e005ff72bbf794ce5093061bd3cba7ae8927f1d8233fe0f9f8e52b5d53270c"
+      "bytes": 8753,
+      "sha256": "45815b42e9b4c63ecdcf33e673370907cbc91aff51029b9d577f9cdcc3d19747"
     },
     "direction_square.json": {
-      "bytes": 3088,
-      "sha256": "0022a1db583ff5296c56bb36ec1ca78d75082ca462957e88c1d4ca4b95394b60"
+      "bytes": 3094,
+      "sha256": "886d726154c8833652441f136395ca4f583df6e9748523eca63f57e0903d3cbc"
     },
     "direction_square.md": {
       "bytes": 7038,

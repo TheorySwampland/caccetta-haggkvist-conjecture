@@ -8,7 +8,7 @@ The mathematical process is unchanged. This is a finite completion of the select
 
 The baseline is Git commit `37ed02df1fe255fcfb99d1a0b629af9c9403cf1b`. Before the selected execution, root checks the [preceding immutable audit](../output/half-integral-check.json) at its unique introducing commit, confirms a clean baseline, and binds the selected new sources, executable tools and consumed accepted-prefix records. The previous turn was progress: actual generation, independent acceptance, source-attribution correction and a natural commit were completed.
 
-The old run completed 54 SAT calls, 108 exact PPL LP solves, 54 graph/cover pairs and 54 cuts. Its acceptance record is [direction_cover_half_accept.json](direction_cover_half_accept.json), SHA-256 `65191e73d14440b2fbc2d182030d56c4613dd684dea0be75eb135dfa980d3c93`. Its terminal record has SHA-256 `e26c42f4c24da4a226d9af00a1d7d05d4c6144e2dfe8a3269038afd582ff05ca`. These establish the accepted mathematical prefix; their file hashes are checked rather than their old experiments repeated.
+The old run completed 54 SAT calls, 108 exact PPL LP solves, 54 graph/cover pairs and 54 cuts. Its acceptance record is [direction_cover_half_accept.json](direction_cover_half_accept.json), SHA-256 `07c52a86cb9e4562d9b677fb17a3def658bfbf1df6e43a88b044c1f06284b65f`. Its terminal record has SHA-256 `9d3aa532466376a2d3144bd0329e947acc433266667082844235a4de5e8dce4f`. These establish the accepted mathematical prefix; their file hashes are checked rather than their old experiments repeated.
 
 The new freeze record has schema `ch77-cover-half-suffix-freeze-v1`, the baseline above, and exactly these parameters:
 

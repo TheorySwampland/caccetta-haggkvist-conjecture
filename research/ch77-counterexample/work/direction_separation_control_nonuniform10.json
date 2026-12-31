@@ -6,7 +6,7 @@
     "pid": 93631,
     "returncode": 0
   },
-  "acceptance_sha256": "078995c0a8aebf44ea0d7726b20966ad81a271254ba3b2775a9be4be9af64338",
+  "acceptance_sha256": "da59f60cf2494779d0184532b87e2819f1a4e87f281fc7ea33159133c044a3ef",
   "all_adjacency_choices_free": false,
   "artifacts": {
     "direction_separation_control_nonuniform10.acceptance.graph.json": {
@@ -14,8 +14,8 @@
       "sha256": "22282f0e881670dd16bd811175d9e85abc30a01db7b693fdba4d8f79b76a628f"
     },
     "direction_separation_control_nonuniform10.acceptance.json": {
-      "bytes": 12847,
-      "sha256": "078995c0a8aebf44ea0d7726b20966ad81a271254ba3b2775a9be4be9af64338"
+      "bytes": 12853,
+      "sha256": "da59f60cf2494779d0184532b87e2819f1a4e87f281fc7ea33159133c044a3ef"
     },
     "direction_separation_control_nonuniform10.acceptance.stderr.log": {
       "bytes": 0,

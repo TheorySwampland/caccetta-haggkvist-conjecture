@@ -8,7 +8,7 @@
   "cnf": {
     "bytes": 191645,
     "clauses": 8030,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_057.cnf",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_057.cnf",
     "sha256": "7799bfc8078068dc86ca140cd3e77817dd00a47c9a263f18039cef431ac155eb",
     "variables": 1020
   },
@@ -2013,7 +2013,7 @@
     ],
     "command": [
       "/opt/homebrew/bin/cadical",
-      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_057.cnf"
+      "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_057.cnf"
     ],
     "finished_monotonic": 357576.254910166,
     "pid": 85545,
@@ -2023,13 +2023,13 @@
     "status": "SATISFIABLE",
     "stderr": {
       "bytes": 0,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_057.sat.stderr",
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_057.sat.stderr",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "stdout": {
-      "bytes": 9304,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_057.sat.stdout",
-      "sha256": "6160b62c96070100090441045ba875c955ac7048688f15ea6c3dfe42e3741e87"
+      "bytes": 9316,
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_packing_artifact/round_057.sat.stdout",
+      "sha256": "f55383be69a7dfe7746023a89420ad5cf2b3cb4bb8b593f427a3a7578fd12ca2"
     }
   },
   "stage": "cut_complete",

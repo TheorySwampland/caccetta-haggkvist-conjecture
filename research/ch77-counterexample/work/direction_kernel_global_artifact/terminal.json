@@ -6,7 +6,7 @@
     "worker_source_sha256": "5fa5c86bf30ec0d89cfb4a0a277faebbb850fb86d2b4adf39fb8ae8b1f5c6213",
     "worker_protocol_sha256": "5b37349ead4e830a6c229d75f11a60fb32ff554d47e0b06e2d5b247267eba992",
     "python_version": "3.13.2",
-    "python_executable": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
+    "python_executable": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
     "python_executable_sha256": "b6019173e99ba481ce8a2852ffbf19cdaa9b7352d7e40c92bbd408d47da11b2b",
     "sage_launcher": "/usr/local/bin/sage",
     "sage_launcher_sha256": "9efabd3eb4d5955d119ce0d8b2c5e96d098479f126d46ccb2d3740413a9db1dc",
@@ -21,9 +21,9 @@
     "argv": [
       "/usr/local/bin/sage",
       "-python",
-      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_global.py",
+      "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_global.py",
       "--output-dir",
-      "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_global_artifact",
+      "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_global_artifact",
       "--expect-source-sha256",
       "5fa5c86bf30ec0d89cfb4a0a277faebbb850fb86d2b4adf39fb8ae8b1f5c6213",
       "--expect-protocol-sha256",
@@ -122,8 +122,8 @@
       {
         "path": "supervisor.json",
         "kind": "IMMUTABLE_SUPERVISOR_METADATA",
-        "sha256": "a860f8113d68500dd58a3f464007d15a8e4ffcd389a9492c180733fe3d217dd7",
-        "size_bytes": 2866
+        "sha256": "abab83cbaae73e190aac7c41a13f3a9e00d48efe78fdb3c0929e9c5e8d83539e",
+        "size_bytes": 2890
       },
       {
         "path": "worker-result.json",

@@ -903,7 +903,7 @@
     "maximum_resident_set_size_unit": "bytes on macOS, kibibytes on Linux"
   },
   "raw_drat": {
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_root_cut_search.control-cap7.drat",
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_root_cut_search.control-cap7.drat",
     "bytes": 20480,
     "sha256": "80592ab461c9924d3102b4238da1ba8bd4815ea8b6a31da6c3c710cae98e3f34",
     "format": "binary DRAT emitted by CaDiCaL195; partial and unflushed if interrupted",

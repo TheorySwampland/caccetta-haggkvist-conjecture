@@ -77730,298 +77730,298 @@
   ],
   "base_variables": 1455,
   "bindings_file": {
-    "bytes": 18890,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix_artifact/bindings.json",
-    "sha256": "7b5f2a6d9b54078442b0cd5f4acf23e80d9804429e63893b62a38ae75a1d2b49"
+    "bytes": 19286,
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix_artifact/bindings.json",
+    "sha256": "c833921adf3d4925802182badbf3c995946dff0d7ac361da3671cfa0b60022aa"
   },
   "counter_scope": "Top-level counters count this suffix only; cumulative_counts includes the accepted prefix",
   "freeze": {
     "baseline_commit": "37ed02df1fe255fcfb99d1a0b629af9c9403cf1b",
     "inputs": [
       {
-        "bytes": 149380,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_accept.json",
-        "sha256": "65191e73d14440b2fbc2d182030d56c4613dd684dea0be75eb135dfa980d3c93"
+        "bytes": 149434,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_accept.json",
+        "sha256": "07c52a86cb9e4562d9b677fb17a3def658bfbf1df6e43a88b044c1f06284b65f"
       },
       {
         "bytes": 29044,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/terminal.json",
-        "sha256": "e26c42f4c24da4a226d9af00a1d7d05d4c6144e2dfe8a3269038afd582ff05ca"
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/terminal.json",
+        "sha256": "9d3aa532466376a2d3144bd0329e947acc433266667082844235a4de5e8dce4f"
       },
       {
-        "bytes": 854722,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/manifest.json",
-        "sha256": "73137112e6a1c95a2791959bb7cac78f720871e5e83b017524d8160ba8a70b65"
+        "bytes": 854794,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/manifest.json",
+        "sha256": "c937cd290303098e73a66b9c66357a4587ecf79e1c01a8d587198bfa58a4a8a3"
       },
       {
-        "bytes": 68660,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_000.json",
-        "sha256": "16ebc9419e6eecdf948754b8a8d5590d881bb1f7a98676b0018b1833dbf57dab"
+        "bytes": 68684,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_000.json",
+        "sha256": "4abcdbd8cb382ec477d9bf2d38a6c5dc7c7e5487b3aad5bd032c48e600ae2217"
       },
       {
-        "bytes": 68731,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_001.json",
-        "sha256": "8a336e87c9fa6613f4bda0dd2bb36aed85d1c233a0069bb2ac2e3a59fe1e7042"
+        "bytes": 68755,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_001.json",
+        "sha256": "c3c4d7afbefd72e82175aa025e891300c934c812f77cbbc2efca1ce52955383d"
       },
       {
-        "bytes": 68926,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_002.json",
-        "sha256": "8364e5eff01e81bae643b58fcb45d80aea0825a7fadb72d4a25a6ad8eb4f5b8e"
+        "bytes": 68950,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_002.json",
+        "sha256": "b6a47e344cc5ada82649b54f50e5c2a44e85808dbd7a82302b7e2fa7cc08142f"
       },
       {
-        "bytes": 69084,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_003.json",
-        "sha256": "3baa54076558c7a5ec3959df526517caf9f08142d20b624ccbe542a6d10d38f8"
+        "bytes": 69108,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_003.json",
+        "sha256": "a460f9c40186f7bf9a5d1621757bfac9519f9852bf5fb60c2e0a75341a808d7d"
       },
       {
-        "bytes": 69198,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_004.json",
-        "sha256": "9b0b29b8a0a090cccf5dd980ae7053d77d858b42513633566d9f254c3568f84c"
+        "bytes": 69222,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_004.json",
+        "sha256": "2003ec893e89be4cf99f64f63c33ee8c81fef1a3ccb8c3e0bf5272d22c6ec972"
       },
       {
-        "bytes": 65408,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_005.json",
-        "sha256": "8e415a41d007bb65f786e07d9b194ff5917b593a249f2fa6e73b5399abf002b7"
+        "bytes": 65432,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_005.json",
+        "sha256": "bee978d12afe1e85ed273960ea59425b9e8b3d432e61c327ad5a17f838055709"
       },
       {
-        "bytes": 69484,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_006.json",
-        "sha256": "2b284a295a2f28000ba0867d875737abc3527415b7481a2de38cd82a0fe07716"
+        "bytes": 69508,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_006.json",
+        "sha256": "7cc073038036dfcee1407b144ae81be7a6442730b366659367358c202cbfe663"
       },
       {
-        "bytes": 69571,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_007.json",
-        "sha256": "1646ac547de3b45aac2809c9ba7d48b873e1f257ebad6839e0bde398adf40a08"
+        "bytes": 69595,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_007.json",
+        "sha256": "a2b6182a16644fbcb12c4ba380899289c02af16ed9be2a62161435882b39861e"
       },
       {
-        "bytes": 69728,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_008.json",
-        "sha256": "f10760e0d63047969b6693bedc3b6b367f686fa1a3d58ae7a2076d99f724ee09"
+        "bytes": 69752,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_008.json",
+        "sha256": "7831d256dd4ed314f62673a9673b66f21e6834057c99383916037b6dc2be7f5d"
       },
       {
-        "bytes": 69830,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_009.json",
-        "sha256": "d61f5a2c8068af91c2f98da9180aa40665c830f6ea94208d4be7363cb19eb004"
+        "bytes": 69854,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_009.json",
+        "sha256": "64c67eec5e9b4b7ac22c1b8762ae04d3ecf80fecf0ca6886509e2a7e77a6c9bb"
       },
       {
-        "bytes": 66075,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_010.json",
-        "sha256": "30a86308d251c04942bd04eafc9d637443d3a6fb1e4123c55488ff484af7e671"
+        "bytes": 66099,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_010.json",
+        "sha256": "2041c715feb282c17b7c62c8f8ea761f5c734c7ed86ae33b5e5306e108a92d21"
       },
       {
-        "bytes": 70117,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_011.json",
-        "sha256": "6f692275e209f63968c64c7695e113a7c124e903b17e78bd5d2fab25b65289d1"
+        "bytes": 70141,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_011.json",
+        "sha256": "1da9b218fd372db8d2cd2f232d6b6ede7114f8ca087ff091fae7ab653b67d338"
       },
       {
-        "bytes": 70263,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_012.json",
-        "sha256": "64d0ac21bbcabed68f0cbaf72ef10b4c918a5977f0cd05a182509d10101be1d9"
+        "bytes": 70287,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_012.json",
+        "sha256": "36ce503dd86b70525f5df61bcdab962341b3ff2714d3bd4d8754525dbcca54e0"
       },
       {
-        "bytes": 70385,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_013.json",
-        "sha256": "9030541d359a4a74508f4d90027dd0e2186e02e75a14364995fe29f9cf03cd81"
+        "bytes": 70409,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_013.json",
+        "sha256": "fc503217d1cdc53b098617053642840ead021f1237239de85cb6eec980668f0d"
       },
       {
-        "bytes": 70469,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_014.json",
-        "sha256": "2d97d511277500f7ab32d44c8594128735d617144214ec71fe91ffa5d02696b6"
+        "bytes": 70493,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_014.json",
+        "sha256": "d50d9bce79d7ff025f71943bd51838751cd0f75c82758726f1ace12e408de51d"
       },
       {
-        "bytes": 70613,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_015.json",
-        "sha256": "6b802395b1dc24e318dcd6fe00449af4b15bc9463aa98454c80b9b933cd3301c"
+        "bytes": 70637,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_015.json",
+        "sha256": "f6c6ecaea4765e7dc5438c5c07d7d9ddb18b4b32b18ab29e5613cd5e68b85640"
       },
       {
-        "bytes": 72769,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_016.json",
-        "sha256": "dd05ef4b0139030ea9891b2c745ba41963db31e9de93d75433caca41649ed42d"
+        "bytes": 72793,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_016.json",
+        "sha256": "32a5a828d8704d82a839d85fbac3501c468424bd86699de5ec3a3c39a8527329"
       },
       {
-        "bytes": 70885,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_017.json",
-        "sha256": "793f7de4fb94d4bc3d453b9a0a59b0176c3112603434f0991f80448bcec4e1bd"
+        "bytes": 70909,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_017.json",
+        "sha256": "9c985efabfc4af920011804596f444638ae9286b3deda70b454f405896c97d6e"
       },
       {
-        "bytes": 71021,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_018.json",
-        "sha256": "85908a96e3a787921d00556becec07346e500081034b350479a55dee2362beb4"
+        "bytes": 71045,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_018.json",
+        "sha256": "3e55740fae0bac66a67299fc731bed20e5c25992182887f445cb4dbaf334e542"
       },
       {
-        "bytes": 71030,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_019.json",
-        "sha256": "14eb38ddd04f47cc77cf9799cd6c7f74a85f7cf483ef6adbaf14ea5c96f1641e"
+        "bytes": 71054,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_019.json",
+        "sha256": "db689343f21116e9db204102113d01d3a84bf5e57b8b2b9a666bdd11055ebb5c"
       },
       {
-        "bytes": 71231,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_020.json",
-        "sha256": "13b9cb0fa3a4b822ef879e2af0ef83ab2d5eb7de248a0665ade7b3cb5c546706"
+        "bytes": 71255,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_020.json",
+        "sha256": "9caae19b6613c7470f34596780dd3a76f7d947a589a81faed6e48d17be2d239e"
       },
       {
-        "bytes": 71276,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_021.json",
-        "sha256": "88c6dd9ea39c7602996c224fcbb47228ad40d9a2e6eca125c2795950a562eafe"
+        "bytes": 71300,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_021.json",
+        "sha256": "079702c5ddeba7093a9bd9adda5d9cc18afff2de53ee9e2d9f55a9b8d0dd964c"
       },
       {
-        "bytes": 67564,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_022.json",
-        "sha256": "6228d8a5c9e3ee482742ea9d8b9d50da3b6befee3def06c929acb97e629c1657"
+        "bytes": 67588,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_022.json",
+        "sha256": "438f53d9ae1c410f0355507202649408d8a693c3aea2427ef70f3566f780bde5"
       },
       {
-        "bytes": 67771,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_023.json",
-        "sha256": "d2c1e8dc2a1d51beb24cf6f59751d33bc222de4d56677f7b5cc1fec8a7b1ef13"
+        "bytes": 67795,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_023.json",
+        "sha256": "8a37ba83c50633615cc64e4e2745dabce7c80d6e985f40d9aedfe3db2c39d5fc"
       },
       {
-        "bytes": 71736,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_024.json",
-        "sha256": "4aeaae4314956b11e5f5591c23790e9b77d1a947aaaecc627e7efd6844a488f4"
+        "bytes": 71760,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_024.json",
+        "sha256": "bbb1333a71acef95c2141e9c6cd0a4b416de4dc86764c7d9bfeaae3fa464835b"
       },
       {
-        "bytes": 92137,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_025.json",
-        "sha256": "37b6b3e36ab3ac5fb393d8e32977f239b693aa2296a705bff794b4726f4471ae"
+        "bytes": 92161,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_025.json",
+        "sha256": "c346528e1cd4bbe72ed6cbae44ad71b73bd6869fa4c1a969d3ce81a3235534d5"
       },
       {
-        "bytes": 72063,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_026.json",
-        "sha256": "294718eb4c6447e99808af23d973435b9f05eca24580e88033c9e9e588a95425"
+        "bytes": 72087,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_026.json",
+        "sha256": "a4bf860baf87cac6cb589080908a3abfa2bde03775c6e3985b94376e7f6a7699"
       },
       {
-        "bytes": 72113,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_027.json",
-        "sha256": "3f6af6b0e245e7034ad7068f8a54643ab241cda7123e58054392328a3db2ef53"
+        "bytes": 72137,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_027.json",
+        "sha256": "007e256500815edc20c1a36276ffe7b2462f24b1001e73c91c2a34167df85441"
       },
       {
-        "bytes": 72302,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_028.json",
-        "sha256": "f745f978342984905194c607280fb3a338f2664d4123951296c2afa4a844cf84"
+        "bytes": 72326,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_028.json",
+        "sha256": "49ff37b3bf28613fbae5dfb39f16a7e880473da0f91729edab2ddc56039dcd5e"
       },
       {
-        "bytes": 72452,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_029.json",
-        "sha256": "2751bae4f4ad29b0073ad15d76c81cb26ea82dc5f6be6fed5b3b19e7ac0a75d3"
+        "bytes": 72476,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_029.json",
+        "sha256": "eed306a68cb23ad992e1f2977e9006cc591476f67101373828b1255c12447870"
       },
       {
-        "bytes": 74563,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_030.json",
-        "sha256": "d20344428022eab55539ed19b993c88669cde745bccf3a3d9b3050a65a7b4815"
+        "bytes": 74587,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_030.json",
+        "sha256": "71c720ce911f0f77c9cc97215266c8f396b21227e17d8ed376e7ee17f21bbb58"
       },
       {
-        "bytes": 74588,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_031.json",
-        "sha256": "4158d398c7863288396ac145657c1d78b287eaa17e0e0d294bded3b245f2f3ff"
+        "bytes": 74612,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_031.json",
+        "sha256": "1bc08937c9380053cd18b4fc3aea4ac8da16a468e46f034d4db853b622ac380a"
       },
       {
-        "bytes": 74849,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_032.json",
-        "sha256": "0b3f11510789e0be156e08058dca414b624d1b762a0aa2e357d9e3312e00497b"
+        "bytes": 74873,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_032.json",
+        "sha256": "6fe5c079afc2af4af13df9b36ccc3c032009ada2fd1139b5d2f89f134b8378fd"
       },
       {
-        "bytes": 72923,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_033.json",
-        "sha256": "42f334e6ae86b62bb7e394ca499b780a3f46c54bfff41e90a2d731467cc79598"
+        "bytes": 72947,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_033.json",
+        "sha256": "0efa5265e91c4536cb539d872c97e276fd8f25e9944fb3cad0aea3ce46f1a217"
       },
       {
-        "bytes": 73096,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_034.json",
-        "sha256": "ea7049f87183a0f352c7514c79e121231ea70687b00590fa7f9f7aa066d02256"
+        "bytes": 73120,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_034.json",
+        "sha256": "4e05eb9925f8d17ae363e1430ddee00f44986d43e513f0834244fee28bdd82b2"
       },
       {
-        "bytes": 72993,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_035.json",
-        "sha256": "0a505a96ff62e1e5fcd2dce4c0e544d1e8c7321dc87a68773c8221073edc2f35"
+        "bytes": 73017,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_035.json",
+        "sha256": "649279d607b1b0e2c1651736e73920ad1c96f3ffa6dce309feee1094c232b2b8"
       },
       {
-        "bytes": 73161,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_036.json",
-        "sha256": "684d21fc40339f9bdf0cb3fd5c1994d94014f3c6c5329ecb2b158ec4f6ea227a"
+        "bytes": 73185,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_036.json",
+        "sha256": "b0a2f825f8138fc1078f2caf360aef428b3b0754aa039750342acff9b1c51078"
       },
       {
-        "bytes": 73409,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_037.json",
-        "sha256": "967b732c8e5e51889017456369e588392916362002f1c225ee74e693d34344c7"
+        "bytes": 73433,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_037.json",
+        "sha256": "86f9fc1f19524f074b259af8375ed8fd38ff044ef834294eb5a734a2321d7ddf"
       },
       {
-        "bytes": 69709,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_038.json",
-        "sha256": "d3ee86a166583a618f28fe1a2a29f2700c615268207001f9a28f713860e8b54d"
+        "bytes": 69733,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_038.json",
+        "sha256": "9f17bbb5aea2e39cddc7f7c0cb855ee5ebcad0b5391b4ade253b9a32b5aa75cb"
       },
       {
-        "bytes": 69796,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_039.json",
-        "sha256": "8833da2257ba2423ee27d0e37d90d5ab0c0512b5ec873f0b2ac57f8ecc48c8f4"
+        "bytes": 69820,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_039.json",
+        "sha256": "3fa415e0818a0c2a9c08aef76648e319319351277d3fc1ab2062a50a3ce38c67"
       },
       {
-        "bytes": 69944,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_040.json",
-        "sha256": "984a50d7e1f2e5d14566657e224471f2ce69e0795c8fa0029df3a8ff25934e7d"
+        "bytes": 69968,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_040.json",
+        "sha256": "24b7419aded67f449996078f2ffffa8dac6ae4044cee0d16cb61df59d597a22c"
       },
       {
-        "bytes": 94158,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_041.json",
-        "sha256": "36fbe3474e739d3afbc4284842ffff013221ec3b79c16585a78f929917b0ec2b"
+        "bytes": 94182,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_041.json",
+        "sha256": "125cb8b8ab86bcbe6a38e0eeafbd909e6b7a730679f4ee569a47f6e43bf47b45"
       },
       {
-        "bytes": 70142,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_042.json",
-        "sha256": "98a54d6ce60a3e7b193ebb887f618d80277eb8bca5bd593759455af3d5ee5c66"
+        "bytes": 70166,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_042.json",
+        "sha256": "a2ea421f86637823be33e2f5118febc0a48136555e586319b1ae7eadf766b6d3"
       },
       {
-        "bytes": 74255,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_043.json",
-        "sha256": "e9dfe536970e3f6db0f268f7456bcda381dd2f0cc0b87e75b3acc86ba92d85e2"
+        "bytes": 74279,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_043.json",
+        "sha256": "97d038e19a92bd2fc4d238941474c3d944a2cb7c048c3422ac314d6f6c2af298"
       },
       {
-        "bytes": 74376,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_044.json",
-        "sha256": "3f4b1d08363d9a928b106ee435d1aee5bce423b2d2a05b7805675ce208177d1f"
+        "bytes": 74400,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_044.json",
+        "sha256": "6938f08b52485f6b9fc2edfb599af7d2130b225e0627b5e5d811c7854e00d28f"
       },
       {
-        "bytes": 74505,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_045.json",
-        "sha256": "96fe200ada38467db3943ea224ffc3af2177f3cace8fea3605b486d49f100495"
+        "bytes": 74529,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_045.json",
+        "sha256": "94804a91fa17d928475e358c097fb0ca625d3c1056d766132b7a1999604aede8"
       },
       {
-        "bytes": 74645,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_046.json",
-        "sha256": "374b59c3832af3d8e2695f496a5067d9767413c3d64d3964d86b3ff21583ea05"
+        "bytes": 74669,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_046.json",
+        "sha256": "3f888e069b0247a22c0952c6869129f24339971992bc5100eb053945c3135b2b"
       },
       {
-        "bytes": 74785,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_047.json",
-        "sha256": "a8c7107f5bcbd15272e3f1c6acfae91afa4cd5df527c197aa95ea7c144e56067"
+        "bytes": 74809,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_047.json",
+        "sha256": "d1bbd163bb6e2fae5035cd0b38bc5e2ea121d008a68c852ba0ce0b8461ac624e"
       },
       {
-        "bytes": 74803,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_048.json",
-        "sha256": "15bb3d8412234b734d0d1c4e4007bffdd911c37cee857e181d6313b811cdebf6"
+        "bytes": 74827,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_048.json",
+        "sha256": "31e60acd6ed0514cfbf8f717d0dccb7c00c5087a0ed13ef5107bc1c5e3aefcee"
       },
       {
-        "bytes": 71118,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_049.json",
-        "sha256": "0297b5c7737b7ab08d9e775fd22e7280cf8bd46aef6fede6fb7b16989ffc423e"
+        "bytes": 71142,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_049.json",
+        "sha256": "56f9cf080c464d40ecc80d1d5395b0798a487fdaf9d5c64fb7d1a687525d35ae"
       },
       {
-        "bytes": 75167,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_050.json",
-        "sha256": "45c3255b29c6a5557686b61f22ff3eb61798cc7eb2391eb154bc898915ff4adf"
+        "bytes": 75191,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_050.json",
+        "sha256": "10f7558cc0aeb27266279874bed583ee572141948f057ba31b392eb5be5a5563"
       },
       {
-        "bytes": 77243,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_051.json",
-        "sha256": "a4a4c8a8e4354f62c8e65eedda2fc8df6998c8b452ef6f1e330ad1777dd81d5b"
+        "bytes": 77267,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_051.json",
+        "sha256": "bc297a0a64f8cf1b7c0ddf07d7ce783c69a4bb9164857f766c319f615b8fbec2"
       },
       {
-        "bytes": 75369,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_052.json",
-        "sha256": "7ffbc6b074c4f44f72173a64b3d3339bcd182a3564344e50089ebcd2625ff625"
+        "bytes": 75393,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_052.json",
+        "sha256": "672c03e10fd47e759d4ae415e283a8ec495e0c43443fe49b6dc13f98dd6201c7"
       },
       {
-        "bytes": 75532,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_053.json",
-        "sha256": "61c2fa93bbc5fa5ab0670cd5b165750f2c2628070ccd10dc3c30ac7b5cd78efc"
+        "bytes": 75556,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_053.json",
+        "sha256": "02baa027c7b046f07399f4309d487615e06456308476ed8f3dea1c1f82772ff9"
       }
     ],
     "parameters": {
@@ -78039,47 +78039,47 @@
     "sources": [
       {
         "bytes": 24041,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix.py",
-        "sha256": "c6cf8b374bba125e78a056fe053bc503ca1f4377e6b73418a661fee8af842a04"
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix.py",
+        "sha256": "df1739655f4e45e551c3b6a98b1f93368bbaadd32b2ff402ffb1489b95f69a90"
       },
       {
         "bytes": 10218,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix_run.py",
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix_run.py",
         "sha256": "327fbbb1dcc8068cb2a538a95f00a791a459bb48ee3fc291105b0256eaa3cb25"
       },
       {
         "bytes": 11373,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix.md",
-        "sha256": "1b01e682468185402fee9e51d27f90eef27a8c6e1ce0a4b8ebd0fbb75796ac93"
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix.md",
+        "sha256": "ca594ca69866dbeef5e52132e569b96c3b8ee94cbcad52cb3f705a498670ff0c"
       },
       {
         "bytes": 63094,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix_accept.py",
-        "sha256": "1691a9d7f3900263e50ef83c367ee0040549b90843f6397ed9dfcf432cbcb2b9"
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix_accept.py",
+        "sha256": "a100d0d0b8dbf08400e9e682521e2ebe1c4b28f025b8b10269498282da63ffa3"
       },
       {
         "bytes": 6494,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix_accept.md",
-        "sha256": "81d09415e07a93ed5d12108828dd0c239d3c1c84a3ef5abd2675d88236411b09"
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix_accept.md",
+        "sha256": "04d545e26688d9dfb3d0d95436d84b3181f33dede094d8f67164577428b81c3f"
       },
       {
         "bytes": 20283,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half.py",
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half.py",
         "sha256": "4f9ed68429bfd12f95c7b022069245a07101c663b584ba6f08b7f7fdba7b195b"
       },
       {
         "bytes": 52134,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_accept.py",
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_accept.py",
         "sha256": "05eb08bca9caf551731aaae4107b27f4c0a3e8f4389560d9d43c9466ad1e5916"
       },
       {
         "bytes": 12659,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_result.md",
-        "sha256": "7e7a69489b675890d3593c6c8930ca6e3a073b6f3aaae1d3b8c0b711ac5b1ef5"
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_result.md",
+        "sha256": "72421ba23b98c707e9c49fe807c824633af53e6d8054e445c9571f315db6e051"
       },
       {
         "bytes": 18558,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_global_run.py",
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_kernel_global_run.py",
         "sha256": "62048d210052421fc7136374909a6eb663e293464424b6e9221894e425eaec6d"
       }
     ],
@@ -78103,9 +78103,9 @@
   },
   "initial_prefix": {
     "acceptance": {
-      "bytes": 149380,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_accept.json",
-      "sha256": "65191e73d14440b2fbc2d182030d56c4613dd684dea0be75eb135dfa980d3c93"
+      "bytes": 149434,
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_accept.json",
+      "sha256": "07c52a86cb9e4562d9b677fb17a3def658bfbf1df6e43a88b044c1f06284b65f"
     },
     "accepted_rounds": 54,
     "counts": {
@@ -78115,9 +78115,9 @@
       "sat_calls_started": 54
     },
     "manifest": {
-      "bytes": 854722,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/manifest.json",
-      "sha256": "73137112e6a1c95a2791959bb7cac78f720871e5e83b017524d8160ba8a70b65"
+      "bytes": 854794,
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/manifest.json",
+      "sha256": "c937cd290303098e73a66b9c66357a4587ecf79e1c01a8d587198bfa58a4a8a3"
     },
     "reused_control": {
       "acceptance_status": "CHECKED_SAVED_EVIDENCE",
@@ -78134,289 +78134,289 @@
     },
     "round_records": [
       {
-        "bytes": 68660,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_000.json",
-        "sha256": "16ebc9419e6eecdf948754b8a8d5590d881bb1f7a98676b0018b1833dbf57dab"
+        "bytes": 68684,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_000.json",
+        "sha256": "4abcdbd8cb382ec477d9bf2d38a6c5dc7c7e5487b3aad5bd032c48e600ae2217"
       },
       {
-        "bytes": 68731,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_001.json",
-        "sha256": "8a336e87c9fa6613f4bda0dd2bb36aed85d1c233a0069bb2ac2e3a59fe1e7042"
+        "bytes": 68755,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_001.json",
+        "sha256": "c3c4d7afbefd72e82175aa025e891300c934c812f77cbbc2efca1ce52955383d"
       },
       {
-        "bytes": 68926,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_002.json",
-        "sha256": "8364e5eff01e81bae643b58fcb45d80aea0825a7fadb72d4a25a6ad8eb4f5b8e"
+        "bytes": 68950,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_002.json",
+        "sha256": "b6a47e344cc5ada82649b54f50e5c2a44e85808dbd7a82302b7e2fa7cc08142f"
       },
       {
-        "bytes": 69084,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_003.json",
-        "sha256": "3baa54076558c7a5ec3959df526517caf9f08142d20b624ccbe542a6d10d38f8"
+        "bytes": 69108,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_003.json",
+        "sha256": "a460f9c40186f7bf9a5d1621757bfac9519f9852bf5fb60c2e0a75341a808d7d"
       },
       {
-        "bytes": 69198,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_004.json",
-        "sha256": "9b0b29b8a0a090cccf5dd980ae7053d77d858b42513633566d9f254c3568f84c"
+        "bytes": 69222,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_004.json",
+        "sha256": "2003ec893e89be4cf99f64f63c33ee8c81fef1a3ccb8c3e0bf5272d22c6ec972"
       },
       {
-        "bytes": 65408,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_005.json",
-        "sha256": "8e415a41d007bb65f786e07d9b194ff5917b593a249f2fa6e73b5399abf002b7"
+        "bytes": 65432,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_005.json",
+        "sha256": "bee978d12afe1e85ed273960ea59425b9e8b3d432e61c327ad5a17f838055709"
       },
       {
-        "bytes": 69484,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_006.json",
-        "sha256": "2b284a295a2f28000ba0867d875737abc3527415b7481a2de38cd82a0fe07716"
+        "bytes": 69508,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_006.json",
+        "sha256": "7cc073038036dfcee1407b144ae81be7a6442730b366659367358c202cbfe663"
       },
       {
-        "bytes": 69571,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_007.json",
-        "sha256": "1646ac547de3b45aac2809c9ba7d48b873e1f257ebad6839e0bde398adf40a08"
+        "bytes": 69595,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_007.json",
+        "sha256": "a2b6182a16644fbcb12c4ba380899289c02af16ed9be2a62161435882b39861e"
       },
       {
-        "bytes": 69728,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_008.json",
-        "sha256": "f10760e0d63047969b6693bedc3b6b367f686fa1a3d58ae7a2076d99f724ee09"
+        "bytes": 69752,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_008.json",
+        "sha256": "7831d256dd4ed314f62673a9673b66f21e6834057c99383916037b6dc2be7f5d"
       },
       {
-        "bytes": 69830,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_009.json",
-        "sha256": "d61f5a2c8068af91c2f98da9180aa40665c830f6ea94208d4be7363cb19eb004"
+        "bytes": 69854,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_009.json",
+        "sha256": "64c67eec5e9b4b7ac22c1b8762ae04d3ecf80fecf0ca6886509e2a7e77a6c9bb"
       },
       {
-        "bytes": 66075,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_010.json",
-        "sha256": "30a86308d251c04942bd04eafc9d637443d3a6fb1e4123c55488ff484af7e671"
+        "bytes": 66099,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_010.json",
+        "sha256": "2041c715feb282c17b7c62c8f8ea761f5c734c7ed86ae33b5e5306e108a92d21"
       },
       {
-        "bytes": 70117,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_011.json",
-        "sha256": "6f692275e209f63968c64c7695e113a7c124e903b17e78bd5d2fab25b65289d1"
+        "bytes": 70141,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_011.json",
+        "sha256": "1da9b218fd372db8d2cd2f232d6b6ede7114f8ca087ff091fae7ab653b67d338"
       },
       {
-        "bytes": 70263,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_012.json",
-        "sha256": "64d0ac21bbcabed68f0cbaf72ef10b4c918a5977f0cd05a182509d10101be1d9"
+        "bytes": 70287,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_012.json",
+        "sha256": "36ce503dd86b70525f5df61bcdab962341b3ff2714d3bd4d8754525dbcca54e0"
       },
       {
-        "bytes": 70385,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_013.json",
-        "sha256": "9030541d359a4a74508f4d90027dd0e2186e02e75a14364995fe29f9cf03cd81"
+        "bytes": 70409,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_013.json",
+        "sha256": "fc503217d1cdc53b098617053642840ead021f1237239de85cb6eec980668f0d"
       },
       {
-        "bytes": 70469,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_014.json",
-        "sha256": "2d97d511277500f7ab32d44c8594128735d617144214ec71fe91ffa5d02696b6"
+        "bytes": 70493,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_014.json",
+        "sha256": "d50d9bce79d7ff025f71943bd51838751cd0f75c82758726f1ace12e408de51d"
       },
       {
-        "bytes": 70613,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_015.json",
-        "sha256": "6b802395b1dc24e318dcd6fe00449af4b15bc9463aa98454c80b9b933cd3301c"
+        "bytes": 70637,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_015.json",
+        "sha256": "f6c6ecaea4765e7dc5438c5c07d7d9ddb18b4b32b18ab29e5613cd5e68b85640"
       },
       {
-        "bytes": 72769,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_016.json",
-        "sha256": "dd05ef4b0139030ea9891b2c745ba41963db31e9de93d75433caca41649ed42d"
+        "bytes": 72793,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_016.json",
+        "sha256": "32a5a828d8704d82a839d85fbac3501c468424bd86699de5ec3a3c39a8527329"
       },
       {
-        "bytes": 70885,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_017.json",
-        "sha256": "793f7de4fb94d4bc3d453b9a0a59b0176c3112603434f0991f80448bcec4e1bd"
+        "bytes": 70909,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_017.json",
+        "sha256": "9c985efabfc4af920011804596f444638ae9286b3deda70b454f405896c97d6e"
       },
       {
-        "bytes": 71021,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_018.json",
-        "sha256": "85908a96e3a787921d00556becec07346e500081034b350479a55dee2362beb4"
+        "bytes": 71045,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_018.json",
+        "sha256": "3e55740fae0bac66a67299fc731bed20e5c25992182887f445cb4dbaf334e542"
       },
       {
-        "bytes": 71030,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_019.json",
-        "sha256": "14eb38ddd04f47cc77cf9799cd6c7f74a85f7cf483ef6adbaf14ea5c96f1641e"
+        "bytes": 71054,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_019.json",
+        "sha256": "db689343f21116e9db204102113d01d3a84bf5e57b8b2b9a666bdd11055ebb5c"
       },
       {
-        "bytes": 71231,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_020.json",
-        "sha256": "13b9cb0fa3a4b822ef879e2af0ef83ab2d5eb7de248a0665ade7b3cb5c546706"
+        "bytes": 71255,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_020.json",
+        "sha256": "9caae19b6613c7470f34596780dd3a76f7d947a589a81faed6e48d17be2d239e"
       },
       {
-        "bytes": 71276,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_021.json",
-        "sha256": "88c6dd9ea39c7602996c224fcbb47228ad40d9a2e6eca125c2795950a562eafe"
+        "bytes": 71300,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_021.json",
+        "sha256": "079702c5ddeba7093a9bd9adda5d9cc18afff2de53ee9e2d9f55a9b8d0dd964c"
       },
       {
-        "bytes": 67564,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_022.json",
-        "sha256": "6228d8a5c9e3ee482742ea9d8b9d50da3b6befee3def06c929acb97e629c1657"
+        "bytes": 67588,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_022.json",
+        "sha256": "438f53d9ae1c410f0355507202649408d8a693c3aea2427ef70f3566f780bde5"
       },
       {
-        "bytes": 67771,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_023.json",
-        "sha256": "d2c1e8dc2a1d51beb24cf6f59751d33bc222de4d56677f7b5cc1fec8a7b1ef13"
+        "bytes": 67795,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_023.json",
+        "sha256": "8a37ba83c50633615cc64e4e2745dabce7c80d6e985f40d9aedfe3db2c39d5fc"
       },
       {
-        "bytes": 71736,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_024.json",
-        "sha256": "4aeaae4314956b11e5f5591c23790e9b77d1a947aaaecc627e7efd6844a488f4"
+        "bytes": 71760,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_024.json",
+        "sha256": "bbb1333a71acef95c2141e9c6cd0a4b416de4dc86764c7d9bfeaae3fa464835b"
       },
       {
-        "bytes": 92137,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_025.json",
-        "sha256": "37b6b3e36ab3ac5fb393d8e32977f239b693aa2296a705bff794b4726f4471ae"
+        "bytes": 92161,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_025.json",
+        "sha256": "c346528e1cd4bbe72ed6cbae44ad71b73bd6869fa4c1a969d3ce81a3235534d5"
       },
       {
-        "bytes": 72063,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_026.json",
-        "sha256": "294718eb4c6447e99808af23d973435b9f05eca24580e88033c9e9e588a95425"
+        "bytes": 72087,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_026.json",
+        "sha256": "a4bf860baf87cac6cb589080908a3abfa2bde03775c6e3985b94376e7f6a7699"
       },
       {
-        "bytes": 72113,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_027.json",
-        "sha256": "3f6af6b0e245e7034ad7068f8a54643ab241cda7123e58054392328a3db2ef53"
+        "bytes": 72137,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_027.json",
+        "sha256": "007e256500815edc20c1a36276ffe7b2462f24b1001e73c91c2a34167df85441"
       },
       {
-        "bytes": 72302,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_028.json",
-        "sha256": "f745f978342984905194c607280fb3a338f2664d4123951296c2afa4a844cf84"
+        "bytes": 72326,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_028.json",
+        "sha256": "49ff37b3bf28613fbae5dfb39f16a7e880473da0f91729edab2ddc56039dcd5e"
       },
       {
-        "bytes": 72452,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_029.json",
-        "sha256": "2751bae4f4ad29b0073ad15d76c81cb26ea82dc5f6be6fed5b3b19e7ac0a75d3"
+        "bytes": 72476,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_029.json",
+        "sha256": "eed306a68cb23ad992e1f2977e9006cc591476f67101373828b1255c12447870"
       },
       {
-        "bytes": 74563,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_030.json",
-        "sha256": "d20344428022eab55539ed19b993c88669cde745bccf3a3d9b3050a65a7b4815"
+        "bytes": 74587,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_030.json",
+        "sha256": "71c720ce911f0f77c9cc97215266c8f396b21227e17d8ed376e7ee17f21bbb58"
       },
       {
-        "bytes": 74588,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_031.json",
-        "sha256": "4158d398c7863288396ac145657c1d78b287eaa17e0e0d294bded3b245f2f3ff"
+        "bytes": 74612,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_031.json",
+        "sha256": "1bc08937c9380053cd18b4fc3aea4ac8da16a468e46f034d4db853b622ac380a"
       },
       {
-        "bytes": 74849,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_032.json",
-        "sha256": "0b3f11510789e0be156e08058dca414b624d1b762a0aa2e357d9e3312e00497b"
+        "bytes": 74873,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_032.json",
+        "sha256": "6fe5c079afc2af4af13df9b36ccc3c032009ada2fd1139b5d2f89f134b8378fd"
       },
       {
-        "bytes": 72923,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_033.json",
-        "sha256": "42f334e6ae86b62bb7e394ca499b780a3f46c54bfff41e90a2d731467cc79598"
+        "bytes": 72947,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_033.json",
+        "sha256": "0efa5265e91c4536cb539d872c97e276fd8f25e9944fb3cad0aea3ce46f1a217"
       },
       {
-        "bytes": 73096,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_034.json",
-        "sha256": "ea7049f87183a0f352c7514c79e121231ea70687b00590fa7f9f7aa066d02256"
+        "bytes": 73120,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_034.json",
+        "sha256": "4e05eb9925f8d17ae363e1430ddee00f44986d43e513f0834244fee28bdd82b2"
       },
       {
-        "bytes": 72993,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_035.json",
-        "sha256": "0a505a96ff62e1e5fcd2dce4c0e544d1e8c7321dc87a68773c8221073edc2f35"
+        "bytes": 73017,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_035.json",
+        "sha256": "649279d607b1b0e2c1651736e73920ad1c96f3ffa6dce309feee1094c232b2b8"
       },
       {
-        "bytes": 73161,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_036.json",
-        "sha256": "684d21fc40339f9bdf0cb3fd5c1994d94014f3c6c5329ecb2b158ec4f6ea227a"
+        "bytes": 73185,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_036.json",
+        "sha256": "b0a2f825f8138fc1078f2caf360aef428b3b0754aa039750342acff9b1c51078"
       },
       {
-        "bytes": 73409,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_037.json",
-        "sha256": "967b732c8e5e51889017456369e588392916362002f1c225ee74e693d34344c7"
+        "bytes": 73433,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_037.json",
+        "sha256": "86f9fc1f19524f074b259af8375ed8fd38ff044ef834294eb5a734a2321d7ddf"
       },
       {
-        "bytes": 69709,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_038.json",
-        "sha256": "d3ee86a166583a618f28fe1a2a29f2700c615268207001f9a28f713860e8b54d"
+        "bytes": 69733,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_038.json",
+        "sha256": "9f17bbb5aea2e39cddc7f7c0cb855ee5ebcad0b5391b4ade253b9a32b5aa75cb"
       },
       {
-        "bytes": 69796,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_039.json",
-        "sha256": "8833da2257ba2423ee27d0e37d90d5ab0c0512b5ec873f0b2ac57f8ecc48c8f4"
+        "bytes": 69820,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_039.json",
+        "sha256": "3fa415e0818a0c2a9c08aef76648e319319351277d3fc1ab2062a50a3ce38c67"
       },
       {
-        "bytes": 69944,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_040.json",
-        "sha256": "984a50d7e1f2e5d14566657e224471f2ce69e0795c8fa0029df3a8ff25934e7d"
+        "bytes": 69968,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_040.json",
+        "sha256": "24b7419aded67f449996078f2ffffa8dac6ae4044cee0d16cb61df59d597a22c"
       },
       {
-        "bytes": 94158,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_041.json",
-        "sha256": "36fbe3474e739d3afbc4284842ffff013221ec3b79c16585a78f929917b0ec2b"
+        "bytes": 94182,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_041.json",
+        "sha256": "125cb8b8ab86bcbe6a38e0eeafbd909e6b7a730679f4ee569a47f6e43bf47b45"
       },
       {
-        "bytes": 70142,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_042.json",
-        "sha256": "98a54d6ce60a3e7b193ebb887f618d80277eb8bca5bd593759455af3d5ee5c66"
+        "bytes": 70166,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_042.json",
+        "sha256": "a2ea421f86637823be33e2f5118febc0a48136555e586319b1ae7eadf766b6d3"
       },
       {
-        "bytes": 74255,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_043.json",
-        "sha256": "e9dfe536970e3f6db0f268f7456bcda381dd2f0cc0b87e75b3acc86ba92d85e2"
+        "bytes": 74279,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_043.json",
+        "sha256": "97d038e19a92bd2fc4d238941474c3d944a2cb7c048c3422ac314d6f6c2af298"
       },
       {
-        "bytes": 74376,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_044.json",
-        "sha256": "3f4b1d08363d9a928b106ee435d1aee5bce423b2d2a05b7805675ce208177d1f"
+        "bytes": 74400,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_044.json",
+        "sha256": "6938f08b52485f6b9fc2edfb599af7d2130b225e0627b5e5d811c7854e00d28f"
       },
       {
-        "bytes": 74505,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_045.json",
-        "sha256": "96fe200ada38467db3943ea224ffc3af2177f3cace8fea3605b486d49f100495"
+        "bytes": 74529,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_045.json",
+        "sha256": "94804a91fa17d928475e358c097fb0ca625d3c1056d766132b7a1999604aede8"
       },
       {
-        "bytes": 74645,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_046.json",
-        "sha256": "374b59c3832af3d8e2695f496a5067d9767413c3d64d3964d86b3ff21583ea05"
+        "bytes": 74669,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_046.json",
+        "sha256": "3f888e069b0247a22c0952c6869129f24339971992bc5100eb053945c3135b2b"
       },
       {
-        "bytes": 74785,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_047.json",
-        "sha256": "a8c7107f5bcbd15272e3f1c6acfae91afa4cd5df527c197aa95ea7c144e56067"
+        "bytes": 74809,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_047.json",
+        "sha256": "d1bbd163bb6e2fae5035cd0b38bc5e2ea121d008a68c852ba0ce0b8461ac624e"
       },
       {
-        "bytes": 74803,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_048.json",
-        "sha256": "15bb3d8412234b734d0d1c4e4007bffdd911c37cee857e181d6313b811cdebf6"
+        "bytes": 74827,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_048.json",
+        "sha256": "31e60acd6ed0514cfbf8f717d0dccb7c00c5087a0ed13ef5107bc1c5e3aefcee"
       },
       {
-        "bytes": 71118,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_049.json",
-        "sha256": "0297b5c7737b7ab08d9e775fd22e7280cf8bd46aef6fede6fb7b16989ffc423e"
+        "bytes": 71142,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_049.json",
+        "sha256": "56f9cf080c464d40ecc80d1d5395b0798a487fdaf9d5c64fb7d1a687525d35ae"
       },
       {
-        "bytes": 75167,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_050.json",
-        "sha256": "45c3255b29c6a5557686b61f22ff3eb61798cc7eb2391eb154bc898915ff4adf"
+        "bytes": 75191,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_050.json",
+        "sha256": "10f7558cc0aeb27266279874bed583ee572141948f057ba31b392eb5be5a5563"
       },
       {
-        "bytes": 77243,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_051.json",
-        "sha256": "a4a4c8a8e4354f62c8e65eedda2fc8df6998c8b452ef6f1e330ad1777dd81d5b"
+        "bytes": 77267,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_051.json",
+        "sha256": "bc297a0a64f8cf1b7c0ddf07d7ce783c69a4bb9164857f766c319f615b8fbec2"
       },
       {
-        "bytes": 75369,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_052.json",
-        "sha256": "7ffbc6b074c4f44f72173a64b3d3339bcd182a3564344e50089ebcd2625ff625"
+        "bytes": 75393,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_052.json",
+        "sha256": "672c03e10fd47e759d4ae415e283a8ec495e0c43443fe49b6dc13f98dd6201c7"
       },
       {
-        "bytes": 75532,
-        "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_053.json",
-        "sha256": "61c2fa93bbc5fa5ab0670cd5b165750f2c2628070ccd10dc3c30ac7b5cd78efc"
+        "bytes": 75556,
+        "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/round_053.json",
+        "sha256": "02baa027c7b046f07399f4309d487615e06456308476ed8f3dea1c1f82772ff9"
       }
     ],
     "scope": "Accepted prefix mathematics reused without replay; old incomplete round054 CNF is not an input",
     "start_round": 54,
     "terminal": {
       "bytes": 29044,
-      "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/terminal.json",
-      "sha256": "e26c42f4c24da4a226d9af00a1d7d05d4c6144e2dfe8a3269038afd582ff05ca"
+      "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_artifact/terminal.json",
+      "sha256": "9d3aa532466376a2d3144bd0329e947acc433266667082844235a4de5e8dce4f"
     }
   },
   "limits_owner": "supervisor",
   "protocol": {
     "bytes": 11373,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix.md",
-    "sha256": "1b01e682468185402fee9e51d27f90eef27a8c6e1ce0a4b8ebd0fbb75796ac93"
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix.md",
+    "sha256": "ca594ca69866dbeef5e52132e569b96c3b8ee94cbcad52cb3f705a498670ff0c"
   },
   "q_variables": [
     [
@@ -80598,8 +80598,8 @@
   "schema": "ch77-cover-half-suffix-worker-v1",
   "source": {
     "bytes": 24041,
-    "path": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix.py",
-    "sha256": "c6cf8b374bba125e78a056fe053bc503ca1f4377e6b73418a661fee8af842a04"
+    "path": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_half_suffix.py",
+    "sha256": "df1739655f4e45e551c3b6a98b1f93368bbaadd32b2ff402ffb1489b95f69a90"
   },
   "supervisor_start_monotonic": 361800.517783541,
   "t_variables": [

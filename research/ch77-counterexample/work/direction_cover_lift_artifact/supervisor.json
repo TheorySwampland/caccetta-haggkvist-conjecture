@@ -8,11 +8,11 @@
   "argv": [
     "/usr/local/bin/sage",
     "-python",
-    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_lift.py",
+    "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_lift.py",
     "--out",
-    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_lift_artifact",
+    "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_lift_artifact",
     "--bindings",
-    "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_lift_artifact/bindings.json",
+    "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/work/direction_cover_lift_artifact/bindings.json",
     "--supervisor-start-monotonic",
     "376764.583979375",
     "--wall-seconds",
@@ -22,7 +22,7 @@
     "--solver-seconds",
     "45.0"
   ],
-  "freeze_sha256": "7e32a3299db06dc69426610f7bd1dcac4ae44bde3403b813cd9523f69f7d3dd3",
+  "freeze_sha256": "1e2afb19c01e948eb7383b2e4e62250855c8acd722d335e37519ec862832d8be",
   "environment": {
     "DOT_SAGE": "/private/tmp/ch77-kernel-sage",
     "UV_CACHE_DIR": "/private/tmp/ch77-uv-cache",
@@ -33,7 +33,7 @@
     "NUMEXPR_NUM_THREADS": "1"
   },
   "python_version": "3.13.2",
-  "executable": "/Users/Reiko/Project/Research/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
+  "executable": "/Users/Reiko/Project/Research/Topic/caccetta-haggkvist-conjecture/research/ch77-counterexample/.venv/bin/python3",
   "executable_sha256": "b6019173e99ba481ce8a2852ffbf19cdaa9b7352d7e40c92bbd408d47da11b2b",
   "restarts": 0,
   "wall_scope": "Binding validation, Sage startup, worker and all descendants",

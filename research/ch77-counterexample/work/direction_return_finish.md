@@ -14,11 +14,11 @@ The driver is [direction_return_finish.py](direction_return_finish.py). It impor
 
 The fixed provenance is:
 
-* Original engine SHA-256: `47f5f9eefbc723a6eb9a5f8fa02826c1dc2ae99a136c2dbb42dabf300c5b17c1`.
-* Original protocol SHA-256: `8486410a314dac22e35be00b2f3e17112a4b745882e348bbb981f5071ea4b303`.
-* Predecessor result SHA-256: `2660814debe0eba2bb5a1a1a7006098cafc3dd51e8f10e95d91125cf787b8651`.
-* Predecessor acceptance SHA-256: `9b6805fc2140617883ea7194ee0ee97cf5167578f108bf9069e8bf38f5bc2b66`.
-* Original independent acceptor source SHA-256: `68607e0fbedc13b8d88f2bda10c47cafe846dfaf8ead7bd8441304d2453217c1`.
+* Original engine SHA-256: `ce00497e435f12ba02bbccc8e7edc0f6edfe15b87a69bc73d1b9390ad268a43a`.
+* Original protocol SHA-256: `bf7ceb862dbf2ba29dbf4b176de3cbd0df7c2e3bbb451af176b44518f436fb37`.
+* Predecessor result SHA-256: `fff31b540c64dc19405d691adc0571ebba00c2825d686a47f8fc209af55512b4`.
+* Predecessor acceptance SHA-256: `6e716ef620840732284e1747a6df10eb98b413164598dae341f1fad630bbc0ac`.
+* Original independent acceptor source SHA-256: `bf547644c54dac5427f5695781b9e0476756a1a507593a825bc849e82532cde1`.
 * Sole input: predecessor state 128, adjacency SHA-256 `01c9eb88954ff9a705442c5158a7e702b12f96098ebd51dfcb6f368e1e3a2361`.
 
 The driver verifies these existing bytes and the acceptance links before importing the engine or starting the diagnostic. The input has 77 vertices, exact outdegree seven and actual girth seven. Its trace vector for lengths two through eleven is `[0,0,0,0,0,17227,1598976,41646915,558470380,4869470496]`. State zero of this continuation copies that exact adjacency and records `accepted_from_iteration: null`; subsequent state and iteration indices count only this continuation. The cumulative number of accepted moves is 128 plus the continuation's `accepted_moves`.

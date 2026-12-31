@@ -23,8 +23,8 @@ import traceback
 N, GATE, MAX_ROUNDS = 10, F(10, 3), 64
 START_ROUND, MAX_NEW_ROUNDS = 54, 10
 PREFIX_COUNTS = {"sat_calls_started": 54, "lp_calls_started": 108, "completed_pairs": 54, "cuts_completed": 54}
-PREFIX_ACCEPT_SHA = "65191e73d14440b2fbc2d182030d56c4613dd684dea0be75eb135dfa980d3c93"
-PREFIX_TERMINAL_SHA = "e26c42f4c24da4a226d9af00a1d7d05d4c6144e2dfe8a3269038afd582ff05ca"
+PREFIX_ACCEPT_SHA = "07c52a86cb9e4562d9b677fb17a3def658bfbf1df6e43a88b044c1f06284b65f"
+PREFIX_TERMINAL_SHA = "9d3aa532466376a2d3144bd0329e947acc433266667082844235a4de5e8dce4f"
 CADICAL = Path("/opt/homebrew/bin/cadical")
 ARCS = [(u, v) for u in range(N) for v in range(N) if u != v]
 VAR = {arc: i + 1 for i, arc in enumerate(ARCS)}
